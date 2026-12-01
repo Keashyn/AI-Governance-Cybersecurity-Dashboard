@@ -1550,9 +1550,41 @@
       "name": "Official issuer source · www.ppc.go.jp",
       "url": "https://www.ppc.go.jp/",
       "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.gov.cn",
+      "url": "https://www.gov.cn/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · public-inspection.federalregister.gov",
+      "url": "https://public-inspection.federalregister.gov/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
     }
   ],
   "items": [
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "Federal Deposit Insurance Corporation",
+      "title": "Request for Information Regarding Information Technology Exams",
+      "instrumentType": "Request for information",
+      "status": "Consultation",
+      "publicationDate": "2026-12-01",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Financial-sector IT supervision, cybersecurity, artificial intelligence",
+      "sourceUrl": "https://public-inspection.federalregister.gov/2026-24372.pdf",
+      "summary": "The Federal Deposit Insurance Corporation filed a request for information, RIN 3064-ZA56, for Federal Register publication on 1 December 2026. It seeks comment on whether and how IT examinations should focus on significant technology-related risks, institutions’ management of emerging-technology risks, and institutions’ ability to experiment with tools to identify and mitigate new threats. The public-inspection text discusses third-party technology providers, frontier super-intelligence models and agentic systems, quantum computing and post-quantum cryptography, and asks about cybersecurity, fraud, and other risks from external parties’ use of those systems. The inspection file still contained a placeholder for the comment deadline, so no comment-due date is recorded. The official Federal Register HTML was not available when this item was checked. This is a consultation, not a new binding rule.",
+      "officialTitle": "Request for Information Regarding Information Technology Exams",
+      "showInCountryFilters": true,
+      "id": "GROK-F3251FBD7BAD8FFC",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
     {
       "id": "US-FR-2026-24107",
       "jurisdiction": "United States · Federal",
@@ -1573,6 +1605,72 @@
       ]
     },
     {
+      "jurisdiction": "United States · Federal",
+      "regulator": "Federal Communications Commission",
+      "title": "Privacy Act of 1974; System of Records — Foreign Adversary Risk Management System (FCC/OEA-7)",
+      "instrumentType": "System of records notice",
+      "status": "In force",
+      "publicationDate": "2026-11-27",
+      "adoptedDate": "",
+      "effectiveDate": "2026-11-27",
+      "topic": "Privacy, telecommunications, foreign-adversary control",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24041.htm",
+      "summary": "On 27 November 2026 the Federal Communications Commission published a Privacy Act system-of-records notice for FCC/OEA-7, Foreign Adversary Risk Management System (FARMS). The notice says the system is used to collect information on whether FCC regulatees are subject to the control or other influence of a foreign adversary or adversarial country, and ownership and other information on the nature of any such control. The system of records became effective on 27 November 2026. Written comments on the routine uses are due by 28 December 2026, and those routine uses become effective on that date unless comments require a contrary determination. The notice states that control-status information is to be made public and that information may also be made available to national-security and law-enforcement partners. It covers certifying officials and individuals with ownership interests in regulatees subject to the FCC Foreign Adversary Control rules at 47 CFR 1.80000 through 1.80004. The notice records the system; it does not itself amend those rules.",
+      "officialTitle": "Privacy Act of 1974; System of Records",
+      "showInCountryFilters": true,
+      "id": "GROK-CA4A45656A5A74A8",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "China",
+      "regulator": "Cyberspace Administration of China, jointly with the Central Institutional Organization Commission, Ministry of Industry and Information Technology, Ministry of Public Security, Ministry of Transport, People's Bank of China, General Administration of Customs, State Taxation Administration, State Administration for Market Regulation, State Administration of Foreign Exchange, and State Cryptography Administration",
+      "title": "Provisions on the Interoperable Application of Distributed Digital Identity",
+      "instrumentType": "Administrative provisions",
+      "status": "Enacted",
+      "publicationDate": "2026-11-27",
+      "adoptedDate": "2026-11-13",
+      "effectiveDate": "2027-03-01",
+      "topic": "Digital identity, cybersecurity, personal information protection",
+      "sourceUrl": "https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm",
+      "summary": "On 27 November 2026 the Cyberspace Administration of China published the Provisions on the Interoperable Application of Distributed Digital Identity (国信办发文〔2026〕9号), jointly issued with ten other authorities. The notice is dated 13 November 2026, and Article 44 states that the provisions take effect on 1 March 2027. The text defines distributed digital identity, based on blockchain and related distributed technology, as an identity made up of an identifier, keys, verifiable credentials, and verifiable claims, for uses including account management, login authentication, and data authorization. It sets out registration, credential issuance and verification, identifier and key management, and roles for the identity-chain operator, authoritative identity-authentication bodies, application-service providers, and credential issuers and verifiers. Article 42 states that participants are to fulfil cybersecurity, data-security, and personal-information-protection responsibilities. The provisions also encourage use in finance, tax, transport, customs, public-resource bidding, and agent identity identification. Registration is described as voluntary for individuals, public bodies, legal persons and other organisations, and industrial equipment and items.",
+      "officialTitle": "分布式数字身份互通互认应用规定",
+      "showInCountryFilters": true,
+      "id": "GROK-8B3AB53CB7780CCD",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "China",
+      "regulator": "Ministry of Industry and Information Technology, Cyberspace Administration of China, and National Development and Reform Commission",
+      "title": "Implementation Plan for Building a Next-Generation Communications Network",
+      "instrumentType": "Implementation plan",
+      "status": "Adopted policy",
+      "publicationDate": "2026-11-26",
+      "adoptedDate": "2026-11-17",
+      "effectiveDate": "",
+      "topic": "Communications infrastructure, artificial intelligence, cybersecurity",
+      "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087375.htm",
+      "summary": "The State Council website posted the notice issuing the Implementation Plan for Building a Next-Generation Communications Network, document 工信部联通信〔2026〕267号, dated 17 November 2026 and issued by the Ministry of Industry and Information Technology, the Cyberspace Administration of China, and the National Development and Reform Commission after agreement by the State Council. The HTML notice states that the posted text is abridged. An official interpretation published on the same site on 26 November 2026 describes the plan as policy to strengthen four networks—basic, space, international, and integrated—and three capabilities, including adaptation to and enablement of artificial-intelligence innovation and cybersecurity resilience. On cybersecurity, the interpretation says the plan calls for stronger protection of important network nodes and critical information infrastructure, an improved sector system for protecting critical information infrastructure, classification and grading of major information and communications infrastructure, and security risk assessment. It also describes network architecture evolving to support AI applications and pilots for agent interconnection and computing networks. No separate effective date is stated on the pages reviewed. This record treats the document as adopted policy, not as a statute.",
+      "officialTitle": "新一代通信网建设实施方案",
+      "showInCountryFilters": true,
+      "id": "GROK-754C605FBEFD401B",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
       "id": "US-FR-2026-23960",
       "jurisdiction": "United States · Federal",
       "regulator": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
@@ -1588,6 +1686,28 @@
         {
           "date": "2026-11-25",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "Bureau of Industry and Security, Department of Commerce",
+      "title": "Additions to the Entity List",
+      "instrumentType": "Final rule",
+      "status": "In force",
+      "publicationDate": "2026-11-25",
+      "adoptedDate": "",
+      "effectiveDate": "2026-11-23",
+      "topic": "Export controls, advanced computing",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+      "summary": "On 25 November 2026 the Bureau of Industry and Security published a final rule adding seven entities in Malaysia, Singapore, and Thailand to the Entity List under the Export Administration Regulations. The rule is effective 23 November 2026. BIS states that the additions are made because of a significant risk that the entities are, or may become, involved in diversion of advanced computing commodities to unauthorized end uses or end users. The listed entities are MSFusion Sdn. Bhd., PT Megaspeed International, and Speedmatrix Sdn Bhd in Malaysia; Apex Enterprise Solutions (Singapore) Private Limited, Megaspeed International Pte. Ltd., and Swiftdata Pte. Ltd. in Singapore; and Megaspeed (Thailand) Co., Ltd. The rule states a license requirement for all items subject to the EAR and a presumption of denial. A savings clause allows certain shipments that were en route on 23 November 2026 to proceed if completed by 23 December 2026.",
+      "officialTitle": "Additions to the Entity List",
+      "showInCountryFilters": true,
+      "id": "GROK-302D64D497A6B2A4",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
