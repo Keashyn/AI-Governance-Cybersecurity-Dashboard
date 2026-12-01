@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-29",
+  "lastChecked": "2026-12-01",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -2395,6 +2395,36 @@
       ]
     },
     {
+      "id": "CYBERSTANDARD-ISO-IEC-26585-2026",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "ISO, IEC",
+      "title": "Information technology – Cybersecurity – Secure software development framework",
+      "officialTitle": "ISO/IEC 26585:2026",
+      "instrumentType": "Standard",
+      "status": "Published standard",
+      "publicationDate": "2026-11-05",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · software security",
+      "sourceUrl": "https://www.iso.org/standard/93532.html",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/iso-iec-26585-2026/",
+      "summary": "It is the international ISO/IEC standard that sets out a secure software development framework, a reference framework for building security into the process through which software is designed, written, tested and maintained. It is relevant to producers of software and of products with digital elements, and to buyers who want to require secure development practices from their suppliers. The NIST SSDF (SP 800-218) and the ISO/IEC 27034 series on application security already cover the same topic.",
+      "access": "a_pagamento",
+      "standardEdition": "1.0",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "66270188-dd7a-5d60-a33d-62d672feae47",
+      "catalogSlug": "iso-iec-26585-2026",
+      "catalogUpdatedAt": "2026-11-30"
+    },
+    {
       "id": "IN-CERTIN-AI-SECURITY-AUDIT-GUIDELINES-2026",
       "jurisdiction": "India",
       "regulator": "Indian Computer Emergency Response Team (CERT-In), Ministry of Electronics and Information Technology",
@@ -3589,6 +3619,36 @@
       ]
     },
     {
+      "id": "CYBERSTANDARD-PCI-SOFTWARE-SECURITY-FRAMEWORK",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "PCI SSC",
+      "title": "Payment Card Industry Software Security Framework: Secure Software Standard and Secure Software Lifecycle (Secure SLC) Standard",
+      "officialTitle": "PCI SSF",
+      "instrumentType": "Industry Requirements",
+      "status": "Published standard",
+      "publicationDate": "2026-09-28",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · software security · financial sector · certification",
+      "sourceUrl": "https://www.pcisecuritystandards.org/standards/secure-software/",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/pci-software-security-framework/",
+      "summary": "The Software Security Framework of the PCI Security Standards Council brings together two standards for vendors of software used in card payments, which replaced the PA-DSS, retired on 28 October 2022. The Secure Software Standard sets requirements and assessment procedures for the secure design and management of payment software, to protect the integrity of transactions and the confidentiality of the card data stored, processed or transmitted, starting from the identification of the software’s sensitive assets; assessed products are listed by the PCI SSC. The Secure SLC Standard deals instead with the vendor’s processes: it requires security to be built into the whole software life cycle (design, development, deployment and maintenance), so that software is secure by design and able to withstand attacks; vendors with a validated life cycle are also listed and benefit from it in the validation of their products. Assessments are carried out by assessors qualified by the PCI SSC; neither standard requires an assessment against the other, and the payment brands decide who has to use them.",
+      "access": "gratuito",
+      "standardEdition": "",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "b797ede5-3765-5f2b-9ae9-5003df9e88df",
+      "catalogSlug": "pci-software-security-framework",
+      "catalogUpdatedAt": "2026-11-29"
+    },
+    {
       "id": "ET-CMR-588-2026-AI-UNIVERSITY",
       "jurisdiction": "Ethiopia",
       "regulator": "Council of Ministers of Ethiopia · Ministry of Justice legal register",
@@ -3926,6 +3986,36 @@
           "change": "Archived status checked against the Assembly’s official notice."
         }
       ]
+    },
+    {
+      "id": "CYBERSTANDARD-PCI-KMO-1-0",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "PCI SSC",
+      "title": "PCI Key Management and Operations (KMO) Requirements and Test Procedures",
+      "officialTitle": "PCI KMO v1.0",
+      "instrumentType": "Industry Requirements",
+      "status": "Published standard",
+      "publicationDate": "2026-09-14",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · cryptography · financial sector",
+      "sourceUrl": "https://www.pcisecuritystandards.org/standards/key-management-and-operations-kmo/",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/pci-kmo-1-0/",
+      "summary": "The PCI Security Standards Council standard sets security requirements, test procedures and guidance for entities that manage and operate systems using cryptographic keys to protect payment card data. It covers the whole life cycle of a key, from generation and conveyance through loading and use to archiving, retirement and destruction, and the security of the procedures, systems and equipment used at each stage, including the physical and logical security of the environments. It also addresses remote and cloud-based hardware security modules (HSM as a service) and HSMs validated only to FIPS 140-2 or 140-3, for which it requires additional checks. The first version focuses on the keys protecting PINs and point-to-point encryption (P2PE), consolidating and updating their key management requirements; it is modular, so that a single KMO assessment, carried out by a qualified assessor, covers both key types and can be referenced by P2PE solutions. Every key must have a defined cryptoperiod, and some optional best practices anticipate future requirements, including on post-quantum cryptography.",
+      "access": "gratuito",
+      "standardEdition": "1.0",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "fbb85c7b-7afb-57a3-ba76-67d0ba2f3c64",
+      "catalogSlug": "pci-kmo-1-0",
+      "catalogUpdatedAt": "2026-11-29"
     },
     {
       "id": "CYBERSTANDARD-NERC-CIP",
@@ -5636,7 +5726,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "6ac67e85-8a97-5e21-8108-bc8c54820a82",
       "catalogSlug": "nl-cyberbeveiligingswet-2026",
-      "catalogUpdatedAt": "2026-11-23",
+      "catalogUpdatedAt": "2026-11-30",
       "titleTranslationSource": ""
     },
     {
@@ -5774,6 +5864,32 @@
       "catalogRecordId": "92429bda-b7d9-556d-bc29-b5b79b568f5f",
       "catalogSlug": "pl-ustawa-systemy-sztucznej-inteligencji-2026",
       "catalogUpdatedAt": "2026-11-26"
+    },
+    {
+      "id": "CYBERLAW-NL-CYBERBEVEILIGINGSREGELING-SECTOR-OVERHEID-2026",
+      "jurisdiction": "Netherlands",
+      "regulator": "Staatssecretaris van Binnenlandse Zaken en Koninkrijksrelaties (State Secretary for the Interior and Kingdom Relations)",
+      "title": "Public sector Cybersecurity Regulation (NIS 2, BIO2)",
+      "officialTitle": "Regeling van de Staatssecretaris van Binnenlandse Zaken en Koninkrijksrelaties van 3 juli 2026, houdende regels ten aanzien van de beveiliging van netwerk- en informatiesystemen van essentiële entiteiten in de sector overheid (Cyberbeveiligingsregeling sector overheid)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-07-03",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · incident reporting · governance · certification",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2026-27679.html",
+      "summary": "The regulation implements the Cybersecurity Act (Cyberbeveiligingswet) and its implementing decree for ministries, provinces, municipalities and other essential entities in the public administration sector. The security management system must follow ISO/IEC 27001:2023 (Art. 3) and include a list of crucial systems, identified with the tables in the annexes (Art. 4). Security measures are drawn at least from the ISO/IEC 27002:2022 controls and include the relevant measures of the Government Information Security Baseline 2 (BIO2), version 1.3, unless equivalent controls from other frameworks are used (Art. 5). It also sets the thresholds above which an incident is significant and must be reported, including a service outage of at least four hours or the disclosure of classified information (Art. 6).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8c6492c9-bb59-50bd-8d9d-c741a90f0a05",
+      "catalogSlug": "nl-cyberbeveiligingsregeling-sector-overheid-2026",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "US-FR-2026-13451",
@@ -6288,7 +6404,7 @@
       "publicationDate": "",
       "adoptedDate": "2026-06-15",
       "effectiveDate": "2026-06-15",
-      "topic": "Cybersecurity · critical infrastructure · telecommunications · incident reporting · supply chain · energy · financial sector",
+      "topic": "Cybersecurity · critical infrastructure · telecommunications · incident reporting · supply chain · energy · financial sector · nuclear",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_9/FullText.html",
       "summary": "The Act, known as Bill C-8 (formerly C-26), has two main parts. The first amends the Telecommunications Act: it adds the security of the Canadian telecommunications system to the objectives of telecommunications policy and lets the government and the Minister of Industry order providers to take security measures, up to prohibiting the use of products or services from specified suppliers, backed by administrative monetary penalties. The second enacts the Critical Cyber Systems Protection Act for vital services and systems under federal jurisdiction: telecommunications, interprovincial or international pipelines and power lines, nuclear energy, federally regulated transportation, banking, and clearing and settlement systems. Designated operators will have to establish cyber security programmes, manage supply-chain and third-party risks, report incidents to the Communications Security Establishment within a period of no more than 72 hours and comply with government directions, with penalties of up to CAD 15 million.",
       "history": [
@@ -6303,12 +6419,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: topic. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "591fff68-b207-5dc8-b78e-4de0610f5365",
       "catalogSlug": "ca-act-respecting-cyber-security-2026",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -9300,7 +9420,7 @@
       "publicationDate": "",
       "adoptedDate": "2026-01-23",
       "effectiveDate": "",
-      "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain · nuclear",
       "sourceUrl": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000252",
       "summary": "The act transposes the NIS 2 Directive in Poland by amending the 2018 Act on the National Cybersecurity System (KSC). It replaces operators of essential services with essential and important entities, which must enter the register, implement security measures and report incidents, and introduces a procedure to exclude high-risk suppliers.",
       "history": [
@@ -9311,12 +9431,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: topic. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "41d02f5e-4979-501c-847a-c6af2d2df7f2",
       "catalogSlug": "pl-ustawa-ksc-nowelizacja-2026",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -9817,7 +9941,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "eef8a4d8-3f07-558e-8718-365944dd7c54",
       "catalogSlug": "iec-62443",
-      "catalogUpdatedAt": "2026-11-25"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-US-NEW-YORK-RAISE-ACT-2025",
@@ -10687,7 +10811,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "16fe6c44-22d3-5f67-b520-9215cf507478",
       "catalogSlug": "ecma-424-cyclonedx",
-      "catalogUpdatedAt": "2026-11-16"
+      "catalogUpdatedAt": "2026-11-29"
     },
     {
       "id": "CYBERLAW-EU-CRA-IMPORTANT-CRITICAL-PRODUCTS-2025-2392",
@@ -13782,7 +13906,7 @@
       "publicationDate": "",
       "adoptedDate": "2025-04-04",
       "effectiveDate": "",
-      "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain · nuclear",
       "sourceUrl": "https://www.finlex.fi/fi/lainsaadanto/2025/124",
       "summary": "The act transposes the NIS 2 Directive in Finland. It requires essential and important entities to register, to maintain a documented cybersecurity risk-management procedure and to report significant incidents. Supervision is divided among sector authorities, including Traficom (section 26); Traficom's Cyber Security Centre is the single point of contact (section 18) and the national CSIRT operates at Traficom (section 19).",
       "history": [
@@ -13797,12 +13921,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: regulator, summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: topic. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "97bf7f9c-9a9c-5047-815d-76f15b783ef2",
       "catalogSlug": "fi-kyberturvallisuuslaki-124-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": ""
     },
     {
@@ -18052,7 +18180,33 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "89dcedf4-e677-50fd-a245-d32d3f8ca8ca",
       "catalogSlug": "pci-dss-4-0-1",
-      "catalogUpdatedAt": "2026-11-25"
+      "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-BE-ARRETE-ROYAL-EXECUTION-LOI-NIS2-2024",
+      "jurisdiction": "Belgium",
+      "regulator": "King of the Belgians (Chancellery of the Prime Minister)",
+      "title": "NIS 2 Royal Decree of 9 June 2024",
+      "officialTitle": "Arrêté royal du 9 juin 2024 exécutant la loi du 26 avril 2024 établissant un cadre pour la cybersécurité des réseaux et des systèmes d'information d'intérêt général pour la sécurité publique",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-06-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · certification · critical infrastructure · incident reporting",
+      "sourceUrl": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/09/2024005260/justel",
+      "summary": "The decree implements the Belgian act transposing the NIS 2 Directive. It designates the Centre for Cybersecurity Belgium (CCB) as the national cybersecurity authority and the sectoral authorities for energy, transport, health, digital infrastructure, digital providers, space and research (Art. 3). It provides for a reference framework published by the CCB with basic, important and essential assurance levels (Art. 4), which may be replaced by ISO/IEC 27001 (Art. 5). Essential entities must obtain certification from an accredited body or undergo inspections by the inspection service (Arts. 6-10), while conformity assessment is voluntary for important entities (Arts. 11-13). It also governs the accreditation of conformity assessment bodies (Arts. 14-15), inspection fees (Art. 20) and the 18- and 30-month deadlines for the first verification and certification (Arts. 22-23).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "dc1ae0b4-2754-54b6-b60f-eb571a124507",
+      "catalogSlug": "be-arrete-royal-execution-loi-nis2-2024",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CG-LAW-14-2024-CARIA",
@@ -18140,6 +18294,32 @@
       "catalogRecordId": "92b70112-6257-520e-b4b1-cbd908a89f6c",
       "catalogSlug": "cis-controls-v8-1",
       "catalogUpdatedAt": "2026-11-25"
+    },
+    {
+      "id": "CYBERLAW-AU-DIGITAL-ID-ACT-2024",
+      "jurisdiction": "Australia",
+      "regulator": "Parliament of Australia",
+      "title": "Digital ID Act 2024",
+      "officialTitle": "Digital ID Act 2024",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-05-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · data protection · incident reporting",
+      "sourceUrl": "https://www.legislation.gov.au/C2024A00025/latest/text",
+      "summary": "The Act sets up an accreditation scheme for digital ID service providers and gives a legal basis to the Australian Government Digital ID System, the public system that lets people verify their identity online with government and businesses. Its objects include promoting the security of personal information used to verify identity (s. 3). The Accreditation Rules set requirements on security, fraud control, incident management and reporting and disaster recovery (s. 28); the regulator may suspend accreditation if it believes a cyber security incident has occurred or is imminent (s. 25), and the rules govern the notification of incidents in the government system (s. 78). Accredited entities must comply with privacy safeguards in addition to the Privacy Act 1988: limits on biometric information, a ban on one-to-many biometric matching (s. 48) and copies of data breach notifications to the regulator (ss. 39-41). The Digital ID Regulator is the Australian Competition and Consumer Commission (s. 90).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7fccf691-242b-55dc-83de-24dc3a9795a9",
+      "catalogSlug": "au-digital-id-act-2024",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "US-CO-SB24-205",
@@ -18435,7 +18615,7 @@
       "effectiveDate": "2026-04-18",
       "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain",
       "sourceUrl": "https://www.ejustice.just.fgov.be/eli/loi/2024/04/26/2024202344/justel",
-      "summary": "The act transposes the NIS 2 Directive in Belgium on time. It identifies essential and important entities, imposes risk-management measures and the reporting of significant incidents and, for essential entities, provides for periodic conformity assessments. The national authority is the Centre for Cybersecurity Belgium (CCB); the Royal Decree of 9 June 2024 implements it.",
+      "summary": "The act transposes the NIS 2 Directive in Belgium on time. It identifies essential and important entities, imposes risk-management measures and the reporting of significant incidents and, for essential entities, provides for periodic conformity assessments. The national authority is the Centre for Cybersecurity Belgium (CCB); the Royal Decree of 9 June 2024 implements it. Significant incidents must be reported to the national CSIRT with an early warning within 24 hours, a notification within 72 hours and a final report within one month (Arts. 34-35); fines reach EUR 10 million or 2% of worldwide turnover for essential entities and EUR 7 million or 1.4% for important entities (Art. 59).",
       "history": [
         {
           "date": "2026-11-08",
@@ -18448,12 +18628,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "42a0120d-f7ca-57bd-a91a-007ea7675812",
       "catalogSlug": "be-loi-cybersecurite-nis2-2024",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-11-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -21663,7 +21847,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "5a1ee87f-b389-538c-a40f-a071eaacaeef",
       "catalogSlug": "nist-ai-rmf-1-0",
-      "catalogUpdatedAt": "2026-11-25"
+      "catalogUpdatedAt": "2026-11-29"
     },
     {
       "id": "CYBERSTANDARD-MITRE-CAPEC",
@@ -23337,7 +23521,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime · telecommunications · critical infrastructure · data protection",
       "sourceUrl": "https://arct.gov.bi/wp-content/uploads/2023/08/Burundi-Loi-2022-10-prevention-repression-cybercriminalite.pdf",
-      "summary": "The law punishes computer offences committed in Burundi, or abroad with effects in the country, and offences that require electronic evidence to be gathered, including attacks on the computer systems of critical infrastructure. It requires network operators and service providers to ensure the security of their services, keep connection and traffic data for at least ten years, monitor traffic on their networks, run a management centre for their critical infrastructure in the country and install video surveillance in internet cafés. Service providers must inform customers of risks, report straight away to investigators any use of their networks to commit offences and block illegal content when the authorities ask. The law defines offences against systems and data (illegal access, interception, damage, payment card fraud), content offences (pornography and grooming of minors, racism and xenophobia, threats, spreading rumours, insults), attacks on state security and on privacy, with prison terms up to life and heavy fines. It also governs the expedited preservation of data, the seizure of systems and the real-time collection of traffic and content data.",
+      "summary": "The law punishes computer offences committed in Burundi, or abroad with effects in the country, and offences that require electronic evidence to be gathered, including attacks on the computer systems of critical infrastructure. It requires network operators and service providers to ensure the security of their services, keep connection and traffic data for at least ten years, monitor traffic on their networks, run a management centre for their critical infrastructure in the country and install video surveillance in internet cafés. Service providers must inform customers of risks, report straight away to investigators any use of their networks to commit offences and block illegal content they become aware of, including when the authorities report it. The law defines offences against systems and data (illegal access, interception, damage, payment card fraud), content offences (pornography and grooming of minors, racism and xenophobia, threats, spreading rumours, insults), attacks on state security and on privacy, with prison terms up to life and heavy fines. It also governs the expedited preservation of data, the seizure of systems and the real-time collection of traffic and content data.",
       "history": [
         {
           "date": "2026-11-08",
@@ -23346,12 +23530,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9aef19bf-e691-5a4d-88e4-4ac6359d648f",
       "catalogSlug": "bi-loi-cybercriminalite-2022",
-      "catalogUpdatedAt": "2026-11-09",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -23417,6 +23605,32 @@
       "catalogRecordId": "a3eaff27-2d0e-4597-b57e-94b2a8ce5f90",
       "catalogSlug": "anssi-secnumcloud-v3-2",
       "catalogUpdatedAt": "2026-11-26"
+    },
+    {
+      "id": "CYBERLAW-BE-LOI-SECURITE-5G-2022",
+      "jurisdiction": "Belgium",
+      "regulator": "Chambre des représentants / Kamer van volksvertegenwoordigers (Federal Parliament of Belgium)",
+      "title": "5G Network Security Act (2022)",
+      "officialTitle": "Loi du 17 février 2022 modifiant diverses dispositions en matière de communications électroniques en vue d'introduire des mesures de sécurité supplémentaires pour la fourniture de services mobiles 5G",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-02-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · supply chain · critical infrastructure",
+      "sourceUrl": "https://www.ejustice.just.fgov.be/eli/loi/2022/02/17/2022031089/justel",
+      "summary": "The act replaces Article 105 of the Electronic Communications Act of 13 June 2005 to protect 5G mobile networks. Mobile network operators must obtain a joint authorisation from the Prime Minister and the ministers for telecommunications, defence, justice, the interior and foreign affairs before using an element of their 5G network (Art. 105(1)). When deciding, the ministers apply the restrictions and deadlines set by royal decree for network elements and services of high-risk suppliers, nationwide or in sensitive zones (Art. 105(4)). A supplier is high-risk on the basis of any one of three criteria: the likelihood of interference by a non-EU state, assessed among other things on its links with that state's authorities and the state's offensive cyber policy, its supply capacity, and its overall quality and security practices (Art. 105(4)). The regulator (BIPT) handles applications and the intelligence services assess the first criterion.",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7bad326c-15c2-58d4-b776-d427386d4e6b",
+      "catalogSlug": "be-loi-securite-5g-2022",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-OM-PERSONAL-DATA-PROTECTION-LAW-2022",
@@ -24423,6 +24637,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-AU-IDENTIFY-AND-DISRUPT-ACT-2021",
+      "jurisdiction": "Australia",
+      "regulator": "Parliament of Australia",
+      "title": "Identify and Disrupt Act 2021",
+      "officialTitle": "Surveillance Legislation Amendment (Identify and Disrupt) Act 2021",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-09-03",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.legislation.gov.au/C2021A00098/asmade/text",
+      "summary": "Amending Act that gave the Australian Federal Police (AFP) and the Australian Criminal Intelligence Commission three new powers to tackle serious online crime, especially on anonymising networks and encrypted services. A data disruption warrant, issued by a judge, allows officers to access and disrupt data held in a computer in order to frustrate the commission of offences, adding, copying, deleting or altering other data where necessary (Surveillance Devices Act 2004, ss. 27KA-27KE). A network activity warrant allows officers to access computers used by a criminal network to collect intelligence (ss. 27KK-27KP). An account takeover warrant, issued by a magistrate, allows officers to take control of online accounts to gather evidence (Crimes Act 1914, ss. 3ZZUN-3ZZUR). The three measures were set to last five years; Act No. 70, 2026 extended them until 4 September 2029.",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "eed0f53d-9f63-538f-8f6e-04f16db0e1eb",
+      "catalogSlug": "au-identify-and-disrupt-act-2021",
+      "catalogUpdatedAt": "2026-11-30"
+    },
+    {
       "id": "CYBERSTANDARD-ISO-SAE-21434-2021",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -24521,7 +24761,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "0251d829-ff4f-55da-a8f3-04b766db4593",
       "catalogSlug": "cn-personal-information-protection-law-2021",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -24997,7 +25237,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ef6d5995-7446-5026-80ab-ce0910b1ee59",
       "catalogSlug": "cn-data-security-law-2021",
-      "catalogUpdatedAt": "2026-11-18",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -25103,7 +25343,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · supply chain · incident response",
       "sourceUrl": "https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity",
-      "summary": "The order requires federal agencies to adopt zero-trust architectures, multi-factor authentication and encryption. It sets security requirements for software bought by the federal government, including the software bill of materials (SBOM). It created the Cyber Safety Review Board and a standard incident-response playbook.",
+      "summary": "The order sets cybersecurity measures for federal information systems and for software bought by the federal government. Federal procurement clauses (FAR) are to be revised so that IT and OT service providers, including cloud providers, share threat and incident data with agencies, CISA and the FBI and report incidents within graduated time periods, no later than 3 days after detection for the most severe (Sec. 2). Agencies plan zero trust architecture and adopt multi-factor authentication and encryption within 180 days (Sec. 3). NIST develops guidance on software supply chain security: critical software, the software bill of materials (SBOM), attestation of secure development and pilot labelling programmes for IoT devices and software (Sec. 4). The order also provides for the Cyber Safety Review Board (Sec. 5), a standard incident response playbook (Sec. 6), endpoint detection and response tools (EDR, Sec. 7), logging requirements (Sec. 8) and equivalent requirements for National Security Systems (Sec. 9).",
       "history": [
         {
           "date": "2026-11-08",
@@ -25116,12 +25356,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5829dd26-c000-5ee8-b04f-d54703dac986",
       "catalogSlug": "us-eo-14028-2021",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -26032,7 +26276,7 @@
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2020-12-15",
-      "effectiveDate": "",
+      "effectiveDate": "2026-12-30",
       "topic": "Cybersecurity · governance · cyber defence · incident response · public administration",
       "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EA%B0%80%EC%A0%95%EB%B3%B4%EC%9B%90%EB%B2%95",
       "summary": "The Act governs the organisation and duties of the National Intelligence Service (NIS), the intelligence agency under the President of the Republic (Art. 2). The duties listed in Article 4 include collecting and analysing information on international and state-sponsored hacking groups and other threats to national cybersecurity (Art. 4(1)(1)(e)) and preventing and responding to cyber attacks and threats against central government ministries and agencies, local governments and the public institutions specified by presidential decree (Art. 4(1)(4)). On this basis the NIS runs the National Cyber Security Center, which coordinates the security of public networks. The Act requires political neutrality (Art. 3), prohibits illegal wiretapping and location tracking (Art. 14) and provides for oversight by the National Assembly (Arts. 15-17).",
@@ -26040,12 +26284,16 @@
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "6dd398ba-a6df-5e3b-967d-b2c63492e0bc",
       "catalogSlug": "kr-national-intelligence-service-act-2020",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-US-ED-21-01-SOLARWINDS-ORION-2020",
@@ -26707,7 +26955,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "09b574db-c4bf-53d5-bcb9-6b5a8e7f758c",
       "catalogSlug": "kr-framework-act-intelligent-informatization-2020",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-KR-DIGITAL-SIGNATURE-ACT-2020",
@@ -26733,7 +26981,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "6f8b1b78-75da-55dc-97f2-e63e43135648",
       "catalogSlug": "kr-digital-signature-act-2020",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-CG-LOI-26-2020-CYBERSECURITE",
@@ -27106,6 +27354,32 @@
       "catalogSlug": "ke-data-protection-act-2019",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-ES-RDL-14-2019-SEGURIDAD-PUBLICA-DIGITAL",
+      "jurisdiction": "Spain",
+      "regulator": "Government of Spain",
+      "title": "Royal Decree-Law 14/2019 – Public security and digital administration",
+      "officialTitle": "Real Decreto-ley 14/2019, de 31 de octubre, por el que se adoptan medidas urgentes por razones de seguridad pública en materia de administración digital, contratación del sector público y telecomunicaciones",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-10-31",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · digital identity · data protection · telecommunications · incident response",
+      "sourceUrl": "https://www.boe.es/eli/es/rdl/2019/10/31/14/con",
+      "summary": "The Decree-Law, adopted for reasons of public security, amends several laws on digital administration, public contracts and telecommunications. For electronic identification and signature before public administrations with systems other than qualified certificates (such as shared-key systems), it requires the technical resources to be located in the EU, and in Spain for special categories of data, prohibits transfers of those data outside the EU except under an adequacy decision or international obligations, and excludes systems based on distributed ledger technologies until the State regulates them (Art. 3). It requires the systems that manage the electoral roll, municipal population registers, tax data and data of national health system users to be located and provided within the EU (Art. 4, new Art. 46 bis of Law 40/2015). In public contracts where the contractor processes personal data on behalf of the administration, the tender documents state the purpose and require the contractor to declare where its servers are located and from where the related services are provided, as essential contractual obligations (Art. 5). It allows the Government, exceptionally and temporarily, to take over the direct management of, or intervene in, electronic communications networks and services for public order, public security and national security (Art. 6), and gives the National Cryptologic Centre (CCN) national coordination of the technical response of public-sector CSIRTs and the liaison role with international CSIRTs (Art. 7).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "cd9f0ad1-9eda-5621-b674-ac649a9cca21",
+      "catalogSlug": "es-rdl-14-2019-seguridad-publica-digital",
+      "catalogUpdatedAt": "2026-11-29"
     },
     {
       "id": "CYBERSTANDARD-ISO-22301-2019",
@@ -27595,6 +27869,32 @@
       "catalogSlug": "uz-qonun-shaxsga-doir-malumotlar-2019",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-CA-COMMUNICATIONS-SECURITY-ESTABLISHMENT-ACT-2019",
+      "jurisdiction": "Canada",
+      "regulator": "Parliament of Canada",
+      "title": "CSE Act – Signals intelligence and cyber security agency",
+      "officialTitle": "Communications Security Establishment Act (S.C. 2019, c. 13, s. 76)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-06-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · cyber defence · incident response · critical infrastructure",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/C-35.3/",
+      "summary": "The Act, enacted by the National Security Act, 2017, establishes the Communications Security Establishment (CSE) as the national signals intelligence agency for foreign intelligence and the technical authority for cybersecurity and information assurance (s. 15). Its mandate has five aspects: foreign intelligence, cybersecurity and information assurance, defensive cyber operations, active cyber operations, and technical and operational assistance to federal law enforcement and security agencies and the armed forces. For cybersecurity, the CSE provides advice, guidance and services to help protect the electronic information and information infrastructures of federal institutions and of those the Minister designates as being of importance to the Government of Canada (ss. 17 and 21); through defensive cyber operations it acts on the global information infrastructure to protect them (s. 18), and through active cyber operations it may degrade, disrupt, influence, respond to or interfere with the capabilities, intentions or activities of foreign individuals, states, organisations or terrorist groups as they relate to international affairs, defence or security (s. 19). Activities that may contravene other laws require an authorization from the Minister of National Defence, valid for up to one year: foreign intelligence and cybersecurity authorizations take effect only once approved by the Intelligence Commissioner, those for non-federal infrastructures require the written request of the owner or operator, and defensive and active cyber operations require consultation with, or the request or consent of, the Minister of Foreign Affairs (ss. 26-36). Activities must not be directed at Canadians or persons in Canada (s. 22), and cyber operations must not intentionally cause death or",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "63bae7f3-57cd-510c-94cd-473293483cb1",
+      "catalogSlug": "ca-communications-security-establishment-act-2019",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-PT-LEI-58-2019-PROTECAO-DADOS",
@@ -28329,6 +28629,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-AU-ASSISTANCE-AND-ACCESS-ACT-2018",
+      "jurisdiction": "Australia",
+      "regulator": "Parliament of Australia",
+      "title": "Assistance and Access Act 2018 (TOLA)",
+      "officialTitle": "Telecommunications and Other Legislation Amendment (Assistance and Access) Act 2018",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-12-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · telecommunications · supply chain",
+      "sourceUrl": "https://www.legislation.gov.au/C2018A00148/asmade/text",
+      "summary": "Amending Act that inserted Part 15 on industry assistance to security and law enforcement agencies into the Telecommunications Act 1997, best known for its effect on encrypted services. Designated communications providers, including software and device makers, can receive voluntary technical assistance requests (s. 317G), mandatory technical assistance notices (s. 317L) and technical capability notices issued by the Attorney-General (s. 317T), to fight serious offences or safeguard national security. Notices cannot require a provider to implement or build a systemic weakness or systemic vulnerability into a form of electronic protection, including a new decryption capability, or prevent it from fixing one (s. 317ZG). Bodies corporate that fail to comply with a notice face civil penalties of up to 47,619 penalty units (ss. 317ZA-317ZB). The Act also introduced computer access warrants into the Surveillance Devices Act 2004 (ss. 27A-27E) and strengthened assistance orders for accessing data during searches under the Crimes Act 1914 (s. 3LA).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c796e518-d85d-5730-94d8-17fe57fa3852",
+      "catalogSlug": "au-assistance-and-access-act-2018",
+      "catalogUpdatedAt": "2026-11-30"
+    },
+    {
       "id": "CYBERLAW-TG-LOI-2018-026-CYBERSECURITE-CYBERCRIMINALITE",
       "jurisdiction": "Togo",
       "regulator": "Assemblée nationale de la République togolaise",
@@ -28617,6 +28943,32 @@
       "catalogRecordId": "ae44eed0-956a-409d-a2f3-29caadf638c4",
       "catalogSlug": "eu-euis-data-protection-regulation-2018-1725",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-NL-WET-BEVEILIGING-NETWERK-EN-INFORMATIESYSTEMEN-2018",
+      "jurisdiction": "Netherlands",
+      "regulator": "Staten-Generaal (States General of the Netherlands)",
+      "title": "Wbni 2018 – NIS transposition (repealed)",
+      "officialTitle": "Wet van 17 oktober 2018, houdende regels ter implementatie van richtlijn (EU) 2016/1148 (Wet beveiliging netwerk- en informatiesystemen, Wbni)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Repealed",
+      "publicationDate": "",
+      "adoptedDate": "2018-10-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · incident response · governance",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/stb-2018-387.html",
+      "summary": "The act transposed the first NIS Directive (2016/1148) in the Netherlands and replaced the Cybersecurity Data Processing and Reporting Obligation Act (Wgmc, Art. 34). Vital providers designated by decree, including operators of essential services (Art. 5), and digital service providers had to manage the risks to their systems and prevent or limit incidents (Arts. 7-8). Incidents with significant consequences for the continuity of the service had to be reported without delay to the Minister of Justice and Security, i.e. the NCSC, and, for operators of essential services, also to the competent authority (Art. 10); digital service providers reported to the CSIRT for digital services and to the competent authority (Art. 13). Sectoral authorities could impose administrative fines of up to EUR 5 million, and up to EUR 1 million for breaches of the duty to provide information (Art. 29).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "38dd4cc2-cd0e-593d-9cdb-5a88bbac6990",
+      "catalogSlug": "nl-wet-beveiliging-netwerk-en-informatiesystemen-2018",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-LB-LAW-81-ELECTRONIC-TRANSACTIONS-PERSONAL-DATA-2018",
@@ -29223,6 +29575,32 @@
       "catalogSlug": "us-ccpa-2018",
       "catalogUpdatedAt": "2026-11-26",
       "titleTranslationSource": ""
+    },
+    {
+      "id": "CYBERLAW-NL-WET-COMPUTERCRIMINALITEIT-III-2018",
+      "jurisdiction": "Netherlands",
+      "regulator": "Staten-Generaal (States General of the Netherlands)",
+      "title": "Computer Crime Act III (2018)",
+      "officialTitle": "Wet van 27 juni 2018 tot wijziging van het Wetboek van Strafrecht en het Wetboek van Strafvordering in verband met de verbetering en versterking van de opsporing en vervolging van computercriminaliteit (computercriminaliteit III)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-06-27",
+      "effectiveDate": "2024-03",
+      "topic": "Cybersecurity · cybercrime · software security",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/stb-2018-322.html",
+      "summary": "The act amends the Dutch Criminal Code and Code of Criminal Procedure. It gives the police the power, on the order of the public prosecutor authorised by the examining magistrate, to covertly and remotely enter a computer system used by a suspect of serious crimes in order to identify or locate them, carry out interception, record data or make data inaccessible (Art. 126nba of the Code of Criminal Procedure). The prosecutor may order a communications service provider to make data inaccessible to end an offence (Art. 125p) and, with judicial authorisation, postpone disclosure to the manufacturer of an unknown vulnerability used for access (Art. 126ffa). On the criminal side, it penalises copying non-public data (Art. 138c of the Criminal Code), possessing and disclosing data obtained through a crime (Art. 139g) and online trading fraud (Art. 326d), and broadens the offences of grooming and enticing minors, including where the offender uses a virtual decoy (Arts. 248a and 248e).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b38e9fe0-554f-50bb-9993-72364a9e5a1e",
+      "catalogSlug": "nl-wet-computercriminaliteit-iii-2018",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-IS-PERSONUVERNDARLOG-2018",
@@ -29979,17 +30357,22 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · incident response · incident reporting · energy · health",
       "sourceUrl": "https://www.legislation.gov.uk/uksi/2018/506",
-      "summary": "The Regulations transposed the first NIS Directive in the UK and continue to apply as domestic law after leaving the EU. They impose security and reporting duties on operators of essential services in sectors such as energy, transport, health, water and digital infrastructure, and on certain digital service providers. Oversight lies with sectoral competent authorities.",
+      "summary": "The Regulations transposed Directive (EU) 2016/1148 (NIS) in the UK and remain in force as domestic law after Brexit. Anyone providing an essential service listed in Schedule 2 that meets the thresholds is deemed an operator of essential services (OES, reg. 8): it must take appropriate and proportionate technical and organisational measures to manage risks and minimise the impact of incidents (reg. 10) and notify the competent authority of incidents with a significant impact on the continuity of the service, without undue delay and no later than 72 hours after becoming aware of them (reg. 11). Similar duties apply to providers of online marketplaces, online search engines and cloud computing services, which register with the Information Commission and notify it of incidents with a substantial impact (regs. 12 and 14). The competent authorities (reg. 3 and Sch. 1) can require information, carry out inspections, serve enforcement notices and impose penalties of up to £17 million (regs. 15-18), which can be appealed to the First-tier Tribunal (reg. 19A); GCHQ is the single point of contact and CSIRT (regs. 4 and 5).",
       "history": [
         {
           "date": "2026-11-08",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7e625dfb-bd80-5ecf-9039-a150e5bcec69",
       "catalogSlug": "gb-nis-regulations-2018",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-11-29",
+      "titleTranslationSource": ""
     },
     {
       "id": "CYBERLAW-AU-SECURITY-OF-CRITICAL-INFRASTRUCTURE-ACT-2018",
@@ -30076,6 +30459,32 @@
       "catalogRecordId": "8bc9a7d1-19c3-4517-a7f5-410220ea0179",
       "catalogSlug": "us-south-dakota-data-breach-notification-2018",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-CA-BREACH-OF-SECURITY-SAFEGUARDS-REGULATIONS-2018",
+      "jurisdiction": "Canada",
+      "regulator": "Governor General in Council",
+      "title": "SOR/2018-64 – Breach reporting under PIPEDA",
+      "officialTitle": "Breach of Security Safeguards Regulations (SOR/2018-64)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-03-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2018-64/FullText.html",
+      "summary": "The regulations, made under the federal private-sector privacy law (PIPEDA), set out how organisations meet the duties on breaches of security safeguards in Division 1.1 of the Act. The report to the Privacy Commissioner of Canada, required where a breach creates a real risk of significant harm and due as soon as feasible, must be in writing and describe the circumstances and, if known, the cause, the date or period of the breach, the personal information involved, the number of individuals affected, the steps taken to reduce the risk of harm and to notify individuals, and a contact person for the Commissioner's questions; it may be sent by any secure means and supplemented with information learned later (s. 2). The notification to affected individuals has similar minimum content, plus the steps individuals can take themselves (s. 3), and must be given directly, in person, by telephone, mail or email, or indirectly by public communication where direct notification would cause further harm or undue hardship or contact details are lacking (ss. 4 and 5). Organisations must keep a record of every breach, including those not reported, for 24 months after determining that it occurred, with the information the Commissioner needs to verify compliance (s. 6).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "5830bfc1-5088-5a72-8b5f-c776493ad5e3",
+      "catalogSlug": "ca-breach-of-security-safeguards-regulations-2018",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-FR-LOI-2018-133-TRANSPOSITION-NIS",
@@ -31061,7 +31470,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "859ac538-e3a5-58e0-87ff-ce144f7e4dbc",
       "catalogSlug": "cn-cybersecurity-law-2016",
-      "catalogUpdatedAt": "2026-11-24"
+      "catalogUpdatedAt": "2026-11-29"
     },
     {
       "id": "CYBERLAW-QA-PERSONAL-DATA-PRIVACY-PROTECTION-LAW-2016",
@@ -31344,6 +31753,32 @@
       "catalogRecordId": "aea465b2-a1ef-4cd9-a4f0-8f97d7e6fd44",
       "catalogSlug": "us-ppd-41-cyber-incident-coordination-2016",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-BE-LOI-SERVICES-CONFIANCE-EIDAS-2016",
+      "jurisdiction": "Belgium",
+      "regulator": "Chambre des représentants / Kamer van volksvertegenwoordigers (Federal Parliament of Belgium)",
+      "title": "Trust Services Act (eIDAS) of 21 July 2016",
+      "officialTitle": "Loi du 21 juillet 2016 mettant en oeuvre et complétant le règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l'identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE, portant insertion du titre 2 dans le livre XII « Droit de l'économie électronique » du Code de droit économique et portant insertion des définitions propres au titre 2 du livre XII et des dispositions d'application de la loi propres au titre 2 du livre XII, dans les livres I, XV et XVII du Code de droit économique",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-07-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "https://www.ejustice.just.fgov.be/eli/loi/2016/07/21/2016009485/justel",
+      "summary": "The act implements the eIDAS Regulation on electronic identification and trust services in Belgium and supplements it with provisions inserted into the Code of Economic Law. The new Title 2 of Book XII sets general principles on the use of trust services (Arts. XII.25-XII.26) and regulates services not covered by the regulation, such as qualified electronic archiving (Arts. XII.27-XII.29) and qualified electronic registered delivery (Art. XII.30), as well as the revocation and suspension of qualified certificates, the obligations of relying parties and the cessation of qualified providers' activities (Arts. XII.31-XII.38). The supervisory body is set up within the Federal Public Service Economy (Art. I.18) and may serve formal notice on providers, while the minister may prohibit their services (Art. XV.26). Anyone who falsely claims qualified provider status or breaches certain obligations faces a level 5 criminal penalty (Art. XV.123).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "316da908-ec99-5fdf-abfa-984ddcf46600",
+      "catalogSlug": "be-loi-services-confiance-eidas-2016",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-RU-FEDERALNYY-ZAKON-374-FZ-PAKET-YAROVOY-2016",
@@ -31931,7 +32366,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c9e01bca-168d-57b8-b525-f0b70cd0ffa2",
       "catalogSlug": "kr-information-security-industry-promotion-act-2015",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERSTANDARD-ISO-IEC-27037-27041-27042-27043",
@@ -33579,7 +34014,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "fba63850-18a7-5dc7-bc15-fb116b8434dc",
       "catalogSlug": "kr-pipa-enforcement-decree-2011",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-HU-INFOTV-2011-112",
@@ -33945,6 +34380,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-CA-ANTI-SPAM-LEGISLATION-2010",
+      "jurisdiction": "Canada",
+      "regulator": "Parliament of Canada",
+      "title": "CASL – Canada's anti-spam legislation",
+      "officialTitle": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act (S.C. 2010, c. 23)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2010-12-15",
+      "effectiveDate": "2015-01-15",
+      "topic": "Cybersecurity · data protection · telecommunications · software security · awareness",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/E-1.6/",
+      "summary": "The Act, known as Canada's Anti-Spam Legislation (CASL), regulates commercial conduct that discourages the use of electronic means because, among other things, it compromises privacy and the security of confidential information (s. 3). It prohibits sending commercial electronic messages without the recipient's consent, identification of the sender and an unsubscribe mechanism (s. 6); altering, in the course of a commercial activity, the transmission data in an electronic message so that it is delivered to a destination other than that specified by the sender without express consent, unless done by a telecommunications service provider for network management (s. 7); and installing a computer program on another person's computer system, or causing it to send electronic messages once installed, without the express consent of the owner or an authorised user (s. 8), a provision that targets malware, spyware and botnets. Anyone seeking consent to install a program must describe its function and purpose, and, where the program operates contrary to the user's reasonable expectations, for example by collecting personal information, interfering with control of the system or changing its settings, must disclose this prominently and separately from the licence agreement (s. 10). Aiding or inducing these contraventions is also prohibited (s. 9). The Canadian Radio-television and Telecommunications Commission (CRTC) can issue preservation demands for transmission data to telecommunications service providers, order the production of documents, obtain inspection warrants and impose administrative monetary penalties of up to CAD 1 million for individuals and CAD 10 million for others (s. 20). The Act also amended the Competition Act, for false or misleading representations in electronic",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "faccd11a-d7fa-5aca-a0a8-0b88090c7f74",
+      "catalogSlug": "ca-anti-spam-legislation-2010",
+      "catalogUpdatedAt": "2026-11-30"
+    },
+    {
       "id": "CYBERLAW-MY-PERSONAL-DATA-PROTECTION-ACT-2010",
       "jurisdiction": "Malaysia",
       "regulator": "Parliament of Malaysia",
@@ -34101,6 +34562,32 @@
       "catalogSlug": "pt-lei-109-2009-cibercrime",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-RO-CODUL-PENAL-286-2009-INFRACTIUNI-INFORMATICE",
+      "jurisdiction": "Romania",
+      "regulator": "Parlamentul României (Parliament of Romania)",
+      "title": "Romanian Criminal Code – Computer crime",
+      "officialTitle": "Legea nr. 286/2009 privind Codul penal – infracțiuni contra siguranței și integrității sistemelor și datelor informatice",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2009-07-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://legislatie.just.ro/Public/DetaliiDocument/109855",
+      "summary": "The Romanian Criminal Code criminalises access without right to a computer system, with a higher penalty where the aim is to obtain computer data or the system is protected by procedures, devices or programs restricting access (Article 360), interception without right of non-public transmissions of computer data, including electromagnetic emissions from a system (Article 361), altering computer data by modifying, deleting, damaging or restricting access to them (Article 362), seriously disrupting the functioning of a computer system (Article 363) and unauthorised transfer of data from a system or data storage medium (Article 364). Article 365 criminalises producing, importing, distributing or making available devices or programs designed to commit these offences, or passwords, access codes or similar data, and possessing them for that purpose; attempt is always punishable (Article 366). Since 6 July 2026, Article 365^1 excludes the offences of access, interception and data transfer (Articles 360(1) and (3), 361 and 364) for natural or legal persons researching and reporting vulnerabilities in ICT products or services under the conditions of Article 36(5) and (6) of Emergency Ordinance No. 155/2024 on cybersecurity. Other provisions cover computer fraud (Article 249) and fraudulent financial operations with non-cash payment instruments or their data (Article 250), computer forgery (Article 325), interception of conversations and electronic communications (Article 302(2)), child sexual abuse material, including material generated with artificial intelligence systems, covering access through a computer system, asking a minor to produce or send such material, and programs or manuals designed for these offences (Article 374, rewritten as of 18 October 2026), solicitation of ",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9a168a57-a47b-48ae-8994-2bdbfa21c567",
+      "catalogSlug": "ro-codul-penal-286-2009-infractiuni-informatice",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-US-MISSOURI-DATA-BREACH-NOTIFICATION-2009",
@@ -34643,7 +35130,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a2e366ee-bdb4-5d24-8706-fcc6c1e5db33",
       "catalogSlug": "kr-network-act-enforcement-decree-2008",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-SN-LOI-2008-11-CYBERCRIMINALITE",
@@ -35692,6 +36179,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-CA-SECURE-ELECTRONIC-SIGNATURE-REGULATIONS-2005",
+      "jurisdiction": "Canada",
+      "regulator": "Governor General in Council",
+      "title": "Secure Electronic Signature Regulations (SOR/2005-30)",
+      "officialTitle": "Secure Electronic Signature Regulations (SOR/2005-30)",
+      "titleTranslationSource": "",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2005-02-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · public administration",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2005-30/FullText.html",
+      "summary": "The regulations implement Part 2 of the federal PIPEDA on electronic documents, which allows electronic documents and signatures to be used instead of paper where federal laws so provide and requires a \"secure electronic signature\" for certain acts, such as certificates signed by a minister or public officer, seals and original documents. They define a secure electronic signature as an asymmetric-cryptography digital signature produced by a sequence of operations: applying a hash function to the data to generate a message digest, encrypting the digest with a private key, attaching it to the document, transmitting it with a digital signature certificate and, on receipt, decrypting it with the public key, comparing the digests and verifying that the certificate is valid (s. 2). A certificate is valid if, when the data is signed, it is readable by anyone entitled to access it and has not expired or been revoked, and the same applies to any supporting certificates (s. 3). Certification authorities are recognised by the President of the Treasury Board, who verifies their capacity to issue certificates in a secure and reliable manner, and are listed on the Treasury Board Secretariat website (s. 4). Data signed using this process is presumed, in the absence of evidence to the contrary, to have been signed by the person identified in the certificate (s. 5); the regulations also apply for the purposes of the Canada Evidence Act.",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0c3c868a-05d8-587a-b087-60ecab24c340",
+      "catalogSlug": "ca-secure-electronic-signature-regulations-2005",
+      "catalogUpdatedAt": "2026-11-30"
+    },
+    {
       "id": "CYBERLAW-KR-NATIONAL-CYBER-SECURITY-MANAGEMENT-REGULATION-2005",
       "jurisdiction": "South Korea",
       "regulator": "President of the Republic of Korea (Presidential Directive)",
@@ -35987,7 +36500,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "645036f0-22e6-45d9-a366-4370b68dedce",
       "catalogSlug": "us-hipaa-security-rule-2003",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36445,6 +36958,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-AU-ELECTRONIC-TRANSACTIONS-ACT-1999",
+      "jurisdiction": "Australia",
+      "regulator": "Parliament of Australia",
+      "title": "Electronic Transactions Act 1999",
+      "officialTitle": "Electronic Transactions Act 1999",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1999-12-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · public administration",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A00553/latest/text",
+      "summary": "Australian federal law that gives legal effect to electronic communications. For the purposes of Commonwealth laws, a transaction is not invalid because it took place wholly or partly by means of electronic communications (s. 8), and requirements to give information in writing, provide a signature, produce, record and retain documents can be met electronically (ss. 9-12). An electronic signature is valid if the method used identifies the person and indicates their intention and is as reliable as appropriate for the purpose, or has been proven in fact to fulfil those functions; a Commonwealth entity may impose technology requirements, and private recipients must consent (s. 10). The Act also sets rules on the time and place of dispatch and receipt and on attribution of communications (ss. 14-15) and, in Part 2A, on contracts formed electronically, including those formed by automated message systems and the correction of input errors.",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "610d7df6-9ab4-5be8-b2e2-76649ae9d124",
+      "catalogSlug": "au-electronic-transactions-act-1999",
+      "catalogUpdatedAt": "2026-11-30"
+    },
+    {
       "id": "CYBERLAW-US-GRAMM-LEACH-BLILEY-ACT-TITLE-V-1999",
       "jurisdiction": "United States · Federal",
       "regulator": "United States Congress",
@@ -36551,6 +37090,32 @@
       "catalogRecordId": "01e8c12d-0eb9-496c-9867-41b3c295209d",
       "catalogSlug": "tj-criminal-code-chapter-28-information-security",
       "catalogUpdatedAt": "2026-11-24"
+    },
+    {
+      "id": "CYBERLAW-PL-KODEKS-KARNY-1997-PRZESTEPSTWA-KOMPUTEROWE",
+      "jurisdiction": "Poland",
+      "regulator": "Sejm Rzeczypospolitej Polskiej (Sejm of the Republic of Poland)",
+      "title": "Polish Criminal Code – Computer crime",
+      "officialTitle": "Ustawa z dnia 6 czerwca 1997 r. – Kodeks karny – przepisy o przestępstwach komputerowych",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1997-06-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970880553",
+      "summary": "The Polish Criminal Code criminalises obtaining, without authorisation, information not intended for the offender by connecting to a telecommunications network or by breaking or circumventing electronic, magnetic, IT or other protection, unauthorised access to all or part of an IT system, installing or using eavesdropping devices or software to obtain information, and disclosing information so obtained (Article 267). It criminalises destroying, damaging, deleting or altering computer data and hindering their automated processing (Articles 268(2) and 268a), the same acts against data of particular importance for national defence, transport safety, State administration or local government (Article 269), seriously disrupting the operation of an IT system or network (Article 269a), and endangering the life or health of many people or property of great value by interfering with automated data processing (Article 165(1)(4)). Article 269b criminalises producing, obtaining, selling or making available devices or programs adapted to commit these offences, or passwords, access codes or other data enabling unauthorised access; since 21 July 2026 it covers tools for all the unauthorised access offences of Article 267(1)-(3), implementing Directive 2013/40/EU. No offence is committed by those acting solely to secure a system or develop a method of securing it (Article 269b(1a)), and access to or disruption of a system is not punishable for those who act solely for that purpose, promptly notify whoever controls the system of the threats found and cause no harm (Article 269c). Other provisions cover computer fraud (Article 287), impersonating another person by using their image or personal data (Article 190a(2)), disseminating images of a naked person or of a person during a sexual ac",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b7680bcf-803d-4fd7-84d3-bc53c9812b55",
+      "catalogSlug": "pl-kodeks-karny-1997-przestepstwa-komputerowe",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-CN-CRIMINAL-LAW-1997",
@@ -36889,7 +37454,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f5bb5ba4-8819-4890-a8d3-0ff0e87697b6",
       "catalogSlug": "au-privacy-act-1988",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-11-30",
       "titleTranslationSource": ""
     },
     {
@@ -36976,7 +37541,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d2cfb7e6-9987-4ff6-a627-3d3901540c1b",
       "catalogSlug": "ca-criminal-code-computer-crime",
-      "catalogUpdatedAt": "2026-11-24"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-JP-TELECOMMUNICATIONS-BUSINESS-ACT-1984",
@@ -37003,6 +37568,32 @@
       "catalogRecordId": "b2724583-ace3-4843-97d8-bad01a3b2866",
       "catalogSlug": "jp-telecommunications-business-act-1984",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-AU-TELECOMMUNICATIONS-INTERCEPTION-ACCESS-ACT-1979",
+      "jurisdiction": "Australia",
+      "regulator": "Parliament of Australia",
+      "title": "Telecommunications (Interception and Access) Act 1979",
+      "officialTitle": "Telecommunications (Interception and Access) Act 1979",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1979-10-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · telecommunications · data protection",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A02124/latest/text",
+      "summary": "Australia's federal law governing interception and access to communications and telecommunications data by law enforcement and intelligence agencies. It prohibits intercepting communications passing over a telecommunications system (s. 7) and accessing stored communications held by carriers (s. 108), with penalties of up to two years' imprisonment (ss. 105 and 108), unless access is authorised by a warrant. It provides for telecommunications service and named person interception warrants (ss. 46-46A), preservation notices for stored communications, including at the request of a foreign country (ss. 107H and 107N), stored communications warrants (ss. 116-117) and warrantless authorisations to obtain existing or prospective telecommunications data (ss. 178 and 180). Part 5-1A requires carriers and internet service providers to retain specified data about communications for two years (ss. 187A and 187C), and Schedule 1 governs international production orders under agreements with other countries.",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a6179ab4-31a3-5397-a87f-d603acf0715f",
+      "catalogSlug": "au-telecommunications-interception-access-act-1979",
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-FR-LOI-INFORMATIQUE-ET-LIBERTES-1978",
@@ -38671,7 +39262,7 @@
       "publicationDate": "",
       "adoptedDate": "",
       "effectiveDate": "",
-      "topic": "Cybersecurity · incident reporting · critical infrastructure",
+      "topic": "Cybersecurity · incident reporting · critical infrastructure · nuclear",
       "sourceUrl": "https://www.federalregister.gov/documents/2024/04/04/2024-06526/cyber-incident-reporting-for-critical-infrastructure-act-circia-reporting-requirements",
       "summary": "The proposed rule through which CISA intends to implement CIRCIA would create a new 6 CFR Part 226. Covered entities are organisations in a critical infrastructure sector that exceed the Small Business Administration's small business size standard or meet sector-based criteria (for example chemical facilities, communications providers, hospitals, IT providers to the federal government, nuclear plants, transportation, and water systems serving more than 3,300 people). They would have to report covered cyber incidents to CISA within 72 hours of reasonably believing they occurred and ransom payments within 24 hours of disbursement, submit supplemental reports promptly, and preserve incident data for at least two years. Where reports are not made, CISA could issue requests for information and subpoenas and refer cases to the Department of Justice. CISA estimates about 316,000 covered entities and a cost of 2.6 billion dollars over the analysis period.",
       "history": [
@@ -38686,12 +39277,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: adoptedDate. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Catalog update: topic. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7da0a799-4a95-5a40-b14a-80a85a70d8bc",
       "catalogSlug": "us-circia-proposed-rule-2024",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -39066,7 +39661,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "51976bf8-0f84-5825-8689-cf42478d5b02",
       "catalogSlug": "kr-isms-p-certification-notice",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-11-30"
     },
     {
       "id": "CYBERLAW-KR-ELECTRONIC-FINANCIAL-SUPERVISORY-REGULATION",
@@ -39723,10 +40318,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "catalogUpdatedAt": "2026-11-30",
+    "lastChecked": "2026-12-01",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
-    "standardsCount": 144,
-    "standardsUpdatedAt": "2026-11-29"
+    "standardsCount": 147,
+    "standardsUpdatedAt": "2026-11-30"
   }
 }
