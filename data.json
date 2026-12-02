@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-02",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1554,6 +1554,25 @@
   ],
   "items": [
     {
+      "id": "US-FR-2026-24372",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Federal Deposit Insurance Corporation",
+      "title": "Request for Information Regarding Information Technology Exams",
+      "instrumentType": "Notice",
+      "status": "Guidance",
+      "publicationDate": "2026-12-01",
+      "effectiveDate": "—",
+      "topic": "AI · federal rulemaking",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+      "summary": "The FDIC recognizes and continues to take actions to respond to the rapidly evolving cyber and operational risk landscape for financial institutions. As part of the agency's ongoing work, this request for information and comment seeks public input on how IT examinations could more appropriately focus on significant technology- related risks, more effectively consider financial institutions' management of risks associated with emerging technologies, and support the ability of institutions to experiment with emerging technologies and tools to identify and mitigate new and emerging threats.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
       "id": "US-FR-2026-24107",
       "jurisdiction": "United States · Federal",
       "regulator": "Commerce Department, International Trade Administration",
@@ -1712,6 +1731,36 @@
           "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
+    },
+    {
+      "id": "CYBERSTANDARD-EN-50742-2026",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "CENELEC",
+      "title": "Safety of machinery – Protection against corruption",
+      "officialTitle": "EN 50742:2026",
+      "instrumentType": "Standard",
+      "status": "Published standard",
+      "publicationDate": "2026-11-20",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · manufacturing · ot cps",
+      "sourceUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_ORG_ID,FSP_PROJECT,FSP_LANG_ID:1257239,77624,25&cs=133CC570B65336222E8042A420E4E9D66",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/en-50742-2026/",
+      "summary": "The European standard sets requirements and recommendations to protect machinery, related products and partly completed machinery against accidental or intentional corruption that can affect their safety and lead to hazardous situations. It applies to hardware components, including interfaces to remote devices and control systems that can transmit signals or data, and to software and data where they can influence the safety of the machinery, across all lifecycle steps from development to decommissioning. Machinery interfaces to external systems and services are in scope, the external systems themselves are not; it does not cover the functional safety of control systems. It was prepared under standardisation request M/605 for Machinery Regulation (EU) 2023/1230, Annex III, section 1.1.9 (protection against corruption) and section 1.2.1 (safety and reliability of control systems). It serves machinery manufacturers and designers.",
+      "access": "a_pagamento",
+      "standardEdition": "",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "12ed6522-4fde-57d4-9e33-13f9ba09e94c",
+      "catalogSlug": "en-50742-2026",
+      "catalogUpdatedAt": "2026-12-01"
     },
     {
       "id": "CYBERLAW-DE-CRA-DURCHFUEHRUNGSGESETZ-2026",
@@ -2057,7 +2106,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "299a08bf-1b0d-55e0-aa21-e6d4c9250537",
       "catalogSlug": "iso-iec-27000",
-      "catalogUpdatedAt": "2026-11-25"
+      "catalogUpdatedAt": "2026-12-01"
     },
     {
       "id": "EU-DSA-ELECTION-GUIDELINES-REVISION-CONSULTATION-2026",
@@ -5087,6 +5136,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-IN-RBI-COMMERCIAL-BANKS-CYBERSECURITY-DIRECTIONS-2026",
+      "jurisdiction": "India",
+      "regulator": "Reserve Bank of India (RBI)",
+      "title": "RBI 2026 – Cybersecurity and IT of commercial banks",
+      "officialTitle": "Reserve Bank of India (Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-07-31",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · incident response · supply chain",
+      "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13643",
+      "summary": "The Directions, issued by India's central bank under the Banking Regulation Act 1949 as part of the reorganisation of its instructions by type of regulated entity, bring together in one text the rules on IT governance and cybersecurity for commercial banks. They require board-approved information security and cybersecurity policies, an IT strategy committee and a CISO independent of the IT function, and set baseline requirements: asset inventory, data leak prevention, secure configuration, network and application security, logs, patch and vulnerability management, access control, customer authentication, third-party arrangements, cryptography, anti-phishing, penetration tests and red teaming, business continuity and forensics. Each bank must have a security operations centre (SOC), a cyber crisis management plan and an information systems audit. Cyber incidents must be reported to the RBI within six hours of detection on the DAKSH platform, with CERT-In also notified.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "96812a00-3035-5471-816e-e74b949a3f99",
+      "catalogSlug": "in-rbi-commercial-banks-cybersecurity-directions-2026",
+      "catalogUpdatedAt": "2026-12-01"
+    },
+    {
       "id": "AU-NSW-AI-OPERATIONAL-POLICY-2026",
       "jurisdiction": "Australia · New South Wales",
       "regulator": "NSW Department of Customer Service (Digital NSW / NSW Office for AI)",
@@ -5169,7 +5244,7 @@
       "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
       "regulator": "ISO, IEC",
       "title": "Information security controls and PII protection for cloud services",
-      "officialTitle": "ISO/IEC 27017 e 27018",
+      "officialTitle": "ISO/IEC 27017, 27018",
       "instrumentType": "Series",
       "status": "Published standard",
       "publicationDate": "2026-07-27",
@@ -5189,6 +5264,10 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-02",
+          "change": "Catalog update: officialTitle. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database standards",
@@ -9440,7 +9519,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "41d02f5e-4979-501c-847a-c6af2d2df7f2",
       "catalogSlug": "pl-ustawa-ksc-nowelizacja-2026",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-01",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -12407,7 +12486,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "38ceb1dc-b797-52e1-8ac2-a6a8365e4fd2",
       "catalogSlug": "ie-si-366-2025-ai-designation",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2026-12-01"
     },
     {
       "id": "EU-GPAI-CODE-OF-PRACTICE-2025",
@@ -12779,6 +12858,32 @@
       "catalogSlug": "vn-luat-bao-ve-du-lieu-ca-nhan-2025",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-PL-USTAWA-DORA-ODPORNOSC-CYFROWA-2025",
+      "jurisdiction": "Poland",
+      "regulator": "Sejm i Senat Rzeczypospolitej Polskiej (Polish Parliament (Sejm and Senate))",
+      "title": "DORA implementing act",
+      "officialTitle": "Ustawa z dnia 25 czerwca 2025 r. o zmianie niektórych ustaw w związku z zapewnieniem operacyjnej odporności cyfrowej sektora finansowego oraz emitowaniem europejskich zielonych obligacji",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-06-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance",
+      "sourceUrl": "https://api.sejm.gov.pl/eli/acts/DU/2025/1069/text.pdf",
+      "summary": "Poland's act implementing the DORA Regulation (EU) 2022/2554 by amending sixteen laws, mostly financial-sector laws, including the Financial Market Supervision Act. It designates the Polish Financial Supervision Authority (KNF) as competent authority for DORA (Art. 8, new Art. 1(2)(16)) and grants it powers to request information and carry out inspections (new Arts. 18zb-18zc). Financial entities report major ICT-related incidents to the KNF through the initial notification and the reports under Article 19 of DORA, and the KNF forwards them without delay to the competent national CSIRT (CSIRT MON, NASK or GOV) where the entity is an essential or important entity under the cybersecurity act (new Art. 18zg); they may also notify significant cyber threats (Art. 18zh). The KNF identifies by decision the entities required to carry out threat-led penetration testing (TLPT) (Art. 18zk) and, for DORA infringements, may order the conduct to cease, ban responsible persons from management functions for one month to one year and impose fines of up to PLN 20,869,500 or 10% of annual turnover for legal persons and up to PLN 3,042,410 for members of the management body (Art. 18zm). The act also amends the National Cybersecurity System Act (Art. 16).",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f10eed64-2d3e-5e44-b5fc-771a53b026d5",
+      "catalogSlug": "pl-ustawa-dora-odpornosc-cyfrowa-2025",
+      "catalogUpdatedAt": "2026-12-01"
     },
     {
       "id": "CYBERLAW-LV-MK-NOTEIKUMI-397-2025-KIBERDROSIBAS-PRASIBAS",
@@ -16999,13 +17104,39 @@
       "catalogUpdatedAt": "2026-11-22"
     },
     {
+      "id": "CYBERLAW-IN-SEBI-CSCRF-2024",
+      "jurisdiction": "India",
+      "regulator": "Securities and Exchange Board of India (SEBI)",
+      "title": "SEBI CSCRF 2024 – Cybersecurity of securities market entities",
+      "officialTitle": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-08-20",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · incident response",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+      "summary": "With this circular SEBI, India's securities market regulator, replaced the earlier cybersecurity circulars and letters with a single framework for the entities it regulates: stock exchanges, clearing corporations and depositories, intermediaries, mutual funds and asset managers, credit rating agencies and others. The framework sorts entities into five categories (market infrastructure institutions, qualified, mid-size, small-size and self-certification entities) by number of clients, trading volume or assets under management, and sets standards and controls for each, organised around governance, identify, protect, detect, respond and recover. It provides among other things for a security operations centre (which may be shared through the Market SOC), periodic cyber audits and an incident handling procedure. Incidents of entities covered by the CERT-In directions must be notified to SEBI and CERT-In within six hours, by email to SEBI and within 24 hours on its incident reporting portal; other incidents within 24 hours.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "691c405e-f25b-543c-8d1a-2cd95f3ff828",
+      "catalogSlug": "in-sebi-cscrf-2024",
+      "catalogUpdatedAt": "2026-12-01"
+    },
+    {
       "id": "CYBERSTANDARD-NIST-FIPS-203-204-205-PQC",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
       "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
       "regulator": "NIST",
       "title": "Post-quantum cryptography standards (ML-KEM, ML-DSA, SLH-DSA)",
-      "officialTitle": "NIST FIPS 203, 204 e 205",
+      "officialTitle": "NIST FIPS 203, 204, 205",
       "instrumentType": "Series",
       "status": "Published standard",
       "publicationDate": "2024-08-13",
@@ -17025,6 +17156,10 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-02",
+          "change": "Catalog update: officialTitle. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database standards",
@@ -25771,6 +25906,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-IN-IT-INTERMEDIARY-GUIDELINES-RULES-2021",
+      "jurisdiction": "India",
+      "regulator": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "title": "IT Rules 2021 – Intermediary due diligence (India)",
+      "officialTitle": "The Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-02-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident reporting · artificial intelligence · data protection",
+      "sourceUrl": "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf",
+      "summary": "The rules, made under section 87 of the Information Technology Act 2000, set the due diligence that intermediaries must observe to keep the safe harbour of section 79, with additional duties for significant social media intermediaries and rules for publishers of news and online curated content. On security, intermediaries must secure their computer resources following the security practices of the 2011 rules (rule 3(1)(i)), report cyber security incidents to CERT-In under the 2013 rules (rule 3(1)(l)), provide information or assistance within 72 hours to agencies authorised for investigative or cyber security activities (rule 3(1)(j)) and keep users' registration data and removed content for 180 days. The 2026 amendments added duties on synthetically generated information (deepfakes), with labels and metadata identifying its origin (rule 3(3)), and cut to three hours the time to remove unlawful content after a court order or government notice.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f1b78507-d26a-5106-92af-50676bbc76a0",
+      "catalogSlug": "in-it-intermediary-guidelines-rules-2021",
+      "catalogUpdatedAt": "2026-12-01"
+    },
+    {
       "id": "CYBERLAW-MC-ORDONNANCE-8504-AMSN-2021",
       "jurisdiction": "Monaco",
       "regulator": "Prince Souverain (Sovereign Prince of Monaco)",
@@ -27535,7 +27696,7 @@
       "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
       "regulator": "ISO, IEC",
       "title": "Vulnerability disclosure and vulnerability handling processes",
-      "officialTitle": "ISO/IEC 29147 e 30111",
+      "officialTitle": "ISO/IEC 29147, 30111",
       "instrumentType": "Series",
       "status": "Published standard",
       "publicationDate": "2019-10-01",
@@ -27555,6 +27716,10 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: sourceUrl, summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-02",
+          "change": "Catalog update: officialTitle. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database standards",
@@ -29509,6 +29674,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-PL-USTAWA-KRAJOWY-SYSTEM-CYBERBEZPIECZENSTWA-2018",
+      "jurisdiction": "Poland",
+      "regulator": "Sejm i Senat Rzeczypospolitej Polskiej (Polish Parliament (Sejm and Senate))",
+      "title": "National Cybersecurity System Act (KSC)",
+      "officialTitle": "Ustawa z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-07-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · incident reporting",
+      "sourceUrl": "https://eli.gov.pl/eli/DU/2018/1560/ogl",
+      "summary": "Poland's framework law on cybersecurity, adopted to transpose the NIS Directive (EU) 2016/1148. It organises the national cybersecurity system (KSC) and sets the tasks and obligations of its members, supervision and the scope of the national Cybersecurity Strategy (Art. 1). In the original text, operators of essential services, designated by a decision of the competent authority (Art. 5), had to implement a risk-based security management system (Art. 8) and report serious incidents to the competent CSIRT within 24 hours (Art. 11); similar obligations applied to digital service providers (Art. 18) and public bodies (Art. 22). The Act establishes the three national CSIRTs CSIRT MON, CSIRT NASK and CSIRT GOV (Arts. 2 and 26), the sectoral competent authorities (Art. 41), the Strategy adopted by the Council of Ministers (Arts. 68-69) and financial penalties (Art. 73). Since 3 April 2026 the text has been rewritten by the Act of 23 January 2026 transposing NIS 2.",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "cd561758-6b63-5265-80ab-3a46d025e4f2",
+      "catalogSlug": "pl-ustawa-krajowy-system-cyberbezpieczenstwa-2018",
+      "catalogUpdatedAt": "2026-12-01"
+    },
+    {
       "id": "CYBERLAW-BW-CYBERCRIME-COMPUTER-RELATED-CRIMES-ACT-2018",
       "jurisdiction": "Botswana",
       "regulator": "Parliament of Botswana",
@@ -30487,6 +30678,32 @@
       "catalogUpdatedAt": "2026-11-30"
     },
     {
+      "id": "CYBERLAW-US-CLOUD-ACT-2018",
+      "jurisdiction": "United States · Federal",
+      "regulator": "United States Congress",
+      "title": "CLOUD Act (2018), government access to data stored abroad",
+      "officialTitle": "Clarifying Lawful Overseas Use of Data Act (CLOUD Act, Public Law 115-141, Division V)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-03-23",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cloud · cybercrime · international cooperation",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/PLAW-115publ141/html/PLAW-115publ141.htm",
+      "summary": "The CLOUD Act is Division V of the 2018 federal appropriations act and amends Title 18 of the United States Code on two points. First, a provider of electronic communication service or remote computing service must preserve and disclose to US authorities, where the law so requires, the contents and customer records within its possession, custody or control, even if they are located outside the United States (18 U.S.C. § 2713, added by sec. 103). The provider may ask the court, within 14 days of being served, to modify or quash the order if the customer is not a United States person, does not reside in the United States and disclosure would put the provider in breach of the law of a State with which an executive agreement is in force (§ 2703(h)). Second, the Attorney General, with the concurrence of the Secretary of State, may certify executive agreements with foreign States, whose authorities may then address their orders directly to US providers (§ 2523, added by sec. 105). The link with cybersecurity concerns anyone entrusting data to a cloud provider subject to US jurisdiction: where the data is stored does not shield it from government orders (§ 2713), and an agreement may neither require providers to be capable of decrypting data nor prevent them from decrypting it (§ 2523(b)(3)).",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1d85f713-a693-4aae-a629-3f13fecf91d9",
+      "catalogSlug": "us-cloud-act-2018",
+      "catalogUpdatedAt": "2026-12-01"
+    },
+    {
       "id": "CYBERLAW-FR-LOI-2018-133-TRANSPOSITION-NIS",
       "jurisdiction": "France",
       "regulator": "Parlement français",
@@ -31263,6 +31480,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-IL-PRIVACY-DATA-SECURITY-REGULATIONS-2017",
+      "jurisdiction": "Israel",
+      "regulator": "Minister of Justice",
+      "title": "Data Security Regulations 2017 (IL)",
+      "officialTitle": "תקנות הגנת הפרטיות (אבטחת מידע), התשע\"ז-2017",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2017-04-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident reporting · data protection",
+      "sourceUrl": "https://www.gov.il/BlobFolder/legalinfo/data_security_regulation/en/5777%E2%80%932017.pdf",
+      "summary": "The Regulations, made under section 36 of the Protection of Privacy Law, set the security measures for personal databases according to four levels: databases managed by an individual and basic, medium and high security levels, depending on the sensitivity of the data and the number of data subjects and authorised users (Reg. 1 and Schedules). The controller must draw up a database definitions document and a data security procedure, map the systems, ensure physical protection, manage access, identification and authentication, log access, keep systems updated, segregate networks, oversee outsourcing, carry out periodic audits and keep backups (Regs. 2-18). Every security incident must be documented and handled under the procedure (Reg. 11(a)-(c)); in a severe security incident the controller must immediately notify the privacy authority and report the measures taken, and the authority, after consulting the head of the National Cyber Directorate, may order it to notify data subjects who may suffer damage (Reg. 11(d)).",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "38e54e1c-f63e-48f6-bfe3-e4d7b5964b19",
+      "catalogSlug": "il-privacy-data-security-regulations-2017",
+      "catalogUpdatedAt": "2026-12-01"
+    },
+    {
       "id": "CYBERLAW-EU-MDR-REGULATION-2017-745",
       "jurisdiction": "European Union",
       "regulator": "European Parliament and Council of the European Union",
@@ -31595,6 +31838,32 @@
       "catalogSlug": "us-bod-16-02-network-infrastructure-devices-2016",
       "catalogUpdatedAt": "2026-11-02",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-PL-USTAWA-USLUGI-ZAUFANIA-IDENTYFIKACJA-ELEKTRONICZNA-2016",
+      "jurisdiction": "Poland",
+      "regulator": "Sejm i Senat Rzeczypospolitej Polskiej (Polish Parliament (Sejm and Senate))",
+      "title": "Trust Services and Electronic Identification Act",
+      "officialTitle": "Ustawa z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-09-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://eli.gov.pl/eli/DU/2016/1579/ogl",
+      "summary": "Poland's act supplementing the eIDAS Regulation (EU) No 910/2014; it replaced the 2001 Electronic Signature Act (Art. 141). It governs the national trust infrastructure, the activity of trust service providers, including the suspension of electronic signature and seal certificates, the notification of the national electronic identification scheme and the supervision of providers (Art. 1). The minister responsible for computerisation keeps the register and trusted list, grants and withdraws qualified status (Arts. 4-8) and supervises providers through audits and orders (Arts. 30-31); the minister may entrust the national certification centre to the National Bank of Poland (Arts. 10-11). Qualified providers must take out civil liability insurance (Art. 13), and the minister sets how breaches of security or losses of integrity with a significant impact on the service are notified electronically (Art. 39). The Act punishes with up to three years' imprisonment anyone who signs or seals using creation data assigned to another person (Art. 40), copies or stores such data without authorisation (Art. 41) or issues certificates containing false data (Art. 42), and provides for financial penalties for qualified providers (Art. 46).",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "96a355ed-9480-55d8-811a-4227b529a02a",
+      "catalogSlug": "pl-ustawa-uslugi-zaufania-identyfikacja-elektroniczna-2016",
+      "catalogUpdatedAt": "2026-12-01"
     },
     {
       "id": "CYBERLAW-SM-LEGGE-114-REATI-INFORMATICI-2016",
@@ -32375,7 +32644,7 @@
       "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
       "regulator": "ISO, IEC",
       "title": "Digital evidence and incident investigation",
-      "officialTitle": "ISO/IEC 27037, 27041, 27042 e 27043",
+      "officialTitle": "ISO/IEC 27037, 27041, 27042, 27043",
       "instrumentType": "Series",
       "status": "Published standard",
       "publicationDate": "2015-06-19",
@@ -32395,6 +32664,10 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-02",
+          "change": "Catalog update: officialTitle. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database standards",
@@ -34263,6 +34536,32 @@
       "catalogSlug": "kr-personal-information-protection-act-2011",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-IE-COMMUNICATIONS-RETENTION-OF-DATA-ACT-2011",
+      "jurisdiction": "Ireland",
+      "regulator": "Oireachtas",
+      "title": "Communications (Retention of Data) Act 2011",
+      "officialTitle": "Communications (Retention of Data) Act 2011",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011-01-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection · cybercrime",
+      "sourceUrl": "https://revisedacts.lawreform.ie/eli/2011/act/3/revised/en/html",
+      "summary": "Ireland's law on the retention of electronic communications data and on access to those data by An Garda Síochána, the Defence Forces and other authorities. Originally transposing Directive 2006/24/EC, it was rewritten by the Amendment Act 2022 (No. 25 of 2022) after the judgment of the Court of Justice of the EU of 5 April 2022 (Case C-140/20). Communications service providers must now retain user identity data (s. 3) and the data needed to trace the source of an internet communication, such as the IP address (s. 3B), for one year; general retention of the traffic and location data listed in Schedule 2 for 12 months applies only where a judge so orders, on application by the Minister for Justice, because of a serious threat to the security of the State (s. 3A). Access to Schedule 2 data and internet source data requires authorisation by a judge (ss. 6A-6D), and judges may issue targeted preservation and production orders (ss. 7A-7D). Providers must retain data so that they can be disclosed without undue delay (s. 12D); breaches of the obligations are punishable by a fine of up to EUR 500,000 or five years' imprisonment (s. 12A).",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4b20f06d-4731-5ddc-816f-a7767788b83b",
+      "catalogSlug": "ie-communications-retention-of-data-act-2011",
+      "catalogUpdatedAt": "2026-12-01"
     },
     {
       "id": "CYBERSTANDARD-LOCKHEED-MARTIN-CYBER-KILL-CHAIN",
@@ -36860,7 +37159,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d9c1f703-5c34-587d-86fb-ceca72f5aa09",
       "catalogSlug": "in-information-technology-act-2000",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-01",
       "titleTranslationSource": ""
     },
     {
@@ -37036,6 +37335,32 @@
       "catalogUpdatedAt": "2026-11-15"
     },
     {
+      "id": "CYBERLAW-IL-REGULATION-OF-SECURITY-IN-PUBLIC-BODIES-LAW-1998",
+      "jurisdiction": "Israel",
+      "regulator": "Knesset",
+      "title": "Security in Public Bodies Law 1998 (IL) – Critical systems",
+      "officialTitle": "חוק להסדרת הביטחון בגופים ציבוריים, התשנ\"ח-1998",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1998-07-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · public administration · energy",
+      "sourceUrl": "https://fs.knesset.gov.il/14/law/14_lsr_211559.pdf",
+      "summary": "This Law organises security in public bodies and, since 2005, the protection of the country's \"critical computerized systems\". Bodies listed in its schedules must appoint a security officer and, for critical computerized systems, a person responsible for securing them (s. 2A), and follow the professional instructions of the authorised officer, including on control and reporting, with a right to request their review (ss. 10-10A). Amendment No. 2 of 2005 introduced critical computerized systems, designated as such by a body authorised by the Government, and the measures to protect them and the information stored in them; Amendment No. 9 (a temporary provision in 2016, made permanent in 2018) added the Fifth Schedule, with bodies such as the Ministry of Finance, the Bank of Israel, the Israel Electric Corporation, Mekorot, the natural gas lines, Israel Railways and the Airports Authority, for which the authorised officer for critical systems is the representative of the National Cyber Directorate (INCD), while for the other bodies it remains the Israel Security Agency. Regulations on information security and critical computerized systems are made by the Prime Minister (s. 17(b)).",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "81669afa-1b3f-4d3a-bb5f-e100ff363bce",
+      "catalogSlug": "il-regulation-of-security-in-public-bodies-law-1998",
+      "catalogUpdatedAt": "2026-12-01"
+    },
+    {
       "id": "CYBERLAW-LV-KRIMINALLIKUMS-NOZIEGUMI-INFORMACIJAS-SISTEMAS",
       "jurisdiction": "Latvia",
       "regulator": "Saeima",
@@ -37198,6 +37523,32 @@
       "catalogRecordId": "35f61fe8-7337-4aa9-ae9c-3a5711a51d3d",
       "catalogSlug": "es-codigo-penal-delitos-informaticos",
       "catalogUpdatedAt": "2026-11-12"
+    },
+    {
+      "id": "CYBERLAW-IL-COMPUTERS-LAW-1995",
+      "jurisdiction": "Israel",
+      "regulator": "Knesset",
+      "title": "חוק המחשבים, התשנ\"ה-1995",
+      "officialTitle": "חוק המחשבים, התשנ\"ה-1995",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1995-07-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://fs.knesset.gov.il/13/law/13_lsr_211757.pdf",
+      "summary": "This is Israel's computer crime law. It punishes anyone who unlawfully disrupts the proper operation of a computer or interferes with its use, or erases, alters or disrupts computer material (s. 2); who stores or transmits false information, or writes software that produces false information or output (s. 3); who unlawfully penetrates computer material held in a computer, including by way of communication or connection with a computer (s. 4); and who does so in order to commit another offence (s. 5). Section 6, replaced in 2012, punishes preparing software to commit these acts and distributing, transferring or installing passwords, access codes or software for that purpose. The Law also creates a civil wrong (ss. 7-9) and amends the Evidence Ordinance, on the admissibility of computer records (s. 10), and the Criminal Procedure (Arrest and Search) Ordinance, on penetrating computer material and seizing computers in searches (s. 11).",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b60cf45c-fa2b-4984-be56-610b1026d544",
+      "catalogSlug": "il-computers-law-1995",
+      "catalogUpdatedAt": "2026-12-01"
     },
     {
       "id": "CYBERLAW-AU-CRIMINAL-CODE-ACT-1995-COMPUTER-OFFENCES",
@@ -37568,6 +37919,32 @@
       "catalogRecordId": "b2724583-ace3-4843-97d8-bad01a3b2866",
       "catalogSlug": "jp-telecommunications-business-act-1984",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-IL-PROTECTION-OF-PRIVACY-LAW-1981",
+      "jurisdiction": "Israel",
+      "regulator": "Knesset",
+      "title": "Protection of Privacy Law 1981 (IL) – Data protection",
+      "officialTitle": "חוק הגנת הפרטיות, התשמ\"א-1981",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1981-02-23",
+      "effectiveDate": "2025-08-14",
+      "topic": "Cybersecurity · data protection · public administration",
+      "sourceUrl": "https://fs.knesset.gov.il/9/law/9_lsr_208332.pdf",
+      "summary": "This is Israel's general privacy and personal data law. Chapter One prohibits infringing another person's privacy without consent and lists the forms of infringement (ss. 1-2); Chapter Two governs databases: registration, purpose, data subjects' rights of access and correction, the duties of controllers and holders, and responsibility for data security (s. 17), with a duty for certain bodies to appoint a data security officer (s. 17B). Amendment No. 13, passed on 5 August 2024 and in force since 14 August 2025, updated the terminology (database controller), introduced a duty to appoint a privacy protection officer for public bodies, data brokers, those whose core activities involve large-scale systematic monitoring of people and those processing highly sensitive data on a large scale, such as banks, insurers, hospitals and health funds (s. 17B1), and gave the Privacy Protection Authority supervisory powers and administrative fines (Chapter D3), including fines for failing to report severe security incidents under the 2017 Data Security Regulations. The Minister of Justice makes the implementing regulations (s. 36).",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4b3ce849-3cb0-404e-9329-fdaca082ded1",
+      "catalogSlug": "il-protection-of-privacy-law-1981",
+      "catalogUpdatedAt": "2026-12-01"
     },
     {
       "id": "CYBERLAW-AU-TELECOMMUNICATIONS-INTERCEPTION-ACCESS-ACT-1979",
@@ -40318,10 +40695,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-11-30",
-    "lastChecked": "2026-12-01",
+    "catalogUpdatedAt": "2026-12-01",
+    "lastChecked": "2026-12-02",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
-    "standardsCount": 147,
-    "standardsUpdatedAt": "2026-11-30"
+    "standardsCount": 148,
+    "standardsUpdatedAt": "2026-12-01"
   }
 }
