@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -10276,6 +10276,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-PT-LEI-73-2025-DORA",
+      "jurisdiction": "Portugal",
+      "regulator": "Assembleia da República (Parliament of Portugal)",
+      "title": "Law 73/2025 – DORA implementation",
+      "officialTitle": "Lei n.º 73/2025 — Assegura a implementação de atos jurídicos europeus no ordenamento jurídico nacional relativos à resiliência operacional digital do setor financeiro",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-12-12",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance",
+      "sourceUrl": "https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107",
+      "summary": "Portuguese law giving effect to Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA) and transposing Directive (EU) 2022/2556, by amending the laws on banks, financial markets, insurance, payment services and pension funds. It designates Banco de Portugal, the Insurance and Pension Funds Supervisory Authority (ASF) and the Securities Market Commission (CMVM) as competent authorities, each for the entities it supervises (Article 3). It governs the exchange between the authorities of notifications and reports on major ICT-related incidents, requires voluntary notifications of significant cyber threats to be sent to the national CSIRTs as well (Article 5) and provides for cooperation with the National Cybersecurity Centre (Article 4). Breaches of DORA are administrative offences punishable, for banks, investment firms, insurers and other large financial entities, by fines from EUR 10,000 to EUR 5 million, which can rise to 10% of turnover (Article 11).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "cfb6b394-b56e-4aa9-9df8-e0e6b09fa9ca",
+      "catalogSlug": "pt-lei-73-2025-dora",
+      "catalogUpdatedAt": "2026-12-04"
+    },
+    {
       "id": "CYBERLAW-AT-NISG-2026",
       "jurisdiction": "Austria",
       "regulator": "Nationalrat und Bundesrat (Austrian Parliament)",
@@ -10366,8 +10392,34 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f1c196b2-10cb-58be-8738-67ebcf82aee8",
       "catalogSlug": "se-cybersakerhetslag-2025-1506",
-      "catalogUpdatedAt": "2026-11-12",
+      "catalogUpdatedAt": "2026-12-03",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-SE-CYBERSAKERHETSFORORDNING-2025-1507",
+      "jurisdiction": "Sweden",
+      "regulator": "Regeringen – Försvarsdepartementet (Government – Ministry of Defence)",
+      "title": "Cybersäkerhetsförordning (2025:1507)",
+      "officialTitle": "Cybersäkerhetsförordning (2025:1507)",
+      "titleTranslationSource": "",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-12-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident response · incident reporting · critical infrastructure",
+      "sourceUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/cybersakerhetsforordning-20251507_sfs-2025-1507/",
+      "summary": "This is the Swedish Government ordinance supplementing the Cybersecurity Act (2025:1506), through which Sweden transposes the NIS 2 Directive. It brings the state authorities listed in Annex 1 to Ordinance 2022:524 on the preparedness of state authorities within the Act, provides that registration is made to the single point of contact and incident reports to the CSIRT, and allocates supervision by sector among the Energy Agency, the Transport Agency, Finansinspektionen, the Health and Social Care Inspectorate, the Medical Products Agency, the Food Agency, PTS and six county administrative boards (länsstyrelser), the latter also for municipalities, regions and other authorities. Since 1 July 2026 the National Defence Radio Establishment (FRA) has been the single point of contact, national CSIRT and cyber crisis management authority, and it may issue regulations on registration, training, incident reporting, security audits and scans. It repeals Ordinance 2018:1175 on information security for essential and digital services.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "161cb7fa-6e09-47af-bc1d-aa28b6e0ff30",
+      "catalogSlug": "se-cybersakerhetsforordning-2025-1507",
+      "catalogUpdatedAt": "2026-12-03"
     },
     {
       "id": "CYBERLAW-EU-CRA-DELAYED-DISSEMINATION-NOTIFICATIONS-2026-881",
@@ -11263,7 +11315,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "942d7851-3071-511a-af54-b41f63062610",
       "catalogSlug": "pt-dl-125-2025-ciberseguranca",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-04",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -11608,6 +11660,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-CZ-VYHLASKA-408-2025-REGULOVANE-SLUZBY",
+      "jurisdiction": "Czechia",
+      "regulator": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB)",
+      "title": "Vyhláška č. 408/2025 Sb., o regulovaných službách",
+      "officialTitle": "Vyhláška č. 408/2025 Sb., o regulovaných službách",
+      "titleTranslationSource": "",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-10-02",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance",
+      "sourceUrl": "https://e-sbirka.gov.cz/sb/2025/408",
+      "summary": "This NÚKIB decree implements Act 264/2025 Coll. on cybersecurity by setting the list of regulated services and the conditions that make their providers significant. Its annex lists, for 22 sectors (public administration, electricity, oil, gas, district heating, hydrogen, manufacturing, food, chemicals, water, waste, air, rail, maritime and road transport, digital infrastructure and services, finance, health, research and education, postal and courier services, the defence industry and space), the services and, for each, when the provider falls into the higher- or the lower-obligation regime. The thresholds are based mainly on enterprise size under Recommendation 2003/361/EC, with sector-specific criteria such as installed capacity, share of turnover or number of users. The euro amounts in the Recommendation are converted into koruna at the Czech National Bank rate for the last day of the previous year.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0ca35672-cdd0-478d-84a6-0c64702d9d8b",
+      "catalogSlug": "cz-vyhlaska-408-2025-regulovane-sluzby",
+      "catalogUpdatedAt": "2026-12-04"
+    },
+    {
       "id": "CYBERSTANDARD-IEC-TS-81001-2-2-2025",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -11677,6 +11755,32 @@
           "change": "Signed into law; added as an individual state statute record from official state sources."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-CZ-VYHLASKA-409-2025-BEZPECNOSTNI-OPATRENI-VYSSI-POVINNOSTI",
+      "jurisdiction": "Czechia",
+      "regulator": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB)",
+      "title": "Decree 409/2025 – Security measures, higher regime",
+      "officialTitle": "Vyhláška č. 409/2025 Sb., o bezpečnostních opatřeních poskytovatele regulované služby v režimu vyšších povinností",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-09-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident response · supply chain · cryptography · ot cps",
+      "sourceUrl": "https://e-sbirka.gov.cz/sb/2025/409",
+      "summary": "This NÚKIB decree sets the content of the security measures and how they are implemented for providers of regulated services in the higher-obligation regime of Act 264/2025 Coll. on cybersecurity, which transposes the NIS 2 Directive. The organisational measures include an information security management system with an annual review of its effectiveness, duties for top management (training, resources, testing of continuity plans), security roles such as the cybersecurity manager, management of assets, risks and significant suppliers, human resources security, change, incident and continuity management, and a cybersecurity audit at least every two years by an independent auditor. The technical measures cover physical and network security, identities and access rights, detection, logging and evaluation of events, application security, cryptographic algorithms, service availability and the protection of industrial and control systems. The annexes give the scales for assessing assets and risks, the vulnerabilities and threats to be considered, rules on data disposal, the clauses to include in contracts with significant suppliers and the topics for awareness training.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "42fa8bc4-2320-45b2-a8e5-07e9aecb7efe",
+      "catalogSlug": "cz-vyhlaska-409-2025-bezpecnostni-opatreni-vyssi-povinnosti",
+      "catalogUpdatedAt": "2026-12-04"
     },
     {
       "id": "CYBERLAW-US-ED-25-03-CISCO-ASA-FIREPOWER-2025",
@@ -12596,7 +12700,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "91722ca3-d56f-5757-9068-61da1bcfb975",
       "catalogSlug": "cz-nukib-varovani-deepseek-2025",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-04",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -13220,7 +13324,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d077d1f0-f290-5dea-842b-9c1940681d3d",
       "catalogSlug": "cz-zakon-264-2025-kyberneticka-bezpecnost",
-      "catalogUpdatedAt": "2026-11-22",
+      "catalogUpdatedAt": "2026-12-04",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -13786,6 +13890,32 @@
       "catalogSlug": "dk-nis2-loven-2025",
       "catalogUpdatedAt": "2026-11-18",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-DK-LOV-435-2025-TELESEKTOREN",
+      "jurisdiction": "Denmark",
+      "regulator": "Folketinget (Danish Parliament)",
+      "title": "Danish Telecoms Security Act (No 435/2025)",
+      "officialTitle": "Lov om sikkerhed og beredskab i telesektoren",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-05-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · critical infrastructure · incident reporting · governance · supply chain",
+      "sourceUrl": "https://www.retsinformation.dk/eli/lta/2025/435",
+      "summary": "This is the Danish act transposing the NIS 2 Directive and the security rules of the European Electronic Communications Code for providers of public electronic communications networks and services. Providers are either essential (as a rule with 50 or more employees, or annual turnover and balance sheet above EUR 10 million, or because of their importance, including critical entities) or important, and must take risk-management measures approved by their management bodies, whose members must attend training, and register with the Danish Resilience Agency (SAMSIK). Significant incidents must be reported to SAMSIK and the CSIRT with an early warning within 24 hours, a notification within 72 hours and a final report within one month. The act also governs emergency preparedness, SAMSIK orders in crises, personnel security clearances, supervision and fines, and repeals the Act on security of networks and services.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "84abb682-d460-4182-ad70-c4caf4536e5d",
+      "catalogSlug": "dk-lov-435-2025-telesektoren",
+      "catalogUpdatedAt": "2026-12-03"
     },
     {
       "id": "CYBERLAW-DK-LOV-433-2025-KRITISKE-ENHEDER",
@@ -14374,6 +14504,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-MX-LGPDPPSO-2025",
+      "jurisdiction": "Mexico",
+      "regulator": "Congreso de la Unión (Federal Congress of Mexico)",
+      "title": "LGPDPPSO 2025 – Personal data in the public sector",
+      "officialTitle": "Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-03-20",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting · public administration",
+      "sourceUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPDPPSO.pdf",
+      "summary": "The new general law governs the processing of personal data by all public authorities and bodies of the Federation, states and municipalities, political parties and public funds, and replaces the 2017 law, as part of the reform that abolished the autonomous INAI institute. Controllers must adopt administrative, physical and technical security measures, with a risk and gap analysis, a work plan and periodic monitoring (Arts. 25-28), and draw up a security document to be updated after every breach (Arts. 29-30). Security breaches (unauthorised loss, theft, copying, access, use or alteration, Art. 32) must be logged (Art. 33) and, where they significantly affect property or moral rights, reported without delay to data subjects and, as appropriate, to the Secretariat for Anti-Corruption and Good Governance and the guarantor authorities (Art. 34). Failing to adopt security measures, or suffering breaches because of their absence, gives rise to administrative liability (Art. 132).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ea712183-11cb-4b18-8a25-1ae19bb0af65",
+      "catalogSlug": "mx-lgpdppso-2025",
+      "catalogUpdatedAt": "2026-12-03"
+    },
+    {
       "id": "AZ-AI-STRATEGY-2025-2028",
       "jurisdiction": "Azerbaijan",
       "regulator": "President of the Republic of Azerbaijan · Ministry of Digital Development and Transport",
@@ -14577,6 +14733,32 @@
       "catalogSlug": "ch-cybersicherheitsverordnung-csv-2025",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-DK-LOV-258-2025-ENERGISEKTOREN",
+      "jurisdiction": "Denmark",
+      "regulator": "Folketinget (Danish Parliament)",
+      "title": "Danish Energy Sector Preparedness Act (No 258/2025)",
+      "officialTitle": "Lov om styrket beredskab i energisektoren",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-03-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · energy · critical infrastructure · incident reporting · governance",
+      "sourceUrl": "https://www.retsinformation.dk/eli/lta/2025/258",
+      "summary": "This is the Danish act setting a single framework for the resilience and emergency preparedness of energy sector companies, with rules on organisational preparedness, physical protection and cybersecurity, and transposing parts of the NIS 2 and CER Directives for this sector. The Minister for Climate, Energy and Utilities identifies and categorises critical companies, systems and installations, designates critical entities of particular European significance and lays down by regulation the measures and the reporting of incidents, significant cyber threats and near misses, which are forwarded to the national CSIRT. The act also provides for background checks and security clearances for staff with sensitive tasks, supervision with inspections, orders and prohibitions, mutual assistance with other States on cybersecurity and fines for failing to comply with orders or obstructing inspections.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9d21c1d9-cb84-4f7b-9368-d4663ecef9c8",
+      "catalogSlug": "dk-lov-258-2025-energisektoren",
+      "catalogUpdatedAt": "2026-12-03"
     },
     {
       "id": "SV-DECREE-234-2025-AI-PROMOTION",
@@ -15137,7 +15319,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c1022f5b-75d1-4f2c-bea8-2e524babde00",
       "catalogSlug": "pt-dl-22-2025-entidades-criticas",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-04",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -15721,6 +15903,32 @@
       "catalogRecordId": "33c838be-862e-5a5f-8128-8ae1d143d22e",
       "catalogSlug": "eu-dora-rts-joint-examination-team-2025-420",
       "catalogUpdatedAt": "2026-11-26"
+    },
+    {
+      "id": "CYBERLAW-NO-EKOMLOVEN-2024",
+      "jurisdiction": "Norway",
+      "regulator": "Stortinget (Norwegian Parliament)",
+      "title": "Lov om elektronisk kommunikasjon (ekomloven)",
+      "officialTitle": "Lov om elektronisk kommunikasjon (ekomloven)",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-12-13",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident reporting · critical infrastructure · data protection",
+      "sourceUrl": "https://lovdata.no/dokument/NL/lov/2024-12-13-76",
+      "summary": "Norway's 2024 Electronic Communications Act implements the European Electronic Communications Code and the ePrivacy Directive, as incorporated into the EEA Agreement, and governs networks, services, frequencies, numbering and user rights, with a chapter on security and the protection of communications. Network and service providers must ensure adequate security in peace, crisis and war, prevent and minimise the effects of incidents and document their security level (section 3-1). They must notify the authority immediately of incidents that caused a significant breach of availability and without undue delay of incidents that significantly breached authenticity, integrity or confidentiality (section 3-3), and inform subscribers and users of security risks and breaches (section 3-2). Data centre operators must register before starting operations and must also ensure adequate security (section 3-7).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d4341612-25de-4bbe-a2e7-288f5c575ecc",
+      "catalogSlug": "no-ekomloven-2024",
+      "catalogUpdatedAt": "2026-12-04"
     },
     {
       "id": "CYBERLAW-ECOWAS-DIRECTIVE-CYBER-CONFIDENCE-BUILDING-MEASURES-2024",
@@ -20028,7 +20236,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9853eab3-03d2-55bb-a05a-21552b3be1ef",
       "catalogSlug": "br-politica-nacional-ciberseguranca-2023",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-03",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -21847,7 +22055,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4666b592-0c1f-5a16-ade9-ecefbc824d63",
       "catalogSlug": "cz-nukib-varovani-tiktok-2023",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-04",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -23286,6 +23494,32 @@
       "catalogRecordId": "a9819663-50ba-5c14-bd46-92245ada99f9",
       "catalogSlug": "gr-nomos-4961-2022-anadyomenes-technologies",
       "catalogUpdatedAt": "2026-11-22"
+    },
+    {
+      "id": "CYBERLAW-PT-LEI-16-2022-COMUNICACOES-ELETRONICAS",
+      "jurisdiction": "Portugal",
+      "regulator": "Assembleia da República (Parliament of Portugal)",
+      "title": "Law 16/2022 – Electronic Communications Law (LCE)",
+      "officialTitle": "Lei n.º 16/2022 — Aprova a Lei das Comunicações Eletrónicas, transpondo as Diretivas 98/84/CE, 2002/77/CE e (UE) 2018/1972",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-07-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident reporting · supply chain",
+      "sourceUrl": "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+      "summary": "Portuguese law transposing the European Electronic Communications Code (Directive (EU) 2018/1972) and governing electronic communications networks and services, replacing Law 5/2004. Its security provisions require undertakings providing public networks or publicly available services to take technical and organisational measures proportionate to the risk, including encryption (Article 59), and to notify ANACOM and the National Cybersecurity Centre without undue delay of any incident with a significant impact on the operation of networks or services, informing users of specific threats (Article 60). ANACOM can impose implementing measures, additional requirements such as certified products, supplier diversification or operations centres in EU territory, and security audits (Articles 61-63). A security assessment committee set up within the Higher Council for Cyberspace Security can exclude or restrict the use of equipment or services in networks (Article 62(3)-(5)). Breaches of these obligations are very serious offences, with fines of up to EUR 5 million for large companies (Article 178).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0a938102-97db-4b25-a13c-a2c8e3c6ff9e",
+      "catalogSlug": "pt-lei-16-2022-comunicacoes-eletronicas",
+      "catalogUpdatedAt": "2026-12-04"
     },
     {
       "id": "CYBERLAW-EU-PART-IS-AERODROMES-DESIGN-PRODUCTION-2022-1645",
@@ -26221,6 +26455,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-BR-RESOLUCAO-CMN-4893-2021-SEGURANCA-CIBERNETICA",
+      "jurisdiction": "Brazil",
+      "regulator": "Conselho Monetário Nacional (CMN) / Banco Central do Brasil (National Monetary Council / Central Bank of Brazil)",
+      "title": "CMN Resolution 4,893/2021 – Bank cybersecurity",
+      "officialTitle": "Resolução CMN nº 4.893, de 26 de fevereiro de 2021 – Dispõe sobre a política de segurança cibernética e sobre os requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem a serem observados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-02-26",
+      "effectiveDate": "2025-12-22",
+      "topic": "Cybersecurity · financial sector · cloud · incident response · supply chain",
+      "sourceUrl": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4893",
+      "summary": "It is the National Monetary Council rule requiring banks and other institutions authorised by the Central Bank of Brazil to have a cybersecurity policy and setting the requirements for outsourcing data processing and storage and cloud computing. The policy, approved by the board and reviewed annually, must cover at least authentication, encryption, intrusion detection, data leakage prevention, malware protection, traceability, backups, vulnerability management, access control and secure configurations (Art. 3); since 2025 it also requires multi-factor authentication and isolation of the Pix and STR environments (Art. 3-A) and independent penetration tests at least annually (Art. 22-A). Institutions must record and analyse relevant incidents, have an incident action and response plan with an annual report (Arts. 6 and 8) and share information on relevant incidents with other institutions, available to the Central Bank (Art. 22). Contracting relevant processing, storage or cloud services must be communicated to the Central Bank within ten days (Art. 15), and services abroad require, among other things, an information-sharing agreement with the supervisor of that country (Art. 16).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "42db1f0a-8588-4803-8229-9d5bac44a5a4",
+      "catalogSlug": "br-resolucao-cmn-4893-2021-seguranca-cibernetica",
+      "catalogUpdatedAt": "2026-12-03"
+    },
+    {
       "id": "CYBERLAW-IN-IT-INTERMEDIARY-GUIDELINES-RULES-2021",
       "jurisdiction": "India",
       "regulator": "Ministry of Electronics and Information Technology (MeitY), Government of India",
@@ -26672,6 +26932,32 @@
       "catalogRecordId": "9a764417-2fe1-5401-9da5-2df0b7ac727c",
       "catalogSlug": "iso-iec-ts-27100-2020",
       "catalogUpdatedAt": "2026-11-25"
+    },
+    {
+      "id": "CYBERLAW-BR-ANATEL-RESOLUCAO-740-2020-SEGURANCA-CIBERNETICA-TELECOM",
+      "jurisdiction": "Brazil",
+      "regulator": "Agência Nacional de Telecomunicações – Anatel (National Telecommunications Agency)",
+      "title": "Anatel Resolution 740/2020 – Telecom cybersecurity",
+      "officialTitle": "Resolução Anatel nº 740, de 21 de dezembro de 2020 – Aprova o Regulamento de Segurança Cibernética Aplicada ao Setor de Telecomunicações",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-12-21",
+      "effectiveDate": "2021-07-03",
+      "topic": "Cybersecurity · telecommunications · critical infrastructure · incident reporting · supply chain",
+      "sourceUrl": "https://informacoes.anatel.gov.br/legislacao/resolucoes/2020/1497-resolucao-740",
+      "summary": "It is the regulation of the National Telecommunications Agency (Anatel) setting conduct and procedures for the security of telecommunications networks and services, including the protection of the sector's critical infrastructure. Operators must adopt a cybersecurity policy, publish an extract of it and report annually to Anatel on its implementation; the policy covers among other things the analysis of vulnerabilities, threats and risks, supplier dependence, cloud services and an incident response plan (Arts. 6 and 12-16). They must use products from suppliers with a compatible security policy that undergo periodic independent audits (Art. 7), change the default credentials of equipment lent to users (Art. 8) and run vulnerability assessment cycles with an independent entity, whose results go to Anatel (Art. 19). Relevant incidents that substantially affect network security or users' data must be notified to Anatel, with an analysis of cause and impact and the mitigation measures taken, and communicated to other operators and to users (Arts. 9 and 17). Form and procedures are set by the Technical Group on Cybersecurity and Critical Infrastructure Risk Management (GT-Ciber, Art. 24); breaches are punished with the sanctions of General Telecommunications Law 9,472/1997 (Art. 25).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "08f93804-fa8c-4d61-8840-114fcb56ea9a",
+      "catalogSlug": "br-anatel-resolucao-740-2020-seguranca-cibernetica-telecom",
+      "catalogUpdatedAt": "2026-12-03"
     },
     {
       "id": "CYBERLAW-CH-INFORMATIONSSICHERHEITSGESETZ-ISG-2020",
@@ -28269,6 +28555,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-FI-TIEDONHALLINTALAKI-906-2019",
+      "jurisdiction": "Finland",
+      "regulator": "Eduskunta (Parliament of Finland)",
+      "title": "Act 906/2019 on information management in public administration",
+      "officialTitle": "Laki julkisen hallinnon tiedonhallinnasta",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-08-09",
+      "effectiveDate": "2025-04-08",
+      "topic": "Cybersecurity · public administration · incident reporting · governance · critical infrastructure",
+      "sourceUrl": "https://www.finlex.fi/fi/lainsaadanto/2019/906",
+      "summary": "Finland's Act on Information Management in Public Administration lays down common rules for managing the data and information systems of public authorities, including information security requirements. Authorities must assess risks, protect the confidentiality, integrity and availability of data with appropriate measures (section 13), define access rights and keep usage logs of their systems (section 17) and classify confidential documents relating to national security (section 18). Since 8 April 2025, Chapter 4 a (Act 125/2025) implements the NIS 2 Directive for the public administration sector: central government bodies, wellbeing services counties and their joint authorities must manage cybersecurity risks under a model approved by management (sections 18 b-18 c) and report significant incidents to Traficom with an early warning within 24 hours, a notification within 72 hours and a final report within one month (section 18 d).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c9a1955a-5fcf-4c92-b297-4fe9a811f4a9",
+      "catalogSlug": "fi-tiedonhallintalaki-906-2019",
+      "catalogUpdatedAt": "2026-12-04"
+    },
+    {
       "id": "CYBERLAW-US-NEW-YORK-SHIELD-ACT-2019",
       "jurisdiction": "United States · New York",
       "regulator": "New York State Legislature",
@@ -28293,6 +28605,32 @@
       "catalogRecordId": "5830a132-c8af-4eff-b602-210dea037d70",
       "catalogSlug": "us-new-york-shield-act-2019",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-BG-NAREDBA-MINIMALNI-IZISKVANIYA-MIS-2019",
+      "jurisdiction": "Bulgaria",
+      "regulator": "Министерски съвет (Council of Ministers of Bulgaria)",
+      "title": "Ordinance on minimum security requirements (2019)",
+      "officialTitle": "Наредба за минималните изисквания за мрежова и информационна сигурност",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-07-19",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · public administration · critical infrastructure · incident reporting · supply chain",
+      "sourceUrl": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139834",
+      "summary": "The Council of Ministers ordinance sets the minimum network and information security measures that administrations and the other entities under Bulgaria's Cybersecurity Act must apply. Chapter Two divides them into three sections. The first covers management: the head of the administration or entity is directly responsible for security even when the activity is outsourced, creates the conditions for a management system under BDS ISO/IEC 27001 and appoints an officer or unit in charge, reporting directly to them (Article 3); the security policy is reviewed at least once a year (Article 4) and the risk analysis is carried out at least once a year (Article 7); these are followed by information classification using the TLP protocol (Article 6), the asset inventory, human resources security and the requirements to be agreed with suppliers, including supply chain transparency (Article 10). The second section covers protection (Articles 13-31): network segregation, traffic filtering, cryptography, access management, at least two-factor authentication and protected channels such as VPNs for access from outside, without FTP or Remote Desktop Connection (Article 20), protection of hardware, software, web servers and industrial control systems, system logs kept for at least twelve months (Article 29), incident management and notification of incidents to the sectoral incident response team within the time limits of the Act, using the form in Annex 7 (Article 31). The third covers resilience: backups, redundancy and continuity plans (Articles 32-34). Chapter Three governs control, with internal audits at least once a year whose results go to the national competent authority (Article 35), compliance checks and questionnaires; Chapter Four governs the register of essential services. N",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "81bcc4fc-fc5f-59cf-bd8f-49d20ca66ef8",
+      "catalogSlug": "bg-naredba-minimalni-iziskvaniya-mis-2019",
+      "catalogUpdatedAt": "2026-12-04"
     },
     {
       "id": "CYBERLAW-NE-LOI-2019-33-CYBERCRIMINALITE",
@@ -29087,7 +29425,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "b4846acd-9fd1-5845-b094-2f9056161286",
       "catalogSlug": "cz-nukib-varovani-huawei-zte-2018",
-      "catalogUpdatedAt": "2026-11-13",
+      "catalogUpdatedAt": "2026-12-04",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -29449,6 +29787,32 @@
       "catalogSlug": "us-cisa-act-2018",
       "catalogUpdatedAt": "2026-12-02",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-MX-CNBV-CUB-SEGURIDAD-INFORMACION-2018",
+      "jurisdiction": "Mexico",
+      "regulator": "Comisión Nacional Bancaria y de Valores (CNBV)",
+      "title": "CUB – banks’ information security (CNBV, 2018)",
+      "officialTitle": "Resolución que modifica las Disposiciones de carácter general aplicables a las instituciones de crédito (seguridad de la información, DOF 27-11-2018)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-11-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · supply chain",
+      "sourceUrl": "https://dof.gob.mx/nota_detalle.php?codigo=5544804&fecha=27/11/2018",
+      "summary": "The resolution of the National Banking and Securities Commission added a chapter on information security to the general provisions for credit institutions (the \"Circular Única de Bancos\"). The chief executive is responsible for the internal control system for the security of the technology infrastructure, own or provided by third parties (Arts. 168 Bis 11 and 12); each bank must appoint a chief information security officer (CISO) reporting directly to the chief executive (Arts. 168 Bis 13-15). Security incidents causing financial or data loss or service interruption, that could be replicated at other banks or affect customers or the stability of the financial and payment system must be reported to the CNBV immediately, with the data in Annexes 64 and 64 Bis within 5 business days and a remediation plan within 15 business days after the incident ends; where sensitive information has been extracted or altered, customers must be notified within 48 hours (Art. 168 Bis 16). Incidents, failures and vulnerabilities must be logged and kept for at least 10 years (Art. 168 Bis 17).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9e2708ad-5a7e-4851-bc74-de4258a6cd97",
+      "catalogSlug": "mx-cnbv-cub-seguridad-informacion-2018",
+      "catalogUpdatedAt": "2026-12-03"
     },
     {
       "id": "CYBERLAW-RS-ZAKON-ZASTITA-PODATAKA-LICNOSTI-2018",
@@ -30083,6 +30447,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-PT-LEI-46-2018-SEGURANCA-CIBERESPACO",
+      "jurisdiction": "Portugal",
+      "regulator": "Assembleia da República (Parliament of Portugal)",
+      "title": "Law 46/2018 – Cyberspace security (NIS)",
+      "officialTitle": "Lei n.º 46/2018 — Estabelece o regime jurídico da segurança do ciberespaço, transpondo a Diretiva (UE) 2016/1148",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Repealed",
+      "publicationDate": "",
+      "adoptedDate": "2018-07-18",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident reporting · critical infrastructure · public administration",
+      "sourceUrl": "https://diariodarepublica.pt/dr/detalhe/lei/46-2018-116029384",
+      "summary": "Portugal's first framework law on cybersecurity, which transposed Directive (EU) 2016/1148 (NIS) and set up the national cyberspace security structure. It created the Higher Council for Cyberspace Security as an advisory body to the Prime Minister, confirmed the National Cybersecurity Centre (CNCS) as national cybersecurity authority and provided for CERT.PT and the national strategy, approved by Council of Ministers resolution. It imposed security requirements and notification to the CNCS of incidents with a significant impact on the public administration, operators of critical infrastructure and essential services and digital service providers, with voluntary notification for other entities. Breaches were punishable by fines of up to EUR 50,000 for legal persons.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "359cf17f-4911-44cd-9c11-9e08ec5245c0",
+      "catalogSlug": "pt-lei-46-2018-seguranca-ciberespaco",
+      "catalogUpdatedAt": "2026-12-04"
+    },
+    {
       "id": "CYBERLAW-BH-PERSONAL-DATA-PROTECTION-LAW-2018",
       "jurisdiction": "Bahrain",
       "regulator": "King of the Kingdom of Bahrain",
@@ -30399,6 +30789,32 @@
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
+      "id": "CYBERLAW-NO-SIKKERHETSLOVEN-2018",
+      "jurisdiction": "Norway",
+      "regulator": "Stortinget (Norwegian Parliament)",
+      "title": "Lov om nasjonal sikkerhet (sikkerhetsloven)",
+      "officialTitle": "Lov om nasjonal sikkerhet (sikkerhetsloven)",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-06-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident reporting · supply chain · cyber defence",
+      "sourceUrl": "https://lovdata.no/dokument/NL/lov/2018-06-01-24",
+      "summary": "Norway's National Security Act governs preventive security to protect sovereignty, territorial integrity, democracy and other national security interests against activities that threaten them, including attacks on information systems. Ministries identify fundamental national functions and the entities that support them, which can be brought under the Act by decision (section 1-3). Covered entities must assess risks, adopt and document security measures and protect classified information, information systems, objects and infrastructure worthy of protection (Chapters 5-7), with approval of protected information systems (section 6-3), and must notify the Norwegian National Security Authority (NSM) and the supervisory authority immediately when they are hit, or reasonably suspect they are hit, by activities threatening security or when serious breaches of security requirements occur (section 4-5). The Act also governs personnel security clearance, classified procurement and ownership control.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9e1b1725-a3b9-4b0a-80f4-a305afd0066d",
+      "catalogSlug": "no-sikkerhetsloven-2018",
+      "catalogUpdatedAt": "2026-12-04"
+    },
+    {
       "id": "CYBERSTANDARD-EUROCAE-ED-203A-2018",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -30427,6 +30843,32 @@
       "catalogRecordId": "21b02d67-dbcd-5200-86cf-5505381eea66",
       "catalogSlug": "eurocae-ed-203a-2018",
       "catalogUpdatedAt": "2026-11-26"
+    },
+    {
+      "id": "CYBERLAW-SE-SAKERHETSSKYDDSLAG-2018-585",
+      "jurisdiction": "Sweden",
+      "regulator": "Riksdagen (Swedish Parliament)",
+      "title": "Säkerhetsskyddslag (2018:585)",
+      "officialTitle": "Säkerhetsskyddslag (2018:585)",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-05-24",
+      "effectiveDate": "2026-07-01",
+      "topic": "Cybersecurity · critical infrastructure · governance · supply chain · cyber defence",
+      "sourceUrl": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/sakerhetsskyddslag-2018585_sfs-2018-585/",
+      "summary": "This is the Swedish act protecting activities of importance for national security (säkerhetskänslig verksamhet) against espionage, sabotage, terrorist offences and other crimes, and protecting classified information. Public or private operators carrying out such activities must analyse their protective security needs and take information security measures (including for information systems), physical and personnel security measures, notify the supervisory authority, appoint a head of protective security and security-vet the people involved. Before procurements, contracts or cooperation giving third parties access to sensitive activities or information, they must conclude a protective security agreement and, in the most significant cases, consult the supervisory authority, which may prohibit the arrangement; similar rules apply to the transfer of sensitive activities. Breaches can lead to an administrative penalty of SEK 25,000 to 50 million (up to SEK 10 million for state authorities, municipalities and regions).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "feb4affc-ab8e-4d49-b9d7-bb2176505792",
+      "catalogSlug": "se-sakerhetsskyddslag-2018-585",
+      "catalogUpdatedAt": "2026-12-03"
     },
     {
       "id": "CYBERLAW-IE-DATA-PROTECTION-ACT-2018",
@@ -33726,6 +34168,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-FI-LAKI-SAHKOISEN-VIESTINNAN-PALVELUISTA-917-2014",
+      "jurisdiction": "Finland",
+      "regulator": "Eduskunta (Parliament of Finland)",
+      "title": "Act 917/2014 on electronic communications services",
+      "officialTitle": "Laki sähköisen viestinnän palveluista",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-11-07",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident reporting · critical infrastructure · data protection",
+      "sourceUrl": "https://www.finlex.fi/fi/lainsaadanto/2014/917",
+      "summary": "Finland's Act on Electronic Communications Services (until 2018 the \"Information Society Code\") governs electronic communications networks and services, radio frequencies, the confidentiality of communications and network security. Telecommunications operators and value-added service providers must take care of the information security of their services (section 247) and may take the measures needed to protect it (section 272); operators must notify the Finnish Transport and Communications Agency (Traficom) without delay of significant information security breaches and other events that prevent or substantially disrupt the service (section 275), also informing subscribers and users (section 274). It also contains rules on preparedness, domain name services and Traficom's supervision.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d3fc6ec7-6edf-46bb-ace7-62d084de4bd4",
+      "catalogSlug": "fi-laki-sahkoisen-viestinnan-palveluista-917-2014",
+      "catalogUpdatedAt": "2026-12-04"
+    },
+    {
       "id": "CYBERLAW-BH-QANUN-60-2014-JARAIM-TAQNIAT-ALMAALUMAT",
       "jurisdiction": "Bahrain",
       "regulator": "King of the Kingdom of Bahrain",
@@ -33818,6 +34286,32 @@
       "catalogRecordId": "de377a79-f7d4-40c4-8c54-8200e2d3e970",
       "catalogSlug": "eu-eidas-regulation-2014-910",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-CZ-ZAKON-181-2014-KYBERNETICKA-BEZPECNOST",
+      "jurisdiction": "Czechia",
+      "regulator": "Parlament České republiky (Parliament of the Czech Republic)",
+      "title": "Act 181/2014 – Cybersecurity Act (repealed)",
+      "officialTitle": "Zákon č. 181/2014 Sb., o kybernetické bezpečnosti a o změně souvisejících zákonů (zákon o kybernetické bezpečnosti)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Repealed",
+      "publicationDate": "",
+      "adoptedDate": "2014-07-23",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting",
+      "sourceUrl": "https://e-sbirka.gov.cz/sb/2014/181",
+      "summary": "This was the first Czech cybersecurity act, in force from 2015 until 31 October 2025, and with the 2017 amendments it transposed the NIS Directive (EU) 2016/1148. It imposed security measures, incident detection and incident reporting on those running critical information infrastructure, important public administration information systems, significant networks, essential services (designated by the authority) and digital services (online marketplaces, search engines, cloud), with lighter duties for electronic communications providers. It set up the national CERT and the government CERT and gave the authority powers to issue warnings and reactive measures in an incident, declare a state of cyber danger, carry out inspections and impose fines of up to CZK 5 million. In its final text the authority was NÚKIB. It was repealed by Act 264/2025 Coll., which transposes the NIS 2 Directive.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a00aead1-7cb2-4492-9199-9d3e34af3acb",
+      "catalogSlug": "cz-zakon-181-2014-kyberneticka-bezpecnost",
+      "catalogUpdatedAt": "2026-12-04"
     },
     {
       "id": "CYBERLAW-MG-LOI-2014-006-CYBERCRIMINALITE",
@@ -33938,6 +34432,32 @@
       "catalogRecordId": "0b9ea70b-fc61-47b7-adbd-aa4e948f181d",
       "catalogSlug": "fr-referentiel-general-securite-2014",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-BR-MARCO-CIVIL-INTERNET-LEI-12965-2014",
+      "jurisdiction": "Brazil",
+      "regulator": "Congresso Nacional (National Congress of Brazil)",
+      "title": "Marco Civil da Internet – Law 12,965/2014",
+      "officialTitle": "Lei nº 12.965, de 23 de abril de 2014 – Estabelece princípios, garantias, direitos e deveres para o uso da Internet no Brasil (Marco Civil da Internet)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-04-23",
+      "effectiveDate": "2026-07-20",
+      "topic": "Cybersecurity · telecommunications · data protection · cybercrime",
+      "sourceUrl": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-12965-23-abril-2014-778630-normaatualizada-pl.html",
+      "summary": "The Marco Civil da Internet is Brazil's law setting principles, guarantees, rights and duties for the use of the Internet, including network security and stability, protection of privacy and personal data and net neutrality (Art. 3). Connection providers must retain connection logs for one year and for-profit application providers access logs for six months, confidentially and in a controlled and secure environment (Arts. 13 and 15); police, administrative authorities and prosecutors may request longer retention as a precaution, but disclosure of logs and of the content of communications requires a court order (Arts. 10, 13 and 22). Brazilian law applies to any collection or processing of data where at least one act takes place in Brazil, including by foreign companies offering services to the Brazilian public (Art. 11), with fines of up to 10% of the group's revenue in Brazil and suspension or prohibition of activities (Art. 12). Implementing Decree 8,771/2016 sets the security standards for retaining data (restricted access, two-factor authentication, an inventory of access, encryption: Art. 13).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4efd815a-f2eb-4628-9aa3-4a83e5b17467",
+      "catalogSlug": "br-marco-civil-internet-lei-12965-2014",
+      "catalogUpdatedAt": "2026-12-03"
     },
     {
       "id": "CYBERLAW-EU-RADIO-EQUIPMENT-DIRECTIVE-2014-53",
@@ -35417,6 +35937,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-FI-LAKI-VAHVASTA-SAHKOISESTA-TUNNISTAMISESTA-617-2009",
+      "jurisdiction": "Finland",
+      "regulator": "Eduskunta (Parliament of Finland)",
+      "title": "Act 617/2009 on strong electronic identification",
+      "officialTitle": "Laki vahvasta sähköisestä tunnistamisesta",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2009-08-07",
+      "effectiveDate": "2026-10-01",
+      "topic": "Cybersecurity · digital identity · incident reporting · certification",
+      "sourceUrl": "https://www.finlex.fi/fi/lainsaadanto/2009/617",
+      "summary": "Finland's Act on Strong Electronic Identification regulates strong identification services, such as bank credentials and mobile certificates, used to access public and private services, and supplements the eIDAS Regulation. Providers of identification means and identification services must register with the Finnish Transport and Communications Agency (Traficom), meet security and reliability requirements verified through a conformity assessment and carefully identify applicants for an identification means (section 17). Providers must inform relying parties, holders of identification means, partners in the trust network and Traficom without undue delay of significant threats or disruptions to the security or operation of the service (section 16). Traficom supervises compliance and can issue remarks, orders and conditional fines.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "5b6b3312-e360-454d-9e33-16d8b98afc35",
+      "catalogSlug": "fi-laki-vahvasta-sahkoisesta-tunnistamisesta-617-2009",
+      "catalogUpdatedAt": "2026-12-04"
+    },
+    {
       "id": "CYBERLAW-PT-LEI-109-2009-CIBERCRIME",
       "jurisdiction": "Portugal",
       "regulator": "Assembleia da República",
@@ -35666,7 +36212,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime",
       "sourceUrl": "https://e-sbirka.gov.cz/sb/2009/40",
-      "summary": "These are the computer crime provisions of the Czech Criminal Code. The Code criminalises access to a computer system by circumventing security measures and interference with a computer system or data carrier (section 230), covering unlawful use, deletion, damage, forgery and input of data and any other interference with software or hardware, with an aggravated penalty where the offence targets a system whose disruption would seriously affect the functioning of the State, health, security, the economy or the population's basic needs. It also criminalises producing and possessing devices, programs and passwords to commit these offences (section 231) and breach of the secrecy of transmitted messages, including messages in electronic communications networks and non-public transmissions of computer data (section 182). Other provisions cover child pornography, including accessing it through information technology (section 192), solicitation of children (section 193b), misuse of another person's identity to produce and distribute pornography (section 191a), stalking including by electronic communications (section 354), unlawful processing of personal data (section 180) and incitement to hatred (section 356).",
+      "summary": "These are the computer crime provisions of the Czech Criminal Code. The Code criminalises access to a computer system by circumventing security measures and interference with a computer system or data carrier (section 230), covering unlawful use, deletion, damage, forgery and input of data and any other interference with software or hardware, with an aggravated penalty where the offence targets a system whose disruption would seriously affect the functioning of the State, health, security, the economy or the population's basic needs. It also criminalises producing and possessing devices, programs and passwords to commit these offences (section 231) and breach of the secrecy of transmitted messages, including messages in electronic communications networks and non-public transmissions of computer data (section 182). Other provisions cover child pornography, including accessing it through information technology (section 192), solicitation of children (section 193b), misuse of another person's identity to produce and distribute pornography (section 191a), stalking including by electronic communications (section 354), unlawful processing of personal data (section 180) and incitement to hatred (section 356). The Code further provides that a person may be deceived, and fraud (§ 209) thus committed, also by interfering with data, programs or computer systems (§ 120), and punishes as a terrorist attack an attack carried out for terrorist purposes on a computer system whose disruption would seriously affect the State, health, security or the economy, or on a large number of systems using programs made for that purpose (§ 311(1)(e)).",
       "history": [
         {
           "date": "2026-11-12",
@@ -35675,12 +36221,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-04",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "39928f26-1e3e-428d-8af9-7e4861de1ffd",
       "catalogSlug": "cz-trestni-zakonik-40-2009-pocitacova-kriminalita",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-04"
     },
     {
       "id": "CYBERLAW-KN-ELECTRONIC-CRIMES-ACT-2009",
@@ -37969,7 +38519,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d9c1f703-5c34-587d-86fb-ceca72f5aa09",
       "catalogSlug": "in-information-technology-act-2000",
-      "catalogUpdatedAt": "2026-12-01",
+      "catalogUpdatedAt": "2026-12-04",
       "titleTranslationSource": ""
     },
     {
@@ -40801,6 +41351,58 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-MX-LEY-FIRMA-ELECTRONICA-AVANZADA-2012",
+      "jurisdiction": "Mexico",
+      "regulator": "Congreso de la Unión (Federal Congress of Mexico)",
+      "title": "Advanced Electronic Signature Law (LFEA)",
+      "officialTitle": "Ley de Firma Electrónica Avanzada",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · public administration · cryptography",
+      "sourceUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFEA.pdf",
+      "summary": "The law governs the use of the advanced electronic signature in communications, procedures and acts between private parties and the federal public administration, the issuing of digital certificates to natural persons and related services. Electronic documents and data messages bearing an advanced electronic signature have the same effects and evidential value as documents with a handwritten signature (Art. 7), in line with the principles of functional equivalence, authenticity, integrity, technological neutrality, non-repudiation and confidentiality (Art. 8). The Ministry of Public Administration, the Ministry of Economy and the Tax Administration Service (SAT) are certification authorities (Art. 23); other bodies may become so if recognised (Art. 24). Certificates are valid for up to four years (Art. 20) and foreign certificates have the same value if recognised (Art. 30).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f2994ee5-d405-4346-af88-47659494a7bf",
+      "catalogSlug": "mx-ley-firma-electronica-avanzada-2012",
+      "catalogUpdatedAt": "2026-12-03"
+    },
+    {
+      "id": "CYBERLAW-MX-CODIGO-PENAL-FEDERAL-DELITOS-INFORMATICOS",
+      "jurisdiction": "Mexico",
+      "regulator": "Congreso de la Unión (Federal Congress of Mexico)",
+      "title": "Federal Criminal Code – computer crimes",
+      "officialTitle": "Código Penal Federal – Título Noveno, Capítulo II: Acceso ilícito a sistemas y equipos de informática",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · financial sector · public administration",
+      "sourceUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
+      "summary": "The Federal Criminal Code punishes federal computer crimes in the chapter \"Unlawful access to computer systems and equipment\", added in 1999. Anyone who without authorisation modifies, destroys or causes the loss of information contained in computer systems or equipment protected by a security mechanism, or learns or copies it, faces imprisonment (Art. 211 bis 1); penalties are higher for State and public-security systems (Art. 211 bis 2) and for systems of financial-system institutions (Art. 211 bis 4), also when committed by persons authorised to access them (Arts. 211 bis 3 and 211 bis 5), and rise by up to half if the information is used for one's own or another's benefit (Art. 211 bis 7). The Code also punishes intercepting private communications without a court order (Art. 177) and disclosing what was intercepted (Art. 211 Bis), soliciting minors through computer or telecommunications means (Art. 199 Septies), disseminating intimate images without consent (Art. 199 Octies), child pornography including through computer networks and systems (Art. 202) and copyright offences, including circumvention of technological protection measures (Arts. 424-427 Quinquies, amended on 13 November 2026).",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0eac1467-932b-412f-980b-79fb6630e6a9",
+      "catalogSlug": "mx-codigo-penal-federal-delitos-informaticos",
+      "catalogUpdatedAt": "2026-12-03"
+    },
+    {
       "id": "CYBERLAW-MT-SL-591-06-CYBER-RESILIENCE-REGULATIONS-2026",
       "jurisdiction": "Malta",
       "regulator": "Minister responsible for the Malta Digital Innovation Authority",
@@ -41435,6 +42037,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-BG-NAKAZATELEN-KODEKS-KOMPYUTARNI-PRESTAPLENIYA",
+      "jurisdiction": "Bulgaria",
+      "regulator": "Народно събрание (National Assembly of Bulgaria)",
+      "title": "Bulgarian Criminal Code – Computer crimes",
+      "officialTitle": "Наказателен кодекс – Глава девета «а» «Компютърни престъпления» (чл. 319а-319е)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://mjs.bg/home/normdoc/1589654529",
+      "summary": "The Bulgarian Criminal Code groups computer crimes in Chapter Nine \"a\" (Articles 319a-319e, in Cyrillic 319а-319е), inserted in 2002. It punishes anyone who unlawfully accesses an information system or part of one, in cases that are not minor, with up to six years' imprisonment and a fine of up to 3,000 leva (Art. 319a); anyone who unlawfully adds, copies, uses, alters, transfers, deletes, damages, deteriorates, hides or destroys computer data in an information system, or blocks access to such data, with up to six years' imprisonment and a fine of up to 10,000 leva (Art. 319b); anyone who commits the same acts on data that must be provided by law (Art. 319v); anyone who introduces into an information system or network a virus or another program designed to disrupt its operation or to learn, erase, alter or copy data without permission (Art. 319g); anyone who creates, procures, imports, exports, transfers or distributes programs, passwords, codes or other access data in order to commit these offences or the interception offence of Art. 171(3) (Art. 319d); and a provider of information services who breaches Art. 6(2)(5) of the Electronic Document and Electronic Trust Services Act (Art. 319e). Penalties rise where the act targets an information system that is part of critical infrastructure: four to eight years for access (Art. 319a(4)), nine to twelve years for data (Art. 319b(5)), five to twelve years for viruses (Art. 319g(4)). Outside the chapter, the Code punishes the interception of communications and computer data by special technical means (Art. 171(3) and (4)), computer fraud (Art. 212a), the destruction of another's property through unauthorised access to an information system (Art. 216(3)), pornographic material involving minors that is distributed, held or acce",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6c0001e9-4526-5baf-b6c5-75180d108702",
+      "catalogSlug": "bg-nakazatelen-kodeks-kompyutarni-prestapleniya",
+      "catalogUpdatedAt": "2026-12-04"
+    },
+    {
       "id": "CYBERLAW-AT-NISV-2026",
       "jurisdiction": "Austria",
       "regulator": "Bundesamt für Cybersicherheit (Cybersicherheitsbehörde)",
@@ -41633,10 +42261,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-03",
-    "lastChecked": "2026-12-03",
+    "catalogUpdatedAt": "2026-12-04",
+    "lastChecked": "2026-12-04",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-03"
+    "standardsUpdatedAt": "2026-12-04"
   }
 }
