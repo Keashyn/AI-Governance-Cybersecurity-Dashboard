@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-04",
+  "lastChecked": "2026-12-05",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1553,6 +1553,25 @@
     }
   ],
   "items": [
+    {
+      "id": "US-FR-2026-24702",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Securities and Exchange Commission",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "instrumentType": "Notice",
+      "status": "Guidance",
+      "publicationDate": "2026-12-07",
+      "effectiveDate": "—",
+      "topic": "AI · federal rulemaking",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "summary": "",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
     {
       "id": "US-FR-2026-24372",
       "jurisdiction": "United States · Federal",
@@ -15529,7 +15548,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c2137e69-02f4-5162-8b55-f8a08826338f",
       "catalogSlug": "ro-oug-155-2024-securitate-cibernetica",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-05",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -16302,7 +16321,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "506bd8a5-e181-4f1c-881f-59c7aa14d507",
       "catalogSlug": "ro-legea-294-2024-entitati-critice",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-05",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -36544,7 +36563,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "525d0d50-0dd1-59f7-bbcf-fa290ac7e6fc",
       "catalogSlug": "it-legge-48-2008-ratifica-convenzione-budapest",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-05"
     },
     {
       "id": "CYBERLAW-US-VIRGINIA-DATA-BREACH-NOTIFICATION-2008",
@@ -42261,10 +42280,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-04",
-    "lastChecked": "2026-12-04",
+    "catalogUpdatedAt": "2026-12-05",
+    "lastChecked": "2026-12-05",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-04"
+    "standardsUpdatedAt": "2026-12-05"
   }
 }
