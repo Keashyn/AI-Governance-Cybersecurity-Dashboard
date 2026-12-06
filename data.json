@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -2101,6 +2101,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-SI-UREDBA-IZVAJANJE-CRA-2026",
+      "jurisdiction": "Slovenia",
+      "regulator": "Vlada Republike Slovenije (Government of Slovenia)",
+      "title": "CRA implementing decree (Slovenia, 2026)",
+      "officialTitle": "Uredba o izvajanju uredbe (EU) o horizontalnih zahtevah glede kibernetske varnosti za izdelke z digitalnimi elementi",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-11-12",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · certification · iot · supply chain · governance",
+      "sourceUrl": "https://pisrs.si/pregledPredpisa?id=URED9576",
+      "summary": "Slovenian government decree designating the competent authorities for the European Cyber Resilience Act (CRA, Regulation (EU) 2024/2847) and setting the penalties for breaching it. The Government Information Security Office (URSIV) is the notifying authority and, together with the Market Inspectorate, the market surveillance authority; URSIV also decides appeals against decisions of notified bodies. Fines for manufacturers, importers, distributors, notified bodies and open-source software stewards reach EUR 500,000 for medium-sized and large companies, with separate amounts for micro and small enterprises, responsible persons and individuals.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e85d40d2-571c-414c-9404-3775474275f3",
+      "catalogSlug": "si-uredba-izvajanje-cra-2026",
+      "catalogUpdatedAt": "2026-12-05"
+    },
+    {
       "id": "EU-AI-ACT-SANDBOXES-IMPLEMENTING-REGULATION-2026-2487",
       "jurisdiction": "European Union",
       "regulator": "European Commission",
@@ -2367,7 +2393,7 @@
       "officialTitle": "Decreto legislativo 6 novembre 2026, n. 211 – Attuazione della direttiva (UE) 2024/2853 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, sulla responsabilità per danno da prodotti difettosi, che abroga la direttiva 85/374/CEE del Consiglio",
       "titleTranslationSource": "Cybersecurity Database English short title",
       "instrumentType": "Decree",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2026-11-06",
       "effectiveDate": "2026-12-06",
@@ -2382,12 +2408,16 @@
         {
           "date": "2026-11-24",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-06",
+          "change": "Catalog update: status. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5fb11fbf-9da7-5314-b969-815fbddb6f08",
       "catalogSlug": "it-dlgs-211-2026-prodotti-difettosi",
-      "catalogUpdatedAt": "2026-11-24"
+      "catalogUpdatedAt": "2026-12-06"
     },
     {
       "id": "CN-MIIT-AI-AGENT-TERMINAL-NOTICE-2026",
@@ -5686,6 +5716,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-HR-UREDBA-PROVEDBA-AKTA-KIBERNETICKA-SOLIDARNOST-2026",
+      "jurisdiction": "Croatia",
+      "regulator": "Vlada Republike Hrvatske (Government of the Republic of Croatia)",
+      "title": "Uredba o provedbi Akta o kibernetičkoj solidarnosti",
+      "officialTitle": "Uredba o provedbi Akta o kibernetičkoj solidarnosti",
+      "titleTranslationSource": "",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-07-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident response · governance · international cooperation",
+      "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_07_78_926.html",
+      "summary": "Government regulation designating the Croatian authorities for implementing Regulation (EU) 2025/38, the Cyber Solidarity Act: the Security and Intelligence Agency, through the National Cyber Security Centre (NCSC-HR), and the CARNET academic network, through the National CERT. NCSC-HR acts as the national cyber hub (Article 4 of the EU Regulation), sends requests for support from the EU Cybersecurity Reserve as single point of contact and coordinates the review of significant and large-scale incidents; both CSIRTs run coordinated preparedness testing in their sectors.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a00b9f56-5ab6-4ad6-989f-347bc7d08b98",
+      "catalogSlug": "hr-uredba-provedba-akta-kiberneticka-solidarnost-2026",
+      "catalogUpdatedAt": "2026-12-05"
+    },
+    {
       "id": "US-FR-2026-14201",
       "jurisdiction": "United States · Federal",
       "regulator": "Securities and Exchange Commission",
@@ -8943,6 +8999,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-RO-OUG-14-2026-DORA",
+      "jurisdiction": "Romania",
+      "regulator": "Guvernul României (Government of Romania)",
+      "title": "GEO 14/2026 – Implementation of DORA in Romania",
+      "officialTitle": "Ordonanța de urgență a Guvernului nr. 14/2026 privind stabilirea unor măsuri de punere în aplicare a Regulamentului (UE) 2022/2554 al Parlamentului European şi al Consiliului din 14 decembrie 2022 privind reziliența operațională digitală a sectorului financiar",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-03-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident reporting",
+      "sourceUrl": "https://www.senat.ro/legis/PDF/2026/26L151OG.PDF?nocache=true",
+      "summary": "The emergency ordinance gives effect in Romania to the DORA Regulation (EU) 2022/2554: it designates the authorities competent to supervise ICT risk management in the financial sector and lays down penalties for breaches of the Regulation (Art. 1). The National Bank of Romania (BNR) supervises credit institutions, payment and e-money institutions, account information service providers and development banks; the Financial Supervisory Authority (ASF) supervises investment firms, fund managers, trading venues, central counterparties, insurers, insurance intermediaries and pension funds; crypto-asset service providers fall to the authority designated under MiCA (Art. 5(1)). BNR is the single public authority for threat-led penetration testing (TLPT), while ASF identifies the supervised entities required to perform it (Art. 5(2)-(3)). Both authorities can order internal audits of the ICT risk management framework (Art. 7) and issue implementing regulations (Arts 9-10). ASF fines range from RON 10,000 to RON 10 million or up to 5% of annual turnover for legal persons and from RON 5,000 to RON 1 million for natural persons (Art. 14); BNR fines reach 10% of turnover or RON 23 million for entities and RON 10,000 to RON 23 million for responsible natural persons (Art. 22). Entities processing payment transactions in Romania must notify BNR of their details, technical infrastructure and ICT risk management framework (Art. 4), for the first time within three months of entry into force (Art. 26).",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bea52a85-f5bc-4f4d-8877-405b8d8b876c",
+      "catalogSlug": "ro-oug-14-2026-dora",
+      "catalogUpdatedAt": "2026-12-05"
+    },
+    {
       "id": "JM-DRAFT-NAI-POLICY-AND-LEGISLATIVE-FRAMEWORK-2026",
       "jurisdiction": "Jamaica",
       "regulator": "Office of the Prime Minister · National AI Task Force",
@@ -9402,7 +9484,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ed3e162f-fd3c-594a-a385-c080e0e91712",
       "catalogSlug": "bg-zakon-kibersigurnost-izmenenie-2026",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-05",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -11613,6 +11695,32 @@
       "catalogRecordId": "f5a8f545-201c-5a30-8865-edc5ff9100bd",
       "catalogSlug": "cn-personal-information-export-certification-measures-2025",
       "catalogUpdatedAt": "2026-11-26"
+    },
+    {
+      "id": "CYBERLAW-SI-UREDBA-USPOSABLJANJE-ODGOVORNIH-OSEB-2025",
+      "jurisdiction": "Slovenia",
+      "regulator": "Vlada Republike Slovenije (Government of Slovenia)",
+      "title": "Decree on training of responsible persons (ZInfV-1)",
+      "officialTitle": "Uredba o usposabljanju odgovornih oseb na področju obvladovanja tveganj informacijske in kibernetske varnosti",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-10-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · skills · governance",
+      "sourceUrl": "https://pisrs.si/pregledPredpisa?id=URED9413",
+      "summary": "Government decree, adopted under Article 20(6) of the Information Security Act (ZInfV-1), setting the programme and method of the mandatory training for responsible persons of essential and important entities required by NIS 2. The free course, run by the Government Information Security Office (URSIV) with possible input from CSIRT experts, lasts at least eight teaching hours and covers six modules: legal framework and standards, asset and risk management, business impact analysis and continuity, incident response, supply-chain security and due oversight; those who pass receive an electronic certificate valid for four years.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e55daa6a-b00b-4776-9273-559087912328",
+      "catalogSlug": "si-uredba-usposabljanje-odgovornih-oseb-2025",
+      "catalogUpdatedAt": "2026-12-05"
     },
     {
       "id": "CYBERLAW-GR-NOMOS-5236-2025-CER",
@@ -14035,6 +14143,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-GR-KYA-1689-2025-ETHNIKO-PLAISIO-APAITISEON-KYVERNOASFALEIAS",
+      "jurisdiction": "Greece",
+      "regulator": "Υπουργείο Εθνικής Οικονομίας και Οικονομικών – Υπουργείο Ψηφιακής Διακυβέρνησης",
+      "title": "National cybersecurity requirements framework (JMD 1689/2025)",
+      "officialTitle": "Κοινή Υπουργική Απόφαση 1689/2025 – Εθνικό Πλαίσιο Απαιτήσεων Κυβερνοασφάλειας Βασικών και Σημαντικών Οντοτήτων",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-04-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · supply chain · incident response · critical infrastructure",
+      "sourceUrl": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250202186.pdf",
+      "summary": "The decision sets the national framework of cybersecurity requirements, i.e. the technical, operational and organisational risk-management measures that essential and important entities must take under Article 15(2) of Law 5160/2024 transposing NIS 2. It covers management-body accountability, risk management, policies, suppliers, access control, vulnerabilities, networks, cryptography, incidents and business continuity.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "68231362-f639-4715-beba-80bf58690b0e",
+      "catalogSlug": "gr-kya-1689-2025-ethniko-plaisio-apaitiseon-kyvernoasfaleias",
+      "catalogUpdatedAt": "2026-12-05"
+    },
+    {
       "id": "PE-LAW-32314-2025",
       "jurisdiction": "Peru",
       "regulator": "Congress of the Republic",
@@ -14117,6 +14251,32 @@
       "catalogRecordId": "ec2cd58f-822a-4768-ad7c-590468279f38",
       "catalogSlug": "ru-prikaz-fstek-117-zashchita-informatsii-gis-2025",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-GR-NOMOS-5193-2025-KEFALAIAGORA-DORA",
+      "jurisdiction": "Greece",
+      "regulator": "Βουλή των Ελλήνων (Hellenic Parliament)",
+      "title": "Law 5193/2025 (DORA implementation)",
+      "officialTitle": "Νόμος 5193/2025 – Ενίσχυση της κεφαλαιαγοράς και άλλες διατάξεις",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-04-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance",
+      "sourceUrl": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100056.pdf",
+      "summary": "Omnibus capital-market law whose Part E implements in Greece the DORA Regulation (EU) 2022/2554 on digital operational resilience for the financial sector and transposes Directive (EU) 2022/2556. It designates the Bank of Greece and the Hellenic Capital Market Commission as competent authorities, sets their powers and penalties and aligns the sectoral laws on ICT risk management.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "180598e3-7324-4996-bece-0b27a0116d98",
+      "catalogSlug": "gr-nomos-5193-2025-kefalaiagora-dora",
+      "catalogUpdatedAt": "2026-12-05"
     },
     {
       "id": "NA-AI-BILL-DRAFTING-2025",
@@ -15894,7 +16054,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "e340a32d-bb86-50c2-89d3-c6ecd3abd5a9",
       "catalogSlug": "hu-2024-lxix-kiberbiztonsag",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-05",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -16441,6 +16601,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-HR-UREDBA-KIBERNETICKA-SIGURNOST-2024",
+      "jurisdiction": "Croatia",
+      "regulator": "Vlada Republike Hrvatske (Government of the Republic of Croatia)",
+      "title": "Uredba o kibernetičkoj sigurnosti",
+      "officialTitle": "Uredba o kibernetičkoj sigurnosti",
+      "titleTranslationSource": "",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-11-21",
+      "effectiveDate": "2026-01-01",
+      "topic": "Cybersecurity · incident reporting · governance · critical infrastructure · public administration",
+      "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_11_135_2217.html",
+      "summary": "Government regulation implementing the Croatian Cybersecurity Act (NN 14/2024), which transposes NIS 2. It sets the criteria for categorising essential and important entities, the register of entities, three levels of risk-management measures (basic, intermediate and advanced) assigned on the basis of a national risk assessment, self-assessments and the rules for notifying significant incidents, cyber threats and near misses to the competent CSIRT through the national platform. It also governs voluntary reporting by non-categorised entities and the national cyber threat detection system run by NCSC-HR, which is mandatory for ministries and certain other public bodies.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4bef136b-c29c-4bc9-a76d-c91b864dcdea",
+      "catalogSlug": "hr-uredba-kiberneticka-sigurnost-2024",
+      "catalogUpdatedAt": "2026-12-05"
+    },
+    {
       "id": "UY-AI-STRATEGY-2024-2030",
       "jurisdiction": "Uruguay",
       "regulator": "Agency for Electronic Government and Information and Knowledge Society (Agesic)",
@@ -16495,6 +16681,32 @@
       "catalogSlug": "me-zakon-informaciona-bezbjednost-2024",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-HR-ZAKON-PROVEDBA-DORA-2024",
+      "jurisdiction": "Croatia",
+      "regulator": "Hrvatski sabor (Croatian Parliament)",
+      "title": "DORA Implementation Act",
+      "officialTitle": "Zakon o provedbi Uredbe (EU) 2022/2554 o digitalnoj operativnoj otpornosti za financijski sektor",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-11-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance",
+      "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_11_136_2242.html",
+      "summary": "The act implements the DORA Regulation in Croatia: it designates the Croatian Financial Services Supervisory Agency (HANFA) and the Croatian National Bank (HNB) as competent authorities and sets their powers, the supervisory procedure, measures and penalties. Supervised entities report major ICT incidents to HANFA or the HNB and also inform the CSIRT, using the national platform set up under the Cybersecurity Act. Legal persons face fines of up to 3% of total annual revenue.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "01bc1d41-0e3f-429a-8591-6c121f899b5f",
+      "catalogSlug": "hr-zakon-provedba-dora-2024",
+      "catalogUpdatedAt": "2026-12-05"
     },
     {
       "id": "CYBERLAW-SV-LEY-PROTECCION-DATOS-PERSONALES-2024",
@@ -29902,6 +30114,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-BG-ZAKON-KIBERSIGURNOST-2018",
+      "jurisdiction": "Bulgaria",
+      "regulator": "Народно събрание (National Assembly of Bulgaria)",
+      "title": "Закон за киберсигурност",
+      "officialTitle": "Закон за киберсигурност",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-10-31",
+      "effectiveDate": "2022-01-01",
+      "topic": "Cybersecurity · governance · incident response · incident reporting · critical infrastructure",
+      "sourceUrl": "https://www.govcert.bg/documents/%d0%b7%d0%b0%d0%ba%d0%be%d0%bd-%d0%b7%d0%b0-%d0%ba%d0%b8%d0%b1%d0%b5%d1%80%d1%81%d0%b8%d0%b3%d1%83%d1%80%d0%bd%d0%be%d1%81%d1%82/",
+      "summary": "Bulgaria's framework Cybersecurity Act, which transposed the NIS Directive (EU) 2016/1148. It governs the organisation, management and oversight of cybersecurity, including cyber defence and countering cybercrime, the security and incident-notification duties of administrative bodies, operators of essential services and digital service providers, and the national and sectoral CSIRTs.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "299a3add-1a86-4205-9c56-120ea6bb90ca",
+      "catalogSlug": "bg-zakon-kibersigurnost-2018",
+      "catalogUpdatedAt": "2026-12-05"
+    },
+    {
       "id": "CYBERLAW-EU-EUIS-DATA-PROTECTION-REGULATION-2018-1725",
       "jurisdiction": "European Union",
       "regulator": "European Parliament and Council of the European Union",
@@ -30524,6 +30762,32 @@
       "catalogSlug": "bh-personal-data-protection-law-2018",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-HR-ZAKON-KIBERNETICKA-SIGURNOST-OPERATORA-KLJUCNIH-USLUGA-2018",
+      "jurisdiction": "Croatia",
+      "regulator": "Hrvatski sabor (Croatian Parliament)",
+      "title": "NIS Act on operators of essential services (2018)",
+      "officialTitle": "Zakon o kibernetičkoj sigurnosti operatora ključnih usluga i davatelja digitalnih usluga",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Repealed",
+      "publicationDate": "",
+      "adoptedDate": "2018-07-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · governance",
+      "sourceUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2018_07_64_1305.html",
+      "summary": "Croatia's first act on the security of network and information systems, transposing the NIS Directive (EU) 2016/1148 for operators of essential services and digital service providers. Operators had to apply the security measures laid down in a government regulation and report incidents having a significant impact on the continuity of their services to the competent CSIRT without undue delay; the act designated the sectoral authorities, the single point of contact (Office of the National Security Council), the CSIRTs (Information Systems Security Bureau and National CERT) and the penalties. It was replaced by the 2024 Cybersecurity Act, which transposes NIS 2.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9863b654-ff4c-4dda-bdec-ff90dffb52fe",
+      "catalogSlug": "hr-zakon-kiberneticka-sigurnost-operatora-kljucnih-usluga-2018",
+      "catalogUpdatedAt": "2026-12-05"
     },
     {
       "id": "CYBERLAW-PL-USTAWA-KRAJOWY-SYSTEM-CYBERBEZPIECZENSTWA-2018",
@@ -41758,6 +42022,58 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-HU-2023-XXIII-KIBERBIZTONSAGI-TANUSITAS",
+      "jurisdiction": "Hungary",
+      "regulator": "Országgyűlés (National Assembly of Hungary)",
+      "title": "Act XXIII of 2023 – Cybersecurity certification and supervision",
+      "officialTitle": "2023. évi XXIII. törvény a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Repealed",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · certification · governance · critical infrastructure",
+      "sourceUrl": "https://njt.jog.gov.hu/jogszabaly/2023-23-00-00",
+      "summary": "The Act designated the Supervisory Authority for Regulated Activities (SZTFH) as national cybersecurity certification authority under Regulation (EU) 2019/881 and entrusted it with the cybersecurity supervision of private companies in the high-risk and risk sectors listed in Annexes 1 and 2. Covered companies, excluding micro and small enterprises except electronic communications providers, trust service providers, DNS providers, top-level domain registries and registrars (§ 17), had to register with the SZTFH, protect their electronic information systems in proportion to the risk (§ 19), classify them into security classes (§ 20) and have a cybersecurity audit carried out every two years by an independent auditor (§ 23). The SZTFH could impose fines under a Government decree. It anticipated part of the NIS 2 obligations for the private sector and was repealed by Act LXIX of 2024 on cybersecurity from 1 January 2025.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "427d4491-231d-4637-95bf-118fe992297b",
+      "catalogSlug": "hu-2023-xxiii-kiberbiztonsagi-tanusitas",
+      "catalogUpdatedAt": "2026-12-05"
+    },
+    {
+      "id": "CYBERLAW-HU-2013-L-IBTV",
+      "jurisdiction": "Hungary",
+      "regulator": "Országgyűlés (National Assembly of Hungary)",
+      "title": "Act L of 2013 (Ibtv.) – Public sector information security",
+      "officialTitle": "2013. évi L. törvény az állami és önkormányzati szervek elektronikus információbiztonságáról",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Repealed",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · governance · incident reporting · critical infrastructure",
+      "sourceUrl": "https://njt.jog.gov.hu/jogszabaly/2013-50-00-00",
+      "summary": "The Act, known as Ibtv., was Hungary's first law on electronic information security, in force from 1 July 2013 (§ 25) until 31 December 2024. It applied to central government bodies, state institutions, courts, prosecution offices, the central bank, government offices and local government offices, to those processing data on their behalf and to the information systems of elements designated as critical infrastructure (§ 2). It required complete, risk-proportionate protection of electronic systems, the classification of systems into security classes and of organisations into security levels, a person responsible for information system security and the reporting of security events to the incident management centre, under the supervision of the authority designated by the Government. It was repealed by Act LXIX of 2024 on the cybersecurity of Hungary, which transposes the NIS 2 Directive.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "27aeeef0-8240-4f90-b258-6f8abebc069d",
+      "catalogSlug": "hu-2013-l-ibtv",
+      "catalogUpdatedAt": "2026-12-05"
+    },
+    {
       "id": "CYBERLAW-GH-CII-DIRECTIVE-2021",
       "jurisdiction": "Ghana",
       "regulator": "Cyber Security Authority (CSA)",
@@ -42280,10 +42596,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-05",
-    "lastChecked": "2026-12-05",
+    "catalogUpdatedAt": "2026-12-06",
+    "lastChecked": "2026-12-06",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-05"
+    "standardsUpdatedAt": "2026-12-06"
   }
 }
