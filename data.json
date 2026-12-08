@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-08",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -2898,6 +2898,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-LU-REGLEMENT-ILR-N26-10-2026",
+      "jurisdiction": "Luxembourg",
+      "regulator": "Institut Luxembourgeois de Régulation (ILR, Luxembourg Regulatory Institute)",
+      "title": "ILR Regulation N26/10 on NIS 2 security measures",
+      "officialTitle": "Règlement ILR/N26/10 du 26 octobre 2026 portant sur la notification des mesures de sécurité prises par les entités essentielles - NISS",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-10-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · supply chain · incident response",
+      "sourceUrl": "https://legilux.public.lu/eli/etat/leg/rilr/2026/10/26/a532/jo",
+      "summary": "The regulation of the Luxembourg Regulatory Institute (ILR) implements the Cybersecurity Act of 5 May 2026 (NIS 2 transposition) and sets out how essential entities supervised by the ILR notify it of the risk-management measures under Article 12 of the Act. The notification includes a description of the measures in fourteen areas, from management body commitment to incident handling, business continuity, supply chain security, cryptography and access control (Art. 2), an analysis of the main cyber risk scenarios with impact, likelihood, treatment and residual risk (Art. 3) and a multi-year action plan with actions, target dates and responsible roles (Art. 4); essential entities that are also critical entities add a list of dependencies on direct suppliers (Art. 5). The notification is made every year by 15 March and whenever the risk changes significantly, on the SERIMA platform (Arts 6-7), and the ILR may request documents and information at any time (Art. 8).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b7ff36ce-28b9-5018-9fdc-fdf187c78039",
+      "catalogSlug": "lu-reglement-ilr-n26-10-2026",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "US-FR-2026-21658",
       "jurisdiction": "United States · Federal",
       "regulator": "Agriculture Department, Food and Nutrition Administration",
@@ -3745,6 +3771,32 @@
           "change": "Added from the official Digital Governance Agency report on the group’s first meeting."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-LV-MK-NOTEIKUMI-602-2026-DATU-CENTRU-DROSIBAS-PRASIBAS",
+      "jurisdiction": "Latvia",
+      "regulator": "Ministru kabinets (Cabinet of Ministers of Latvia)",
+      "title": "Regulation 602/2026 – Data centre security",
+      "officialTitle": "Ministru kabineta noteikumi Nr. 602 «Informācijas sistēmu izvietošanas un datu centru drošības prasības»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-09-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · cloud · supply chain · governance",
+      "sourceUrl": "https://likumi.lv/ta/id/371249",
+      "summary": "The regulation, adopted under Section 30 of the National Cybersecurity Law, sets the requirements for placing the information systems of the entities covered by the Law in data centres and the security requirements for data centres. Systems must be placed in data centres located in NATO, EU or EFTA states or in NATO's Indo-Pacific partner countries, where data processing must also take place (point 5); class A systems must go to data centres whose compliance is certified by an auditor's opinion or a certification (points 8 and 21), while owners of ICT critical infrastructure face stricter rules, with placement as a rule in Latvia or with public bodies and notification to, or an opinion from, the Constitution Protection Bureau (points 15-18). The regulation also governs data centre operators' obligations, extraordinary audits and the real-time provision of telemetry data to security operations centres (points 27-31).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b288e7b7-8d3c-4898-9109-b732161e191b",
+      "catalogSlug": "lv-mk-noteikumi-602-2026-datu-centru-drosibas-prasibas",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERSTANDARD-PCI-SOFTWARE-SECURITY-FRAMEWORK",
@@ -9025,6 +9077,32 @@
       "catalogUpdatedAt": "2026-12-05"
     },
     {
+      "id": "CYBERLAW-EE-KUBERINTSIDENDIST-TEAVITAMISE-MAARUS-7-2026",
+      "jurisdiction": "Estonia",
+      "regulator": "Justiits- ja digiminister (Minister of Justice and Digital Affairs)",
+      "title": "Regulation No. 7/2026 on incident notification (EE)",
+      "officialTitle": "Küberintsidendist teavitamisel esitatavad andmed ja teavitamise kord",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-03-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident reporting · incident response",
+      "sourceUrl": "https://www.riigiteataja.ee/akt/111032026003",
+      "summary": "Estonian ministerial Regulation No. 7 of 2026, adopted under § 8(8) of the Cybersecurity Act, sets out what the notices by which essential and important entities report cyber incidents with a significant impact to RIA must contain. The initial notice gives, where known, the nature and cause of the incident (including whether unlawful or malicious action is suspected), its severity and impact, cross-border effects, the actions taken and the contact person; the incident notification and the interim report update these data and answer RIA's requests. The final report describes in detail the cause, the measures applied and the severity and impact of the incident. Data that cannot yet be provided must be flagged with an explanation in the same notice.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "eb653b83-5b02-5722-a56a-d3c14e891864",
+      "catalogSlug": "ee-kuberintsidendist-teavitamise-maarus-7-2026",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "JM-DRAFT-NAI-POLICY-AND-LEGISLATIVE-FRAMEWORK-2026",
       "jurisdiction": "Jamaica",
       "regulator": "Office of the Prime Minister · National AI Task Force",
@@ -12239,6 +12317,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-LV-FINANSU-TIRGUS-DIGITALAS-DARBIBAS-NOTURIBAS-LIKUMS-2025",
+      "jurisdiction": "Latvia",
+      "regulator": "Saeima",
+      "title": "Latvian DORA and AI Act financial market law (2025)",
+      "officialTitle": "Finanšu tirgus digitālās darbības noturības un mākslīgā intelekta izmantošanas likums",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-09-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · supply chain · artificial intelligence",
+      "sourceUrl": "https://likumi.lv/ta/id/363378",
+      "summary": "The law, adopted by the Saeima on 11 September 2025 and in force since 1 October 2025, implements the DORA Regulation in Latvia and, for the financial market, the Artificial Intelligence Act. It lists the financial entities subject to the digital operational resilience requirements, those under the simplified regime and those excluded (Sections 4-6), and entrusts the Bank of Latvia with supervision under Article 46 of DORA and Article 74(6) of the AI Act (Section 8). The Bank of Latvia may set rules on information exchange and on the reporting of major ICT-related incidents and on the register of information on ICT third-party service providers. For breaches of DORA it provides for fines of up to EUR 700,000 for natural persons and up to EUR 5 million or 3% of total annual turnover for legal persons, and for the AI Act fines of up to EUR 35 million or 7% of turnover (Section 10).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a6f30f57-9167-4535-b669-a6d88f971e8e",
+      "catalogSlug": "lv-finansu-tirgus-digitalas-darbibas-noturibas-likums-2025",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-CN-CYBERSECURITY-INCIDENT-REPORTING-MEASURES-2025",
       "jurisdiction": "China",
       "regulator": "Cyberspace Administration of China (CAC)",
@@ -12361,6 +12465,58 @@
           "change": "Added from the official Ministry of Digital Transition announcement; recorded as plan development."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-SK-VYHLASKA-227-2025-BEZPECNOSTNE-OPATRENIA",
+      "jurisdiction": "Slovakia",
+      "regulator": "Národný bezpečnostný úrad (NBÚ)",
+      "title": "NBÚ Decree No. 227/2025 – Security measures",
+      "officialTitle": "Vyhláška Národného bezpečnostného úradu č. 227/2025 Z. z. o bezpečnostných opatreniach",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-08-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · supply chain · ot cps · critical infrastructure",
+      "sourceUrl": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/227/",
+      "summary": "The NBÚ decree implements § 20 of Act No. 69/2018 on Cybersecurity by setting out the content of security measures, the scope of general measures for networks, information systems and operational technology, and the structure of the security documentation of operators of essential services. The documentation includes the approved cybersecurity strategy, security policies, the classification of information under the scheme in Annex 2, the categorisation of systems, the risk analysis with the asset inventory and the latest audit report. Risk management includes a business impact analysis with recovery time and recovery point objectives, must be reviewed at least once a year and may use the methodology published by the NBÚ. Contracts with suppliers affecting security must require compliance with the operator's policies, inspections and audits, and incident reporting.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3a7b8308-8101-5c4b-9104-59d99b2abeb4",
+      "catalogSlug": "sk-vyhlaska-227-2025-bezpecnostne-opatrenia",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
+      "id": "CYBERLAW-SK-VYHLASKA-226-2025-HLASENIA",
+      "jurisdiction": "Slovakia",
+      "regulator": "Národný bezpečnostný úrad (NBÚ)",
+      "title": "NBÚ Decree No. 226/2025 – Incident reporting",
+      "officialTitle": "Vyhláška Národného bezpečnostného úradu č. 226/2025 Z. z., ktorou sa ustanovujú podrobnosti o hláseniach",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-08-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident reporting · incident response",
+      "sourceUrl": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/226/",
+      "summary": "The NBÚ decree implements Act No. 69/2018 on Cybersecurity by setting out when an incident is a serious disruption of an operator of essential services and what reports must contain. Annex 1 sets the thresholds: total outage of more than 30 minutes for operators of critical essential services and 60 minutes for others, degradation of more than 60 or 180 minutes, more than 25,000 people affected, losses above 0.1% of GDP or EUR 250,000 for one user, more than 100 injured or one death, evident unauthorised access and significant incidents under Implementing Regulation (EU) 2024/2690. Annex 2 lists the content of the initial report and the update on a serious incident (§ 24(3) of the Act), Annex 3 that of reports of significant threats, near misses and vulnerabilities. It partly transposes the NIS 2 Directive.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9b1780b4-daf8-5d6b-a6f0-67c14b561b97",
+      "catalogSlug": "sk-vyhlaska-226-2025-hlasenia",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERSTANDARD-IEC-63208-2025",
@@ -13643,6 +13799,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-LU-CSSF-CIRCULAIRE-25-893",
+      "jurisdiction": "Luxembourg",
+      "regulator": "Commission de Surveillance du Secteur Financier (CSSF, Financial Sector Supervisory Commission)",
+      "title": "CSSF Circular 25/893 on DORA incident reporting",
+      "officialTitle": "Circular CSSF 25/893 on reporting of major ICT-related incidents and significant cyber threats under the Digital Operational Resilience Act (DORA)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-05-27",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting",
+      "sourceUrl": "https://www.cssf.lu/en/Document/circular-cssf-25-893/",
+      "summary": "The circular of the Financial Sector Supervisory Commission (CSSF) sets out how supervised financial entities report major ICT-related incidents and, on a voluntary basis, significant cyber threats to the CSSF under Articles 18 and 19 of DORA and the related technical standards (Delegated Regulations 2024/1772 and 2025/301, Implementing Regulation 2025/302). Initial notifications, intermediate reports and final reports are submitted with the \"DORA Major ICT-related Incident Notification\" form on the CSSF eDesk portal or via the API interface, within the time limits of Article 5 of Delegated Regulation 2025/301; if the channel is unavailable, entities write to the e-mail address given by the CSSF within the same time limits. The CSSF does not allow aggregated reports, and entities that outsource reporting remain responsible and must inform the CSSF before the first notification. POST Luxembourg, a payment service provider outside DORA, must follow the same classification and reporting rules for all ICT-related incidents.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ae63f53c-0950-5b4b-a53e-4a20237bcd39",
+      "catalogSlug": "lu-cssf-circulaire-25-893",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-SI-ZINFV-1-2025",
       "jurisdiction": "Slovenia",
       "regulator": "Državni zbor Republike Slovenije (National Assembly of Slovenia)",
@@ -14191,6 +14373,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-LV-MK-NOTEIKUMI-252-2025-SODA-NAUDAS-KRITERIJI",
+      "jurisdiction": "Latvia",
+      "regulator": "Ministru kabinets (Cabinet of Ministers of Latvia)",
+      "title": "Regulation 252/2025 – Criteria for cybersecurity fines",
+      "officialTitle": "Ministru kabineta noteikumi Nr. 252 «Noteikumi par kārtību, kādā nosakāms finanšu gada neto apgrozījums, no kura aprēķina soda naudu, un soda naudas apmēra noteikšanas kritērijiem»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-04-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure",
+      "sourceUrl": "https://likumi.lv/ta/id/360320",
+      "summary": "The regulation, adopted under Section 46 of the National Cybersecurity Law, sets out how to determine the previous financial year's net turnover on which the National Cybersecurity Centre or the Constitution Protection Bureau calculates the fine for a substantial non-compliance, and the criteria for setting its amount. Fines are graded by impact: up to 0.2% of turnover for essential service providers and owners of ICT critical infrastructure (0.15% for important service providers) where the non-compliance affected only the entity's own infrastructure, up to 1% (0.75%) where it affected others and up to 2% (1.4%) where it affected national security, caused significant harm or disrupted state information systems (points 8-10). The amount increases by 0.25 or 0.5 percentage points if the non-compliance lasts more than one or two years and may be reduced if the entity remedies it promptly or cooperates (points 11 and 12).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "64bcbe6e-19b9-45da-be3b-b9909968653e",
+      "catalogSlug": "lv-mk-noteikumi-252-2025-soda-naudas-kriteriji",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "PY-DRAFT-AI-PROMOTION-BILL-D-2584139-2025",
       "jurisdiction": "Paraguay",
       "regulator": "Chamber of Deputies · National Congress",
@@ -14725,6 +14933,32 @@
           "change": "Added from official Azerbaijani government strategy listings and implementation updates."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-LV-MK-NOTEIKUMI-158-2025-AIZSARDZIBA-PRET-DDOS",
+      "jurisdiction": "Latvia",
+      "regulator": "Ministru kabinets (Cabinet of Ministers of Latvia)",
+      "title": "Regulation 158/2025 – Centralised DDoS protection",
+      "officialTitle": "Ministru kabineta noteikumi Nr. 158 «Noteikumi par centralizētu aizsardzību pret pakalpojumatteices kiberuzbrukumiem»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-03-18",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident response · public administration",
+      "sourceUrl": "https://likumi.lv/ta/id/359397",
+      "summary": "The regulation, adopted under Section 31 of the National Cybersecurity Law, governs centralised protection of ICT infrastructure and internet resources against denial-of-service attacks, provided by the National Cybersecurity Centre through a provider it designates. It sets the service requirements, including immediate notice to the recipient of attacks suffered, and the criteria for access: state administration and other public bodies, owners of ICT critical infrastructure, state-owned providers of essential and important services and resources whose unavailability could affect trust in the State, security or the country's international reputation (point 5). Applications are assessed by an inter-institutional commission with the security services, and the Centre decides on inclusion in the list of protected resources.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ad65e56e-fa47-4214-8851-f8ed500551b3",
+      "catalogSlug": "lv-mk-noteikumi-158-2025-aizsardziba-pret-ddos",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "BR-PL2338-2023",
@@ -16855,6 +17089,58 @@
       ]
     },
     {
+      "id": "CYBERLAW-LV-MK-NOTEIKUMI-702-2024-INTERNETA-PLUSMU-APMAINAS-PUNKTS",
+      "jurisdiction": "Latvia",
+      "regulator": "Ministru kabinets (Cabinet of Ministers of Latvia)",
+      "title": "Regulation 702/2024 – National internet exchange point",
+      "officialTitle": "Ministru kabineta noteikumi Nr. 702 «Vienotā valsts interneta plūsmu apmaiņas punkta darbības noteikumi»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-11-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · public administration · telecommunications",
+      "sourceUrl": "https://likumi.lv/ta/id/356187",
+      "summary": "The regulation, adopted under Section 32 of the National Cybersecurity Law, governs the single national internet exchange point operated by the National Cybersecurity Centre, through which certain bodies must route their traffic directly. Connection is mandatory for state administration and other public bodies, owners of ICT critical infrastructure and state-owned companies providing essential or important services (point 4); other legal persons may apply, subject to checks on their beneficial owners and on any link to states that sponsor terrorism or are named in cyberattack attribution statements that Latvia has joined (point 10). In the event of a cyber incident, any member of the inter-institutional commission may request the immediate suspension of the service to a participant (point 19).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f599c16b-d9ee-45fb-ae3a-c46d9dde26bd",
+      "catalogSlug": "lv-mk-noteikumi-702-2024-interneta-plusmu-apmainas-punkts",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
+      "id": "CYBERLAW-SK-ZAKON-334-2024-DORA",
+      "jurisdiction": "Slovakia",
+      "regulator": "Národná rada Slovenskej republiky",
+      "title": "Slovakia's Act No. 334/2024 – DORA implementation",
+      "officialTitle": "Zákon č. 334/2024 Z. z., ktorým sa mení a dopĺňa zákon č. 747/2004 Z. z. o dohľade nad finančným trhom a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-10-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident reporting · supply chain",
+      "sourceUrl": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2024/334/",
+      "summary": "The Act aligns Slovak financial legislation with the DORA Regulation on digital operational resilience and transposes Directive (EU) 2022/2556. It amends Act No. 747/2004 on financial market supervision and the acts on banks, securities, the stock exchange, insurance, supplementary pensions, payment services, collective investment and resolution, referring to DORA's rules on ICT risk management, business continuity and resilience testing. The National Bank of Slovakia (NBS) supervises compliance with DORA, issues attestations of threat-led penetration tests and can impose the penalties provided for in Article 50 of the Regulation. It also amends the Electronic Communications Act so that operators provide the NBS and the European supervisory authorities with the traffic data they need, with a court's consent.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "96493059-ee85-5737-bd3e-bcdc8807b37e",
+      "catalogSlug": "sk-zakon-334-2024-dora",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-EU-DORA-RTS-OVERSIGHT-CONDITIONS-2025-295",
       "jurisdiction": "European Union",
       "regulator": "European Commission",
@@ -17340,6 +17626,32 @@
           "change": "Added from MTCIT’s official program page, which records Cabinet approval on September 19, 2024."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-EE-FINANTSINSPEKTSIOONI-SEADUSE-MUUTMINE-2024-DORA",
+      "jurisdiction": "Estonia",
+      "regulator": "Riigikogu (Parliament of Estonia)",
+      "title": "Estonian DORA implementation act (2024)",
+      "officialTitle": "Finantsinspektsiooni seaduse ja teiste seaduste muutmise seadus",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-09-18",
+      "effectiveDate": "2025-01-17",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · supply chain",
+      "sourceUrl": "https://www.riigiteataja.ee/akt/111102024001",
+      "summary": "The act implements the DORA Regulation in Estonia and transposes Directive (EU) 2022/2556 by amending the Financial Supervision Authority Act and nine financial sector acts. Finantsinspektsioon is the competent authority for DORA, takes part in the oversight forum for critical third-party providers and cooperates with the Information System Authority (RIA) on incidents, cyber threats and threat-led penetration testing (new § 47¹¹ of the Financial Supervision Authority Act). Banks, investment firms, insurers, fund managers, payment and e-money institutions and the securities register operator report major ICT-related incidents to both Finantsinspektsioon and RIA under Article 19 of DORA, using the EU templates, and also forward voluntary notifications of significant cyber threats to RIA. Breaches of the DORA requirements are punishable by fines of up to EUR 5 million, twice the benefit gained or 10% of consolidated turnover for legal persons; the security requirements of Chapter 2 of the Cybersecurity Act do not apply to credit institutions and the register operator.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "72baf1a2-9133-5514-b778-6dedd7ebcb63",
+      "catalogSlug": "ee-finantsinspektsiooni-seaduse-muutmine-2024-dora",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "PK-SENATE-AI-BILL-2024-WITHDRAWN",
@@ -18665,6 +18977,32 @@
           "change": "Added from the official MINPOSTEL report of national AI consultations; status is development-stage."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-LU-LOI-2024-07-01-DORA",
+      "jurisdiction": "Luxembourg",
+      "regulator": "Chambre des Députés (Chamber of Deputies of Luxembourg)",
+      "title": "Luxembourg DORA implementation act (2024)",
+      "officialTitle": "Loi du 1er juillet 2024 portant modification de : 1° la loi modifiée du 5 avril 1993 relative au secteur financier ; 2° la loi modifiée du 13 juillet 2005 relative aux institutions de retraite professionnelle sous forme de sepcav et assep ; 3° la loi modifiée du 10 novembre 2009 relative aux services de paiement ; 4° la loi modifiée du 17 décembre 2010 concernant les organismes de placement collectif ; 5° la loi modifiée du 12 juillet 2013 relative aux gestionnaires de fonds d'investissement alternatifs ; 6° la loi modifiée du 7 décembre 2015 sur le secteur des assurances ; 7° la loi modifiée du 18 décembre 2015 relative à la défaillance des établissements de crédit et de certaines entreprises d'investissement ; 8° la loi modifiée du 30 mai 2018 relative aux marchés d'instruments financiers ; 9° la loi modifiée du 16 juillet 2019 relative à l'opérationnalisation de règlements européens dans le domaine des services financiers, en vue de la mise en œuvre du règlement (UE) 2022/2554 et de la transposition de la directive (UE) 2022/2556",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-07-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident reporting · supply chain",
+      "sourceUrl": "https://legilux.public.lu/eli/etat/leg/loi/2024/07/01/a271/jo",
+      "summary": "The act implements the DORA Regulation in Luxembourg and transposes Directive (EU) 2022/2556 by amending nine financial sector laws. In the Act of 16 July 2019 on the operationalisation of European regulations in the area of financial services it inserts a chapter on DORA (Arts 20-21 to 20-25) designating the Financial Sector Supervisory Commission (CSSF) and the Insurance Commissioner's Office (CAA) as competent authorities (Art. 46 DORA) and as relevant competent authorities for the oversight of critical third-party providers (Art. 32(5)). Both authorities may access documents and data, carry out inspections and investigations, impose remedial measures and, with the authorisation of an investigating judge, request traffic data records. Penalties reach EUR 5 million for natural persons and EUR 5 million or 10% of total annual turnover for legal persons (Art. 20-24), in addition to a public statement of the breach. The other amended laws align the governance, risk-management and business continuity rules for banks, investment firms, payment institutions, funds, insurers and pension funds with DORA.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1c12efd5-1f4d-56fc-988b-1b88caebf6e8",
+      "catalogSlug": "lu-loi-2024-07-01-dora",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERLAW-IT-LEGGE-90-2024",
@@ -21839,7 +22177,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8ee9e175-a9ce-52bf-9c71-8fae894d587f",
       "catalogSlug": "cn-micron-cybersecurity-review-2023",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-06",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -23137,6 +23475,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-EE-KUBERTURVALISUSE-NOUDED-MAARUS-121-2022",
+      "jurisdiction": "Estonia",
+      "regulator": "Vabariigi Valitsus (Government of the Republic of Estonia)",
+      "title": "Regulation No. 121 on cybersecurity requirements (EE)",
+      "officialTitle": "Võrgu- ja infosüsteemide küberturvalisuse nõuded",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-12-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · public administration · cloud · incident response",
+      "sourceUrl": "https://www.riigiteataja.ee/akt/104092026022",
+      "summary": "Estonian Government Regulation No. 121 implements § 7 of the Cybersecurity Act (KüTS) and sets the general and specific requirements for the security measures that service providers must apply to their network and information systems. The entities concerned apply the Estonian Information Security Standard (E-ITS), established by ministerial regulation, at least to the systems linked to the activities in § 3 of the Act, unless they prove compliance with ISO/IEC 27001 to RIA with a valid certificate (§ 3); they must have compliance with E-ITS audited every three years and send the result to RIA within 30 days (§ 4). All of them map their systems, document their measures and risk analysis, keep the documentation for seven years and adopt baseline measures in nine areas listed in the annex, from incident management to the protection of cloud services and networks (§§ 5-5¹); the risk analysis must be updated after a significant incident and at least every three years (§ 6). For public databases the regulation lays down data security classes and protection levels (§§ 7-11) and the backup of systems essential to public functions in a secure data centre abroad (§ 13).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3ae100db-5d78-5705-845e-9bbb07bdaa75",
+      "catalogSlug": "ee-kuberturvalisuse-nouded-maarus-121-2022",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-CN-MIIT-DATA-SECURITY-MEASURES-2022",
       "jurisdiction": "China",
       "regulator": "Ministry of Industry and Information Technology (MIIT)",
@@ -23751,6 +24115,32 @@
       "catalogRecordId": "0a938102-97db-4b25-a13c-a2c8e3c6ff9e",
       "catalogSlug": "pt-lei-16-2022-comunicacoes-eletronicas",
       "catalogUpdatedAt": "2026-12-04"
+    },
+    {
+      "id": "CYBERLAW-LV-ELEKTRONISKO-SAKARU-LIKUMS-2022",
+      "jurisdiction": "Latvia",
+      "regulator": "Saeima",
+      "title": "Elektronisko sakaru likums",
+      "officialTitle": "Elektronisko sakaru likums",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-07-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · supply chain · data protection",
+      "sourceUrl": "https://likumi.lv/ta/id/334345",
+      "summary": "The law, adopted by the Saeima on 14 July 2022 and in force since 29 July 2022, transposes the European Electronic Communications Code and the ePrivacy Directive and governs electronic communications networks and services in Latvia. The Cabinet of Ministers sets the security requirements for public networks and for the equipment, software and outsourced services used in them, and designates the authorities supervising their application (Section 8). Operators must take technical and organisational measures for network security and integrity, inform users of a specific threat and, for mobile networks, ensure that equipment, software and outsourced services meet the security requirements, give the authorities the information needed to assess them and have security audits carried out on request (Section 19(2), points 8, 10, 16, 19 and 20). Each operator also sets an internal procedure to investigate and remedy personal data breaches (Section 95).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "98bc008e-f922-4e71-a174-c33dd5cce20d",
+      "catalogSlug": "lv-elektronisko-sakaru-likums-2022",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERLAW-EU-PART-IS-AERODROMES-DESIGN-PRODUCTION-2022-1645",
@@ -24382,7 +24772,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ae0ac845-a1ef-50b7-a490-68efd062d9d9",
       "catalogSlug": "us-fcc-pacific-networks-comnet-revocation-2022",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-06",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -24634,7 +25024,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8339d71d-ef23-5223-839b-9d48c58afd6a",
       "catalogSlug": "us-fcc-china-unicom-americas-revocation-2022",
-      "catalogUpdatedAt": "2026-11-13",
+      "catalogUpdatedAt": "2026-12-06",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -25052,6 +25442,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-SK-ZAKON-452-2021-ELEKTRONICKE-KOMUNIKACIE",
+      "jurisdiction": "Slovakia",
+      "regulator": "Národná rada Slovenskej republiky",
+      "title": "Slovakia's Electronic Communications Act No. 452/2021",
+      "officialTitle": "Zákon č. 452/2021 Z. z. o elektronických komunikáciách",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-11-24",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection",
+      "sourceUrl": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2021/452/",
+      "summary": "The Act is Slovakia's electronic communications framework and transposes the European Electronic Communications Code and the ePrivacy Directive. It entrusts regulation and supervision to the Regulatory Authority for Electronic Communications and Postal Services, which exchanges information relevant to cybersecurity with the National Security Authority (NBÚ) and military intelligence under cooperation agreements. Operators providing publicly available services must follow the EU rules on notifying personal data breaches (Regulation (EU) No 611/2013); they may process traffic data to prevent and detect security incidents and protect network integrity. Telecommunications secrecy can be lifted in favour of the NBÚ to resolve a cybersecurity incident.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0eb5aa5b-895e-503d-b169-c034ae5cf252",
+      "catalogSlug": "sk-zakon-452-2021-elektronicke-komunikacie",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-MU-CYBERSECURITY-CYBERCRIME-ACT-2021",
       "jurisdiction": "Mauritius",
       "regulator": "National Assembly of Mauritius",
@@ -25304,7 +25720,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "cd8367d9-0ede-5260-8a83-eb09472a2e26",
       "catalogSlug": "us-fcc-china-telecom-americas-revocation-2021",
-      "catalogUpdatedAt": "2026-11-13",
+      "catalogUpdatedAt": "2026-12-06",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -26592,7 +27008,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ef9513f8-9c81-5756-b903-1be4bdda00b3",
       "catalogSlug": "us-fcc-covered-list-2021",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-07",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -27637,6 +28053,32 @@
       "catalogRecordId": "6c7f056f-3e51-5c14-8aa0-bd92488f7dce",
       "catalogSlug": "eurocae-ed-204a-2020",
       "catalogUpdatedAt": "2026-11-26"
+    },
+    {
+      "id": "CYBERLAW-LU-CSSF-CIRCULAIRE-20-750",
+      "jurisdiction": "Luxembourg",
+      "regulator": "Commission de Surveillance du Secteur Financier (CSSF, Financial Sector Supervisory Commission)",
+      "title": "CSSF Circular 20/750 on ICT and security risk",
+      "officialTitle": "Circular CSSF 20/750 on requirements regarding information and communication technology (ICT) and security risk management",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-08-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident response · supply chain",
+      "sourceUrl": "https://www.cssf.lu/en/Document/circular-cssf-20-750/",
+      "summary": "The circular of the Financial Sector Supervisory Commission (CSSF) applies in Luxembourg the European Banking Authority Guidelines on ICT and security risk management (EBA/GL/2019/04) and specifies the risk-management measures and control and security arrangements required by the Law on the financial sector and the Law on payment services. It requires an ICT and security risk management framework approved by the management body, with an ICT strategy, oversight of third-party providers, classification of functions and assets, risk assessment, reporting and audit. It sets requirements for information security (policy, logical and physical security, monitoring, testing, training), ICT operations and incident management, project management, systems acquisition, development and change, and business continuity with impact analysis, response and recovery plans, testing and crisis communication. Since 2025 it applies only to supervised entities not covered by DORA.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f9ec926f-5808-5197-aaad-fd3e886263a6",
+      "catalogSlug": "lu-cssf-circulaire-20-750",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERLAW-IT-DPCM-131-2020-PERIMETRO-INDIVIDUAZIONE",
@@ -29068,6 +29510,32 @@
       "catalogRecordId": "86dff50d-dc42-451c-bcbd-d57c4f2f5e7b",
       "catalogSlug": "us-oregon-connected-devices-security-2019",
       "catalogUpdatedAt": "2026-12-02"
+    },
+    {
+      "id": "CYBERLAW-LU-LOI-2019-05-28-NIS",
+      "jurisdiction": "Luxembourg",
+      "regulator": "Chambre des Députés (Chamber of Deputies of Luxembourg)",
+      "title": "NIS Act of 28 May 2019 (Luxembourg)",
+      "officialTitle": "Loi du 28 mai 2019 portant transposition de la directive (UE) 2016/1148 du Parlement européen et du Conseil du 6 juillet 2016 concernant des mesures destinées à assurer un niveau élevé commun de sécurité des réseaux et des systèmes d'information dans l'Union européenne et modifiant 1° la loi modifiée du 20 avril 2009 portant création du Centre des technologies de l'information de l'État et 2° la loi du 23 juillet 2016 portant création d'un Haut-Commissariat à la Protection nationale",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Repealed",
+      "publicationDate": "",
+      "adoptedDate": "2019-05-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · incident response · governance",
+      "sourceUrl": "https://legilux.public.lu/eli/etat/leg/loi/2019/05/28/a372/jo",
+      "summary": "The act transposed the first NIS Directive in Luxembourg: it designated the competent authorities for the security of the network and information systems of operators of essential services and digital service providers and set their obligations. The Financial Sector Supervisory Commission (CSSF) was competent for banks and financial market infrastructures, while the Luxembourg Regulatory Institute (ILR) covered the other sectors in the annex and acted as the single point of contact (Arts 3-4). Identified operators had to take appropriate technical and organisational measures and notify the authority without undue delay of incidents with a significant impact on the continuity of their services, which were then forwarded to the Government CERT and CIRCL (Art. 8); digital service providers had similar obligations (Art. 11) and other entities could notify on a voluntary basis. The authorities could impose fines of up to EUR 125,000 (Art. 14).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a8670002-7641-5d29-9af7-7b14d16be0e3",
+      "catalogSlug": "lu-loi-2019-05-28-nis",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERLAW-TH-PERSONAL-DATA-PROTECTION-ACT-2019",
@@ -31516,6 +31984,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-EE-KUBERTURVALISUSE-SEADUS-2018",
+      "jurisdiction": "Estonia",
+      "regulator": "Riigikogu (Parliament of Estonia)",
+      "title": "Cybersecurity Act (KüTS, 2018)",
+      "officialTitle": "Küberturvalisuse seadus",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-05-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · public administration · certification",
+      "sourceUrl": "https://www.riigiteataja.ee/akt/106102026002",
+      "summary": "This is Estonia's framework law on cybersecurity: it sets the requirements for the security of the network and information systems of essential and important entities and of domain name registration services, the rules for handling cyber incidents, vulnerabilities and crises, cooperation and information sharing, and the competent authorities. Adopted in 2018 to transpose the NIS Directive, since 1 January 2026 it transposes the NIS 2 Directive as amended by the act of 10 December 2025. Service providers must apply the security measures specified by Government Regulation No. 121 and the Estonian standard E-ITS (§ 7), report incidents with a significant impact to the Information System Authority (RIA) (§ 8) and have at least one management board member answer for risk management (§ 6¹). RIA is the competent authority, single point of contact and CSIRT (CERT-EE), the Consumer Protection and Technical Regulatory Authority (TTJA) is the national cybersecurity certification authority (§ 13¹), and breaches are punishable by fines of up to EUR 10 million or 2% of worldwide turnover (§ 18²).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "28724d54-8efa-56a8-b561-b55bd285102a",
+      "catalogSlug": "ee-kuberturvalisuse-seadus-2018",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-US-BOD-18-02-HIGH-VALUE-ASSETS-2018",
       "jurisdiction": "United States · Federal",
       "regulator": "Department of Homeland Security",
@@ -33020,6 +33514,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-EE-USALDUSTEENUSTE-SEADUS-2016",
+      "jurisdiction": "Estonia",
+      "regulator": "Riigikogu (Parliament of Estonia)",
+      "title": "Electronic Identification and Trust Services Act (EE)",
+      "officialTitle": "E-identimise ja e-tehingute usaldusteenuste seadus",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-10-12",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://www.riigiteataja.ee/akt/130122025016",
+      "summary": "Estonia's Electronic Identification and Trust Services Act regulates, to the extent that the eIDAS Regulation (EU) No 910/2014 leaves them to national law, electronic identification, the trust services needed for electronic transactions and their supervision. The Information System Authority (RIA) is the supervisory body under eIDAS, keeps the trusted list and authorises qualified trust service providers (§§ 2, 3, 6-9). Qualified providers must meet the requirements of the Regulation and the Act and hold liability insurance of at least EUR 1 million per claim and per year (§ 5); the Act also governs the validity, suspension and revocation of electronic signature and seal certificates (§§ 16-21) and the assessment of electronic identification schemes (§§ 21¹-21²). Digital signatures and digital seals correspond to the qualified electronic signatures and seals of the Regulation (§ 24).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7c8dd991-e8c4-5988-be61-ee5f527a7471",
+      "catalogSlug": "ee-usaldusteenuste-seadus-2016",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-US-BOD-16-02-NETWORK-INFRASTRUCTURE-DEVICES-2016",
       "jurisdiction": "United States · Federal",
       "regulator": "Department of Homeland Security",
@@ -33048,6 +33568,32 @@
       "catalogSlug": "us-bod-16-02-network-infrastructure-devices-2016",
       "catalogUpdatedAt": "2026-11-02",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-SK-ZAKON-272-2016-DOVERYHODNE-SLUZBY",
+      "jurisdiction": "Slovakia",
+      "regulator": "Národná rada Slovenskej republiky",
+      "title": "Slovakia's Trust Services Act No. 272/2016",
+      "officialTitle": "Zákon č. 272/2016 Z. z. o dôveryhodných službách pre elektronické transakcie na vnútornom trhu a o zmene a doplnení niektorých zákonov (zákon o dôveryhodných službách)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-09-20",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · public administration",
+      "sourceUrl": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2016/272/",
+      "summary": "The Act implements the eIDAS Regulation on trust services and electronic identification in Slovakia. It designates the National Security Authority (NBÚ) as the supervisory body and single point of contact for trust services, European digital identity wallets and electronic identification schemes, and the Ministry of the Interior as the authority for electronic identification. To obtain qualified status, a trust service provider must submit to the NBÚ, among other things, the final report of a cybersecurity audit. It also governs the use of qualified electronic signatures and seals with public authorities, the register of authorisations and, since 2025, European digital identity wallets and relying parties, and provides for fines for infringements.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b9783de0-9e79-55c6-8935-0a00aa36a332",
+      "catalogSlug": "sk-zakon-272-2016-doveryhodne-sluzby",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERLAW-PL-USTAWA-USLUGI-ZAUFANIA-IDENTYFIKACJA-ELEKTRONICZNA-2016",
@@ -38090,6 +38636,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-EE-ELEKTROONILISE-SIDE-SEADUS-2004",
+      "jurisdiction": "Estonia",
+      "regulator": "Riigikogu (Parliament of Estonia)",
+      "title": "Electronic Communications Act (EE, 2004)",
+      "officialTitle": "Elektroonilise side seadus",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2004-12-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · supply chain · critical infrastructure · data protection",
+      "sourceUrl": "https://www.riigiteataja.ee/akt/111072026086",
+      "summary": "This is Estonia's law on electronic communications networks and services: it covers market entry, spectrum, numbering, universal service, user rights, security and confidentiality of communications and supervision by the Consumer Protection and Technical Regulatory Authority (TTJA). Operators must ensure network security, warn customers without delay of specific threats to the service (§ 101) and notify personal data breaches as soon as possible to the Data Protection Inspectorate and, where necessary, to customers (§ 102¹); the Act also governs the retention of traffic data (§ 111¹). For national security, the hardware and software used in networks must not endanger the State (§ 87³): high risk is assessed partly on the basis of the country of the manufacturer or support provider (outside the EU, NATO and the OECD, lacking the rule of law, acting aggressively in cyberspace), operators notify TTJA of the equipment they use and apply for a permit, granted after consulting the security authorities and RIA (§ 87⁴), and undergo an audit every three years (§ 87⁵). Breaching the national security obligations is punishable by fines of up to EUR 50,000 for legal persons (§ 170³).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "00bacfb2-2c60-5527-bb20-b42b5f5769e7",
+      "catalogSlug": "ee-elektroonilise-side-seadus-2004",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-CN-ELECTRONIC-SIGNATURE-LAW-2004",
       "jurisdiction": "China",
       "regulator": "Standing Committee of the National People's Congress (NPCSC)",
@@ -38176,7 +38748,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "2e1032f4-c99d-582f-851d-67e61a119d0b",
       "catalogSlug": "us-hspd-7-critical-infrastructure-2003",
-      "catalogUpdatedAt": "2026-11-02",
+      "catalogUpdatedAt": "2026-12-06",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -38366,6 +38938,32 @@
       "catalogSlug": "to-computer-crimes-act-2003",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": ""
+    },
+    {
+      "id": "CYBERLAW-LV-ELEKTRONISKO-DOKUMENTU-LIKUMS-2002",
+      "jurisdiction": "Latvia",
+      "regulator": "Saeima",
+      "title": "Elektronisko dokumentu likums",
+      "officialTitle": "Elektronisko dokumentu likums",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2002-10-31",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · public administration",
+      "sourceUrl": "https://likumi.lv/ta/id/68521",
+      "summary": "The law sets the legal status of electronic documents and electronic signatures in Latvia and, since the 2017 amendments, supplements the eIDAS Regulation (EU) No 910/2014 for trust service providers. An electronic document with a qualified electronic signature is equivalent to a handwritten signed document (Section 3). Qualified trust service providers must use secure systems, equipment and procedures, protect signature creation data and certificates against forgery, regularly check the security of their systems and keep the records, comply with data protection and information system security rules and insure their civil liability (Sections 14 and 23). A supervisory body designated by the Cabinet of Ministers approves and supervises qualified providers and publishes the trusted lists (Sections 19 and 20).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "dfd1eafb-bf41-45d5-9c0d-451905c7224d",
+      "catalogSlug": "lv-elektronisko-dokumentu-likums-2002",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERLAW-US-CALIFORNIA-DATA-BREACH-NOTIFICATION-2002",
@@ -39782,7 +40380,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "cf37bc8a-8d97-4265-8b4b-ad32f6aa83a3",
       "catalogSlug": "jp-information-processing-promotion-act-1970",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-06"
     },
     {
       "id": "CYBERLAW-SE-BROTTSBALK-1962-700-IT-BROTT",
@@ -40032,7 +40630,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "282a0496-9de8-48f0-b26b-dd663f959a69",
       "catalogSlug": "jp-penal-code-computer-crimes",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-06"
     },
     {
       "id": "CYBERLAW-FI-RIKOSLAKI-TIETOVERKKORIKOKSET",
@@ -42236,6 +42834,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-CY-NOMOS-89-I-2020-ASFALEIA-DIKTYON",
+      "jurisdiction": "Cyprus",
+      "regulator": "Βουλή των Αντιπροσώπων (House of Representatives of Cyprus)",
+      "title": "Law 89(I)/2020 on network security (Cyprus)",
+      "officialTitle": "Ο περί Ασφάλειας Δικτύων και Συστημάτων Πληροφοριών Νόμος του 2020",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident response · incident reporting · critical infrastructure · telecommunications",
+      "sourceUrl": "https://dsa.cy/images/pdf-upload/DSA-Law-89-I-2020.pdf",
+      "summary": "The Law is Cyprus's cybersecurity framework: it governs the Digital Security Authority (DSA), headed by the Commissioner of Communications, as the national competent authority, single point of contact and home of the national CSIRT, and gives it responsibility for the national strategy. It transposed the NIS Directive: operators of essential services and of critical information infrastructure take technical and organisational risk-management measures and notify the DSA without undue delay of incidents having a serious impact on the continuity of their services (s. 35), with specific rules for digital service providers and for providers of electronic communications networks and services. Measures, notification procedures and penalties are detailed in DSA decisions. Law 60(I)/2025 rewrote it to transpose the NIS 2 Directive, extending it to essential and important entities.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "15da0d33-b718-5a8f-b8f9-77f504e9b1f6",
+      "catalogSlug": "cy-nomos-89-i-2020-asfaleia-diktyon",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
       "id": "CYBERLAW-CY-NOMOS-60-I-2025-NIS2",
       "jurisdiction": "Cyprus",
       "regulator": "Βουλή των Αντιπροσώπων (House of Representatives of Cyprus)",
@@ -42266,7 +42890,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "28321b24-868d-51cd-9309-a9d4dd1ed075",
       "catalogSlug": "cy-nomos-60-i-2025-nis2",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-07",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -42332,6 +42956,84 @@
       "catalogSlug": "cy-nomos-125-i-2018-prostasia-dedomenon",
       "catalogUpdatedAt": "2026-11-26",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-CY-KDP-41-2022-METRA-ASFALEIAS-ILEKTRONIKES-EPIKOINONIES",
+      "jurisdiction": "Cyprus",
+      "regulator": "Αρχή Ψηφιακής Ασφάλειας (Digital Security Authority)",
+      "title": "DSA Decision K.D.P. 41/2022 – Telecom security measures",
+      "officialTitle": "Η περί Ασφάλειας Δικτύων και Συστημάτων Πληροφοριών (Μέτρα Ασφάλειας Παροχέων Δικτύων ή/και Υπηρεσιών Ηλεκτρονικών Επικοινωνιών) Απόφαση του 2022",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · governance · supply chain",
+      "sourceUrl": "https://dsa.cy/images/pdf-upload/Decision-41-2022.pdf",
+      "summary": "The Digital Security Authority (DSA) decision sets the minimum security obligations that providers of electronic communications networks and services must meet in addition to the general measures of Decision K.D.P. 389/2020, implementing Law 89(I)/2020 and the European Electronic Communications Code. It aims to ensure the integrity and continuity of networks and services, including uninterrupted access to 112 and other emergency numbers, in case of major failures or force majeure. It adds requirements on governance, risk management, awareness, third-party suppliers, network and physical security, business continuity, continuous monitoring through a network management system and shift staff, management of traffic peaks with priority for operators of essential services, and informing other providers and users of faults or outages of at least one hour. It replaced Order K.D.P. 253/2011.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e12bc075-c226-5b7f-8d6c-9ecd6d83d085",
+      "catalogSlug": "cy-kdp-41-2022-metra-asfaleias-ilektronikes-epikoinonies",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
+      "id": "CYBERLAW-CY-KDP-389-2020-METRA-ASFALEIAS",
+      "jurisdiction": "Cyprus",
+      "regulator": "Αρχή Ψηφιακής Ασφάλειας (Digital Security Authority)",
+      "title": "DSA Decision K.D.P. 389/2020 – Security measures",
+      "officialTitle": "Η περί Ασφάλειας Δικτύων και Συστημάτων Πληροφοριών (Μέτρα Ασφάλειας Φορέων Εκμετάλλευσης Βασικών Υπηρεσιών και Φορέων Κρίσιμων Υποδομών Πληροφοριών) Απόφαση του 2020",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response",
+      "sourceUrl": "https://dsa.cy/images/pdf-upload/Decision-389-2020.pdf",
+      "summary": "The Digital Security Authority (DSA) decision sets the minimum network and information system security measures for operators of essential services and of critical information infrastructure, implementing Law 89(I)/2020 and the NIS Directive. Operators must assess risks under the framework in Annex I, prepare business continuity and disaster recovery plans (Annex II) and test their effectiveness, apply a security management system with the technical and organisational measures of the cybersecurity framework in Annex III, and keep and submit the required documentation to the DSA. They must inform those affected and the DSA of risks and measures taken; the DSA carries out checks and can impose administrative penalties. Implementation was phased until the end of 2023, with documents updated yearly.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "662dc56d-ee00-59dc-8920-9182b02c4e66",
+      "catalogSlug": "cy-kdp-389-2020-metra-asfaleias",
+      "catalogUpdatedAt": "2026-12-07"
+    },
+    {
+      "id": "CYBERLAW-CY-KDP-281-2026-KOINOPOIISI-PERISTATIKON",
+      "jurisdiction": "Cyprus",
+      "regulator": "Αρχή Ψηφιακής Ασφάλειας (Digital Security Authority)",
+      "title": "DSA Decision K.D.P. 281/2026 – Incident notification",
+      "officialTitle": "Η περί Ασφάλειας Δικτύων και Συστημάτων Πληροφοριών (Κοινοποίηση Περιστατικών) Απόφαση του 2026",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident reporting · incident response",
+      "sourceUrl": "https://dsa.cy/images/pdf-upload/Decision-281-2026.pdf",
+      "summary": "The Digital Security Authority (DSA) decision implements s. 35B of Law 89(I)/2020, as amended to transpose NIS 2, by setting out when an incident has a significant impact and how essential and important entities must report it. The early warning is due without undue delay and in any event within 6 hours of becoming aware of the significant incident, the incident notification within 72 hours and the final report within one month; if the incident is still ongoing, a progress report every 15 days and the final report within 15 days of restoration. Trust service providers report significant incidents within 24 hours. Annex I sets the criteria for significant impact, which for digital providers refer to Implementing Regulation (EU) 2024/2690, and Annex II the notification form; incidents, threats and near misses can also be reported voluntarily.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8eef6463-7e27-59f6-8cdd-c6edac3e110b",
+      "catalogSlug": "cy-kdp-281-2026-koinopoiisi-peristatikon",
+      "catalogUpdatedAt": "2026-12-07"
     },
     {
       "id": "CYBERLAW-CY-KDP-204-2025-CER",
@@ -42596,10 +43298,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-06",
-    "lastChecked": "2026-12-06",
+    "catalogUpdatedAt": "2026-12-07",
+    "lastChecked": "2026-12-08",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-06"
+    "standardsUpdatedAt": "2026-12-07"
   }
 }
