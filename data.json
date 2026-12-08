@@ -1550,6 +1550,16 @@
       "name": "Official issuer source · www.ppc.go.jp",
       "url": "https://www.ppc.go.jp/",
       "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.legislation.gov.au",
+      "url": "https://www.legislation.gov.au/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.legifrance.gouv.fr",
+      "url": "https://www.legifrance.gouv.fr/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
     }
   ],
   "items": [
@@ -1573,6 +1583,117 @@
       ]
     },
     {
+      "jurisdiction": "United States · Federal",
+      "regulator": "Securities and Exchange Commission",
+      "title": "Order approving OCC Rule 213 revisions on cybersecurity obligations",
+      "instrumentType": "Commission order",
+      "status": "Enacted",
+      "publicationDate": "2026-12-04",
+      "adoptedDate": "2026-12-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity; clearing and settlement",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/04/2026-24584/self-regulatory-organizations-the-options-clearing-corporation-order-approving-proposed-rule-change",
+      "summary": "Release No. 34-107019, File No. SR-OCC-2026-010, dated 1 December 2026 and published in the Federal Register on 4 December 2026, approves OCC's proposed revisions to Rule 213 on cybersecurity obligations. The order states that the change revises applicable definitions, amends clearing-member notification requirements for certain cybersecurity events, establishes procedures for declaring a Major Clearing Member System Event, amends OCC's authority to respond to such events, and revises requirements for reconnecting a clearing member to OCC's systems. The proposed change was published for comment on 23 October 2026, and the Commission received no comments. A separate delayed effective date was not identified in the order text reviewed.",
+      "officialTitle": "Self-Regulatory Organizations; The Options Clearing Corporation; Order Approving Proposed Rule Change by The Options Clearing Corporation Concerning Revisions to OCC Rule 213-Cybersecurity Obligations",
+      "showInCountryFilters": true,
+      "id": "GROK-F7C12516E4FC10DB",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "Department of Education, Office of the Secretary",
+      "title": "Rescission of the 2024 Guide: Avoiding the Discriminatory Use of Artificial Intelligence",
+      "instrumentType": "Guidance",
+      "status": "Withdrawn",
+      "publicationDate": "2026-12-04",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "AI governance; education",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
+      "summary": "On 4 December 2026 the Department of Education published a notice rescinding 118 guidance documents. The notice lists the 2024 Guide: Avoiding the Discriminatory Use of Artificial Intelligence among the documents rescinded. The stated reason is that the guide was issued pursuant to Executive Order 14110, which was rescinded by Executive Order 14148, and that the Department considers reliance interests in the guide minimal. The notice states that guidance documents lack the force of law and that the Department will no longer rely on the rescinded documents as statements of its current interpretation, policy, or enforcement position. The AI guide is one item in a broader rescission list.",
+      "officialTitle": "Notice of the Rescission of Guidance Documents",
+      "showInCountryFilters": true,
+      "id": "GROK-F67326C5CB7109E7",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Singapore",
+      "regulator": "Cyber Security Agency of Singapore",
+      "title": "Advisory on recent post-quantum cryptography research and quantum-safe migration (AD-2026-020)",
+      "instrumentType": "Advisory",
+      "status": "Guidance",
+      "publicationDate": "2026-12-04",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity; post-quantum cryptography",
+      "sourceUrl": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/",
+      "summary": "CSA Advisory AD-2026-020, dated 4 December 2026, discusses recent AI-related cryptographic research and states that the findings do not currently pose a practical threat to existing post-quantum standards and do not pose an immediate and widespread threat to cryptography in use today. CSA states that its quantum-safe migration recommendations and timelines remain unchanged. The advisory states that critical information infrastructure owners are required to complete migration of CII systems by end-2031, encourages other organisations reliant on digital systems to complete migration by 2035, and recommends a risk-based approach and crypto-agility. It is guidance, not a new statute.",
+      "officialTitle": "Recent Post-Quantum Cryptography Research Findings Emphasise Need to Accelerate Quantum-Safe Migration",
+      "showInCountryFilters": true,
+      "id": "GROK-6F86A5736AD775A0",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Australia",
+      "regulator": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "title": "Online Safety Amendment (Digital Duty of Care) Act 2026",
+      "instrumentType": "Act",
+      "status": "In force",
+      "publicationDate": "2026-12-02",
+      "adoptedDate": "2026-12-02",
+      "effectiveDate": "",
+      "topic": "Online safety; AI-generated intimate material",
+      "sourceUrl": "https://www.legislation.gov.au/C2026A00117/asmade",
+      "summary": "Act No. 117 of 2026 amends the Online Safety Act 2021 and was assented to on 2 December 2026. The Federal Register of Legislation lists it as in force. Sections 1 to 3 commenced on royal assent. Schedule 1, including provisions on fake nude material and related removal, link-deletion, and access-blocking notices, and Schedule 4 commence on 3 December 2026. Schedules 2 and 3, titled respectively as the digital duty of care amendments and the repeal of online content scheme industry codes and standards, commence on 2 December 2027. This is the enacted form of the Bill already indexed as AU-DIGITAL-DUTY-OF-CARE-BILL-2026.",
+      "officialTitle": "Online Safety Amendment (Digital Duty of Care) Act 2026 (No. 117, 2026)",
+      "scopeNote": "Staggered commencement: sections 1–3 on 2 December 2026; Schedules 1 and 4 on 3 December 2026; Schedules 2 and 3 on 2 December 2027. The principal digital duty of care schedule is not yet operative.",
+      "showInCountryFilters": true,
+      "id": "GROK-786E5FFB402E57F7",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "European Union",
+      "regulator": "European Commission",
+      "title": "Consultation on draft guidelines on AI Act prohibitions concerning non-consensual intimate material and child sexual abuse material",
+      "instrumentType": "Consultation",
+      "status": "Consultation",
+      "publicationDate": "2026-12-02",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "AI governance; prohibited practices",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "summary": "On 2 December 2026 the Commission opened a consultation on a draft addendum to its guidelines on prohibited AI practices. The draft concerns two prohibitions introduced by the AI Omnibus: AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons under Article 5(1)(ba) of the AI Act, and AI systems generating or manipulating material or performance within the meaning of Directive 2011/93/EU under Article 5(bb). The Commission states that these prohibitions apply from 2 December 2026. Comments close on 8 January 2027 at 22:00 CET. The draft guidelines are interpretive and are not themselves a binding legal act.",
+      "officialTitle": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+      "showInCountryFilters": true,
+      "id": "GROK-6990C825D37AF442",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
       "id": "US-FR-2026-24372",
       "jurisdiction": "United States · Federal",
       "regulator": "Federal Deposit Insurance Corporation",
@@ -1588,6 +1709,28 @@
         {
           "date": "2026-12-02",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Israel",
+      "regulator": "Ministry of Justice; Privacy Protection Authority",
+      "title": "Draft memorandum to amend the Protection of Privacy Law (Amendment No. 15)",
+      "instrumentType": "Draft legislative memorandum",
+      "status": "Consultation",
+      "publicationDate": "2026-12-01",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Privacy and personal data",
+      "sourceUrl": "https://www.gov.il/he/pages/amendment-15",
+      "summary": "On 1 December 2026 the Ministry of Justice published for public comment a memorandum to amend the Protection of Privacy Law (Amendment No. 15). The Privacy Protection Authority page describes it as the second, complementary stage of the privacy reform following Amendment No. 13, which the Knesset approved in 2024. The page states that the proposal would add defined lawful bases for using personal information beyond explicit consent and statutory authorisation, establish a right to demand deletion of personal information in specified cases, and set special conditions for a minor's consent to processing by an interactive online service. It is a draft memorandum, not enacted law. A closing date was not confirmed in the page text retrieved.",
+      "officialTitle": "תזכיר חוק הגנת הפרטיות (תיקון מס' 15)",
+      "showInCountryFilters": true,
+      "id": "GROK-2C157F0D6CAB9A70",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -1633,6 +1776,73 @@
         {
           "date": "2026-11-26",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "France",
+      "regulator": "Prime Minister; Minister of the Interior",
+      "title": "Decree 2026-1089 on personal-data processing for intelligence on organised crime",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "2026-11-27",
+      "adoptedDate": "2026-11-26",
+      "effectiveDate": "2026-11-28",
+      "topic": "Personal data; intelligence",
+      "sourceUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150127",
+      "summary": "Decree No. 2026-1089 of 26 November 2026 was published in JORF No. 0277 of 27 November 2026 and, according to its notice, enters into force the day after publication. It amends the 15 May 2007 decree and article R. 841-2 of the Internal Security Code under the 6 January 1978 data-protection law. The notice states that it adds the regulatory act authorising personal-data processing for intelligence on organised crime, pursued for purposes affecting State security, to the list of acts for which an opinion is requested; dispenses that authorising act from publication; provides that those processing operations cannot be subject to on-site and documentary inspection by the CNIL; and assigns applications concerning article 118 of the 1978 Act to the Council of State.",
+      "officialTitle": "Décret n° 2026-1089 du 26 novembre 2026 modifiant l'article R. 841-2 du code de la sécurité intérieure et le décret n° 2007-914 du 15 mai 2007",
+      "showInCountryFilters": true,
+      "id": "GROK-F8F3927EE873A5CF",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "France",
+      "regulator": "Prime Minister",
+      "title": "Decree 2026-1087 creating the State reference authority for artificial intelligence and digital affairs",
+      "instrumentType": "Decree",
+      "status": "Enacted",
+      "publicationDate": "2026-11-27",
+      "adoptedDate": "2026-11-26",
+      "effectiveDate": "2027-01-01",
+      "topic": "AI governance; public-sector digital administration",
+      "sourceUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150073",
+      "summary": "Decree No. 2026-1087 of 26 November 2026, published in JORF No. 0277 of 27 November 2026, creates the State reference authority for artificial intelligence and digital affairs as a central administration directorate under the Prime Minister, formed by transforming the interministerial digital directorate. The official notice states that it enters into force on 1 January 2027. Article 2 describes the authority as the interministerial technical authority for the State's digital affairs and artificial intelligence, responsible for the coherence of the State's unclassified information and communication system and for preparing the State's digital and AI strategy and technical doctrine with the relevant administrations.",
+      "officialTitle": "Décret n° 2026-1087 du 26 novembre 2026 relatif à l'autorité de référence de l'intelligence artificielle et du numérique de l'Etat",
+      "showInCountryFilters": true,
+      "id": "GROK-E16FA8C8E1EE0103",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "China",
+      "regulator": "Cyberspace Administration of China, jointly with ten other departments",
+      "title": "Provisions on the interoperable and mutually recognised application of distributed digital identity",
+      "instrumentType": "Departmental provisions",
+      "status": "Enacted",
+      "publicationDate": "2026-11-27",
+      "adoptedDate": "",
+      "effectiveDate": "2027-03-01",
+      "topic": "Digital identity; cybersecurity and personal information",
+      "sourceUrl": "https://www.cac.gov.cn/2026-11/27/c_1797537998599677.htm",
+      "summary": "On 27 November 2026 the Cyberspace Administration of China announced that CAC, the Central Institutional Organization Commission, MIIT, the Ministry of Public Security, the Ministry of Transport, the People's Bank of China, the General Administration of Customs, the State Taxation Administration, the State Administration for Market Regulation, the State Administration of Foreign Exchange, and the State Cryptography Administration had jointly published these provisions, effective 1 March 2027. The announcement says the provisions set principles and participant definitions, regulate registration, credential issuance and use, and address identifier use, key management, credential use, and self-management. It encourages application in finance, tax, transport, customs, public-resource bidding, and agent identity identifiers, and states that participants should comply with cybersecurity, data-security, and personal-information protection legal requirements. A separate adoption date was not stated.",
+      "officialTitle": "分布式数字身份互通互认应用规定",
+      "scopeNote": "Based on the official CAC announcement. The separate full-text notice listed on the CAC release index was not retrieved.",
+      "showInCountryFilters": true,
+      "id": "GROK-294CFC932223D501",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
