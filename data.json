@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-08",
+  "lastChecked": "2026-12-09",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1553,6 +1553,40 @@
     }
   ],
   "items": [
+    {
+      "id": "CYBERSTANDARD-NIST-PRIVACY-FRAMEWORK-1-0",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "NIST",
+      "title": "NIST Privacy Framework 1.1",
+      "officialTitle": "NIST Privacy Framework 1.1",
+      "instrumentType": "Framework",
+      "status": "Published standard",
+      "publicationDate": "2026-12-08",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · data protection · governance",
+      "sourceUrl": "https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/final",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/nist-privacy-framework-1-0/",
+      "summary": "NIST’s voluntary tool for managing privacy risks arising from data processing, as part of enterprise risk management. It has the same structure as the Cybersecurity Framework: a core of functions, categories and subcategories, current and target profiles, and implementation tiers. The Identify-P, Govern-P, Control-P and Communicate-P functions cover privacy risks; Protect-P overlaps with cybersecurity. It helps build privacy-friendly products and services and supports dialogue between legal, technical and executive teams. Version 1.1 revises the core to align it with CSF 2.0 (for example with the roles and responsibilities category, GV.RR-P) and adds a section on how privacy risk management enables innovation, including in machine learning systems.",
+      "access": "gratuito",
+      "standardEdition": "1.1",
+      "history": [
+        {
+          "date": "2026-11-08",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        },
+        {
+          "date": "2026-12-09",
+          "change": "Catalog update: title, officialTitle, publicationDate, sourceUrl, summary, standardEdition. Official issuing-authority source remains linked."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "7917e400-5c7f-51fc-92bd-8f291a095714",
+      "catalogSlug": "nist-privacy-framework-1-0",
+      "catalogUpdatedAt": "2026-12-08"
+    },
     {
       "id": "US-FR-2026-24702",
       "jurisdiction": "United States · Federal",
@@ -11331,6 +11365,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-IS-LOG-78-2025-STAFRAENN-VIDNAMSTHROTTUR-FJARMALAMARKADAR",
+      "jurisdiction": "Iceland",
+      "regulator": "Alþingi (Parliament of Iceland)",
+      "title": "Icelandic DORA Act (No. 78/2025)",
+      "officialTitle": "Lög nr. 78/2025 um stafrænan viðnámsþrótt fjármálamarkaðar",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-11-24",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · supply chain",
+      "sourceUrl": "https://adverts.stjornartidindi.is/A_nr_78_2025.pdf",
+      "summary": "The Act gives Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA) the force of law in Iceland, with the adaptations of EEA Joint Committee Decision No 40/2025, and implements the related Directive (EU) 2022/2556 by amending sectoral laws. It maps DORA's references to NIS 2 onto the Icelandic rules of Act No. 78/2019 and designates Fjarskiptastofa as single point of contact and CERT-IS as CSIRT. The Central Bank of Iceland is the competent authority, including for threat-led penetration testing, and its Financial Supervisory Authority monitors compliance. Breaches of the obligations on ICT risk management, incident classification and reporting, testing and third-party providers are punishable by administrative fines.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d772fac6-e5c0-4cb7-adba-7c519926c644",
+      "catalogSlug": "is-log-78-2025-stafraenn-vidnamsthrottur-fjarmalamarkadar",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "EU-AIO-GPAI-GUIDELINES-2025",
       "jurisdiction": "European Union",
       "regulator": "European Commission (AI Office)",
@@ -16430,6 +16490,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-LI-EWR-DORA-DURCHFUEHRUNGSGESETZ-2024",
+      "jurisdiction": "Liechtenstein",
+      "regulator": "Landtag des Fürstentums Liechtenstein",
+      "title": "Liechtenstein DORA implementation act (EWR-DORA-DG)",
+      "officialTitle": "Gesetz vom 5. Dezember 2024 zur Durchführung der Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor (EWR-DORA-Durchführungsgesetz; EWR-DORA-DG)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-12-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · supply chain",
+      "sourceUrl": "https://www.gesetze.li/konso/2025121000",
+      "summary": "The Act implements Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA) in Liechtenstein. Until they are incorporated into the EEA Agreement, DORA, Directive (EU) 2022/2556 and their implementing acts apply there as national law (Art. 11). The Financial Market Authority (FMA) is the competent authority, with powers to request information, carry out on-site inspections, issue orders, order extraordinary audits and impose additional reporting duties. The FMA punishes breaches of DORA on ICT risk management, incident reporting, testing and third-party providers with fines of up to CHF 1 million for legal persons and CHF 200,000 for natural persons.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1e9ff395-3c7f-45d3-91cc-9a135943b98b",
+      "catalogSlug": "li-ewr-dora-durchfuehrungsgesetz-2024",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-LI-CYBER-SICHERHEITSGESETZ-2024",
       "jurisdiction": "Liechtenstein",
       "regulator": "Landtag des Fürstentums Liechtenstein",
@@ -20242,7 +20328,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "912ab476-3df4-5fb4-8553-572ea82e90d6",
       "catalogSlug": "nist-csf-2-0",
-      "catalogUpdatedAt": "2026-11-25"
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-EU-DORA-OVERSIGHT-FEES-2024-1505",
@@ -22357,6 +22443,32 @@
       "catalogUpdatedAt": "2026-11-10"
     },
     {
+      "id": "CYBERLAW-LI-KOMMUNIKATIONSGESETZ-2023",
+      "jurisdiction": "Liechtenstein",
+      "regulator": "Landtag des Fürstentums Liechtenstein",
+      "title": "Liechtenstein Electronic Communications Act (KomG)",
+      "officialTitle": "Gesetz vom 5. April 2023 über die elektronische Kommunikation (Kommunikationsgesetz; KomG)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-04-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident reporting · data protection",
+      "sourceUrl": "https://www.gesetze.li/konso/2023216000",
+      "summary": "This is Liechtenstein's electronic communications act, which implements the European Electronic Communications Code within the EEA framework and replaced the 2006 Act. Article 15 requires providers of networks and services to take technical and organisational measures appropriate to the security risks, including encryption where appropriate, and to notify security incidents with a significant impact to the regulatory authority without delay. Providers must inform users exposed to a particular and significant threat and tell them what measures they can take; the authority can inspect premises and issue binding instructions, in coordination with the Stabsstelle Cyber-Sicherheit and the Datenschutzstelle. The Act also governs the confidentiality of communications and the notification of personal data breaches to the Datenschutzstelle.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ae60d18d-afa3-42b5-9236-a2193766a47a",
+      "catalogSlug": "li-kommunikationsgesetz-2023",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-AU-PSPF-DIRECTION-TIKTOK-2023",
       "jurisdiction": "Australia",
       "regulator": "Attorney-General's Department (Australian Government)",
@@ -23059,6 +23171,32 @@
       "catalogRecordId": "37d48e38-66dd-5061-ab3b-a2a71891e5ba",
       "catalogSlug": "ma-dnssi-2023",
       "catalogUpdatedAt": "2026-11-24"
+    },
+    {
+      "id": "CYBERLAW-ID-UU-1-2023-KITAB-UNDANG-UNDANG-HUKUM-PIDANA",
+      "jurisdiction": "Indonesia",
+      "regulator": "Presiden Republik Indonesia dan Dewan Perwakilan Rakyat (President and House of Representatives)",
+      "title": "New Criminal Code (KUHP, Law 1/2023)",
+      "officialTitle": "Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-01-02",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://jdih.setneg.go.id/detailperaturan?jns=UU&no=1&thn=2023",
+      "summary": "Indonesia's new Criminal Code (KUHP), in force since 2 January 2026, replaces the colonial-era code and brings together offences previously scattered across special laws, including part of the computer offences of the Electronic Information and Transactions Law (UU ITE). The section on offences against informatics and electronics (Arts. 332-335) punishes illegal access to computers and electronic systems, including access to obtain information or by breaching security measures, access to and damage of government or state-protected systems, misuse of access codes, access to the systems of banks and financial institutions and the unlawful use of credit or payment card data. Art. 258 punishes the interception of non-public electronic transmissions and the dissemination of what was intercepted. The Code also applies to IT offences committed abroad whose effects occur in Indonesia (Art. 4) and to acts against the security of the country's electronic communication systems (Art. 5).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e4e04799-c118-4fcd-894b-200282a9d21c",
+      "catalogSlug": "id-uu-1-2023-kitab-undang-undang-hukum-pidana",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERSTANDARD-HHS-405D-HICP",
@@ -24203,6 +24341,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-ID-POJK-11-2022-TEKNOLOGI-INFORMASI-BANK-UMUM",
+      "jurisdiction": "Indonesia",
+      "regulator": "Otoritas Jasa Keuangan (OJK)",
+      "title": "POJK 11/2022 – Bank IT and cyber resilience",
+      "officialTitle": "Peraturan Otoritas Jasa Keuangan Nomor 11/POJK.03/2022 tentang Penyelenggaraan Teknologi Informasi oleh Bank Umum",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-07-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · cloud",
+      "sourceUrl": "https://ojk.go.id/id/regulasi/Pages/Penyelenggaraan-Teknologi-Informasi-Oleh-Bank-Umum.aspx",
+      "summary": "The OJK regulation governs the use of information technology by Indonesian commercial banks, conventional and Islamic, and replaces the 2016 rules on IT risk management. It requires IT governance with a strategic plan and architecture, risk management, rules on data centres, disaster recovery and outsourcing, and a chapter on cyber resilience and security (Arts. 21-25): banks must identify assets, threats and vulnerabilities, protect assets, detect incidents and respond and recover, assess their cyber security maturity every year and run security tests based on vulnerability analysis and on scenarios. IT incidents, cyber and non-cyber, that cause or may cause significant losses or disrupt operations must be notified to the OJK within 24 hours and followed by a report within 5 working days (Art. 60). Breaches carry administrative sanctions, from a written warning to a ban on new products, a freeze of certain activities and a downgrade in the governance rating.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "5e2e28a9-a6d6-40eb-883e-1bca41283e4a",
+      "catalogSlug": "id-pojk-11-2022-teknologi-informasi-bank-umum",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CU-RES-94-2022-AI-RESEARCH",
       "jurisdiction": "Cuba",
       "regulator": "Ministry of Science, Technology and Environment",
@@ -24220,6 +24384,32 @@
           "change": "Added from Cuba’s official Gazette entry."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-IS-FJARSKIPTALOG-70-2022",
+      "jurisdiction": "Iceland",
+      "regulator": "Alþingi (Parliament of Iceland)",
+      "title": "Lög nr. 70/2022 um fjarskipti",
+      "officialTitle": "Lög nr. 70/2022 um fjarskipti",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-06-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident reporting · supply chain · data protection",
+      "sourceUrl": "https://island.is/stjornartidindi/nr/071f9e66-7028-4720-85c3-9e6293658c98",
+      "summary": "This is Iceland's electronic communications act, based on the European Electronic Communications Code, which replaced Act No. 81/2003. Chapter XII requires operators of public networks and services to have a documented security policy, regular risk assessments and response and continuity plans (Art. 78) and to notify serious security incidents without delay to the computer security incident response team CERT-IS (Art. 80). Article 87 allows diversity of suppliers to be required in mobile networks and sensitive parts of networks to be reserved for equipment from security-partner or EEA countries. Chapter XIII protects the confidentiality of communications and governs assistance with criminal investigations.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b50e1428-4683-477a-b70f-42a597104067",
+      "catalogSlug": "is-fjarskiptalog-70-2022",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-ES-LEY-11-2022-TELECOMUNICACIONES",
@@ -24391,7 +24581,33 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "3ea85d31-ccaf-5d7b-b0f8-d48ed6dc72ba",
       "catalogSlug": "doe-c2m2-v2-1",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-ID-PERPRES-82-2022-PELINDUNGAN-INFRASTRUKTUR-INFORMASI-VITAL",
+      "jurisdiction": "Indonesia",
+      "regulator": "Presiden Republik Indonesia",
+      "title": "Perpres 82/2022 – Vital information infrastructure",
+      "officialTitle": "Peraturan Presiden Nomor 82 Tahun 2022 tentang Pelindungan Infrastruktur Informasi Vital",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-05-24",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · incident response · governance · skills",
+      "sourceUrl": "https://jdih.setneg.go.id/detailperaturan?jns=PERPRES&no=82&thn=2022",
+      "summary": "The presidential regulation governs the protection of Indonesia's vital information infrastructure (IIV), i.e. electronic systems in strategic sectors whose disruption would seriously affect the public interest, public services, defence and security or the national economy. It identifies eight sectors (government administration, energy and mineral resources, transport, finance, health, information and communication technology, food, defence), to which the President may add others, and assigns each to a lead ministry or agency. Electronic system operators in those sectors must identify IIV at least once a year; designated operators must apply security standards and cyber risk management, measure their maturity level every year and report incidents within 24 hours. BSSN coordinates protection, drafts the framework and runs the national CSIRT, alongside sectoral and organisational CSIRTs.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "44314c12-e4dd-4eba-adaa-e7dd27d31b27",
+      "catalogSlug": "id-perpres-82-2022-pelindungan-infrastruktur-informasi-vital",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-US-ED-22-03-VMWARE-2022",
@@ -26914,6 +27130,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-ID-PERPRES-28-2021-BADAN-SIBER-SANDI-NEGARA",
+      "jurisdiction": "Indonesia",
+      "regulator": "Presiden Republik Indonesia",
+      "title": "Perpres 28/2021 – BSSN cyber agency",
+      "officialTitle": "Peraturan Presiden Nomor 28 Tahun 2021 tentang Badan Siber dan Sandi Negara",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-04-13",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · cryptography · public administration",
+      "sourceUrl": "https://jdih.setneg.go.id/detailperaturan?jns=PERPRES&no=28&thn=2021",
+      "summary": "The presidential regulation governs the National Cyber and Crypto Agency (Badan Siber dan Sandi Negara, BSSN), the government agency that reports to the President and carries out government tasks in cyber security and cryptography. It entrusts it with formulating and implementing technical cyber security and cryptography policy, drafting norms, standards, procedures and criteria on cryptography and providing technical supervision in that field. It sets out the agency's organisation, with a head, a deputy head, a secretariat and four deputy offices: strategy and policy, cyber security and crypto operations, cyber security for government and human development, and cyber security for the economy. It replaces Presidential Regulation No. 53 of 2017, which had established BSSN, and its amendment.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "49dd7bcc-b6e6-49e1-84b4-bb6640ece242",
+      "catalogSlug": "id-perpres-28-2021-badan-siber-sandi-negara",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-BF-LOI-001-2021-PROTECTION-DONNEES-PERSONNELLES-2021",
       "jurisdiction": "Burkina Faso",
       "regulator": "Assemblée nationale",
@@ -27765,6 +28007,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-ID-PERMENKOMINFO-5-2020-PSE-LINGKUP-PRIVAT",
+      "jurisdiction": "Indonesia",
+      "regulator": "Menteri Komunikasi dan Informatika (Minister of Communication and Informatics)",
+      "title": "MR 5/2020 – Private electronic system operators",
+      "officialTitle": "Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-11-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · governance",
+      "sourceUrl": "https://jdih.komdigi.go.id/produk_hukum/view/id/759/t/peraturan-menteri-komunikasi-dan-informatika-nomor-5-tahun-2020",
+      "summary": "The ministerial regulation governs private electronic system operators in Indonesia, i.e. platforms, sites and apps used for trade, financial services, digital content, communications, search engines and personal data processing, as well as entities regulated by a ministry or agency. It requires registration with the ministry, prohibits hosting prohibited content and requires its removal on order within 24 hours, or within 4 hours in urgent cases (terrorism, child sexual abuse material, content that disturbs public order), on pain of fines and access blocking. Operators must give supervisory authorities and law enforcement access to their systems and electronic data (Art. 21) and, on a formal law-enforcement request, to traffic data, subscriber information and communications content (Art. 36).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4d6f97e6-b117-45ee-a491-c0a0bbca4bf8",
+      "catalogSlug": "id-permenkominfo-5-2020-pse-lingkup-privat",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-ES-LEY-6-2020-SERVICIOS-CONFIANZA",
       "jurisdiction": "Spain",
       "regulator": "Cortes Generales",
@@ -28577,36 +28845,6 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
-      "id": "CYBERSTANDARD-NIST-PRIVACY-FRAMEWORK-1-0",
-      "jurisdiction": "Cross-country standards reference",
-      "showInCountryFilters": true,
-      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
-      "regulator": "NIST",
-      "title": "NIST Privacy Framework: A Tool for Improving Privacy Through Enterprise Risk Management, Version 1.0",
-      "officialTitle": "NIST Privacy Framework 1.0",
-      "instrumentType": "Framework",
-      "status": "Published standard",
-      "publicationDate": "2020-01-16",
-      "adoptedDate": "",
-      "effectiveDate": "",
-      "topic": "Cybersecurity standard · data protection · governance",
-      "sourceUrl": "https://csrc.nist.gov/pubs/cswp/10/nist-privacy-framework-version-10/final",
-      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/nist-privacy-framework-1-0/",
-      "summary": "NIST’s voluntary tool for managing privacy risks arising from data processing, as part of enterprise risk management. It has the same structure as the Cybersecurity Framework: a core of functions, categories and subcategories, current and target profiles, and implementation tiers. The Identify-P, Govern-P, Control-P and Communicate-P functions cover privacy risks; Protect-P overlaps with cybersecurity. It helps build privacy-friendly products and services and supports dialogue between legal, technical and executive teams.",
-      "access": "gratuito",
-      "standardEdition": "1.0",
-      "history": [
-        {
-          "date": "2026-11-08",
-          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
-        }
-      ],
-      "catalogSource": "Cybersecurity Database standards",
-      "catalogRecordId": "7917e400-5c7f-51fc-92bd-8f291a095714",
-      "catalogSlug": "nist-privacy-framework-1-0",
-      "catalogUpdatedAt": "2026-11-25"
-    },
-    {
       "id": "CYBERLAW-US-ED-20-02-WINDOWS-JANUARY-2020-PATCH-TUESDAY-2020",
       "jurisdiction": "United States · Federal",
       "regulator": "Cybersecurity and Infrastructure Security Agency (CISA)",
@@ -28729,6 +28967,32 @@
       "catalogRecordId": "a327fc33-add6-4bac-8822-5b6456743ab8",
       "catalogSlug": "eu-vehicle-general-safety-regulation-2019-2144",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-ZA-CRITICAL-INFRASTRUCTURE-PROTECTION-ACT-2019",
+      "jurisdiction": "South Africa",
+      "regulator": "Parliament of the Republic of South Africa",
+      "title": "Critical Infrastructure Protection Act 2019",
+      "officialTitle": "Critical Infrastructure Protection Act 8 of 2019",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-11-20",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance",
+      "sourceUrl": "https://www.gov.za/documents/acts/critical-infrastructure-protection-act-8-2019-english-isixhosa-28-nov-2019",
+      "summary": "The Act replaces the National Key Points Act of 1980 with a system to identify, declare and protect critical infrastructure, under the direction of the National Commissioner of the South African Police Service. It establishes the Critical Infrastructure Council, sets the criteria for declaring infrastructure critical, including on application by the operator, and requires the person in control to secure it at their own expense with the prescribed measures, overseen by inspectors. Infrastructure qualifies as critical if it is essential for the economy, national security, public safety and basic public services (which include communications and energy) and its loss or disruption may severely prejudice the stability of the Republic, public order and national security (s. 16).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "29375058-6570-42b6-91ee-b63f4d1ad5ec",
+      "catalogSlug": "za-critical-infrastructure-protection-act-2019",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERSTANDARD-IEC-62645-2019",
@@ -28974,6 +29238,32 @@
       "catalogSlug": "cg-loi-29-2019-protection-donnees",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-ID-PP-71-2019-PENYELENGGARAAN-SISTEM-TRANSAKSI-ELEKTRONIK",
+      "jurisdiction": "Indonesia",
+      "regulator": "Presiden Republik Indonesia",
+      "title": "GR 71/2019 – Electronic systems and transactions (PSTE)",
+      "officialTitle": "Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-10-04",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · data protection · incident reporting · public administration · cryptography",
+      "sourceUrl": "https://jdih.komdigi.go.id/produk_hukum/view/id/695/t/peraturan-pemerintah-nomor-71-tahun-2019",
+      "summary": "The government regulation implements the Electronic Information and Transactions Law (UU ITE) and replaces Regulation No. 82 of 2012. It governs public and private electronic system operators, with duties of registration, system security and reliability, personal data protection and business continuity, as well as electronic signatures, electronic certification providers, electronic agents, domain names and the Government's powers to block prohibited content. Operators must have security procedures and systems to prevent and counter threats and attacks and, where a serious failure or disruption is caused by a third party, must secure the information and report it at the first opportunity to law enforcement and the relevant ministry or agency. Public operators must keep systems and data in Indonesia unless the technology is not available in the country, and holders of strategic electronic data must keep backup copies connected to designated data centres.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bd240906-35c1-428e-83f2-f4b1c022fa12",
+      "catalogSlug": "id-pp-71-2019-penyelenggaraan-sistem-transaksi-elektronik",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERSTANDARD-ISO-IEC-29147-30111",
@@ -29306,6 +29596,32 @@
       "catalogUpdatedAt": "2026-12-04"
     },
     {
+      "id": "CYBERLAW-TR-BILGI-ILETISIM-GUVENLIGI-GENELGESI-2019-12",
+      "jurisdiction": "Türkiye",
+      "regulator": "Cumhurbaşkanlığı (Presidency of the Republic)",
+      "title": "Circular 2019/12 on information security",
+      "officialTitle": "Bilgi ve İletişim Güvenliği Tedbirleri ile İlgili 2019/12 Sayılı Cumhurbaşkanlığı Genelgesi",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-07-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · critical infrastructure · governance · cloud · ot cps · supply chain",
+      "sourceUrl": "https://www.resmigazete.gov.tr/eskiler/2019/07/20190706-10.pdf",
+      "summary": "The President's circular sets 21 measures to reduce security risks to critical data whose compromise could threaten national security or public order. They include storing critical data such as population, communication record, health, genetic and biometric data in Türkiye; not storing public bodies' data on cloud services other than their own or domestic providers under their control; not sharing classified data through mobile apps and social media; keeping industrial control systems off the internet or protecting them; obtaining commitments from suppliers against backdoors; and testing software before use. The circular provides for an Information and Communication Security Guide (Bilgi ve İletişim Güvenliği Rehberi), binding on public bodies and operators of critical infrastructure, with an audit at least once a year reported to the Digital Transformation Office.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "942c4aa9-5c1d-4fcf-b234-2c4d698c32c5",
+      "catalogSlug": "tr-bilgi-iletisim-guvenligi-genelgesi-2019-12",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-NE-LOI-2019-33-CYBERCRIMINALITE",
       "jurisdiction": "Niger",
       "regulator": "Assemblée nationale du Niger",
@@ -29372,6 +29688,58 @@
       "catalogSlug": "uz-qonun-shaxsga-doir-malumotlar-2019",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-IS-LOG-78-2019-ORYGGI-NET-UPPLYSINGAKERFA",
+      "jurisdiction": "Iceland",
+      "regulator": "Alþingi (Parliament of Iceland)",
+      "title": "Icelandic NIS Act (No. 78/2019)",
+      "officialTitle": "Lög nr. 78/2019 um öryggi net- og upplýsingakerfa mikilvægra innviða",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-06-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · incident response · governance",
+      "sourceUrl": "https://island.is/stjornartidindi/nr/277e9e54-825d-4da1-a96c-76956cf9296c",
+      "summary": "The Act transposes the first NIS Directive in Iceland and sets minimum security requirements for the network and information systems of critical infrastructure. Operators of essential services (banking and financial market infrastructure, transport, health, energy, district heating and water, digital infrastructure) and digital service providers must have a security policy, assess risks regularly and keep response and continuity plans. They must notify serious incidents and risks as soon as possible to the national computer security incident response team CERT-IS. The Act sets up the cybersecurity council, assigns supervision to sector authorities and provides for administrative fines.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "34966c02-afe2-452f-af44-00366d16816f",
+      "catalogSlug": "is-log-78-2019-oryggi-net-upplysingakerfa",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-IS-LOG-55-2019-RAFRAEN-AUDKENNING-TRAUSTTHJONUSTA",
+      "jurisdiction": "Iceland",
+      "regulator": "Alþingi (Parliament of Iceland)",
+      "title": "Icelandic eIDAS Act (No. 55/2019)",
+      "officialTitle": "Lög nr. 55/2019 um rafræna auðkenningu og traustþjónustu fyrir rafræn viðskipti",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-06-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification",
+      "sourceUrl": "https://adverts.stjornartidindi.is/A_nr_55_2019.pdf",
+      "summary": "The Act gives Regulation (EU) No 910/2014 (eIDAS) on electronic identification and trust services the force of law in Iceland, with the adaptations of EEA Joint Committee Decision No 22/2018. It aims to enable secure electronic identification and authentication for cross-border online services and to increase trust in electronic transactions. It governs the supervision of trust service providers, with powers of inspection, orders, daily fines and fines of up to ISK 10 million for those who present themselves as qualified providers without being registered or refuse to provide information. It repealed Act No. 28/2001 on electronic signatures.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8a8a82fb-61fc-431d-bce0-a6a3548c1422",
+      "catalogSlug": "is-log-55-2019-rafraen-audkenning-traustthjonusta",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-CA-COMMUNICATIONS-SECURITY-ESTABLISHMENT-ACT-2019",
@@ -29946,6 +30314,32 @@
       "catalogSlug": "cz-zakon-110-2019-zpracovani-osobnich-udaju",
       "catalogUpdatedAt": "2026-11-25",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-LI-SIGNATUR-VERTRAUENSDIENSTEGESETZ-2019",
+      "jurisdiction": "Liechtenstein",
+      "regulator": "Landtag des Fürstentums Liechtenstein",
+      "title": "Liechtenstein Signature and Trust Services Act (SigVG)",
+      "officialTitle": "Gesetz vom 27. Februar 2019 über elektronische Signaturen und Vertrauensdienste für elektronische Transaktionen (Signatur- und Vertrauensdienstegesetz; SigVG)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-02-27",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · incident reporting",
+      "sourceUrl": "https://www.gesetze.li/konso/2019114000",
+      "summary": "The Act implements Regulation (EU) No 910/2014 (eIDAS) on trust services in Liechtenstein, except Chapter II on electronic identification. It governs the legal effects of qualified electronic signatures, which satisfy the written form requirement, the duty to safeguard signature and seal creation data and the suspension of qualified certificates within 24 hours. It designates the Office for Communications as supervisory body for trust service providers. It punishes qualified providers that fail to notify security breaches and losses of integrity without delay with fines of up to CHF 45,000, and failure to take appropriate technical and organisational measures against security risks with fines of up to CHF 25,000.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3f8259e5-feb0-43da-ad9e-ce0611fc03f4",
+      "catalogSlug": "li-signatur-vertrauensdienstegesetz-2019",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-UG-DATA-PROTECTION-PRIVACY-ACT-2019",
@@ -37118,6 +37512,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-TR-ELEKTRONIK-HABERLESME-KANUNU-5809-2008",
+      "jurisdiction": "Türkiye",
+      "regulator": "Türkiye Büyük Millet Meclisi (Grand National Assembly)",
+      "title": "Electronic Communications Law (5809)",
+      "officialTitle": "Elektronik Haberleşme Kanunu (Kanun No. 5809)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2008-11-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5809&MevzuatTur=1&MevzuatTertip=5",
+      "summary": "The law is the general framework for electronic communications in Türkiye and entrusts regulation, authorisation and supervision of the sector to the Information and Communication Technologies Authority (BTK). It establishes the confidentiality of communications and traffic data, prohibiting their interception and recording without the consent of the parties except where provided by law or ordered by a court, and requires operators to take appropriate technical and administrative measures to secure their networks, subscribers' personal data and services (Article 51). On this basis BTK adopted the sector's network and information security regulation (2014).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e0651701-b1e6-4157-ba31-2399f0c4bff1",
+      "catalogSlug": "tr-elektronik-haberlesme-kanunu-5809-2008",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-UY-LEY-18331-PROTECCION-DATOS-2008",
       "jurisdiction": "Uruguay",
       "regulator": "Asamblea General (General Assembly of Uruguay)",
@@ -37298,7 +37718,7 @@
       "effectiveDate": "2024-01-02",
       "topic": "Cybersecurity · cybercrime · digital identity · telecommunications",
       "sourceUrl": "https://jdih.komdigi.go.id/produk_hukum/view/id/167/t/undang-undang-nomor-11-tahun-2008",
-      "summary": "The Law, known as UU ITE, governs electronic information and documents, electronic signatures and certificates, electronic systems and electronic transactions in Indonesia, and also contains the criminal provisions on computer crime (Arts. 27-37 and 45-52). It prohibits and punishes the distribution of content that violates decency, relates to gambling, is defamatory or extortionate, false news harming consumers, incitement to hatred, threats, illegal access, interception, alteration and destruction of data and systems, tools for committing these offences and manipulation of electronic documents, with heavier penalties for government and strategic systems and liability for corporations. Investigations are carried out by the police and by specialised civil servant investigators of the competent ministry. The Law was amended by Law No. 19 of 2016 and Law No. 1 of 2024, which reworded the offences of defamation, extortion and threats, strengthened the Government's power to block access to unlawful content and order content moderation, and placed child-protection duties on electronic system operators, backed by administrative sanctions.",
+      "summary": "The Law, known as UU ITE, governs electronic information and documents, electronic signatures and certificates, electronic systems and electronic transactions in Indonesia, and also contains the criminal provisions on computer crime (Arts. 27-37 and 45-52). It prohibits and punishes the distribution of content that violates decency, relates to gambling, is defamatory or extortionate, false news harming consumers, incitement to hatred, threats, illegal access, interception, alteration and destruction of data and systems, tools for committing these offences and manipulation of electronic documents, with heavier penalties for government and strategic systems and liability for corporations. Investigations are carried out by the police and by specialised civil servant investigators of the competent ministry. The Law was amended by Law No. 19 of 2016 and Law No. 1 of 2024, which reworded the offences of defamation, extortion and threats, strengthened the Government's power to block access to unlawful content and order content moderation, and placed child-protection duties on electronic system operators, backed by administrative sanctions. Since 2 January 2026 some of these offences, including illegal access and interception, have been repealed and are punished under the new Criminal Code.",
       "history": [
         {
           "date": "2026-11-08",
@@ -37311,12 +37731,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-09",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "49cf2ddc-198c-4683-a1ae-f2a41465ca34",
       "catalogSlug": "id-uu-11-2008-informasi-transaksi-elektronik",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-08",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -37610,6 +38034,32 @@
       "catalogRecordId": "28ba5b8c-2b70-414b-bb2e-c82344a55b73",
       "catalogSlug": "us-maryland-data-breach-notification-2007",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-TR-INTERNET-KANUNU-5651-2007",
+      "jurisdiction": "Türkiye",
+      "regulator": "Türkiye Büyük Millet Meclisi (Grand National Assembly)",
+      "title": "Internet Law (Law No. 5651)",
+      "officialTitle": "İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun (Kanun No. 5651)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2007-05-04",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · telecommunications",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5651&MevzuatTur=1&MevzuatTertip=5",
+      "summary": "The law sets the duties and liability of content, hosting and access providers, collective use providers and social network providers and the procedures for removing content and blocking access on the internet. Hosting providers must retain traffic data for one to two years and access providers for six months to two years, ensuring its accuracy, integrity and confidentiality (Articles 5 and 6). The law lists the offences for which a court orders the removal of content or the blocking of access (Article 8), allows the President of the Cyber Security Presidency to order them urgently to protect national security and public order, to be carried out within four hours (Article 8/A), and requires foreign social network providers with more than one million daily accesses from Türkiye to appoint a representative in the country (Additional Article 4).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ec8e0b7f-ee77-4e7f-9276-7080a97186f0",
+      "catalogSlug": "tr-internet-kanunu-5651-2007",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-DO-LEY-53-07-CRIMENES-DELITOS-ALTA-TECNOLOGIA-2007",
@@ -38662,6 +39112,58 @@
       "catalogUpdatedAt": "2026-12-07"
     },
     {
+      "id": "CYBERLAW-TR-CEZA-MUHAKEMESI-KANUNU-5271-2004",
+      "jurisdiction": "Türkiye",
+      "regulator": "Türkiye Büyük Millet Meclisi (Grand National Assembly)",
+      "title": "Code of Criminal Procedure (CMK, Law 5271)",
+      "officialTitle": "Ceza Muhakemesi Kanunu (Kanun No. 5271)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2004-12-04",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5",
+      "summary": "The Turkish Code of Criminal Procedure governs criminal investigations and trials, including the powers over electronic evidence. Article 134 allows the judge, or in urgent cases the public prosecutor subject to judicial approval within 24 hours, to order the search of the suspect's computers, programs and computer files, the copying of data and the seizure of devices where they cannot be decrypted. Article 135 allows, for the serious offences it lists, the interception and recording of communications and the evaluation of signal data, and for any offence the collection of the suspect's communication records and the location of the mobile phone.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3eb9a42e-4eab-4233-bc56-aea417e102ae",
+      "catalogSlug": "tr-ceza-muhakemesi-kanunu-5271-2004",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-TR-TURK-CEZA-KANUNU-5237-2004",
+      "jurisdiction": "Türkiye",
+      "regulator": "Türkiye Büyük Millet Meclisi (Grand National Assembly)",
+      "title": "Turkish Penal Code (TCK, Law 5237)",
+      "officialTitle": "Türk Ceza Kanunu (Kanun No. 5237)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2004-09-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · data protection",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5",
+      "summary": "The Turkish Penal Code sets out the main cybercrime offences in its chapter on offences in the field of information technology (Bilişim Alanında Suçlar, Articles 243 to 246). It punishes unauthorised access to an information system and the unlawful monitoring of data transfers (Article 243), hindering or disrupting a system and corrupting, deleting, altering or transferring data (Article 244, with a heavier penalty where the system belongs to a bank or a public body), the misuse of bank and credit cards (Article 245) and the making or possession of devices, programs and access codes intended for these offences (Article 245/A). Other provisions of the Code punish fraud committed by using information systems (Article 158(1)(f)), the unlawful recording and disclosure of personal data (Articles 135 and 136) and the public dissemination of false information (Article 217/A).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d6f74b68-966c-412e-910f-30357e3df9c7",
+      "catalogSlug": "tr-turk-ceza-kanunu-5237-2004",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-CN-ELECTRONIC-SIGNATURE-LAW-2004",
       "jurisdiction": "China",
       "regulator": "Standing Committee of the National People's Congress (NPCSC)",
@@ -38720,6 +39222,32 @@
       "catalogSlug": "tn-loi-organique-2004-63-donnees-personnelles",
       "catalogUpdatedAt": "2026-11-07",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-TR-ELEKTRONIK-IMZA-KANUNU-5070-2004",
+      "jurisdiction": "Türkiye",
+      "regulator": "Türkiye Büyük Millet Meclisi (Grand National Assembly)",
+      "title": "Elektronik İmza Kanunu (Kanun No. 5070)",
+      "officialTitle": "Elektronik İmza Kanunu (Kanun No. 5070)",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2004-01-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5070&MevzuatTur=1&MevzuatTertip=5",
+      "summary": "The law governs the legal and technical aspects of electronic signatures and the activities of electronic certificate service providers. A secure electronic signature has the same legal effect as a handwritten signature, except for transactions requiring an official form (Article 5); providers must use secure products and systems, prevent the forgery of certificates (Article 8) and reliably identify the holders of qualified certificates (Article 10). The law makes the unauthorised use of signature creation data and the forgery of electronic certificates criminal offences (Articles 16 and 17) and, since 2021, also governs the electronic seal.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "01181a77-dae1-4df9-ae25-b8b939a2299f",
+      "catalogSlug": "tr-elektronik-imza-kanunu-5070-2004",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-US-HSPD-7-CRITICAL-INFRASTRUCTURE-2003",
@@ -38940,6 +39468,32 @@
       "titleTranslationSource": ""
     },
     {
+      "id": "CYBERLAW-ZA-RICA-ACT-70-2002",
+      "jurisdiction": "South Africa",
+      "regulator": "Parliament of the Republic of South Africa",
+      "title": "RICA 2002 (interception of communications)",
+      "officialTitle": "Regulation of Interception of Communications and Provision of Communication-related Information Act 70 of 2002 (RICA)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2002-12-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · telecommunications · data protection",
+      "sourceUrl": "https://www.gov.za/documents/regulation-interception-communications-and-provision-communication-related-information--13",
+      "summary": "South Africa's RICA prohibits the interception of communications and the provision of communication-related information without authorisation and regulates the exceptions. A designated judge may issue interception directions and directions to obtain real-time or archived communication-related information (sections 16 to 19); telecommunication service providers must offer services capable of being intercepted, store communication-related information for the period set by a directive, of three to five years (section 30), and identify their customers, including SIM card users (sections 39 and 40). Unlawful interception and the unlawful provision of communication-related information are offences (sections 49 and 50).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "04b6a22e-e20e-4fac-95d9-7667f9f17b7a",
+      "catalogSlug": "za-rica-act-70-2002",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-LV-ELEKTRONISKO-DOKUMENTU-LIKUMS-2002",
       "jurisdiction": "Latvia",
       "regulator": "Saeima",
@@ -38990,6 +39544,32 @@
       "catalogRecordId": "afcd0e09-e0da-45aa-a9d1-2f8fdaaa6871",
       "catalogSlug": "us-california-data-breach-notification-2002",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-ZA-ELECTRONIC-COMMUNICATIONS-AND-TRANSACTIONS-ACT-2002",
+      "jurisdiction": "South Africa",
+      "regulator": "Parliament of the Republic of South Africa",
+      "title": "ECTA 2002 (electronic transactions)",
+      "officialTitle": "Electronic Communications and Transactions Act 25 of 2002 (ECTA)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2002-07-31",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · critical infrastructure · cryptography · certification",
+      "sourceUrl": "https://www.gov.za/documents/electronic-communications-and-transactions-act",
+      "summary": "South Africa's Electronic Communications and Transactions Act gives legal recognition to data messages and electronic signatures and regulates electronic commerce. It provides for the voluntary accreditation of authentication service providers by the Accreditation Authority, required for advanced electronic signatures, and the registration of cryptography providers. Chapter IX allows the Minister to declare data and databases important to national security or economic and social well-being to be critical, to require their registration and to prescribe minimum standards on management, access, integrity, storage and disaster recovery, with audits by cyber inspectors (Chapter XII).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a64df37e-f112-4a3b-8434-7b0b018f1772",
+      "catalogSlug": "za-electronic-communications-and-transactions-act-2002",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-EU-EPRIVACY-DIRECTIVE-2002-58",
@@ -40102,6 +40682,32 @@
       "catalogSlug": "au-privacy-act-1988",
       "catalogUpdatedAt": "2026-11-30",
       "titleTranslationSource": ""
+    },
+    {
+      "id": "CYBERLAW-LI-STRAFGESETZBUCH-COMPUTERDELIKTE",
+      "jurisdiction": "Liechtenstein",
+      "regulator": "Landtag des Fürstentums Liechtenstein",
+      "title": "Liechtenstein Criminal Code – computer crime",
+      "officialTitle": "Strafgesetzbuch (StGB) vom 24. Juni 1987 – Bestimmungen über Computerdelikte",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1987-06-24",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://www.gesetze.li/konso/1988037000",
+      "summary": "Liechtenstein's Criminal Code, modelled on the Austrian one, contains the main computer crime provisions, introduced or reformed mainly in 2009 and 2019. It punishes illegal access to a computer system (§ 118a), breach of the secrecy of communications and improper interception of data (§§ 119, 119a), damage to data (§ 126a), disruption of the functioning of a computer system (§ 126b) and misuse of computer programs and access data (§ 126c). It also covers fraudulent misuse of data processing (§ 148a), data forgery (§ 225a), continued harassment by electronic communication (§ 107c), solicitation of children (§ 209) and child sexual abuse material (§ 219). Penalties increase when many systems or essential components of critical infrastructure are affected, and such attacks can constitute terrorist offences (§ 278c).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8aa0f5e0-d981-4beb-a00f-f9914d159832",
+      "catalogSlug": "li-strafgesetzbuch-computerdelikte",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-US-ELECTRONIC-COMMUNICATIONS-PRIVACY-ACT-1986",
@@ -41494,6 +42100,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-ZA-JOINT-STANDARD-2-2024-CYBERSECURITY-CYBER-RESILIENCE",
+      "jurisdiction": "South Africa",
+      "regulator": "Financial Sector Conduct Authority (FSCA) and Prudential Authority (PA)",
+      "title": "Joint Standard 2 of 2024 (financial cyber resilience)",
+      "officialTitle": "Joint Standard 2 of 2024: Cybersecurity and Cyber Resilience Requirements for Financial Institutions",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · incident response · governance · supply chain",
+      "sourceUrl": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-public-awareness/Communication/2024/Joint-Communication-2-of-2024-Publication-of-the-Joint-Standard-Cybersecurity-and-cyber-resilience",
+      "summary": "The joint standard of the Financial Sector Conduct Authority (FSCA) and the Prudential Authority (PA) sets the cybersecurity and cyber resilience requirements for South African financial institutions. It requires a cybersecurity strategy approved by the governing body and reviewed at least annually and a cybersecurity framework, and sets core requirements on governance, identification and protection of information assets, detection, response and recovery, testing and third-party management, as well as cyber hygiene practices such as access management, multi-factor authentication and vulnerability and patch management. Institutions must notify the responsible authority, in the form and manner determined by the Authorities, of cyber incidents and information security compromises they classify as material (paragraph 9).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7225ba46-08cb-4266-80d8-8ad77e60921f",
+      "catalogSlug": "za-joint-standard-2-2024-cybersecurity-cyber-resilience",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-US-TSA-SURFACE-CYBER-RISK-MANAGEMENT-PROPOSED-RULE-2024",
       "jurisdiction": "United States · Federal",
       "regulator": "Transportation Security Administration (TSA), U.S. Department of Homeland Security",
@@ -42126,6 +42758,110 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-TR-SPK-BILGI-SISTEMLERI-TEBLIG-VII-128-10-2025",
+      "jurisdiction": "Türkiye",
+      "regulator": "Sermaye Piyasası Kurulu (SPK, Capital Markets Board)",
+      "title": "CMB communiqué on information systems (VII-128.10)",
+      "officialTitle": "Bilgi Sistemleri Yönetimine İlişkin Usul ve Esaslar Tebliği (VII-128.10)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · incident response · governance",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42464&MevzuatTur=9&MevzuatTertip=5",
+      "summary": "The Turkish Capital Markets Board's communiqué sets the rules for managing the information systems of Borsa Istanbul, exchanges and market infrastructures, capital market institutions, publicly held companies and crypto-asset service providers. It requires an information systems strategy and governance, security controls, penetration testing, management of security breaches with a response plan, an in-house incident response team (SOME), keeping primary and secondary systems in Türkiye (Article 27) and an internal audit at least once a year. Where an incident may interrupt critical operations or result in a data leak, the Board, customers and other relevant institutions must be informed immediately; where it affects critical systems or sensitive data, the incident report must also be sent to the Board immediately (Article 24).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "44fad122-1a02-48fb-aa80-3d5d4dce7be4",
+      "catalogSlug": "tr-spk-bilgi-sistemleri-teblig-vii-128-10-2025",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-TR-EPDK-ENERJI-SIBER-GUVENLIK-YETKINLIK-MODELI-2023",
+      "jurisdiction": "Türkiye",
+      "regulator": "Enerji Piyasası Düzenleme Kurumu (EPDK, Energy Market Regulatory Authority)",
+      "title": "EPDK energy sector cyber security regulation (2023)",
+      "officialTitle": "Enerji Sektöründe Siber Güvenlik Yetkinlik Modeli Yönetmeliği",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · energy · ot cps · critical infrastructure · certification",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40224&MevzuatTur=7&MevzuatTertip=5",
+      "summary": "The Turkish energy market authority's regulation sets a competency (maturity) model for the cybersecurity of industrial control systems (SCADA, DCS, PLC, RTU and similar) used in the energy sector, defining the minimum acceptable security level and rules on the cyber resilience, adequacy and maturity of these systems. The model builds on the national Information and Communication Security Guide, ISO/IEC 27001 and ISO/IEC 27019 and covers industrial network, client and server security, threat, vulnerability and risk management, asset and configuration management, identity and access management, and incident management and continuity. Obliged entities must reach the maturity level required for their criticality, send progress reports to the authority and undergo audits by authorised firms.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "88f6b6e2-e1ee-4ae1-acec-d162bd2e98a4",
+      "catalogSlug": "tr-epdk-enerji-siber-guvenlik-yetkinlik-modeli-2023",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-TR-BTK-SEBEKE-BILGI-GUVENLIGI-YONETMELIGI-2014",
+      "jurisdiction": "Türkiye",
+      "regulator": "Bilgi Teknolojileri ve İletişim Kurumu (BTK, Information and Communication Technologies Authority)",
+      "title": "BTK network and information security regulation (2014)",
+      "officialTitle": "Elektronik Haberleşme Sektöründe Şebeke ve Bilgi Güvenliği Yönetmeliği",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident reporting · incident response · governance",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19880&MevzuatTur=7&MevzuatTertip=5",
+      "summary": "The regulation sets the rules electronic communications operators must follow for network and information security. Each operator must set up an information security management system (BGYS) covering all its authorised services and critical systems, with reference to ISO/IEC 27001, manage incidents and vulnerabilities, take measures against DoS/DDoS attacks and malware in coordination with the national cyber incident response centre (USOM) and, for large operators, apply additional measures and have a disaster recovery centre. Security breaches affecting more than 5% of subscribers and events interrupting business continuity must be reported to the authority as soon as possible (Article 38).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "75900645-299a-4d66-a9cf-c8955b84644d",
+      "catalogSlug": "tr-btk-sebeke-bilgi-guvenligi-yonetmeligi-2014",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-TR-BDDK-BILGI-SISTEMLERI-YONETMELIGI-2020",
+      "jurisdiction": "Türkiye",
+      "regulator": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK, Banking Regulation and Supervision Agency)",
+      "title": "BDDK regulation on banks' information systems",
+      "officialTitle": "Bankaların Bilgi Sistemleri ve Elektronik Bankacılık Hizmetleri Hakkında Yönetmelik",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · incident response · governance · supply chain",
+      "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34360&MevzuatTur=7&MevzuatTertip=5",
+      "summary": "The Turkish banking authority's regulation sets minimum requirements for managing banks' information systems, providing electronic banking services and managing the related risks. It requires information systems governance, an inventory of information assets, security controls, incident management with an in-house incident response team (SOME), penetration tests at least once a year by independent teams, customer authentication and keeping primary and secondary systems in Türkiye (Article 25). Where a cyber incident escalates into a crisis, results in data leakage or disclosure, or triggers the continuity plan or the secondary site, the bank must immediately inform the authority's sectoral SOME and, where sensitive or personal data has leaked, its customers (Article 18).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a18a1042-5fa3-424e-a160-143e9a04fa39",
+      "catalogSlug": "tr-bddk-bilgi-sistemleri-yonetmeligi-2020",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
       "id": "CYBERLAW-SZ-DATA-PROTECTION-ACT-2022",
       "jurisdiction": "Eswatini",
       "regulator": "Parliament of Eswatini",
@@ -42392,6 +43128,58 @@
       "catalogSlug": "mt-sl-460-41-nis2-order-2025",
       "catalogUpdatedAt": "2026-11-26",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-MT-SL-399-48-ELECTRONIC-COMMUNICATIONS-GENERAL-REGULATIONS-2021",
+      "jurisdiction": "Malta",
+      "regulator": "Minister responsible for communications",
+      "title": "Malta Electronic Communications Regulations (S.L. 399.48)",
+      "officialTitle": "Electronic Communications Networks and Services (General) Regulations (S.L. 399.48)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident reporting · data protection",
+      "sourceUrl": "https://legislation.mt/eli/sl/399.48/eng",
+      "summary": "These regulations, made under the Electronic Communications (Regulation) Act (Cap. 399), transpose the European Electronic Communications Code in Malta and govern authorisations, access, universal service and end-user rights. The security part (regs 28-30) requires providers of public networks and services and gateway operators to take technical and organisational measures appropriate to the risks, including encryption, and to notify the Malta Communications Authority (MCA) without undue delay of security incidents with a significant impact and of serious failures of connectivity. The MCA can issue binding instructions, request security policies, require audits and contingency plans and call on the assistance of the national CSIRT.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7543a63d-c886-4f26-b415-80b023c5a498",
+      "catalogSlug": "mt-sl-399-48-electronic-communications-general-regulations-2021",
+      "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-MT-SL-330-20-DORA-REGULATIONS-2024",
+      "jurisdiction": "Malta",
+      "regulator": "Minister responsible for the regulation of financial services",
+      "title": "Malta DORA Regulations (S.L. 330.20)",
+      "officialTitle": "Malta Financial Services Authority Act (Digital Operational Resilience Act (DORA)) Regulations (S.L. 330.20)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · supply chain",
+      "sourceUrl": "https://legislation.mt/eli/sl/330.20/eng",
+      "summary": "These regulations implement Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA) in Malta. They designate the Malta Financial Services Authority (MFSA) as competent authority, which receives major ICT-related incident reports and voluntary notifications of significant cyber threats and may pass them on to the national CSIRT. They give the MFSA powers of access to documents, on-site inspection and corrective measures and the power to issue implementing rules. They set administrative penalties of up to EUR 150,000 for each infringement and the publication of penalty decisions.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1c85b232-a01b-4de7-99cd-4675b23280ec",
+      "catalogSlug": "mt-sl-330-20-dora-regulations-2024",
+      "catalogUpdatedAt": "2026-12-08"
     },
     {
       "id": "CYBERLAW-LS-DATA-PROTECTION-ACT-2011",
@@ -43298,10 +44086,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-07",
-    "lastChecked": "2026-12-08",
+    "catalogUpdatedAt": "2026-12-08",
+    "lastChecked": "2026-12-09",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-07"
+    "standardsUpdatedAt": "2026-12-08"
   }
 }
