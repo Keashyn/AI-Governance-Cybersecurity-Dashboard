@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-09",
+  "lastChecked": "2026-12-10",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1553,6 +1553,25 @@
     }
   ],
   "items": [
+    {
+      "id": "US-FR-2026-25000",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Commodity Futures Trading Commission",
+      "title": "Prediction Markets; Public Interest Determinations",
+      "instrumentType": "Rule",
+      "status": "In force",
+      "publicationDate": "2026-12-09",
+      "effectiveDate": "2027-02-08",
+      "topic": "AI · federal rulemaking",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+      "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest, such that they may not be listed for trading or accepted for clearing on or through a CFTC-registered entity, as provided in the Commodity Exchange Act (\"CEA\" or \"Act\"). The amendments set out factors the Commission would apply in that determination and conform the process for that determination t",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
     {
       "id": "CYBERSTANDARD-NIST-PRIVACY-FRAMEWORK-1-0",
       "jurisdiction": "Cross-country standards reference",
@@ -8147,6 +8166,32 @@
       "catalogSlug": "mz-lei-13-2026-seguranca-cibernetica",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-PH-BSP-CIRCULAR-1232-CYBERSECURITY-MATURITY-FRAMEWORK-2026",
+      "jurisdiction": "Philippines",
+      "regulator": "Bangko Sentral ng Pilipinas (Monetary Board)",
+      "title": "BSP Circular 1232/2026 – Cybersecurity maturity framework",
+      "officialTitle": "Circular No. 1232, Series of 2026 – Cybersecurity Maturity Framework (CMF) and the Cybersecurity Controls Self-Assessment (CCSA) Requirement",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-04-27",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance",
+      "sourceUrl": "https://www.bsp.gov.ph/Regulations/Issuances/2026/1232.pdf",
+      "summary": "The Philippine central bank's circular introduces a cybersecurity maturity framework for supervised financial institutions and replaces the IT rating system with the Supervisory Assessment Framework (SAF). Institutions assess themselves with the Cybersecurity Controls Self-Assessment (CCSA) questionnaire and the central bank, drawing on it and on other supervisory work, places them in four tiers: foundational, established, managed and optimized. The expected tier depends on the IT profile: foundational to established for simple institutions, up to managed and optimized for complex ones. Institutions with a moderate or complex IT profile, and others identified by the central bank, submit the self-assessment every year by 31 March through the ASTERisC platform.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "682400f9-39f2-45f5-bc7f-f8c1067ec8ca",
+      "catalogSlug": "ph-bsp-circular-1232-cybersecurity-maturity-framework-2026",
+      "catalogUpdatedAt": "2026-12-09"
     },
     {
       "id": "IN-CERTIN-CIAD-2026-0020-FRONTIER-AI-ADVISORY-2026",
@@ -14902,7 +14947,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4c621ca7-0614-5527-bc50-4a2f7ad65126",
       "catalogSlug": "ua-zakon-4336-ix-kiberzakhyst-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-09",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -22676,6 +22721,32 @@
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
+      "id": "CYBERLAW-AR-BCRA-REQUISITOS-MINIMOS-RIESGOS-TECNOLOGIA-SEGURIDAD-INFORMACION-2023",
+      "jurisdiction": "Argentina",
+      "regulator": "Banco Central de la República Argentina (BCRA)",
+      "title": "BCRA \"A\" 7724 – Technology and information security risks",
+      "officialTitle": "Requisitos mínimos para la gestión y control de los riesgos de tecnología y seguridad de la información (Comunicación \"A\" 7724)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-03-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident response · supply chain · artificial intelligence",
+      "sourceUrl": "https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-rmgcti.pdf",
+      "summary": "The Central Bank of Argentina's rules set minimum requirements for managing and controlling technology and information security risks at financial institutions, systemically important payment systems and payment service providers. They cover technology and security governance (board roles, segregation of duties, internal policy framework), risk management, IT management (data, asset inventory, use of artificial intelligence), information security (training, access control, security operations), business continuity and cyber resilience, infrastructure, cyber incident management with exercises and tests, software development and third-party relationships. The board also approves policies for reporting significant cyber incidents to government agencies and informing customers of incidents that compromise their data. The rules replace the previous rules on IT risks and call for international standards to be adopted as a complement.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "765ee526-03ed-4776-a965-b74332396daa",
+      "catalogSlug": "ar-bcra-requisitos-minimos-riesgos-tecnologia-seguridad-informacion-2023",
+      "catalogUpdatedAt": "2026-12-09"
+    },
+    {
       "id": "CYBERLAW-PW-DIGITAL-RESIDENCY-CYBER-SECURITY-REGULATION-2023",
       "jurisdiction": "Palau",
       "regulator": "Ministry of Finance of the Republic of Palau",
@@ -24169,6 +24240,32 @@
       "catalogUpdatedAt": "2026-12-02"
     },
     {
+      "id": "CYBERLAW-UA-NBU-POLOZHENNIA-KIBERZAKHYST-BANKIV-2022",
+      "jurisdiction": "Ukraine",
+      "regulator": "Board of the National Bank of Ukraine",
+      "title": "NBU regulation on bank cyber protection (Resolution 178/2022)",
+      "officialTitle": "Положення про організацію кіберзахисту в банківській системі України (постанова Правління Національного банку України № 178)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-08-12",
+      "effectiveDate": "2025-03-01",
+      "topic": "Cybersecurity · financial sector · incident reporting · incident response · critical infrastructure",
+      "sourceUrl": "https://bank.gov.ua/ua/legislation/Resolution_12082022_178",
+      "summary": "The National Bank of Ukraine regulation organises cyber protection of the banking system: it sets the principles of the system, the exchange of information on cyber threats, attacks and incidents between the National Bank and banks, and the measures for banks classified as critical infrastructure. It is built around the National Bank's Cyber Defence Centre and its incident response team, CSIRT-NBU, which receives information from banks, monitors the internet for vulnerabilities and publishes the incident taxonomy. Banks that are critical infrastructure must designate as critical information infrastructure the systems that automate banking services, where an incident would affect continuity and there is no alternative, and protect them with specific measures. The regulation also governs external information security audits; since 2025 it requires banks to report significant cyber incidents to the Cyber Defence Centre within 24 hours, with an update within 72 hours and a final report within one month.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "893a5ee6-1f76-4ced-b14a-213cb3c5d91d",
+      "catalogSlug": "ua-nbu-polozhennia-kiberzakhyst-bankiv-2022",
+      "catalogUpdatedAt": "2026-12-09"
+    },
+    {
       "id": "CYBERLAW-IT-DLGS-123-2022-CERTIFICAZIONE-CYBERSICUREZZA",
       "jurisdiction": "Italy",
       "regulator": "President of the Republic, on a resolution of the Council of Ministers",
@@ -25090,6 +25187,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-CO-DECRETO-338-GOBERNANZA-SEGURIDAD-DIGITAL-2022",
+      "jurisdiction": "Colombia",
+      "regulator": "Presidencia de la República – Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC)",
+      "title": "Decree 338 of 2022 – Digital security governance",
+      "officialTitle": "Decreto 338 de 2022 por el cual se adiciona el Título 21 a la Parte 2 del Libro 2 del Decreto Único 1078 de 2015, Decreto Único Reglamentario del Sector de Tecnologías de la Información y las Comunicaciones, con el fin de establecer los lineamientos generales para fortalecer la gobernanza de la seguridad digital, se crea el Modelo y las instancias de Gobernanza de Seguridad Digital y se dictan otras disposiciones",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-03-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · incident reporting · public administration",
+      "sourceUrl": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=181866",
+      "summary": "The decree adds a title on digital security governance to the single regulatory decree for the information and communication technologies sector, setting rules for identifying critical cyber infrastructure and essential services, managing risks and responding to digital security incidents. It creates the digital security governance model with five bodies: the national digital security coordination, designated by the President of the Republic, the national committee, working groups and working tables, and unified command posts for crises. It provides for an inventory of critical cyber infrastructure, updated at least every two years, and calls on owners of critical infrastructure and providers of essential services to adopt a digital security plan. It organises incident response teams: ColCERT, coordinated by MinTIC as the single national point of contact, the Government CSIRT, the defence and intelligence CSIRTs and sectoral CSIRTs, with a national platform for notifying and tracking incidents; public authorities must report digital security incidents to the competent authorities and, where an incident may be a criminal offence, file a complaint.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "18ca0bc1-f67f-46a5-bba8-c726b6783240",
+      "catalogSlug": "co-decreto-338-gobernanza-seguridad-digital-2022",
+      "catalogUpdatedAt": "2026-12-09"
+    },
+    {
       "id": "CYBERLAW-BE-LOI-SECURITE-5G-2022",
       "jurisdiction": "Belgium",
       "regulator": "Chambre des représentants / Kamer van volksvertegenwoordigers (Federal Parliament of Belgium)",
@@ -25746,6 +25869,32 @@
       "catalogSlug": "gb-telecommunications-security-act-2021",
       "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-UA-ZAKON-1882-IX-KRYTYCHNA-INFRASTRUKTURA-2021",
+      "jurisdiction": "Ukraine",
+      "regulator": "Verkhovna Rada of Ukraine",
+      "title": "Law No. 1882-IX on critical infrastructure (Ukraine, 2021)",
+      "officialTitle": "Про критичну інфраструктуру",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-11-16",
+      "effectiveDate": "2022-06-15",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident reporting",
+      "sourceUrl": "https://www.golos.com.ua/article/354320",
+      "summary": "The Law creates Ukraine's national critical infrastructure protection system and is part of national security legislation. It governs the classification of objects as critical infrastructure, the sectors and vital functions (from energy, water and health to electronic communications, financial services, transport and space), and the categorisation, register and security «passports» of objects. It divides tasks between the authorised body for critical infrastructure protection, functional and sectoral bodies and local authorities, and provides for security and resilience plans, monitoring, public-private partnership, independent audits and parliamentary and public oversight. Operators must protect their objects, assess risks, appoint a responsible person, draw up plans and security passports and inform the competent bodies of incidents without delay; cyber protection is left to a separate law.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1b3caed3-db17-452d-8bed-175a650e69d9",
+      "catalogSlug": "ua-zakon-1882-ix-krytychna-infrastruktura-2021",
+      "catalogUpdatedAt": "2026-12-09"
     },
     {
       "id": "CYBERLAW-SL-CYBER-SECURITY-CRIME-ACT-2021",
@@ -26640,6 +26789,32 @@
       "catalogRecordId": "ae537f4e-81d0-4d6f-ad7b-83e5c6bab2b2",
       "catalogSlug": "ru-federalnyy-zakon-236-fz-inostrannye-litsa-internet-2021",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-AR-DECISION-ADMINISTRATIVA-641-2021-REQUISITOS-MINIMOS-SEGURIDAD",
+      "jurisdiction": "Argentina",
+      "regulator": "Jefatura de Gabinete de Ministros (Chief of Cabinet of Ministers)",
+      "title": "AD 641/2021 – Minimum security requirements for public bodies",
+      "officialTitle": "Decisión Administrativa 641/2021 – Requisitos mínimos de Seguridad de la Información para los Organismos del Sector Público Nacional",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-06-25",
+      "effectiveDate": "2021-10",
+      "topic": "Cybersecurity · public administration · incident reporting · governance · supply chain",
+      "sourceUrl": "https://www.argentina.gob.ar/normativa/nacional/norma-351345/texto",
+      "summary": "The administrative decision of the Chief of Cabinet of Ministers approves minimum information security requirements for the central administration and decentralised bodies of Argentina's national State. Each body must approve a security plan with deadlines for meeting the requirements, adopt an information security policy, assign security functions to a competent unit and report the person in charge, and adopt preventive, detective and corrective measures to protect information and resources. Security incidents must be reported to the National Cybersecurity Directorate within 48 hours of becoming aware of their occurrence or potential occurrence (Art. 7). The Directorate checks compliance; the requirements also apply to the bodies' suppliers for the work they carry out for them. The decision repeals Administrative Decision 669/2004 and ONTI's 2015 model security policy.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ec943d21-b0ea-4f50-916f-490d42e2c445",
+      "catalogSlug": "ar-decision-administrativa-641-2021-requisitos-minimos-seguridad",
+      "catalogUpdatedAt": "2026-12-09"
     },
     {
       "id": "CYBERLAW-DE-TELEKOMMUNIKATIONSGESETZ-2021",
@@ -30976,6 +31151,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-PH-BSP-CIRCULAR-1019-CYBER-INCIDENT-REPORTING-2018",
+      "jurisdiction": "Philippines",
+      "regulator": "Bangko Sentral ng Pilipinas (Monetary Board)",
+      "title": "BSP Circular 1019/2018 – Cyber incident reporting",
+      "officialTitle": "Circular No. 1019, Series of 2018 – Technology and Cyber-Risk Reporting and Notification Requirements",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-10-31",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting",
+      "sourceUrl": "https://www.bsp.gov.ph/Regulations/Issuances/2018/c1019.pdf",
+      "summary": "The Philippine central bank's circular sets out what information on technology risks and cyber incidents supervised financial institutions must send it, and by when. Each year institutions submit an IT profile within 25 days of the end of the year. Reportable major cyber-related incidents (unauthorised access to the internal network, compromise of core systems, many customer accounts affected, significant data loss or breach, spear phishing against executives or privileged users, unavailability of critical systems, material financial losses or attacks suspected to come from advanced threat actors) and disruptions of critical operations lasting more than two hours must be notified to the central bank within two hours of discovery, with a follow-up report within 24 hours. Failure to notify attracts \"high\" level monetary penalties under the Manual of Regulations for Banks and may lead to enforcement action against directors and officers.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a0a19cfe-af28-43c1-80b2-d84b4a5e5d5e",
+      "catalogSlug": "ph-bsp-circular-1019-cyber-incident-reporting-2018",
+      "catalogUpdatedAt": "2026-12-09"
+    },
+    {
       "id": "CYBERLAW-BG-ZAKON-KIBERSIGURNOST-2018",
       "jurisdiction": "Bulgaria",
       "regulator": "Народно събрание (National Assembly of Bulgaria)",
@@ -33064,6 +33265,32 @@
       "catalogUpdatedAt": "2026-11-18"
     },
     {
+      "id": "CYBERLAW-PH-BSP-CIRCULAR-982-INFORMATION-SECURITY-MANAGEMENT-2017",
+      "jurisdiction": "Philippines",
+      "regulator": "Bangko Sentral ng Pilipinas (Monetary Board)",
+      "title": "BSP Circular 982/2017 – Information security",
+      "officialTitle": "Circular No. 982, Series of 2017 – Enhanced Guidelines on Information Security Management",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2017-11-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident response",
+      "sourceUrl": "https://www.bsp.gov.ph/Regulations/Issuances/2017/c982.pdf",
+      "summary": "The Philippine central bank's circular updates the information security management rules for supervised financial institutions, amending the Manual of Regulations for Banks (MORB) and the Manual of Regulations for Non-Bank Financial Institutions (MORNBFI). The central bank classifies each institution as \"complex\", \"moderate\" or \"simple\" according to its IT risk profile (infrastructure, digital services, projects, outsourcing, systemic importance and threats) and expects proportionate controls. The board approves an information security strategic plan and programme, and institutions appoint a chief information security officer (CISO) reporting to the board. The technical appendix sets rules on defence in depth, vulnerability and identity management, monitoring, incident response and continuity, threat intelligence sharing and notification to the central bank of IT-related fraud and major security breaches.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9cb8377f-5da2-4d82-a354-a56b5145a6e9",
+      "catalogSlug": "ph-bsp-circular-982-information-security-management-2017",
+      "catalogUpdatedAt": "2026-12-09"
+    },
+    {
       "id": "CYBERLAW-US-BOD-18-01-EMAIL-WEB-SECURITY-2017",
       "jurisdiction": "United States · Federal",
       "regulator": "Department of Homeland Security",
@@ -33092,6 +33319,32 @@
       "catalogSlug": "us-bod-18-01-email-web-security-2017",
       "catalogUpdatedAt": "2026-11-02",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-UA-ZAKON-2163-VIII-KIBERBEZPEKA-2017",
+      "jurisdiction": "Ukraine",
+      "regulator": "Verkhovna Rada of Ukraine",
+      "title": "Law No. 2163-VIII on cybersecurity (Ukraine, 2017)",
+      "officialTitle": "Про основні засади забезпечення кібербезпеки України",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2017-10-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · incident reporting · public administration",
+      "sourceUrl": "https://www.golos.com.ua/article/295722",
+      "summary": "It is Ukraine's framework cybersecurity law: it sets the legal and organisational basis for protecting the vital interests of individuals, society and the State in cyberspace, the aims and principles of state policy and the powers of public bodies. It distinguishes objects of cybersecurity from objects of cyber protection (systems processing national information resources, critical information infrastructure, systems used for electronic public services and e-commerce) and defines the sectors in which a company may be classified as critical infrastructure, leaving the criteria, the list and general cyber protection requirements to the Cabinet of Ministers. The President coordinates through the National Security and Defence Council and its National Cybersecurity Coordination Centre; the main actors of the national system are the State Service of Special Communications and Information Protection (SSSCIP), the National Police, the Security Service, the Ministry of Defence, the intelligence agencies and the National Bank. It establishes CERT-UA within the SSSCIP, requires critical infrastructure operators to inform it of incidents without delay and provides for independent information security audits and public-private cooperation.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4a7417db-76a1-4172-b84c-3f39136a9320",
+      "catalogSlug": "ua-zakon-2163-viii-kiberbezpeka-2017",
+      "catalogUpdatedAt": "2026-12-09"
     },
     {
       "id": "CYBERLAW-US-BOD-17-01-KASPERSKY-2017",
@@ -37456,6 +37709,32 @@
       "catalogUpdatedAt": "2026-12-04"
     },
     {
+      "id": "CYBERLAW-CO-LEY-1273-DELITOS-INFORMATICOS-2009",
+      "jurisdiction": "Colombia",
+      "regulator": "Congreso de la República de Colombia (Congress of the Republic)",
+      "title": "Law 1273 of 2009 – Computer crimes",
+      "officialTitle": "Ley 1273 de 2009 por medio de la cual se modifica el Código Penal, se crea un nuevo bien jurídico tutelado – denominado \"de la protección de la información y de los datos\" – y se preservan integralmente los sistemas que utilicen las tecnologías de la información y las comunicaciones, entre otras disposiciones",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2009-01-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · data protection · financial sector",
+      "sourceUrl": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1273_2009.html",
+      "summary": "Colombia's computer crime law adds Title VII bis on \"the protection of information and data\" to the Criminal Code, with offences against the confidentiality, integrity and availability of computer data and systems. It punishes with 48 to 96 months' imprisonment and fines abusive access to a computer system, whether or not protected by security measures (Art. 269A), obstructing the operation of computer systems and telecommunications networks (Art. 269B), damage to data and systems (Art. 269D), producing and trafficking malicious software (Art. 269E), breaching personal data (Art. 269F) and creating websites or altering the domain name system to capture personal data (Art. 269G); intercepting data without a court order carries 36-72 months (Art. 269C). Penalties increase by one half to three quarters for offences against public or financial-sector networks and systems, committed by public officials, for terrorist purposes or endangering national security (Art. 269H). Chapter II punishes theft by computer means (Art. 269I) and non-consensual transfer of assets through computer manipulation, including with programs designed for fraud (Art. 269J). The use of computer means also becomes a general aggravating circumstance (Art. 58(17)).",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "974f4b69-49e7-46be-bf10-a8e56fd7fa1b",
+      "catalogSlug": "co-ley-1273-delitos-informaticos-2009",
+      "catalogUpdatedAt": "2026-12-09"
+    },
+    {
       "id": "CYBERLAW-KN-ELECTRONIC-CRIMES-ACT-2009",
       "jurisdiction": "Saint Kitts and Nevis",
       "regulator": "National Assembly of Saint Christopher and Nevis",
@@ -37617,7 +37896,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5170f45a-c31c-57fd-92c3-2f03b7c20468",
       "catalogSlug": "ar-ley-26388-delitos-informaticos-2008",
-      "catalogUpdatedAt": "2026-11-22"
+      "catalogUpdatedAt": "2026-12-09"
     },
     {
       "id": "CYBERLAW-SI-KZ-1-KAZENSKI-ZAKONIK-RACUNALNISKA-KRIMINALITETA",
@@ -39624,6 +39903,32 @@
       "catalogUpdatedAt": "2026-12-02"
     },
     {
+      "id": "CYBERLAW-AR-LEY-25506-FIRMA-DIGITAL-2001",
+      "jurisdiction": "Argentina",
+      "regulator": "Congreso de la Nación Argentina (National Congress)",
+      "title": "Ley 25.506 de Firma Digital",
+      "officialTitle": "Ley 25.506 de Firma Digital",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2001-11-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-25506-70749/actualizacion",
+      "summary": "Argentine law recognising the use and legal effect of electronic signatures and digital signatures and establishing the digital signature infrastructure. A digital signature, based on a certificate issued by a licensed certifier (certificador licenciado), satisfies any requirement for a handwritten signature (Art. 3) and is presumed to belong to the certificate holder; for an electronic signature that does not meet all legal requirements, the burden of proof lies with the party relying on it (Art. 5). The law sets requirements for digital certificates, obligations for licensed certifiers (technically reliable systems, security and contingency plans, personal data protection) and penalties, and provides for periodic audits by the National General Audit Office (Sindicatura General de la Nación) (Arts. 33-34). It also treats digital signatures as signatures for the purposes of the Criminal Code (Art. 78 bis).",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f67a6044-553b-4e9b-a5b3-a0cd86932f6b",
+      "catalogSlug": "ar-ley-25506-firma-digital-2001",
+      "catalogUpdatedAt": "2026-12-09"
+    },
+    {
       "id": "CYBERLAW-VE-LEY-ESPECIAL-DELITOS-INFORMATICOS-2001",
       "jurisdiction": "Venezuela",
       "regulator": "Asamblea Nacional de la República Bolivariana de Venezuela",
@@ -39894,7 +40199,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a026d3c4-21d2-43ca-87f8-63797eeffc1b",
       "catalogSlug": "ar-ley-25326-proteccion-datos-personales-2000",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-09",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -40132,6 +40437,32 @@
       "catalogRecordId": "8616d2e3-93a3-4c01-b935-8edc10fabafb",
       "catalogSlug": "us-gramm-leach-bliley-act-title-v-1999",
       "catalogUpdatedAt": "2026-12-02"
+    },
+    {
+      "id": "CYBERLAW-CO-LEY-527-COMERCIO-ELECTRONICO-FIRMAS-DIGITALES-1999",
+      "jurisdiction": "Colombia",
+      "regulator": "Congreso de la República de Colombia (Congress of the Republic)",
+      "title": "Law 527 of 1999 – E-commerce and digital signatures",
+      "officialTitle": "Ley 527 de 1999 por medio de la cual se define y reglamenta el acceso y uso de los mensajes de datos, del comercio electrónico y de las firmas digitales, y se establecen las entidades de certificación y se dictan otras disposiciones",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1999-08-18",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0527_1999.html",
+      "summary": "Colombian law recognising the legal value of data messages and regulating electronic commerce, digital signatures and certification entities, based on the UNCITRAL Model Law on Electronic Commerce. A data message satisfies requirements for writing, signature and originality where its accessibility, the identification of the signatory and its integrity are ensured (Arts. 6-8), and is admissible as evidence. A digital signature has the same effect as a handwritten signature if it is unique to the user, verifiable, under the user's sole control and linked to the message so that any change invalidates it (Arts. 7 and 28). The law sets requirements for certification entities, the content and revocation of certificates and the duties of subscribers, who must safeguard their signature data and request revocation if it is compromised (Arts. 29-40).",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b7e84dd3-9c65-465b-a163-f8151f746246",
+      "catalogSlug": "co-ley-527-comercio-electronico-firmas-digitales-1999",
+      "catalogUpdatedAt": "2026-12-09"
     },
     {
       "id": "CYBERLAW-JP-UNAUTHORIZED-COMPUTER-ACCESS-ACT-1999",
@@ -44086,10 +44417,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-08",
-    "lastChecked": "2026-12-09",
+    "catalogUpdatedAt": "2026-12-09",
+    "lastChecked": "2026-12-10",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-08"
+    "standardsUpdatedAt": "2026-12-09"
   }
 }
