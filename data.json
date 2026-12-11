@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-11",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -17700,6 +17700,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-CL-DECRETO-295-REGLAMENTO-REPORTE-INCIDENTES-2025",
+      "jurisdiction": "Chile",
+      "regulator": "Ministerio del Interior y Seguridad Pública (Ministry of the Interior and Public Security)",
+      "title": "Decree 295 – Incident reporting",
+      "officialTitle": "Decreto 295, aprueba Reglamento de Reporte de Incidentes de Ciberseguridad de la Ley N° 21.663",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-09-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident reporting · incident response · critical infrastructure · supply chain",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=1211466",
+      "summary": "Implementing regulation of the Cybersecurity Framework Law (Law 21.663) governing how providers of essential services and operators of vital importance report to the national CSIRT cyberattacks and incidents with significant effects (Art. 2). An incident is significant if it can interrupt an essential service, affect people's physical integrity or health, the confidentiality or integrity of IT assets or the availability of networks and systems, involve unauthorised access or affect systems holding personal data, taking into account the people affected, duration and geographical spread (Art. 3). It sets the minimum content of reports (Art. 5), which must not contain personal data (Art. 6), and the National Cybersecurity Agency (ANCI) platform, available around the clock, which also forwards reports to sectoral authorities (Art. 8). Deadlines: early alert within 3 hours of becoming aware of the incident (Art. 9), second report within 72 hours, or 24 hours for operators of vital importance whose essential service is affected (Art. 10), action plan of operators of vital importance within 7 days (Art. 11), final report within 15 days of the alert (Art. 12) and partial reports every 15 days while the incident is not yet managed (Art. 13). State bodies must require their IT suppliers to share vulnerabilities and incidents (Art. 15).",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1af1c3a3-cae2-4911-9d0f-d2ced272aa2d",
+      "catalogSlug": "cl-decreto-295-reglamento-reporte-incidentes-2025",
+      "catalogUpdatedAt": "2026-12-10"
+    },
+    {
       "id": "MY-AIGE-2024",
       "jurisdiction": "Malaysia",
       "regulator": "Ministry of Science, Technology and Innovation (MOSTI)",
@@ -17805,6 +17831,32 @@
           "change": "Senate record checked; it states the Bill stands withdrawn from the committee and was not passed."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-CL-DECRETO-285-REGLAMENTO-CALIFICACION-OIV-2025",
+      "jurisdiction": "Chile",
+      "regulator": "Ministerio del Interior y Seguridad Pública (Ministry of the Interior and Public Security)",
+      "title": "Decree 285 – Designation of operators of vital importance",
+      "officialTitle": "Decreto 285, aprueba Reglamento del Procedimiento de Calificación de los Operadores de Importancia Vital de la Ley N° 21.663",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-09-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=1211764",
+      "summary": "Implementing regulation of the Cybersecurity Framework Law (Law 21.663) setting the procedure by which the National Cybersecurity Agency (ANCI) designates operators of vital importance, which bear the law's stricter obligations. An essential service provider may be designated if the service depends on networks and IT systems and its disruption would have a significant impact on security and public order, on the continuity of essential services or on State functions; impact is assessed on the number of people potentially affected, service redundancy, single-supplier situations, interdependencies between services and the institution's relevance (Art. 4). Private institutions that do not provide essential services may also be designated if they have become critical for supplying the population or because of their exposure to risk (Art. 5). The procedure involves technical reports from sectoral authorities within 30 days (Arts. 7-8), a preliminary list (Art. 10), a public consultation for private institutions with notification of those concerned (Arts. 11-14), the final list (Art. 16) and appeals (Art. 17); for public institutions the Ministry of Finance must also give an opinion (Arts. 18-21). The designation must be reviewed at least every three years (Art. 6).",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f8cd7cda-b10b-4c4b-b0f4-707ee6cffad3",
+      "catalogSlug": "cl-decreto-285-reglamento-calificacion-oiv-2025",
+      "catalogUpdatedAt": "2026-12-10"
     },
     {
       "id": "CYBERLAW-IT-DLGS-138-2024-NIS2",
@@ -21534,6 +21586,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-PK-CERT-RULES-2023",
+      "jurisdiction": "Pakistan",
+      "regulator": "Ministry of Information Technology & Telecommunication (Federal Government)",
+      "title": "CERT Rules 2023",
+      "officialTitle": "Computer Emergency Response Team Rules, 2023 (S.R.O. 1394(I)/2023)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "Enacted",
+      "publicationDate": "",
+      "adoptedDate": "2023-09-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident response · incident reporting · critical infrastructure · governance",
+      "sourceUrl": "https://pkcert.gov.pk/uploads/2023/10/GAZETTE-CERT-Rules-2023.pdf",
+      "summary": "Rules made by the Federal Government under Sections 49 and 51 of the Prevention of Electronic Crimes Act 2016 (PECA) and in line with the National Cyber Security Policy 2021, organising Pakistan's CERTs in three tiers: national (National CERT and national security operations centre), sectoral (CERTs of the defence, telecom, banking, finance, power and public sector regulators) and organisational (Rule 3). They set up an advisory CERT Council chaired by the Secretary of the Ministry of IT (Rule 4), the National CERT operating around the clock (Rule 5), the Government CERT, the Critical Information Infrastructure (CII) CERT, the Defence CERT and provincial CERTs (Rules 6-10). The competent ministry designates public or private infrastructure as critical, reviewed annually (Rule 7). Entities must appoint a point of contact (Rule 24) and summarily report incidents to their sectoral CERT and the National CERT within one hour of identification, with later updates (Rule 25). The National CERT may issue binding directions; non-compliance is referred to the CERT Council and, for critical infrastructure, to law enforcement (Rule 26).",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "66a08e59-a0a6-48bf-a724-d5c87e922f73",
+      "catalogSlug": "pk-cert-rules-2023",
+      "catalogUpdatedAt": "2026-12-10"
+    },
+    {
       "id": "CYBERLAW-CN-MINORS-ONLINE-PROTECTION-REGULATIONS-2023",
       "jurisdiction": "China",
       "regulator": "State Council of the People's Republic of China",
@@ -22049,6 +22127,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-VN-LUAT-GIAO-DICH-DIEN-TU-2023",
+      "jurisdiction": "Vietnam",
+      "regulator": "Quốc hội (National Assembly)",
+      "title": "Law 20/2023/QH15 – Electronic transactions and digital signatures",
+      "officialTitle": "Luật Giao dịch điện tử số 20/2023/QH15",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-06-22",
+      "effectiveDate": "2027-03-01",
+      "topic": "Cybersecurity · digital identity · certification · cryptography · public administration",
+      "sourceUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/154-vbhn-vpqh.signed.pdf",
+      "summary": "The law governs carrying out transactions by electronic means and replaced the 2005 law from 1 July 2024. It recognises the legal value of data messages, electronic documents and contracts; it distinguishes specialised electronic signatures, public digital signatures and digital signatures for public service, and gives digital signatures and secure specialised electronic signatures the same value as a handwritten signature (Articles 22 and 23). Trust services (time stamping, data message certification and public digital signature certification) require a licence, and their information systems must meet at least security level 3 under cybersecurity rules (Articles 28-30). Among other things, the law prohibits sabotaging the systems that support transactions, forging, altering or deleting data messages and misappropriating accounts, certificates and electronic signatures (Article 6), and requires owners of information systems for electronic transactions to monitor their security (Article 47).",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4627f3f7-0007-46f8-a24b-ee6fb798e540",
+      "catalogSlug": "vn-luat-giao-dich-dien-tu-2023",
+      "catalogUpdatedAt": "2026-12-10"
+    },
+    {
       "id": "PS-NATIONAL-AI-STRATEGY-POLICY",
       "jurisdiction": "Palestine",
       "regulator": "Ministry of Telecommunications and Digital Economy / Cabinet",
@@ -22310,6 +22414,32 @@
       "catalogSlug": "cn-micron-cybersecurity-review-2023",
       "catalogUpdatedAt": "2026-12-06",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-CL-DECRETO-7-NORMA-TECNICA-SEGURIDAD-INFORMACION-2023",
+      "jurisdiction": "Chile",
+      "regulator": "Ministerio Secretaría General de la Presidencia (Ministry General Secretariat of the Presidency)",
+      "title": "Decree 7/2023 – Public sector security standard",
+      "officialTitle": "Decreto 7, establece Norma Técnica de Seguridad de la Información y Ciberseguridad conforme la Ley Nº 21.180",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-05-19",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · governance · incident response · cloud",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=1195120",
+      "summary": "Technical standard adopted under Law 21.180 on the digital transformation of the State, setting information security and cybersecurity standards for the electronic platforms on which State Administration bodies run administrative procedures (Art. 1). Each body must carry out an initial assessment of the cybersecurity of its platforms and record it in the platform catalogue (Art. 4), and adopt, by act of the head of service, an information security and cybersecurity policy appointing a security officer and an information asset owner, roles that may not be outsourced (Art. 5). The policy is organised in the functions of identification (risks, assets, governance, cloud service providers), protection (servers, networks, authentication and access control, training, data security, event logging), detection, incident response and recovery (Arts. 6-11). The Digital Government Division issues technical guides (Art. 12) and the standard must be reviewed at least every two years (Art. 14).",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "45e3e379-6911-4a92-b188-370153fa651f",
+      "catalogSlug": "cl-decreto-7-norma-tecnica-seguridad-informacion-2023",
+      "catalogUpdatedAt": "2026-12-10"
     },
     {
       "id": "CYBERLAW-AT-TIKTOK-OEFFENTLICHE-VERWALTUNG-2023",
@@ -28438,6 +28568,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-PK-PTA-CRITICAL-TELECOM-DATA-INFRASTRUCTURE-SECURITY-REGULATIONS-2020",
+      "jurisdiction": "Pakistan",
+      "regulator": "Pakistan Telecommunication Authority (PTA)",
+      "title": "PTA – Critical telecom data and infrastructure security",
+      "officialTitle": "Critical Telecom Data and Infrastructure Security Regulations, 2020 (S.R.O. 1226(I)/2020)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-09-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · critical infrastructure · incident reporting · data protection",
+      "sourceUrl": "https://pkcert.gov.pk/uploads/2023/06/critical_telecom_data_reg_20112020.pdf",
+      "summary": "Regulations of the Pakistan Telecommunication Authority (PTA), made under the Pakistan Telecommunication (Re-organization) Act 1996, setting cybersecurity obligations for licensees to protect critical telecom data (including customers' personal data) and critical telecom infrastructure. Each licensee must set up a cybersecurity steering committee and adopt policies, roles and training (Reg. 4), physical security measures (Reg. 5), network monitoring systems and tamper-protected event logs (Reg. 6), malware protection and vulnerability management (Reg. 7) and data protection measures, with no data stored outside the country without PTA approval (Reg. 8). Patches for critical vulnerabilities must be applied within 72 hours and access to critical infrastructure requires multi-factor authentication (Reg. 9); backups must be encrypted, kept at a remote site and include a disconnected copy (Reg. 10). The licensee must have its own CERT linked to the PTA's telecom sector CERT (Reg. 11), ensure continuity (Reg. 12), carry out quarterly reviews, an annual independent review and penetration tests every six months (Reg. 13) and inform the PTA within 72 hours of discovering a data breach or damage to critical infrastructure or data (Reg. 18).",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bb18d846-f909-4dc6-997f-2a30a71fd644",
+      "catalogSlug": "pk-pta-critical-telecom-data-infrastructure-security-regulations-2020",
+      "catalogUpdatedAt": "2026-12-10"
+    },
+    {
       "id": "CYBERLAW-US-BOD-20-01-VULNERABILITY-DISCLOSURE-POLICY-2020",
       "jurisdiction": "United States · Federal",
       "regulator": "Cybersecurity and Infrastructure Security Agency (CISA)",
@@ -28688,6 +28844,32 @@
       "catalogSlug": "jm-data-protection-act-2020",
       "catalogUpdatedAt": "2026-11-26",
       "titleTranslationSource": ""
+    },
+    {
+      "id": "CYBERLAW-CL-CMF-RAN-20-10-SEGURIDAD-INFORMACION-CIBERSEGURIDAD-2020",
+      "jurisdiction": "Chile",
+      "regulator": "Comisión para el Mercado Financiero (CMF, Financial Market Commission)",
+      "title": "RAN 20-10 – Information security and cybersecurity in banking",
+      "officialTitle": "Circular N° 2.261, Recopilación Actualizada de Normas, Capítulos 1-13 y 20-10: Gestión de la Seguridad de la Información y Ciberseguridad",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-07-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident response · critical infrastructure",
+      "sourceUrl": "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/105471:Circular-N-2261",
+      "summary": "Rule of the Financial Market Commission (CMF) adding to the Updated Compilation of Rules for banks (RAN) Chapter 20-10 on information security and cybersecurity management, based on international best practice. The board of directors approves the institution's strategy in this area and must ensure an information security and cybersecurity management system. Institutions must define a risk management process (identification, analysis, evaluation, treatment and acceptance, with ongoing monitoring), identify critical assets and organise the functions of protection, detection of threats and vulnerabilities, incident response and recovery. They must also have policies to identify the assets that form part of the critical infrastructure of the financial industry and the payment system and to exchange technical information on incidents. The chapter supplements Chapter 1-13 on operational risk management, 20-7 on outsourcing, 20-8 on reporting operational incidents and 20-9 on business continuity.",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ea0d5614-1983-492d-9ea9-515e748c8e99",
+      "catalogSlug": "cl-cmf-ran-20-10-seguridad-informacion-ciberseguridad-2020",
+      "catalogUpdatedAt": "2026-12-10"
     },
     {
       "id": "CYBERLAW-US-FCC-ZTE-DESIGNATION-2020",
@@ -30145,7 +30327,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "80e5c0be-ad0c-5c72-9406-026ed0bc36a9",
       "catalogSlug": "th-cybersecurity-act-2019",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-10",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -34927,6 +35109,32 @@
       "catalogSlug": "us-cybersecurity-information-sharing-act-2015",
       "catalogUpdatedAt": "2026-11-26",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-VN-BO-LUAT-HINH-SU-2015",
+      "jurisdiction": "Vietnam",
+      "regulator": "Quốc hội (National Assembly)",
+      "title": "Criminal Code 100/2015/QH13 – IT crimes (Arts. 285-294)",
+      "officialTitle": "Bộ luật Hình sự số 100/2015/QH13",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2015-11-27",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure · financial sector · data protection",
+      "sourceUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf",
+      "summary": "Viet Nam's Criminal Code devotes Section 2 of Chapter XXI to crimes in the field of information technology and telecommunications networks (Articles 285-294). It punishes producing and trading in tools, devices and software capable of attacking networks and electronic devices for unlawful purposes (Art. 285), spreading harmful computer programs (Art. 286), deleting or altering software and data and any other obstruction of computer networks, telecommunications networks and electronic devices (Art. 287), posting unlawful information online and trading in or disclosing other people's private information without consent (Art. 288), illegal access that bypasses passwords, firewalls or administrator rights to take control of systems or steal, alter or destroy data (Art. 289), using networks and electronic devices to appropriate property, including bank card, bank account and e-commerce fraud (Art. 290), and unlawfully collecting and trading in bank account information (Art. 291). Offences against state-secret data systems, defence and security systems, national information infrastructure, power grid control systems, financial and banking systems or traffic control systems carry 7 to 12 years (Arts. 286, 287 and 289(3)). Article 159 punishes breaches of the secrecy of correspondence and communications.",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "65ca2829-d779-4be5-84d8-ff7c57146276",
+      "catalogSlug": "vn-bo-luat-hinh-su-2015",
+      "catalogUpdatedAt": "2026-12-10"
     },
     {
       "id": "CYBERLAW-EU-PSD2-DIRECTIVE-2015-2366",
@@ -39877,6 +40085,58 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-CL-LEY-19799-FIRMA-ELECTRONICA-2002",
+      "jurisdiction": "Chile",
+      "regulator": "Congreso Nacional de Chile (National Congress)",
+      "title": "Law 19.799 – Electronic signatures",
+      "officialTitle": "Ley N° 19.799 sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2002-03-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=196640",
+      "summary": "Chilean law governing electronic documents and their legal effect, the use of electronic signatures, certification services and the voluntary accreditation of providers, \"in order to guarantee security in their use\" (Art. 1). Acts and contracts signed electronically are as valid as those on paper and an electronic signature is equivalent to a handwritten one, except for acts requiring a formality that cannot be met electronically, personal attendance, or concerning family law (Art. 3); public instruments require an advanced electronic signature (Art. 4), as do acts of State bodies to have that status (Art. 7). An advanced signature is certified by an accredited provider, created with means under the holder's sole control and allows any later change to be detected (Art. 2). Certification service providers must have certification practice rules, keep a public register of certificates, protect holders' data and are liable for damage (Arts. 12 and 14); to be accredited by the Undersecretariat for the Economy they must show the reliability of their services, use trustworthy systems and products that guarantee the security of certification processes and employ staff qualified in security procedures (Art. 17).",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "283c3164-e745-4661-8560-ea0a2e643d91",
+      "catalogSlug": "cl-ley-19799-firma-electronica-2002",
+      "catalogUpdatedAt": "2026-12-10"
+    },
+    {
+      "id": "CYBERLAW-PK-ELECTRONIC-TRANSACTIONS-ORDINANCE-2002",
+      "jurisdiction": "Pakistan",
+      "regulator": "President of Pakistan (Federal Government)",
+      "title": "ETO 2002 – Electronic transactions and signatures",
+      "officialTitle": "Electronic Transactions Ordinance, 2002 (Ordinance No. LI of 2002)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2002",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "https://pkcert.gov.pk/uploads/2023/07/Electronic-Transaction-Ordinance-2002.pdf",
+      "summary": "Federal ordinance giving legal recognition to electronic documents, communications and signatures in Pakistan, based on the UNCITRAL Model Law on Electronic Commerce. An electronic document meets requirements for writing, original form and retention (Ss. 4-6) and an electronic signature meets any signature requirement (S. 7); an advanced electronic signature, unique, under the signer's sole control and making any change detectable, or provided by an accredited provider, enjoys a presumption of authenticity and integrity (Ss. 2 and 9). It establishes the Certification Council, which accredits certification service providers and keeps a repository of certificates (Ss. 18-24), with duties to publish certification practice statements (S. 25). Sections 36 (unauthorised access to information systems) and 37 (damage to information systems), punishable by up to seven years' imprisonment, were omitted by the Prevention of Electronic Crimes Act 2016 (PECA), which now governs these offences. The ordinance also amends the Qanun-e-Shahadat Order on evidence to admit electronic documents.",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1dff7e72-90c7-4abd-b325-48f98359088c",
+      "catalogSlug": "pk-electronic-transactions-ordinance-2002",
+      "catalogUpdatedAt": "2026-12-10"
+    },
+    {
       "id": "CYBERLAW-TW-ELECTRONIC-SIGNATURES-ACT-2001",
       "jurisdiction": "Taiwan",
       "regulator": "Legislative Yuan",
@@ -41011,7 +41271,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f5bb5ba4-8819-4890-a8d3-0ff0e87697b6",
       "catalogSlug": "au-privacy-act-1988",
-      "catalogUpdatedAt": "2026-11-30",
+      "catalogUpdatedAt": "2026-12-10",
       "titleTranslationSource": ""
     },
     {
@@ -44417,10 +44677,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-09",
-    "lastChecked": "2026-12-10",
+    "catalogUpdatedAt": "2026-12-10",
+    "lastChecked": "2026-12-11",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-09"
+    "standardsUpdatedAt": "2026-12-10"
   }
 }
