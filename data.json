@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-11",
+  "lastChecked": "2026-12-12",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1553,6 +1553,44 @@
     }
   ],
   "items": [
+    {
+      "id": "US-FR-2026-25225",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Labor Department, Employment and Training Administration",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "instrumentType": "Rule",
+      "status": "In force",
+      "publicationDate": "2026-12-11",
+      "effectiveDate": "2027-02-09",
+      "topic": "AI · federal rulemaking",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "id": "US-FR-2026-25172",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Health and Human Services Department, Children and Families Administration",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "instrumentType": "Rule",
+      "status": "In force",
+      "publicationDate": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "topic": "AI · federal rulemaking",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "summary": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and physical exercise for young children; and maintains the quality and scope of services required under the Act while creating conditions that may further enhance both.",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
     {
       "id": "US-FR-2026-25000",
       "jurisdiction": "United States · Federal",
@@ -7896,6 +7934,32 @@
       "catalogSlug": "ar-cnc-disposicion-1-planes-contingencia-2026",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-AL-LIGJ-51-2026-IDENTIFIKIMI-ELEKTRONIK",
+      "jurisdiction": "Albania",
+      "regulator": "Kuvendi i Republikës së Shqipërisë",
+      "title": "Law 51/2026 – Digital identity and trust services",
+      "officialTitle": "Ligji nr. 51/2026 \"Për identifikimin elektronik, shërbimet e besuara dhe portofolin e identitetit digjital\"",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-05-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · incident reporting",
+      "sourceUrl": "https://qbz.gov.al/eli/ligj/2026/05/08/51",
+      "summary": "The Albanian Law on electronic identification, trust services and the digital identity wallet replaces Law No. 107/2015 and Law No. 9880/2008 on electronic signatures and states that it is fully aligned with Regulation (EU) No 910/2014 as amended. It governs the notification of electronic identification schemes and of the digital identity wallet, trust services (electronic signatures, seals and time stamps, electronic registered delivery, website authentication, electronic archiving and electronic attestation of attributes) and their cross-border recognition. The National Cyber Security Authority (AKSK) is the supervisory authority (Art. 4). Qualified and non-qualified trust service providers must take technical and organisational measures to manage security risks and notify AKSK and, where necessary, the Data Protection Commissioner, immediately and in any case within 24 hours, of any security breach or loss of integrity with a significant impact (Art. 24). Breaches are punishable by fines of ALL 1 million to 100 million (Art. 76).",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8fe55aeb-b3b4-5620-b681-a282e1dcf826",
+      "catalogSlug": "al-ligj-51-2026-identifikimi-elektronik",
+      "catalogUpdatedAt": "2026-12-11"
     },
     {
       "id": "CN-AI-AGENT-GUIDELINES-2026",
@@ -15657,7 +15721,7 @@
       "effectiveDate": "2025-10",
       "topic": "Cybersecurity · data protection · incident reporting",
       "sourceUrl": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
-      "summary": "State-level law of Bosnia and Herzegovina on personal data protection, aligned with the GDPR and with Directive (EU) 2016/680 on processing for police and criminal justice purposes. It replaces the 2006 law and sets the principles and legal bases for processing, data subjects' rights, the obligations of controllers and processors (data protection by design, impact assessments, data protection officers) and transfers abroad. Controllers must notify personal data breaches to the Personal Data Protection Agency without undue delay and no later than 72 hours after becoming aware of them (Article 35). The Agency is the supervisory authority; fines reach 40 million convertible marks (KM) or, for undertakings, 4% of worldwide annual turnover of the preceding financial year, whichever is higher (Article 115). Controllers and processors have two years from entry into force to bring existing processing into line (Article 116).",
+      "summary": "State-level law of Bosnia and Herzegovina on personal data protection, aligned with the GDPR and with Directive (EU) 2016/680 on processing for police and criminal justice purposes. It replaces the 2006 law and sets the principles and legal bases for processing, data subjects' rights, the obligations of controllers and processors (data protection by design, impact assessments, data protection officers) and transfers abroad. Controllers must notify personal data breaches to the Personal Data Protection Agency without undue delay and no later than 72 hours after becoming aware of them (Article 35). The Agency is the supervisory authority; fines reach 40 million convertible marks (KM) or, for undertakings, 4% of worldwide annual turnover of the preceding financial year, whichever is higher (Article 113(5)). Controllers and processors have two years from entry into force to bring existing processing into line (Article 116).",
       "history": [
         {
           "date": "2026-11-08",
@@ -15670,12 +15734,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-12",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "fb5d16e2-2030-45f3-85f2-472c7b2a4e38",
       "catalogSlug": "ba-zakon-o-zastiti-licnih-podataka-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-11",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -16273,7 +16341,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "df9ef0b1-4328-4082-a3de-1c56631c1f37",
       "catalogSlug": "al-ligj-124-2024-mbrojtja-te-dhenave-personale",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-11",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -16395,6 +16463,32 @@
       "catalogSlug": "hu-2024-lxix-kiberbiztonsag",
       "catalogUpdatedAt": "2026-12-05",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-VA-LINEE-GUIDA-INTELLIGENZA-ARTIFICIALE-2024",
+      "jurisdiction": "Vatican City",
+      "regulator": "Pontifical Commission for Vatican City State",
+      "title": "Decree No. DCCII – Guidelines on artificial intelligence",
+      "officialTitle": "Decreto della Pontificia Commissione per lo Stato della Città del Vaticano recante \"Linee Guida in materia di intelligenza artificiale\"",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-12-16",
+      "effectiveDate": "2026-01-01",
+      "topic": "Cybersecurity · artificial intelligence · data protection · public administration · governance",
+      "sourceUrl": "https://vaticanstate.va/phocadownload/leggi-decreti/normativa-generale/N.%20DCCII%20-%2020241216.pdf",
+      "summary": "Decree promulgating Vatican City State's first guidelines on artificial intelligence, setting general principles for an ethical, transparent and human-centred use of AI systems and models by the Governorate. The guidelines require AI systems to be developed and applied in a way that safeguards the security of the State and the protection of personal data (Article 3) and prohibit, among other things, the use of AI to undermine the security of the State and public order, for subliminal manipulation or with discriminatory effects (Article 4). They set principles by subject: data processing in line with the personal data protection regulation, health, copyright (with the obligation to label generated content with the acronym \"IA\"), cultural heritage, infrastructure, administrative procedures, employment and judicial activity, where the decision remains reserved to the judge. The use of AI for the security and cybersecurity of the State will be governed by an implementing regulation (Article 13); a five-member Commission on Artificial Intelligence, including two officials of the Directorate of Telecommunications and Information Systems, prepares the implementing rules and monitors application (Article 14).",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "77465083-28b5-4d6e-b88b-74fdc8567ec4",
+      "catalogSlug": "va-linee-guida-intelligenza-artificiale-2024",
+      "catalogUpdatedAt": "2026-12-11"
     },
     {
       "id": "CYBERLAW-EU-DORA-RTS-JOINT-EXAMINATION-TEAM-2025-420",
@@ -20148,7 +20242,7 @@
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2024-03-21",
-      "effectiveDate": "",
+      "effectiveDate": "2026-05-03",
       "topic": "Cybersecurity · governance · critical infrastructure · incident response · incident reporting · certification",
       "sourceUrl": "https://aksk.gov.al/wp-content/uploads/2024/05/ligj-2024-03-21-25-5-1.pdf",
       "summary": "Albania's law on cybersecurity, which a footnote to its title declares partially aligned with Directive (EU) 2022/2555 (NIS 2) and which repeals Law No. 2/2017 (Article 49). It designates the National Cybersecurity Authority (AKSK) as competent authority and single point of contact, responsible for the national strategy, and regulates the national CSIRT, the CERT and sectoral CSIRTs. Operators of critical and important information infrastructure, listed by sector in Annexes I and II, must take risk-management measures, report every incident to the national and sectoral CSIRT within 4 hours of identification, update the assessment of significant incidents within 72 hours and submit a final report within one month of the notification (Article 23). It also covers coordinated vulnerability disclosure (Article 14), cybersecurity certification (Articles 39-42) and administrative fines of up to 10 million lek (Article 45).",
@@ -20164,12 +20258,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-12",
+          "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "fbe14a78-ff5e-5702-bc5a-34542a5bc8b2",
       "catalogSlug": "al-ligj-25-2024-siguria-kibernetike",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-11",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -22757,6 +22855,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-MD-LEGEA-48-2023-SECURITATEA-CIBERNETICA",
+      "jurisdiction": "Moldova",
+      "regulator": "Parlamentul Republicii Moldova (Parliament of the Republic of Moldova)",
+      "title": "Law 48/2023 – Cybersecurity (Moldova)",
+      "officialTitle": "Legea nr. 48 din 16.03.2023 privind securitatea cibernetică",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-03-16",
+      "effectiveDate": "2026-01-01",
+      "topic": "Cybersecurity · governance · incident reporting · incident response · critical infrastructure · telecommunications · public administration",
+      "sourceUrl": "https://monitorul.gov.md/ro/monitor/2708",
+      "summary": "Moldova's framework law on the security of network and information systems, partly transposing the NIS2 Directive (EU) 2022/2555. It gives a competent authority designated by the Government the roles of national incident response team and single point of contact (Art. 7) and establishes the Coordinating Council for cybersecurity, a Government cyber incident response centre for state-owned networks and systems (Art. 8), the national cyber crisis management framework and the State register of cyber incidents (Arts. 9-10). Service providers identified by the authority in the critical sectors set by the Government must apply technical and organisational risk-management measures (Art. 11) and notify the authority of incidents with a significant impact within 24 hours, update the notification with an initial assessment within 72 hours and send a report within one month (Art. 12); within 24 hours they must also warn users of significant cyber threats. Public-law legal entities notify through the Government centre. The authority supervises compliance and carries out state inspections of private providers (Arts. 18-19); the law sets no penalties of its own and refers to the legislation on liability (Art. 21).",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "cde11278-8673-4a2a-aa62-ead996d2b0cc",
+      "catalogSlug": "md-legea-48-2023-securitatea-cibernetica",
+      "catalogUpdatedAt": "2026-12-11"
+    },
+    {
       "id": "CYBERLAW-EU-IRIS2-SECURE-CONNECTIVITY-PROGRAMME-2023-588",
       "jurisdiction": "European Union",
       "regulator": "European Parliament and Council of the European Union",
@@ -23074,6 +23198,32 @@
           "change": "Added from the official Benin digital portal; source states the Council of Ministers adopted it on 18 January 2023."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-BY-UKAZ-40-2023-KIBERBEZOPASNOST",
+      "jurisdiction": "Belarus",
+      "regulator": "Президент Республики Беларусь (President of the Republic of Belarus)",
+      "title": "Presidential Decree 40/2023 – Cybersecurity (Belarus)",
+      "officialTitle": "Указ Президента Республики Беларусь от 14 февраля 2023 г. № 40 «О кибербезопасности»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-02-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · incident reporting · public administration",
+      "sourceUrl": "https://pravo.by/document/?guid=12551&p0=P32300040",
+      "summary": "Presidential decree establishing Belarus's national cybersecurity system, coordinated by the Operational and Analytical Centre under the President (OAC). The system comprises the National Cybersecurity and Incident Response Centre, set up within the OAC with the national team CERT.BY, the cybersecurity centres of public bodies and other organisations, an authorised telecommunications operator and the information infrastructure objects. The OAC sets cybersecurity requirements, accredits the centres at least every three years and may order operators to restrict or suspend the communications services of an organisation hit by an incident. The 27 owners of critical information objects listed in Annex 1 (banks, energy, telecommunications, the nuclear power plant) and authorised hosting providers must set up their own cybersecurity centres; the bodies listed by the Council of Ministers set them up or buy their services. Centres inform the National Centre of incidents within one hour of detection, organisations keep incident information for at least one year, and heads of organisations are personally responsible for cybersecurity, with a deputy in charge.",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e16abaae-5363-45b5-8cde-c1bbacd8633a",
+      "catalogSlug": "by-ukaz-40-2023-kiberbezopasnost",
+      "catalogUpdatedAt": "2026-12-11"
     },
     {
       "id": "CYBERSTANDARD-IEC-TS-63074-2023",
@@ -23598,6 +23748,32 @@
       "catalogSlug": "us-fedramp-authorization-act-2022",
       "catalogUpdatedAt": "2026-12-02",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-AD-LLEI-45-2022-MODIFICACIO-CODI-PENAL-2022",
+      "jurisdiction": "Andorra",
+      "regulator": "Consell General (General Council of Andorra)",
+      "title": "Law 45/2022 – Cybercrime offences in the Criminal Code",
+      "officialTitle": "Llei 45/2022, del 22 de desembre, qualificada de modificació de la Llei 9/2005, del 21 de febrer, qualificada del Codi penal",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-12-22",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-45-2022-del-22-de-desembre-qualificada-de-modificacio-de-la-llei-9-2005-del-21-de-febrer-qualificada-del-codi-penal/at_download/PDF",
+      "summary": "Qualified law amending Andorra's Criminal Code to introduce the offences of Directive 2013/40/EU on attacks against information systems and align it with the Budapest Convention on Cybercrime, also implementing Directive (EU) 2019/713 on non-cash payment fraud. It defines computer data and information system (Articles 34 bis and 34 ter of the Code) and rewrites Article 225 of the Code, which punishes with three months to three years' imprisonment illegal access in breach of a security measure, system and data interference, interception of non-public transmissions of computer data and the production or distribution of programs, devices and access codes designed to commit them; the penalty rises to three to six years where the offence targets critical infrastructure or essential public services. It rewrites computer fraud (Article 210) and introduces computer forgery, payment card cloning and the use of false computer data (Articles 446 bis and 447), together with new rules on the online distribution of child sexual abuse material and of intimate images without consent (Articles 157 and 157 ter).",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "cb5f9187-8761-4482-b91c-254037e84c93",
+      "catalogSlug": "ad-llei-45-2022-modificacio-codi-penal-2022",
+      "catalogUpdatedAt": "2026-12-11"
     },
     {
       "id": "CYBERLAW-US-QUANTUM-COMPUTING-CYBERSECURITY-PREPAREDNESS-ACT-2022",
@@ -24725,6 +24901,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-AD-LLEI-22-2022-SEGURETAT-XARXES-SISTEMES-INFORMACIO-2022",
+      "jurisdiction": "Andorra",
+      "regulator": "Consell General (General Council of Andorra)",
+      "title": "Law 22/2022 – Network and information systems security",
+      "officialTitle": "Llei 22/2022, del 9 de juny, de mesures per a la seguretat de les xarxes i dels sistemes d'informació",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-06-09",
+      "effectiveDate": "2024-06-23",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident reporting · incident response · public administration",
+      "sourceUrl": "https://www.consellgeneral.ad/fitxers/documents/lleis-2022/llei-22-2022-del-9-de-juny-de-mesures-per-a-la-seguretat-de-les-xarxes-i-dels-sistemes-d2019informacio",
+      "summary": "Andorra's law on the security of network and information systems (NIS-AD), based on the EU NIS Directive and the NIS2 Directive proposal, which sets cybersecurity obligations for essential and important entities and the national institutional framework. It sets out the tasks of the National Cybersecurity Agency (ANC-AD) and CSIRT-AD, designates the national competent authorities and the identification of critical entities, and requires covered entities to manage risks, appoint an information security officer and report significant incidents to CSIRT-AD (Article 15): an initial notification within 24 hours, a notification within 72 hours of detection and a final report within one month. Fines range from 500 to 15,000 euros for minor infringements, from 15,001 to 30,000 euros for serious ones and from 30,001 to 100,000 euros for very serious ones (Article 36).",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ca8a37e7-c825-43ec-b790-9f47f3b3bdbf",
+      "catalogSlug": "ad-llei-22-2022-seguretat-xarxes-sistemes-informacio-2022",
+      "catalogUpdatedAt": "2026-12-11"
+    },
+    {
       "id": "CYBERSTANDARD-ISO-IEC-27400-2022",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -25788,6 +25990,32 @@
       "catalogRecordId": "3c574a53-4158-5274-bfa2-6f756efb2773",
       "catalogSlug": "iec-81001-5-1-2021",
       "catalogUpdatedAt": "2026-11-25"
+    },
+    {
+      "id": "CYBERLAW-VA-LEGGE-CDLXII-FRODI-MEZZI-PAGAMENTO-2021",
+      "jurisdiction": "Vatican City",
+      "regulator": "Pontifical Commission for Vatican City State",
+      "title": "Law No. CDLXII – Non-cash payment fraud",
+      "officialTitle": "Legge recante norme contro le frodi e le falsificazioni di mezzi di pagamento diversi dai contanti",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-12-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · financial sector",
+      "sourceUrl": "https://vaticanstate.va/phocadownload/leggi-decreti/normativa-penale/N.%20CDLXII%20-%20LEGGE%20FRODI.pdf",
+      "summary": "Law of Vatican City State implementing Directive (EU) 2019/713 on combating fraud and counterfeiting of non-cash means of payment by inserting Articles 263 bis to 263 octies into the Criminal Code. It defines non-cash payment instrument, information system and computer data and punishes with one to two years' imprisonment the fraudulent use, theft, counterfeiting and trafficking of corporeal and non-corporeal payment instruments. It punishes with one to three years' imprisonment fraud related to information systems, that is a transfer of money or monetary value obtained by hindering or interfering with an information system or by altering, deleting or suppressing computer data (Article 263 sexies). It also punishes the making and supplying of devices, computer data and other tools designed to commit these offences (Article 263 septies), raises the penalty to up to five years where the offences are committed by a criminal association and states that the liability of legal persons does not exclude that of natural persons.",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3c90252b-5172-45f2-9d05-dace07087454",
+      "catalogSlug": "va-legge-cdlxii-frodi-mezzi-pagamento-2021",
+      "catalogUpdatedAt": "2026-12-11"
     },
     {
       "id": "CYBERLAW-SC-CYBERCRIMES-RELATED-CRIMES-ACT-2021",
@@ -30421,6 +30649,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-MK-ZAKON-ELEKTRONSKI-DOKUMENTI-DOVERLIVI-USLUGI-2019",
+      "jurisdiction": "North Macedonia",
+      "regulator": "Собрание на Република Северна Македонија",
+      "title": "Law 101/2019 – Electronic identification and trust services",
+      "officialTitle": "Закон за електронски документи, електронска идентификација и доверливи услуги",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-05-16",
+      "effectiveDate": "2026-07-12",
+      "topic": "Cybersecurity · digital identity · certification · incident reporting",
+      "sourceUrl": "https://portal.mdt.gov.mk/post-body-files/zakoni-mdt-file-P8rS.pdf",
+      "summary": "The Law governs in North Macedonia the creation, storage and use of electronic documents, electronic identification and trust services (electronic signatures, seals and time stamps, electronic registered delivery, website authentication and electronic preservation), including in administrative and court proceedings. The Ministry keeps the register of trust service providers and electronic identification schemes and supervises them; non-qualified providers must report the start of their activity within 15 days, qualified providers must register before starting (Art. 24). Providers must take technical and organisational measures to manage risks and prevent security incidents, and notify the competent authorities, immediately and in any case within 24 hours of becoming aware of it, of any security breach with a significant impact on the service or on personal data; where the breach concerns personal data, they inform the Personal Data Protection Agency within 72 hours (Art. 24). The amending law published in Official Gazette No. 135 of 4 July 2025 aligns with Regulation (EU) 2024/1183 and introduces the digital wallet for electronic identity and electronic attestation of attributes, applying from 1 June 2027. Breaches are punishable by fines of up to EUR 10,000 in denar equivalent for qualified providers (Art. 67).",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ff7be593-c80d-51f6-a04d-eca2b5e00064",
+      "catalogSlug": "mk-zakon-elektronski-dokumenti-doverlivi-uslugi-2019",
+      "catalogUpdatedAt": "2026-12-11"
+    },
+    {
       "id": "CYBERSTANDARD-GB-T-22239-2019",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -33805,6 +34059,32 @@
       "catalogSlug": "at-datenschutzgesetz-2018",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-BA-KRIVICNI-ZAKONIK-REPUBLIKE-SRPSKE-2017",
+      "jurisdiction": "Bosnia and Herzegovina",
+      "regulator": "Narodna skupština Republike Srpske (National Assembly of Republika Srpska)",
+      "title": "Republika Srpska Criminal Code – Computer crime",
+      "officialTitle": "Krivični zakonik Republike Srpske – glava XXXII «Krivična djela protiv bezbjednosti kompjuterskih podataka»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2017-06-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · data protection",
+      "sourceUrl": "https://www.tuzilastvobih.gov.ba/files/docs/Krivicni_zakonik_Republike_Srpske_64_17.pdf",
+      "summary": "Chapter XXXII of the Criminal Code of Republika Srpska, one of the two entities of Bosnia and Herzegovina, contains the criminal offences against the security of computer data. It punishes damaging computer data and programs (Art. 407), computer sabotage against the electronic data processing of public bodies, institutions and companies (Art. 408), creating and introducing computer viruses (Art. 409), computer fraud (Art. 410), unauthorised access to a computer, a network or electronic data processing by breaching protection measures, recording or using the data so obtained, and making or selling tools for entering systems (Art. 411), preventing access to a public computer network (Art. 412) and unauthorised use of computer services or networks for gain (Art. 413). Penalties reach ten years' imprisonment for computer fraud above 30,000 convertible marks. Other articles cover unauthorised use of personal data and entry into protected databases (Art. 157), child sexual abuse material, including access through a network (Art. 175), grooming of children through computer networks (Art. 178) and incitement to violence and hatred through computer systems and social networks (Art. 359).",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "634f8d57-9598-4327-99eb-1c08099cdbf9",
+      "catalogSlug": "ba-krivicni-zakonik-republike-srpske-2017",
+      "catalogUpdatedAt": "2026-12-11"
     },
     {
       "id": "CYBERSTANDARD-SAMA-CYBER-SECURITY-FRAMEWORK-2017",
@@ -40751,6 +41031,32 @@
       "catalogUpdatedAt": "2026-11-15"
     },
     {
+      "id": "CYBERLAW-BY-UGOLOVNYY-KODEKS-GLAVA-31-1999",
+      "jurisdiction": "Belarus",
+      "regulator": "Национальное собрание Республики Беларусь (National Assembly of the Republic of Belarus)",
+      "title": "Belarus Criminal Code – Computer crime (ch. 31)",
+      "officialTitle": "Уголовный кодекс Республики Беларусь от 9 июля 1999 г. № 275-З – глава 31 «Преступления против компьютерной безопасности»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1999-07-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · data protection",
+      "sourceUrl": "https://pravo.by/document/?guid=3871&p0=hk9900275",
+      "summary": "Chapter 31 of the Belarusian Criminal Code contains the crimes against computer security. It punishes unauthorised access to computer information by breaching protection systems, committed for personal gain or negligently causing significant harm (Art. 349), the destruction, blocking or modification of computer information and the disruption of systems, networks or storage media causing significant harm (Art. 350), the unauthorised copying, interception or other unlawful acquisition of computer information (Art. 352), the development, use, distribution and sale of malicious programs or special software and hardware designed to break protection or gain unauthorised access (Art. 354), and breaches of the operating rules of a system or network by persons with access to it (Art. 355). Maximum penalties reach ten years' imprisonment where the acts negligently cause an accident, casualties or other grave consequences. Outside the chapter, Article 212 punishes theft of property by modifying computer information (up to twelve years) and Article 203-1 the unlawful collection and disclosure of personal data.",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8f909d12-4820-418d-a5e0-7ba1884ba5b6",
+      "catalogSlug": "by-ugolovnyy-kodeks-glava-31-1999",
+      "catalogUpdatedAt": "2026-12-11"
+    },
+    {
       "id": "CYBERLAW-IL-REGULATION-OF-SECURITY-IN-PUBLIC-BODIES-LAW-1998",
       "jurisdiction": "Israel",
       "regulator": "Knesset",
@@ -41033,6 +41339,32 @@
       "catalogRecordId": "f3cffafa-0d39-4753-b9b6-eb71ea2ca241",
       "catalogSlug": "au-criminal-code-act-1995-computer-offences",
       "catalogUpdatedAt": "2026-12-02"
+    },
+    {
+      "id": "CYBERLAW-AL-KODI-PENAL-KRIMET-KOMPJUTERIKE",
+      "jurisdiction": "Albania",
+      "regulator": "Kuvendi i Republikës së Shqipërisë",
+      "title": "Albanian Criminal Code – Computer crimes",
+      "officialTitle": "Kodi Penal i Republikës së Shqipërisë (ligji nr. 7895, datë 27.1.1995) – veprat penale kompjuterike",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1995-01-27",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://qbz.gov.al/eli/ligj/1995/01/27/7895",
+      "summary": "The Albanian Criminal Code punishes computer crimes through articles inserted mainly by Law No. 10 023 of 27 November 2008. Offences include unauthorised access to a computer system, or access beyond authorisation, by breaching security measures, punishable by a fine or up to three years' imprisonment and by three to ten years for military, national security, public order, civil protection, health or other public-interest systems (Art. 192/b); illegal interception of computer data by technical means (Art. 293/a); damaging, altering or deleting computer data (Art. 293/b); seriously hindering the functioning of a computer system, punishable by three to seven years and up to fifteen years for public-interest systems (Art. 293/c); producing, selling or making available devices, programs, passwords and access codes to commit these offences (Art. 293/ç); computer fraud (Art. 143/b) and computer forgery (Art. 186/a). The Code also punishes child sexual abuse material by any means, including knowingly accessing it, and the use of information technology to ask a child for sexual abuse material depicting that child (Art. 117); the distribution through computer systems of racist or xenophobic material or material denying or justifying genocide and crimes against humanity, and racist threats and insults online (Arts 74/a, 84/a, 119/a and 119/b); and recording and disseminating images and words from private life without consent (Art. 121). Since Law No. 8/2026, unlawful interference with an information system or computer data of critical infrastructure, or causing serious damage, is among the acts committed for terrorist purposes (Art. 230, letter m/1).",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "35f26a9b-a492-5e21-bc8b-5ad872df934a",
+      "catalogSlug": "al-kodi-penal-krimet-kompjuterike",
+      "catalogUpdatedAt": "2026-12-11"
     },
     {
       "id": "CYBERLAW-US-CALEA-1994",
@@ -44677,10 +45009,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-10",
-    "lastChecked": "2026-12-11",
+    "catalogUpdatedAt": "2026-12-11",
+    "lastChecked": "2026-12-12",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-10"
+    "standardsUpdatedAt": "2026-12-11"
   }
 }
