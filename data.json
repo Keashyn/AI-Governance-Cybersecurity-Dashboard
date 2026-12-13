@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-12",
+  "lastChecked": "2026-12-13",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1553,6 +1553,25 @@
     }
   ],
   "items": [
+    {
+      "id": "US-FR-2026-25395",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Securities and Exchange Commission",
+      "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+      "instrumentType": "Proposed Rule",
+      "status": "Proposed",
+      "publicationDate": "2026-12-14",
+      "effectiveDate": "2026-12-14",
+      "topic": "AI · federal rulemaking",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "summary": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified books and records: investment advisers that are registered or required to be registered with the Commission, broker-dealers, security-based swap dealers (\"SBSDs\"), major security-based swap participants (\"MSBSPs\"), municipal advisors, and nationally recognized statistical rating organizations (\"NRSROs\") (together, \"covered entities\"). Specifically, we propose amendments to the recor",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
     {
       "id": "US-FR-2026-25225",
       "jurisdiction": "United States · Federal",
@@ -16715,7 +16734,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d7c8dd28-3abf-4ffa-9c29-7e075af5cbed",
       "catalogSlug": "mc-loi-1565-protection-donnees-personnelles-2024",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-12",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -22570,6 +22589,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-GD-DATA-PROTECTION-ACT-2023",
+      "jurisdiction": "Grenada",
+      "regulator": "Parliament of Grenada",
+      "title": "Data Protection Act 2023 (Grenada)",
+      "officialTitle": "Data Protection Act, 2023",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Enacted",
+      "publicationDate": "",
+      "adoptedDate": "2023-05-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection",
+      "sourceUrl": "https://laws.gov.gd/index.php/acts/971-act-no-1-of-2023-data-protection-2023/download",
+      "summary": "It is Grenada's general law on the protection of personal data processed by public and private bodies, which establishes the Information Commission as the supervisory authority. It sets the processing principles (consent, notice and choice, disclosure, security, retention, data integrity and access), the conditions for sensitive personal data and data subjects' rights of access and rectification. The security principle requires data users to protect personal data against loss, misuse, modification, unauthorised or accidental access or disclosure, alteration and destruction and to obtain technical and organisational guarantees from data processors. The Commission investigates complaints, may issue information and enforcement notices and enter premises under a warrant; the Act protects whistleblowers. Offences with no specific penalty are punishable by fines of up to 100,000 Eastern Caribbean dollars or up to five years' imprisonment and, for bodies corporate, up to 500,000 dollars (s. 42); unlawful processing of sensitive personal data by up to 200,000 dollars or two years (s. 21); the Act does not require personal data breaches to be notified.",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "06d7313c-4fbe-409b-8129-4125bf0dac02",
+      "catalogSlug": "gd-data-protection-act-2023",
+      "catalogUpdatedAt": "2026-12-12"
+    },
+    {
       "id": "CYBERSTANDARD-CH-IKT-MINIMALSTANDARD",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -23830,6 +23875,32 @@
       "catalogSlug": "ne-loi-2022-59-protection-donnees",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-HN-CNBS-NORMAS-GESTION-TI-CIBERSEGURIDAD-2022",
+      "jurisdiction": "Honduras",
+      "regulator": "Comisión Nacional de Bancos y Seguros (CNBS)",
+      "title": "CNBS – IT, cybersecurity and continuity rules (2022)",
+      "officialTitle": "Normas para la Gestión de Tecnologías de Información, Ciberseguridad y Continuidad del Negocio",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-12-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · supply chain",
+      "sourceUrl": "https://circulares.cnbs.gob.hn/Archivo/Viewer/2520/025-2022%20NORMAS%20GESTION%20TECNOLOGIAS%20INFORMACION.pdf",
+      "summary": "The rules of the National Banking and Insurance Commission (CNBS), approved by Resolution GRD No. 793/16-12-2022, govern the management of information technology, information security, cybersecurity and business continuity at supervised institutions and financial groups. Institutions must have governance and a management framework for information security and cybersecurity, with a function independent of the IT area led by a specialised executive (Arts. 17-20), manage cybersecurity along the identify, protect, detect, respond and recover functions (Art. 19), have security assessments and penetration tests carried out by third parties (Art. 24), govern IT outsourcing, notifying significant outsourcing to the CNBS 30 days in advance (Arts. 10-16), keep tested business continuity plans (Arts. 25-38) and retain access logs for five years (Arts. 42-43). Information security and cybersecurity incidents that significantly affect the confidentiality, integrity or availability of information must be notified to the CNBS in three stages: a first communication within two hours of identification, a preliminary report within two business days, updated every five business days, and a final report within 15 business days of resolution (Art. 21); incidents that significantly affect business continuity must be notified within two business days (Art. 37).",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3fd3429c-fe00-4e48-8693-951a2189c226",
+      "catalogSlug": "hn-cnbs-normas-gestion-ti-ciberseguridad-2022",
+      "catalogUpdatedAt": "2026-12-12"
     },
     {
       "id": "CYBERLAW-SI-ZVOP-2-VARSTVO-OSEBNIH-PODATKOV-2022",
@@ -27955,7 +28026,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5f9986be-da93-4c2c-8f08-a640cff87d64",
       "catalogSlug": "mc-ordonnance-8504-amsn-2021",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-12",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -34495,7 +34566,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4d554acd-91ae-473e-8462-e9b0577f1df2",
       "catalogSlug": "mc-loi-1435-criminalite-technologique-2016",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-12",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -35441,6 +35512,32 @@
       "catalogRecordId": "131408a8-407b-5949-b292-7a2411fe5f5d",
       "catalogSlug": "eu-psd2-directive-2015-2366",
       "catalogUpdatedAt": "2026-11-16"
+    },
+    {
+      "id": "CYBERLAW-BO-DS-2514-AGETIC-CGII-2015",
+      "jurisdiction": "Bolivia",
+      "regulator": "Órgano Ejecutivo del Estado Plurinacional de Bolivia (Presidente en Consejo de Ministros)",
+      "title": "SD 2514/2015 – AGETIC and incident centre (CGII)",
+      "officialTitle": "Decreto Supremo N° 2514 – Creación de la Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación (AGETIC)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2015-09-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · incident response · incident reporting · governance",
+      "sourceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/153315",
+      "summary": "The supreme decree establishes the Electronic Government and Information and Communication Technologies Agency (AGETIC), a decentralised public body under the Ministry of the Presidency, and within it the Computer Incident Management Centre (CGII). AGETIC sets technical information security guidelines for public bodies, coordinates computer incident management with them and is the international focal point for public sector information security (Art. 7). The CGII sets incident management policies and guidelines for Institutional Information Security Plans, monitors government websites, assesses and, after notice, tests the security of public bodies' systems, alerts them to incidents and vulnerabilities and coordinates the response with similar bodies abroad (Art. 8). The IT security officers of all public sector bodies must report computer incidents to the CGII within 24 hours of becoming aware of them, provide the necessary information and prepare their Institutional Information Security Plan (Art. 17); each body appoints an IT security officer (Art. 18).",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f134efe8-3787-41b8-9f9f-c2a98d47cf59",
+      "catalogSlug": "bo-ds-2514-agetic-cgii-2015",
+      "catalogUpdatedAt": "2026-12-12"
     },
     {
       "id": "CYBERLAW-LA-LAW-PREVENTION-COMBATING-CYBER-CRIME-2015",
@@ -36574,6 +36671,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-BO-DS-1793-REGLAMENTO-TIC-2013",
+      "jurisdiction": "Bolivia",
+      "regulator": "Órgano Ejecutivo del Estado Plurinacional de Bolivia (Presidente en Consejo de Ministros)",
+      "title": "SD 1793/2013 – ICT and digital signature regulation",
+      "officialTitle": "Reglamento a la Ley N° 164, de 8 de agosto de 2011, para el Desarrollo de Tecnologías de Información y Comunicación (Decreto Supremo N° 1793)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2013-11-13",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · public administration · certification · data protection",
+      "sourceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/143777",
+      "summary": "The supreme decree approves the regulation under Law No. 164 on the development of information and communication technologies, which applies to those carrying out activities or providing services in digital certification, e-government, free software, email and digital documents and signatures. It defines information technology security and information security (Art. 3) and requires public bodies to promote IT security to protect data in their systems through their own contingency plans (Art. 8). It regulates digital certificates and signatures and certification entities, which are authorised by the ATT and may be audited by it on their security plans; a certificate is also revoked when the ATT finds technical breaches of the entity's security system (Arts. 24-55, in particular Arts. 31 and 46). Article 56 sets the rules on the processing of personal data in the public and private sectors: express and informed consent, a ban on using data for other purposes or disclosing them to third parties without consent or a court order, and a duty for the controller to adopt technical and organisational measures that guarantee data security and prevent alteration, loss and unauthorised processing. The regulation also covers commercial communications by email (Art. 57) and e-commerce (Arts. 58-59).",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "71dea49d-f641-4ee9-8646-ffc72d8aa9a2",
+      "catalogSlug": "bo-ds-1793-reglamento-tic-2013",
+      "catalogUpdatedAt": "2026-12-12"
+    },
+    {
       "id": "CYBERLAW-AG-ELECTRONIC-CRIMES-ACT-2013",
       "jurisdiction": "Antigua and Barbuda",
       "regulator": "Parliament of Antigua and Barbuda",
@@ -36737,6 +36860,32 @@
       "catalogSlug": "eu-directive-attacks-information-systems-2013-40",
       "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-HN-LEY-FIRMAS-ELECTRONICAS-2013",
+      "jurisdiction": "Honduras",
+      "regulator": "Congreso Nacional de Honduras",
+      "title": "Ley sobre Firmas Electrónicas",
+      "officialTitle": "Ley sobre Firmas Electrónicas",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2013-07-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification",
+      "sourceUrl": "https://tsc.gob.hn/biblioteca/index.php/leyes/521-ley-sobre-firmas-electronicas",
+      "summary": "The law recognises and regulates the use of electronic signatures in data messages, giving them the same legal validity and effect as a handwritten signature when they meet the legal requirements. It defines electronic signature, advanced electronic signature (certified by an accredited provider and created by means under the holder's sole control, so that any later change can be detected), certificate and certification authority (Art. 3); electronic documents with the status of public instruments must be signed with an advanced electronic signature (Art. 7). A signature is reliable if its creation data belong only to the signatory and are under the signatory's sole control, if it can be verified and if any later alteration can be detected (Art. 8). The branches of the State and public bodies may use electronic signatures internally and with private parties (Art. 5). Certification authorities are authorised and supervised by the Directorate-General for Intellectual Property, which may carry out technical audits, revoke authorisations and impose penalties up to fines equal to 2,000 monthly minimum wages (Arts. 24 and 26); a certificate must be revoked, among other cases, if the authority's private key or its security system has been compromised (Art. 20).",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8e3b0812-ae04-43e6-94ec-78c05817952d",
+      "catalogSlug": "hn-ley-firmas-electronicas-2013",
+      "catalogUpdatedAt": "2026-12-12"
     },
     {
       "id": "CYBERLAW-CN-TELECOM-INTERNET-USER-PERSONAL-INFORMATION-PROVISIONS-2013",
@@ -37355,6 +37504,32 @@
       "catalogRecordId": "fba63850-18a7-5dc7-bc15-fb116b8434dc",
       "catalogSlug": "kr-pipa-enforcement-decree-2011",
       "catalogUpdatedAt": "2026-11-30"
+    },
+    {
+      "id": "CYBERLAW-BO-LEY-164-TELECOMUNICACIONES-TIC-2011",
+      "jurisdiction": "Bolivia",
+      "regulator": "Asamblea Legislativa Plurinacional de Bolivia",
+      "title": "Law 164/2011 – Telecommunications and ICT",
+      "officialTitle": "Ley General de Telecomunicaciones, Tecnologías de Información y Comunicación (Ley N° 164)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011-08-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · digital identity · public administration · data protection",
+      "sourceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/139394",
+      "summary": "The law sets the general regime for telecommunications, information and communication technologies (ICT) and postal services in Bolivia and their regulatory system, entrusted to the Telecommunications and Transport Regulatory and Oversight Authority (ATT). Public network operators and service providers must guarantee the inviolability and secrecy of communications and protect users' personal data and privacy (Arts. 54, 56 and 59); personal email is treated as postal correspondence, with protection covering its creation, transmission, receipt and storage (Art. 89). Title IV promotes e-government and free software \"within the framework of sovereignty and national security\" (Arts. 75-77) and gives legal and evidential validity to digital documents, electronic data messages and digital signatures (Art. 78); the ATT authorises and supervises certification entities and the Agency for the Development of the Information Society (ADSIB) provides certification for the public sector (Arts. 81-83). The regulation on digital signatures must also cover publicity, security and integrity in their use and the processing of personal data (Art. 84). The ATT imposes warnings, seizures, fines and temporary disqualifications (Arts. 92-100).",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "032692e0-d6b2-43ec-ada3-1fbb796ba105",
+      "catalogSlug": "bo-ley-164-telecomunicaciones-tic-2011",
+      "catalogUpdatedAt": "2026-12-12"
     },
     {
       "id": "CYBERLAW-HU-INFOTV-2011-112",
@@ -40171,6 +40346,58 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-BS-ELECTRONIC-COMMUNICATIONS-TRANSACTIONS-ACT-2003",
+      "jurisdiction": "The Bahamas",
+      "regulator": "Parliament of The Bahamas",
+      "title": "Electronic Communications and Transactions Act 2003 (Bahamas)",
+      "officialTitle": "Electronic Communications and Transactions Act (Ch. 337A)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2003-04-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity",
+      "sourceUrl": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0004/2003-0004_1.pdf",
+      "summary": "It is the Bahamian law giving legal effect to electronic communications, electronic writing and signatures, original information in electronic form and contracts concluded electronically. It governs the retention and admissibility in evidence of electronic communications, their attribution to the originator and acknowledgement of receipt. Part III exempts intermediaries that only provide access to third-party information from liability, with no general duty to monitor, but requires them to remove unlawful information they know of and to notify the police; the Minister may approve binding codes of conduct and standards for intermediaries and e-commerce service providers. The Act also sets up an E-Commerce Advisory Board.",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8bea1d5c-a184-4dff-8a5e-ab34783f95a7",
+      "catalogSlug": "bs-electronic-communications-transactions-act-2003",
+      "catalogUpdatedAt": "2026-12-12"
+    },
+    {
+      "id": "CYBERLAW-BS-COMPUTER-MISUSE-ACT-2003",
+      "jurisdiction": "The Bahamas",
+      "regulator": "Parliament of The Bahamas",
+      "title": "Computer Misuse Act 2003 (The Bahamas)",
+      "officialTitle": "Computer Misuse Act (Ch. 107A)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2003-04-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0002/2003-0002_1.pdf",
+      "summary": "It is the Bahamian law protecting programs and data held in computers against unauthorised access and modification. It punishes unauthorised access, access with intent to commit further offences, unauthorised modification of computer contents, unauthorised use of computer services and interception of computer functions, obstruction of the use of a computer and unauthorised disclosure of passwords and access codes. Penalties rise to a fine of 100,000 dollars or 20 years' imprisonment when the offence involves a protected computer, used for security, defence or international relations, communications, banking and financial services, public utilities, transport or emergency services. The police may arrest without warrant, seize data and, under a warrant and with the Attorney-General's consent, access computers, search them for data and require decryption information.",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "67449182-6edd-4d8b-b9e2-dd43e042f254",
+      "catalogSlug": "bs-computer-misuse-act-2003",
+      "catalogUpdatedAt": "2026-12-12"
+    },
+    {
       "id": "CYBERLAW-US-HIPAA-SECURITY-RULE-2003",
       "jurisdiction": "United States · Federal",
       "regulator": "U.S. Department of Health and Human Services (HHS)",
@@ -41207,6 +41434,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-BO-LEY-1768-CODIGO-PENAL-DELITOS-INFORMATICOS-1997",
+      "jurisdiction": "Bolivia",
+      "regulator": "Congreso Nacional de Bolivia",
+      "title": "Law 1768/1997 – Computer crimes (Criminal Code)",
+      "officialTitle": "Ley de Modificaciones al Código Penal (Ley N° 1768) – delitos informáticos",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1997-03-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/22174",
+      "summary": "Law No. 1768 of 1997 amends Bolivia's Criminal Code and adds Chapter XI of Title XII of Book Two, \"Computer crimes\", with two offences. Article 363 bis punishes with one to five years' imprisonment and a fine of 60 to 200 days anyone who, to obtain an undue benefit for themselves or others, manipulates the processing or transfer of computer data leading to an incorrect result, or prevents a process whose result would have been correct, thereby causing a transfer of assets to the detriment of a third party; the penalty rises to three to ten years where there are multiple victims (Art. 346 bis). Article 363 ter punishes with community service of up to one year or a fine of up to 200 days anyone who without authorisation seizes, accesses, uses, modifies, deletes or disables data stored in a computer or on any computer medium, causing harm to the holder of the information.",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a593e0e6-6177-4221-818d-e62c82eb16f0",
+      "catalogSlug": "bo-ley-1768-codigo-penal-delitos-informaticos-1997",
+      "catalogUpdatedAt": "2026-12-12"
+    },
+    {
       "id": "CYBERLAW-RU-UGOLOVNYY-KODEKS-GLAVA-28-1996",
       "jurisdiction": "Russia",
       "regulator": "Федеральное Собрание Российской Федерации",
@@ -41884,6 +42137,32 @@
       "catalogRecordId": "75e03bfe-c7cb-453b-9be6-62361b8ffc08",
       "catalogSlug": "at-strafgesetzbuch-computerstrafrecht",
       "catalogUpdatedAt": "2026-11-15"
+    },
+    {
+      "id": "CYBERLAW-GT-CODIGO-PENAL-1973-DELITOS-INFORMATICOS",
+      "jurisdiction": "Guatemala",
+      "regulator": "Congreso de la República de Guatemala",
+      "title": "Criminal Code (GT) – Computer crime",
+      "officialTitle": "Código Penal (Decreto Número 17-73) – disposiciones sobre delitos informáticos",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1973-07-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://mcd.gob.gt/wp-content/uploads/2013/07/Actualizaci%C3%B3n_del_Codigo_Penal_Decreto_17-73.pdf",
+      "summary": "Guatemala's 1973 Criminal Code contains its computer crime provisions in Articles 274 A to 274 G, added by Decree 33-96. It punishes anyone who destroys, erases or disables computer records, with the penalty increased by one third for information needed to provide a public service or for an official record (Art. 274 A, six months to four years' imprisonment and a fine), anyone who alters, erases or disables computer instructions or programs (Art. 274 B), anyone who copies computer programs without the author's authorisation (Art. 274 C), anyone who creates a database or computer record with data that may affect people's privacy (Art. 274 D), anyone who uses computer records or programs to conceal, alter or distort information needed for a business activity, owed to the State or in financial statements (Art. 274 E, one to five years' imprisonment), anyone who without authorisation uses another person's computer records or enters their database or electronic files by any means (Art. 274 F, six months to two years) and anyone who distributes or circulates destructive programs or instructions (Art. 274 G). Other provisions punish unauthorised access to communications or sexual data stored on computer media and their dissemination (Art. 190) and the production, dissemination and possession of child sexual abuse material (Arts. 193 Ter, 195 Bis and 195 Ter).",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "5757e03e-0fff-4ba1-a288-c0918609fcbc",
+      "catalogSlug": "gt-codigo-penal-1973-delitos-informaticos",
+      "catalogUpdatedAt": "2026-12-12"
     },
     {
       "id": "CYBERLAW-JP-INFORMATION-PROCESSING-PROMOTION-ACT-1970",
@@ -44105,6 +44384,32 @@
       "catalogUpdatedAt": "2026-12-08"
     },
     {
+      "id": "CYBERLAW-ME-KRIVICNI-ZAKONIK-GLAVA-28-2003",
+      "jurisdiction": "Montenegro",
+      "regulator": "Skupština Republike Crne Gore (Parliament of the Republic of Montenegro)",
+      "title": "Montenegro Criminal Code – Computer crime (ch. 28)",
+      "officialTitle": "Krivični zakonik Crne Gore – Glava dvadeset osma «Krivična djela protiv bezbjednosti računarskih podataka»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · data protection",
+      "sourceUrl": "https://www.gov.me/dokumenta/c4dcee51-ee88-430f-a8db-de91f38eadc4",
+      "summary": "Chapter 28 of Montenegro's Criminal Code contains the criminal offences against the security of computer data. It punishes damaging computer data and programs (Art. 349), interfering with a computer system, with one to eight years' imprisonment where data and programs important to state bodies, public services or companies are concerned (Art. 350), creating and introducing malicious computer programs (Art. 351), computer fraud, up to twelve years where the gain exceeds €30,000 (Art. 352), unauthorised access to a computer system and unauthorised interception of non-public computer data (Art. 353) and producing, selling and possessing devices, programs and access codes intended for these offences (Art. 354); Articles 355 and 356 are repealed. Outside the chapter, the Code punishes the unlawful collection and use of personal data and identity theft (Art. 176), the non-consensual dissemination of sexually explicit images, including through information and communication technologies (Art. 175a), child pornography (Art. 211), grooming of children through information and communication technologies (Art. 211b), the dissemination of racist material through computer systems (Art. 443(4)) and, as terrorism, the destruction of infrastructure including information systems (Art. 447).",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "40b8ea4f-81a9-4fc3-a2ef-32265827641e",
+      "catalogSlug": "me-krivicni-zakonik-glava-28-2003",
+      "catalogUpdatedAt": "2026-12-12"
+    },
+    {
       "id": "CYBERLAW-LS-DATA-PROTECTION-ACT-2011",
       "jurisdiction": "Lesotho",
       "regulator": "Parliament of Lesotho",
@@ -45009,10 +45314,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-11",
-    "lastChecked": "2026-12-12",
+    "catalogUpdatedAt": "2026-12-12",
+    "lastChecked": "2026-12-13",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-11"
+    "standardsUpdatedAt": "2026-12-12"
   }
 }
