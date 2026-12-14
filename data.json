@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-13",
+  "lastChecked": "2026-12-14",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -16870,7 +16870,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "6c796429-a0e1-40c4-af04-5566d89bf5b3",
       "catalogSlug": "eu-eudi-wallet-integrity-core-functionalities-2024-2979",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-13"
     },
     {
       "id": "CYBERLAW-EU-EUDI-WALLET-CERTIFICATION-2024-2981",
@@ -23476,7 +23476,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "5a1ee87f-b389-538c-a40f-a071eaacaeef",
       "catalogSlug": "nist-ai-rmf-1-0",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-13"
     },
     {
       "id": "CYBERSTANDARD-MITRE-CAPEC",
@@ -30717,7 +30717,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ce12b8b3-3751-4183-9d2f-69946c508a6f",
       "catalogSlug": "eu-cyber-sanctions-decision-cfsp-2019-797",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-13"
     },
     {
       "id": "CYBERLAW-MK-ZAKON-ELEKTRONSKI-DOKUMENTI-DOVERLIVI-USLUGI-2019",
@@ -34405,7 +34405,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "1a2b008f-c7e3-5bde-9967-61630ef95587",
       "catalogSlug": "eu-mdr-regulation-2017-745",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2026-12-13"
     },
     {
       "id": "CYBERLAW-EU-IVDR-REGULATION-2017-746",
@@ -35458,7 +35458,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "db4dff68-757e-56f3-baef-3676608cc37f",
       "catalogSlug": "us-cybersecurity-information-sharing-act-2015",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-13",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -45314,10 +45314,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-12",
-    "lastChecked": "2026-12-13",
+    "catalogUpdatedAt": "2026-12-13",
+    "lastChecked": "2026-12-14",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-12"
+    "standardsUpdatedAt": "2026-12-13"
   }
 }
