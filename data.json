@@ -1561,14 +1561,18 @@
       "instrumentType": "Proposed Rule",
       "status": "Proposed",
       "publicationDate": "2026-12-14",
-      "effectiveDate": "2026-12-14",
+      "effectiveDate": "—",
       "topic": "AI · federal rulemaking",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
-      "summary": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified books and records: investment advisers that are registered or required to be registered with the Commission, broker-dealers, security-based swap dealers (\"SBSDs\"), major security-based swap participants (\"MSBSPs\"), municipal advisors, and nationally recognized statistical rating organizations (\"NRSROs\") (together, \"covered entities\"). Specifically, we propose amendments to the recor",
+      "summary": "The SEC proposes changes to investment adviser and other covered entities’ recordkeeping rules, including a safe harbor for specified off-channel communications. The proposal also requests comment on records of AI-generated communications and interactions involving robo-advisers or AI agents. Published 14 December 2026; comments are due 12 February 2027. Proposed only; no effective date is set.",
       "history": [
         {
           "date": "2026-12-13",
           "change": "Added from the Federal Register’s public API."
+        },
+        {
+          "date": "2026-12-14",
+          "change": "Official-source correction: removed the publication date from effectiveDate because this is a proposed rule and no effective date is set; clarified the proposed AI-related recordkeeping questions and 12 February 2027 comment deadline from the Federal Register notice."
         }
       ]
     },
@@ -16494,7 +16498,7 @@
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2024-12-16",
-      "effectiveDate": "2026-01-01",
+      "effectiveDate": "2025-01-01",
       "topic": "Cybersecurity · artificial intelligence · data protection · public administration · governance",
       "sourceUrl": "https://vaticanstate.va/phocadownload/leggi-decreti/normativa-generale/N.%20DCCII%20-%2020241216.pdf",
       "summary": "Decree promulgating Vatican City State's first guidelines on artificial intelligence, setting general principles for an ethical, transparent and human-centred use of AI systems and models by the Governorate. The guidelines require AI systems to be developed and applied in a way that safeguards the security of the State and the protection of personal data (Article 3) and prohibit, among other things, the use of AI to undermine the security of the State and public order, for subliminal manipulation or with discriminatory effects (Article 4). They set principles by subject: data processing in line with the personal data protection regulation, health, copyright (with the obligation to label generated content with the acronym \"IA\"), cultural heritage, infrastructure, administrative procedures, employment and judicial activity, where the decision remains reserved to the judge. The use of AI for the security and cybersecurity of the State will be governed by an implementing regulation (Article 13); a five-member Commission on Artificial Intelligence, including two officials of the Directorate of Telecommunications and Information Systems, prepares the implementing rules and monitors application (Article 14).",
@@ -16502,6 +16506,10 @@
         {
           "date": "2026-12-12",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-14",
+          "change": "Official-source correction: effective date corrected to 1 January 2025. Article 2 of Decree No. DCCII states it enters into force on that date."
         }
       ],
       "catalogSource": "Cybersecurity Database",
