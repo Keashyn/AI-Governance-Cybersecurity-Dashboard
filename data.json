@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-15",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1700,6 +1700,32 @@
           "change": "Added from the Federal Register’s public API."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-MY-CYBERCRIMES-ACT-2026",
+      "jurisdiction": "Malaysia",
+      "regulator": "Parliament of Malaysia",
+      "title": "Malaysia – Cybercrimes Act 2026",
+      "officialTitle": "Cybercrimes Act 2026 (Act 889)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Enacted",
+      "publicationDate": "",
+      "adoptedDate": "2026-12-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure · digital identity",
+      "sourceUrl": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf",
+      "summary": "The Act replaces the Computer Crimes Act 1997 (Act 563) with a cybercrime framework modelled on the Budapest Convention. It criminalises unauthorised access to a computer system (up to 3 years, and up to 7 where it is meant to commit further offences), illegal interception, data and system interference, misuse of devices and credentials, computer-related forgery and fraud (up to 10 years or one million ringgit), offences relating to the national digital identity service, wrongful communication of passwords, identity theft, the dissemination of content generated or manipulated by computer for criminal purposes and the dissemination of intimate images (sections 10-24). Penalties rise, up to 40 years where life is lost, when the offence affects a national critical information infrastructure under the Cyber Security Act 2024 (section 25). It gives investigators powers of search and seizure, expedited preservation and disclosure of data, real-time collection of traffic data and interception of content data (sections 28-41). It requires service providers to prevent their services from being used for cybercrime and allows the Minister to order the retention of non-content data (sections 51-52). It sets up a Committee on Combating Cybercrimes chaired by the Chief Secretary to the Government (section 4) and also applies to acts committed abroad involving Malaysian systems or citizens (section 2).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4ce2f176-d78e-4a9f-9c66-9f9eb8529623",
+      "catalogSlug": "my-cybercrimes-act-2026",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-DE-GESETZ-STAERKUNG-CYBERSICHERHEIT-2026",
@@ -13697,6 +13723,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-CR-DECRETO-45061-MICITT-GOBERNANZA-CIBERSEGURIDAD-2025",
+      "jurisdiction": "Costa Rica",
+      "regulator": "Presidencia de la República y Ministerio de Ciencia, Innovación, Tecnología y Telecomunicaciones (Presidency of the Republic and MICITT)",
+      "title": "Decree 45061-MICITT – Cybersecurity governance",
+      "officialTitle": "Decreto Ejecutivo N.º 45061-MICITT, Reglamento para la Gobernanza en Ciberseguridad y la Resiliencia Cibernética de las Instituciones Gubernamentales y derogatoria del Decreto Ejecutivo N.º 37052-MICIT",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-06-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident reporting · incident response · public administration · critical infrastructure",
+      "sourceUrl": "https://www.imprentanacional.go.cr/pub/2025/06/26/ALCA78_26_06_2025.pdf",
+      "summary": "The decree sets the governance framework for cybersecurity and cyber resilience of Costa Rica's central administration and replaces the 2012 decree that created CSIRT-CR. It entrusts the Cybersecurity Directorate of the Ministry of Science, Innovation, Technology and Telecommunications (MICITT) with national coordination and with identifying the State's critical information infrastructure (Art. 4), with two departments: CSIRT-CR, which responds to incidents affecting public institutions and critical infrastructure operators (Art. 8), and SOC-CR, which monitors the networks of the institutions it covers around the clock (Art. 9). The heads of the central administration must appoint responsible officers, adopt policies and plans for cyber risk management, business continuity and recovery, apply MICITT's technical measures and report to CSIRT-CR within 24 hours of detection any incident that compromises or may compromise services, systems or data, or the security of critical infrastructure or essential services (Arts. 12 and 14). The Directorate applies a cyber maturity assessment model that is mandatory for the central administration (Art. 15); the decree urges the decentralised administration and the other branches of the State to apply the same measures.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c42d2206-c9b7-49c1-98fd-0f291e4a1aa0",
+      "catalogSlug": "cr-decreto-45061-micitt-gobernanza-ciberseguridad-2025",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-FI-LAKI-310-2025-KRIITTINEN-INFRASTRUKTUURI",
       "jurisdiction": "Finland",
       "regulator": "Eduskunta (Parliament of Finland)",
@@ -21781,6 +21833,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-CR-DECRETO-44196-MSP-MICITT-CIBERSEGURIDAD-5G-2023",
+      "jurisdiction": "Costa Rica",
+      "regulator": "Presidencia de la República, Ministerio de Seguridad Pública y MICITT (Presidency of the Republic, Ministry of Public Security and MICITT)",
+      "title": "Decree 44196-MSP-MICITT – 5G network cybersecurity",
+      "officialTitle": "Decreto Ejecutivo N.º 44196-MSP-MICITT, Reglamento sobre medidas de ciberseguridad aplicables a los servicios de telecomunicaciones basados en la tecnología de quinta generación móvil (5G) y superiores",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-08-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · supply chain · critical infrastructure · certification",
+      "sourceUrl": "https://www.imprentanacional.go.cr/pub/2023/08/31/ALCA166_31_08_2023.pdf",
+      "summary": "The regulation sets cybersecurity measures for operating 5G and later telecommunications networks and services in Costa Rica, to protect users' privacy, the secrecy of communications and national security. It identifies nine national risks in five scenarios, including dependence on a single supplier and interference by States through the supply chain (Art. 4). Operators must adopt ISO/IEC 27001, 27002, 27003 and 27011 and the SCS 9001 supply chain security standard (Art. 6), analyse and manage network risks, undergo cybersecurity audits and report the results to the sector authorities within ten business days, control their supply chain and use at least two different equipment suppliers (Arts. 7-9). High risk is defined as relying on a single supplier, on suppliers with unresolved incidents reported by CSIRT-CR, subject to pressure or direction from a foreign government that can require them to hand over users' data without a transparent legal process, headquartered in a country that has not consented to be bound by the Budapest Convention, or not meeting the required standards (Art. 10). An operator that identifies a high-risk parameter must inform the Telecommunications Superintendency (SUTEL) within three days, may not use that equipment in critical network elements (core, control and management systems, access network near national security sites and essential services) and must replace it within five years at most (Art. 11).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9162e6c2-0e15-4a04-979c-35115c4445ff",
+      "catalogSlug": "cr-decreto-44196-msp-micitt-ciberseguridad-5g-2023",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-RU-POLOZHENIE-BANKA-ROSSII-821-P-2023",
       "jurisdiction": "Russia",
       "regulator": "Банк России",
@@ -21805,6 +21883,32 @@
       "catalogRecordId": "990361c8-f0c4-4a39-b77a-fc3239deb7f1",
       "catalogSlug": "ru-polozhenie-banka-rossii-821-p-2023",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-GY-ELECTRONIC-COMMUNICATIONS-TRANSACTIONS-ACT-2023",
+      "jurisdiction": "Guyana",
+      "regulator": "National Assembly of Guyana",
+      "title": "Act No. 12 of 2023 – Electronic communications and transactions",
+      "officialTitle": "Electronic Communications and Transactions Act 2023 (Act No. 12 of 2023)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-08-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cybercrime",
+      "sourceUrl": "https://parliament.gov.gy/publications/acts-of-parliament/electroniccommunicationsandtransactionsact12of2023",
+      "summary": "The Act gives legal effect to electronic communications, records, contracts and signatures in Guyana and regulates electronic security procedure providers, intermediaries and fraud involving cards and electronic fund transfers. Electronic communications and records may not be denied effect solely because they are electronic (ss. 7-8) and are admissible in evidence (s. 18); a secure electronic signature must be unique to the signatory, under the signatory's sole control and linked to the data so that any change is detectable (s. 31). The Minister designates a Certifying Authority that registers, accredits and audits providers of electronic security procedures such as certificates and key pairs (ss. 35-36); providers issuing qualified procedures must be registered (s. 38), must operate a secure directory of holders and an immediate revocation service (s. 50) and may be audited (s. 45). Part IX punishes payment card fraud and electronic fund transfers made using another person's personal or financial data or by impersonation (ss. 61-77, in particular s. 72), including when committed abroad (s. 80); company officers are liable for offences they authorised (s. 81).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f2ca00d4-4927-4f90-b4ae-7fe359e8468d",
+      "catalogSlug": "gy-electronic-communications-transactions-act-2023",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-GY-DATA-PROTECTION-ACT-2023",
@@ -22501,6 +22605,32 @@
       "catalogRecordId": "249941aa-17b7-5e06-9472-faef96eca500",
       "catalogSlug": "eu-mica-regulation-2023-1114",
       "catalogUpdatedAt": "2026-11-16"
+    },
+    {
+      "id": "CYBERLAW-VE-SUDEBAN-CIRCULAR-NOTIFICACION-FALLAS-INCIDENCIAS-2023",
+      "jurisdiction": "Venezuela",
+      "regulator": "Superintendencia de las Instituciones del Sector Bancario (SUDEBAN)",
+      "title": "SUDEBAN Circ. 03325/2023 – Failure and incident reporting",
+      "officialTitle": "Circular SIB-II-GGIR-GRT-GGR-GNP-03325 relativa a la notificación de fallas o incidencias que produzcan interrupción en los medios electrónicos de pagos",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-05-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting",
+      "sourceUrl": "https://sudeban.gob.ve/wp-content/uploads/NORMAS_PRUDENCIALES/26-LA-ADECUADA-TECNOLOGIA-DE-LA-INFORMACION/26-11-CC-SIB-II-GGIR-GIT-GGR-GNP-03325.pdf",
+      "summary": "Circular of the Venezuelan banking supervisor requiring banks, card issuers and operators and interbank networks to notify it immediately of any failure or incident that fully or partly interrupts services to customers or the availability of electronic channels and payment means. These include points of sale, mobile payments, internet and mobile banking, biometric payments, ATMs and interactive voice response (IVR), as well as branch and counter services. Notification must be immediate, to the Superintendency's e-mail addresses given in the circular; technological or information security incidents must also be recorded promptly in the tool designated by the Superintendency. If a failure lasts more than twenty minutes, the institution must inform customers through its own channels (website, social media). Once the failure is resolved, a report on its causes, the services affected, the duration of the interruption and the corrective measures must be sent to the Superintendency within 72 hours; breaches are sanctioned under the Law on Banking Sector Institutions.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "fba5d65b-9c4a-43ac-9c64-437478539c3d",
+      "catalogSlug": "ve-sudeban-circular-notificacion-fallas-incidencias-2023",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-CN-MICRON-CYBERSECURITY-REVIEW-2023",
@@ -25280,6 +25410,32 @@
           "change": "Added from the official Ministry of Justice law record, which lists the regulation as in force."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-CR-DIRECTRIZ-133-MP-MICITT-CIBERSEGURIDAD-SECTOR-PUBLICO-2022",
+      "jurisdiction": "Costa Rica",
+      "regulator": "Presidencia de la República, Ministerio de la Presidencia y MICITT (Presidency of the Republic, Ministry of the Presidency and MICITT)",
+      "title": "Directive 133-MP-MICITT – Public sector cybersecurity",
+      "officialTitle": "Directriz N.º 133-MP-MICITT dirigida a la Administración Pública Central y Descentralizada sobre las mejoras en materia de ciberseguridad para el sector público del Estado",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Directive",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-04-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · incident reporting · incident response · governance",
+      "sourceUrl": "https://www.micitt.go.cr/sites/default/files/2023-06/DIRECTRIZ-N%C2%B0-133-marca-de-hora.pdf",
+      "summary": "The directive of 21 April 2022 instructs the central public administration, and urges the decentralised administration, to follow the cybersecurity recommendations and technical measures of MICITT and CSIRT-CR (Art. 1). Bodies must immediately strengthen the resilience of their technology infrastructure, whether their own or contracted, with permanent updates, password changes on all systems, disabling unnecessary services and ports and network monitoring (Art. 2), and authorise their security staff to attend MICITT training (Art. 3). They must report to CSIRT-CR, at csirt@micit.go.cr, incidents affecting the confidentiality, availability or integrity of public services or the continuity of their functions, and impersonation of the body on social networks, even if considered under control, keeping the information for investigations (Art. 4). Within three business days they had to send CSIRT-CR all their website domains, which CSIRT-CR scans for vulnerabilities at least twice a year (Art. 5), and they must apply CSIRT-CR's technical alerts (Art. 6).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f3b8c84c-b8f1-421d-a81a-a6b581292f58",
+      "catalogSlug": "cr-directriz-133-mp-micitt-ciberseguridad-sector-publico-2022",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-SY-LAW-20-2022-CYBERCRIME",
@@ -28799,6 +28955,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-BZ-CYBERCRIME-ACT-2020",
+      "jurisdiction": "Belize",
+      "regulator": "National Assembly of Belize",
+      "title": "Cybercrime Act 2020 (Belize)",
+      "officialTitle": "Cybercrime Act, 2020 (Act No. 32 of 2020)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-10-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · international cooperation",
+      "sourceUrl": "https://agm.gov.bz/uploads/laws/63976d192f056_CAP_106.01_Cybercrime_Act.pdf",
+      "summary": "It is Belize's law on cybercrime, which creates computer offences, sets their penalties and governs investigations, electronic evidence and international cooperation. It punishes illegal access to a computer system or computer data (sections 3 and 4), data and system interference (sections 5 and 6), producing and distributing illegal devices and codes (section 7), computer-related forgery (section 8), identity-related fraud and theft (sections 9 and 10), child luring (section 11), capturing or sharing images of a person's private areas without consent (section 12), coercion, harassment and false statements through a computer system (section 15) and infringements of copyright, patents, designs and trademarks (section 16). Service providers must keep subscribers' traffic data until ninety days after the end of the service agreement (section 14). On application by the prosecution the court may issue storage directions for traffic data, search and seizure warrants, production orders, expedited preservation orders for up to ninety days, removal or disablement of data orders and remote forensic tools orders (sections 19-29). Penalties reach fines of 15,000 dollars and ten years' imprisonment; an offence under any other law committed through a computer system carries four times the fine laid down in that law (section 41).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "cab302f0-ea5d-45d5-9569-080d3101c897",
+      "catalogSlug": "bz-cybercrime-act-2020",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-CH-DATENSCHUTZGESETZ-DSG-2020",
       "jurisdiction": "Switzerland",
       "regulator": "Bundesversammlung (Federal Assembly of Switzerland)",
@@ -32108,7 +32290,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "eacf7d7b-d337-5b1d-8c95-4ff51e5f0e1d",
       "catalogSlug": "gy-cybercrime-act-2018",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-14",
       "titleTranslationSource": ""
     },
     {
@@ -34904,6 +35086,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-GY-TELECOMMUNICATIONS-ACT-2016",
+      "jurisdiction": "Guyana",
+      "regulator": "National Assembly of Guyana",
+      "title": "Act No. 18 of 2016 – Telecommunications",
+      "officialTitle": "Telecommunications Act 2016 (Act No. 18 of 2016)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-08-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection",
+      "sourceUrl": "https://officialegazette.gov.gy/publications/bb1d0d76-58ae-4b0f-9d0d-7658ae6b0f83",
+      "summary": "The Act reforms Guyana's telecommunications sector, opens it to competition and establishes the Telecommunications Agency, which manages spectrum, numbering and domain names, alongside the Public Utilities Commission, which oversees operators. Anyone operating a public network or providing telecommunications services needs a licence and, to use spectrum, a frequency authorisation (ss. 23-37). Every operator and service provider must keep confidential, and refrain from using, users' personal, confidential or proprietary information and information on their use of the network, except to run the service, bill, protect its own rights, protect users from fraud, respond to lawful process or as provided by the Interception of Communications Act (s. 29). For national security or public order, or in a state of emergency, the Minister or the President may take control of networks, services and spectrum, block communications and give priority to government communications; operators and providers must prepare plans for operating during threats to national security, emergencies and material network interruptions and cooperate with the Government (s. 88). The Act does not amend the Interception of Communications Act (s. 89).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b61f2b85-8291-47e3-9fa7-e345b9d9dc73",
+      "catalogSlug": "gy-telecommunications-act-2016",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-GN-LOI-L-2016-037-CYBERSECURITE-DONNEES-PERSONNELLES",
       "jurisdiction": "Guinea",
       "regulator": "Assemblée nationale",
@@ -35424,7 +35632,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "b6015ad3-f9eb-5f68-b804-45fde735dd6c",
       "catalogSlug": "jm-cybercrimes-act-2015",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-14",
       "titleTranslationSource": ""
     },
     {
@@ -35878,17 +36086,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime",
       "sourceUrl": "https://www.dna.sr/wetgeving/surinaamse-wetten/wijzigingen-na-2005/wet-wijz-wetboek-van-strafrecht-30-maart-2015/",
-      "summary": "The Act of 30 March 2015 rewrote the three books of Suriname's Criminal Code and inserted computer offences. It punishes as \"hacking\" anyone who intentionally and unlawfully gains access to a computer system, in particular by breaking a security measure, by a technical intervention, with false signals or keys or by assuming a false capacity (Art. 187b(1)), more severely if the offender then copies, intercepts or records the system's data or, having entered through a public telecommunications network, uses its processing capacity for unlawful gain or uses it to enter a third party's system (Art. 187b(2)-(3)). Also punished are obstructing access to or use of a system by sending data to it (Art. 187c), intercepting or recording by technical means data transmitted by telecommunications or through a computer system (Art. 187f), tools, passwords and access codes intended for these offences (Art. 187g), destroying, damaging or disrupting computer and telecommunications systems (Art. 213c) and altering, erasing or rendering data unusable or disseminating data designed to damage a computer system (Art. 414a). Extortion includes threatening to render data stored in a computer system unusable or inaccessible or to erase them (Art. 377(2)); other provisions punish the disclosure of data obtained through an offence from a company's computer system (Art. 333), group insult and incitement to hatred, including through data from computer systems (Arts. 175 and 175a), and child sexual abuse material, including when accessed through a computer system (Art. 293).",
+      "summary": "The Act of 30 March 2015 rewrote the three books of Suriname's Criminal Code and inserted computer offences. It punishes as \"hacking\" anyone who intentionally and unlawfully gains access to a computer system, in particular by breaking a security measure, by a technical intervention, with false signals or keys or by assuming a false capacity (Art. 187b(1)), more severely if the offender then copies, intercepts or records the system's data or, having entered through a public telecommunications network, uses its processing capacity for unlawful gain or uses it to enter a third party's system (Art. 187b(2)-(3)). Also punished are obstructing access to or use of a system by sending data to it (Art. 187c), intercepting or recording by technical means data transmitted by telecommunications or through a computer system (Art. 187f), tools, passwords and access codes intended for these offences (Art. 187g), destroying, damaging or disrupting computer and telecommunications systems (Art. 213c) and altering, erasing or rendering data unusable or disseminating data designed to damage a computer system (Art. 414a). Extortion includes threatening to render data stored in a computer system unusable or inaccessible or to erase them (Art. 377(2)); other provisions punish the disclosure of data obtained through an offence from a company's computer system (Art. 333), group insult and incitement to hatred, including through data from computer systems (Arts. 175 and 175a), and child sexual abuse material, including when accessed through a computer system (Art. 293). The Act of 18 February 2020 (S.B. 2020 no. 42) increased the penalties for obstructing computer systems serving vital infrastructure or with terrorist intent (Art. 187c(2)-(4)) and introduced online grooming of children under 16 ",
       "history": [
         {
           "date": "2026-11-16",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-15",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "2c0fbf73-28b1-4620-a04d-935db1e9aebb",
       "catalogSlug": "sr-wetboek-van-strafrecht-2015-computercriminaliteit",
-      "catalogUpdatedAt": "2026-11-24"
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-KR-CLOUD-COMPUTING-ACT-2015",
@@ -36727,7 +36939,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "35ebcdf2-e1e3-5755-be71-b7efacfe32d6",
       "catalogSlug": "ag-electronic-crimes-act-2013",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-14",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36822,6 +37034,32 @@
       "catalogRecordId": "37929125-2caa-5468-a0bb-700ddac44387",
       "catalogSlug": "gd-electronic-crimes-act-2013",
       "catalogUpdatedAt": "2026-12-03"
+    },
+    {
+      "id": "CYBERLAW-VE-LEY-INFOGOBIERNO-2013",
+      "jurisdiction": "Venezuela",
+      "regulator": "Asamblea Nacional de la República Bolivariana de Venezuela",
+      "title": "Ley de Infogobierno",
+      "officialTitle": "Ley de Infogobierno",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2013-09-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · governance · incident response · critical infrastructure",
+      "sourceUrl": "https://www.suscerte.gob.ve/wp-content/uploads/2024/02/GO-40274-Ley-de-Infogobierno.pdf",
+      "summary": "The Law sets the principles and rules for the use of information technology in the Venezuelan public sector and in the organisations of the \"Popular Power\", mandates free software and open standards and organises the national information security system. Public bodies must ensure the integrity, confidentiality, authenticity and availability of information through certificates and electronic signatures within the State's chain of trust (Art. 24) and protect people's honour, private life and confidentiality (Arts. 25 and 77-79). The Superintendency of Electronic Certification Services (SUSCERTE) is the competent body for information security: it runs the National Information Protection and Security System, issues rules and procedures, handles prevention, detection and management of incidents in State systems and critical infrastructure, carries out forensic examinations and approves and certifies cryptographic equipment used by the State (Arts. 54-55 and 58-59). The system comprises subsystems for national cryptography, telematic incident management, computer forensics and data protection (Art. 57). The National Information Technology Commission oversees compliance and fines officials between 50 and 500 tax units for breaches including failure to follow technical rules, failure to use certificates and electronic signatures and use of unapproved cryptographic equipment (Art. 81).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4cb78ac9-ced0-4a1c-b02f-fba496a29738",
+      "catalogSlug": "ve-ley-infogobierno-2013",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-EU-DIRECTIVE-ATTACKS-INFORMATION-SYSTEMS-2013-40",
@@ -37180,6 +37418,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-CR-REGLAMENTO-LEY-8968-DECRETO-37554-JP-2012",
+      "jurisdiction": "Costa Rica",
+      "regulator": "Presidencia de la República y Ministerio de Justicia y Paz (Presidency of the Republic and Ministry of Justice and Peace)",
+      "title": "Decree 37554-JP – Data protection regulation",
+      "officialTitle": "Reglamento a la Ley de Protección de la Persona frente al Tratamiento de sus Datos Personales (Decreto Ejecutivo N.º 37554-JP)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2012-10-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting",
+      "sourceUrl": "https://www.imprentanacional.go.cr/pub/2013/03/05/ALCA42_05_03_2013.pdf",
+      "summary": "It is the implementing regulation of Costa Rica's Law No. 8968 on personal data protection. It governs informed consent and its withdrawal, the exercise of rights of access, rectification and erasure, registration of databases with the Agency for the Protection of Inhabitants' Data (PRODHAB), minimum codes of conduct (protocolos mínimos de actuación), data transfers, the Agency's procedures and the annual fee. Controllers must adopt administrative, physical and logical security measures (Art. 34), chosen according to the sensitivity of the data, the possible consequences of a breach and the number of data subjects (Art. 35), with an inventory of data and infrastructure, a risk analysis, a calculation of residual risk and a work plan (Art. 36), to be updated after any breach and at least yearly for sensitive data (Art. 37). Where data are lost, destroyed or otherwise affected as a result of a security vulnerability, the controller must inform data subjects within five business days of when the vulnerability occurred and start a thorough review within the same period (Art. 38), telling data subjects and the Agency the nature of the incident, the data compromised, the immediate corrective actions and where to obtain more information (Art. 39).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "de4c29ee-6f0d-4e8f-8207-4b8a83b14ea5",
+      "catalogSlug": "cr-reglamento-ley-8968-decreto-37554-jp-2012",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-CO-LEY-1581-PROTECCION-DATOS-PERSONALES-2012",
       "jurisdiction": "Colombia",
       "regulator": "Congreso de la República de Colombia (Congress of the Republic)",
@@ -37212,6 +37476,32 @@
       "catalogSlug": "co-ley-1581-proteccion-datos-personales-2012",
       "catalogUpdatedAt": "2026-11-04",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-CR-CODIGO-PENAL-DELITOS-INFORMATICOS-LEY-9048-2012",
+      "jurisdiction": "Costa Rica",
+      "regulator": "Asamblea Legislativa de la República de Costa Rica (Legislative Assembly)",
+      "title": "Law 9048 – Computer crimes in the Criminal Code (CR)",
+      "officialTitle": "Ley N.º 9048, Reforma de varios artículos y modificación de la Sección VIII, denominada Delitos informáticos y conexos, del Título VII del Código Penal",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2012-07-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · data protection · financial sector",
+      "sourceUrl": "https://www.imprentanacional.go.cr/pub/2012/11/06/ALCA172_06_11_2012.pdf",
+      "summary": "The Law rewrites the provisions of Costa Rica's Criminal Code (Law No. 4573 of 1970) on offences committed by computer means and creates Section VIII of Title VII, \"Computer and related crimes\". It punishes violation of correspondence and communications, including interception (Art. 196), violation of personal data stored in computer systems (Art. 196 bis), extortion and computer fraud, with higher penalties when they hit public, banking or financial systems (Arts. 214 and 217 bis), computer damage (Art. 229 bis) and computer sabotage, aggravated where it causes collective danger or hits public systems (Art. 229 ter). Section VIII punishes impersonation on social networks and electronic media (Art. 230), computer espionage of information with economic value (Art. 231), installing and spreading malicious software, including offering denial-of-service and bulk unsolicited messaging services, with up to nine years' imprisonment where banks, public services or health systems are affected or botnets are created (Art. 232), spoofing websites, including to capture confidential information (Art. 233), facilitating computer crime (Art. 234) and spreading false news that harms the financial system (Art. 236). Law No. 9135 of 2013 later amended Articles 196, 196 bis and 230, lowering the penalties, and added online grooming of minors (Art. 167 bis).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f389b25b-2aae-4a04-b734-f29cabae7863",
+      "catalogSlug": "cr-codigo-penal-delitos-informaticos-ley-9048-2012",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-HU-BTK-2012-C-INFORMACIOS-RENDSZER-BUNCSELEKMENYEK",
@@ -37896,6 +38186,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-VE-SUDEBAN-RESOLUCION-641-10-BANCA-ELECTRONICA-2010",
+      "jurisdiction": "Venezuela",
+      "regulator": "Superintendencia de Bancos y Otras Instituciones Financieras (SUDEBAN)",
+      "title": "SUDEBAN Res. 641.10 – Electronic banking",
+      "officialTitle": "Resolución N.º 641.10 – Normas que regulan el uso de los servicios de la Banca Electrónica",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2010-12-23",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · digital identity",
+      "sourceUrl": "https://sudeban.gob.ve/wp-content/uploads/NORMAS_PRUDENCIALES/26-LA-ADECUADA-TECNOLOGIA-DE-LA-INFORMACION/26-5-RES-641-10.pdf",
+      "summary": "Prudential rules of the Venezuelan banking supervisor on the security of electronic banking services (internet, mobile and telephone banking, mobile payments, ATMs and points of sale), to protect customers against electronic fraud. Banks must verify customers' identity with authentication factors in five categories (Art. 5) and require, beyond the log-in factor, a second factor to enrol products, make payments and transfers to third parties, withdrawals and data changes (Arts. 6-7); they must use SSL certificates or other means to authenticate the site, show the date of the last log-in (Art. 12), protect the generation and delivery of authentication factors and never ask customers for them (Art. 13), set daily limits per channel based on risk analysis (Art. 15) and automatically end inactive sessions (Art. 17). They must alert customers immediately, normally by SMS, to transactions unusual for their profile and allow fraud to be reported (Art. 25), preventively block access after three failed attempts or when they detect a cyber attack or a situation compromising security (Art. 26) and monitor the functioning of electronic channels (Art. 28). Security, contingency and communications management must comply with SUDEBAN's 2008 information technology rules, with PCI-DSS as a reference (Art. 30).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8f5952f7-584a-42da-9582-b23c1df3ad11",
+      "catalogSlug": "ve-sudeban-resolucion-641-10-banca-electronica-2010",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-CM-LOI-2010-012-CYBERSECURITE-CYBERCRIMINALITE",
       "jurisdiction": "Cameroon",
       "regulator": "Assemblée nationale du Cameroun",
@@ -37952,6 +38268,32 @@
       "catalogUpdatedAt": "2026-11-30"
     },
     {
+      "id": "CYBERLAW-NI-LEY-729-FIRMA-ELECTRONICA-2010",
+      "jurisdiction": "Nicaragua",
+      "regulator": "Asamblea Nacional de la República de Nicaragua",
+      "title": "Law 729 – Electronic signature (Nicaragua)",
+      "officialTitle": "Ley N.º 729, Ley de Firma Electrónica",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2010-07-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/4f3839183e874782062577e60050674d?OpenDocument",
+      "summary": "The Law gives legal effect and validity to electronic signatures, digital certificates and information in electronic form and regulates certification service providers. A certified electronic signature has the same value as a handwritten one, except for family-law acts, highly personal acts and dispositions upon death (Art. 6). It designates the Directorate-General for Technology (DGTEC) of the Ministry of Finance as the body that accredits, supervises and sanctions providers and keeps their register (Art. 15). Providers must have a permanent establishment in the country, staff skilled in IT security and reliable systems and products, protected against alteration, that ensure technical and cryptographic security and the confidentiality of information (Art. 20). Negligence in the security of certification services and issuing false certificates are serious infringements (Art. 33), punishable by a written warning, fines of 100 to 10,000 US dollars, suspension for up to two years or withdrawal of authorisation (Art. 35).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "57668ae8-2e10-4651-b5ce-ad3a1de2a633",
+      "catalogSlug": "ni-ley-729-firma-electronica-2010",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-MY-PERSONAL-DATA-PROTECTION-ACT-2010",
       "jurisdiction": "Malaysia",
       "regulator": "Parliament of Malaysia",
@@ -37984,6 +38326,32 @@
       "catalogSlug": "my-personal-data-protection-act-2010",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-UA-ZAKON-2297-VI-ZAKHYST-PERSONALNYKH-DANYKH-2010",
+      "jurisdiction": "Ukraine",
+      "regulator": "Verkhovna Rada of Ukraine",
+      "title": "Law No. 2297-VI on personal data protection (Ukraine, 2010)",
+      "officialTitle": "Про захист персональних даних",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2010-06-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection",
+      "sourceUrl": "https://zakon.rada.gov.ua/laws/show/2297-17",
+      "summary": "This is Ukraine's general personal data protection law; it applies to fully or partly automated processing and to manual processing of data contained in or intended for a filing system (Article 1). On security, it requires controllers, processors and third parties to protect data against accidental loss or destruction and unlawful processing, including unlawful destruction and access (Article 24(1)). Public authorities and controllers or processors carrying out processing subject to notification must designate a unit or person responsible for data protection, whose details are communicated to the Verkhovna Rada Commissioner for Human Rights (Article 24(2)-(3)). Processing that poses a particular risk to individuals' rights must be notified to the Commissioner within 30 working days of its start (Article 9). The Commissioner and the courts supervise compliance (Article 22); the Commissioner handles complaints, carries out inspections and issues binding orders (Article 23). The law does not provide for personal data breach notification; penalties are set by other laws (Article 28).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "847e1bdd-8205-42d3-b447-feb4a6b52413",
+      "catalogSlug": "ua-zakon-2297-vi-zakhyst-personalnykh-danykh-2010",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-TW-PERSONAL-DATA-PROTECTION-ACT-2010",
@@ -38796,6 +39164,32 @@
       "catalogRecordId": "a2e366ee-bdb4-5d24-8706-fcc6c1e5db33",
       "catalogSlug": "kr-network-act-enforcement-decree-2008",
       "catalogUpdatedAt": "2026-11-30"
+    },
+    {
+      "id": "CYBERLAW-VE-SUDEBAN-NORMATIVA-TECNOLOGIA-INFORMACION-2008",
+      "jurisdiction": "Venezuela",
+      "regulator": "Superintendencia de Bancos y Otras Instituciones Financieras (SUDEBAN)",
+      "title": "SUDEBAN – Information technology rules (2008)",
+      "officialTitle": "Circular SBIF-DSB-II-GGTI-GRT-01907 – Normativa de Tecnología de la Información, Servicios Financieros Desmaterializados, Banca Electrónica, Virtual y en Línea",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Circular",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2008-01-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident response",
+      "sourceUrl": "https://sudeban.gob.ve/wp-content/uploads/NORMAS_PRUDENCIALES/26-LA-ADECUADA-TECNOLOGIA-DE-LA-INFORMACION/26-4-1-ANEXO-CC-SBIF-DSB-II-GGTI-GRT-01907.pdf",
+      "summary": "Rules of the Venezuelan banking supervisor on information technology management and information security in banks and other supervised institutions. They require IT planning approved by the board, rules for operations and for external providers and, in the title on information security (Arts. 38-49), logical security controls, an information security unit independent of the IT department (Art. 39), protection against malicious software (Art. 46), annual internal and external security audits (Art. 48) and audit logs of activity on systems (Art. 49). Institutions must have a contingency and business continuity plan and test it at least once a year (Arts. 64-67); other titles cover maintenance, networks, telecommunications and virtual banking, which also requires incident response plans.",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "12f5b661-0c34-4c76-9918-f6675563c194",
+      "catalogSlug": "ve-sudeban-normativa-tecnologia-informacion-2008",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-SN-LOI-2008-11-CYBERCRIMINALITE",
@@ -40080,6 +40474,32 @@
       "catalogUpdatedAt": "2026-12-08"
     },
     {
+      "id": "CYBERLAW-SR-WET-TELECOMMUNICATIEVOORZIENINGEN-2004",
+      "jurisdiction": "Suriname",
+      "regulator": "De Nationale Assemblée (National Assembly of Suriname)",
+      "title": "Telecommunications Facilities Act (SR, 2004)",
+      "officialTitle": "Wet van 11 november 2004, houdende regels met betrekking tot voorzieningen voor telecommunicatie (Wet Telecommunicatievoorzieningen)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2004-11-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection",
+      "sourceUrl": "https://www.tas.sr/media/1104/wettelecom.pdf",
+      "summary": "Suriname's framework telecommunications law, which establishes the regulator Telecommunicatie Autoriteit Suriname (TAS, Art. 2) and governs concessions, numbering, frequencies and services. It prohibits anyone other than the parties to the communication from taking note of signals carried over the networks (Art. 32), except under a special order from the President for national security or from the Attorney General for criminal investigations; concession holders must make their networks interceptable (Art. 33), cooperate in executing interception orders (Art. 34) and protect data on such orders against unauthorised access and keep them confidential (Art. 35), obligations extended to providers of public telecommunications services (Art. 103). It also regulates caller number identification and the time-limited retention of data on calls to emergency numbers (Arts. 30-31) and imposes secrecy on anyone handling confidential data in applying the Act (Art. 104); failure to meet the obligations of Arts. 31, 33, 34 and 35 and breach of secrecy are punished with fines of up to 75,000 Surinamese dollars (Arts. 116 and 119).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "70171634-47f9-4332-8b28-865a3b965c2e",
+      "catalogSlug": "sr-wet-telecommunicatievoorzieningen-2004",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-TR-TURK-CEZA-KANUNU-5237-2004",
       "jurisdiction": "Türkiye",
       "regulator": "Türkiye Büyük Millet Meclisi (Grand National Assembly)",
@@ -40778,6 +41198,32 @@
       "catalogUpdatedAt": "2026-12-03"
     },
     {
+      "id": "CYBERLAW-VE-DECRETO-LEY-MENSAJES-DATOS-FIRMAS-ELECTRONICAS-2001",
+      "jurisdiction": "Venezuela",
+      "regulator": "Presidente de la República Bolivariana de Venezuela en Consejo de Ministros",
+      "title": "Decree 1.204/2001 – Data messages and electronic signatures",
+      "officialTitle": "Decreto con Fuerza de Ley sobre Mensajes de Datos y Firmas Electrónicas",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2001-02-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification",
+      "sourceUrl": "https://www.suscerte.gob.ve/wp-content/uploads/2022/07/Ley-sobre-Mensajes-de-Datos-y-Firmas-Electronicas.pdf",
+      "summary": "The decree-law gives legal and evidential value to data messages, electronic signatures and any information in electronic form, regulates certification service providers and electronic certificates and establishes the Superintendency of Electronic Certification Services (SUSCERTE). Data messages have the same evidential weight as written documents (Art. 4); an electronic signature linking the signatory to the message has the same validity as a handwritten signature if its creation data can be produced only once and remain reasonably confidential, if it offers sufficient security against forgery and if it does not alter the message's integrity (Art. 16), requirements presumed to be met where the signature is certified by an accredited provider (Art. 18). SUSCERTE accredits, supervises and sanctions providers (Arts. 20-22); providers must verify signatories' identity, keep certificate records for ten years, ensure the integrity, availability and secure backup of information, prevent forgery of certificates and signatures, give signatories a means to report misuse of their signature and notify SUSCERTE of any fact that may lead to their technical incapacity (Art. 35). Breaches of Arts. 31 and 35 carry fines of 500 to 2,000 tax units and may lead to suspension of accreditation (Arts. 35 and 45).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e1dc8658-8bdc-498d-90ca-2a664b3a4a30",
+      "catalogSlug": "ve-decreto-ley-mensajes-datos-firmas-electronicas-2001",
+      "catalogUpdatedAt": "2026-12-14"
+    },
+    {
       "id": "CYBERLAW-KR-INFORMATION-COMMUNICATIONS-INFRASTRUCTURE-PROTECTION-ACT-2001",
       "jurisdiction": "South Korea",
       "regulator": "National Assembly of the Republic of Korea",
@@ -40840,6 +41286,32 @@
       "catalogSlug": "kr-information-communications-network-act-2001",
       "catalogUpdatedAt": "2026-11-26",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-BB-ELECTRONIC-TRANSACTIONS-ACT-2001",
+      "jurisdiction": "Barbados",
+      "regulator": "Parliament of Barbados",
+      "title": "Electronic Transactions Act 2001 (Barbados)",
+      "officialTitle": "Electronic Transactions Act (Cap. 308B)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2001",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "https://www.barbadosparliament-laws.com/uploads/Barbados-cs/Electronic_Transactions.pdf",
+      "summary": "It is the Barbados law giving legal effect to electronic records, contracts and signatures. It recognises electronic records and their retention, accepts electronic signatures where the law requires a signature and governs contract formation, attribution, acknowledgement and the time and place of dispatch and receipt of messages (Parts II and III). The Minister authorises certification service providers issuing accredited certificates and may recognise foreign ones; providers are liable for the accuracy of certificates (Part IV). The Act allows the use of any lawfully obtained encryption, subject to regulations on the use, import and export of encryption products (s. 21), punishes unauthorised disclosure of information obtained under the Act (s. 22) and exempts from liability intermediaries that remove unlawful information and notify the Minister or law enforcement (ss. 23-24).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3b7dbc76-891a-4b13-93d8-5b17363e4396",
+      "catalogSlug": "bb-electronic-transactions-act-2001",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-CN-NPCSC-DECISION-INTERNET-SECURITY-2000",
@@ -41760,6 +42232,32 @@
       "catalogRecordId": "52b747aa-2959-4295-affa-85d1b48f2508",
       "catalogSlug": "fr-code-penal-atteintes-stad",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-VE-LEY-PROTECCION-PRIVACIDAD-COMUNICACIONES-1991",
+      "jurisdiction": "Venezuela",
+      "regulator": "Congreso de la República de Venezuela",
+      "title": "Ley sobre Protección a la Privacidad de las Comunicaciones",
+      "officialTitle": "Ley sobre Protección a la Privacidad de las Comunicaciones",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1991-11-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · telecommunications · data protection",
+      "sourceUrl": "https://conatel.gob.ve/wp-content/uploads/2024/08/ley-sobre-proteccion-a-la-privacidad-de-las-comunicaciones.pdf",
+      "summary": "A short criminal law protecting the privacy, inviolability and secrecy of communications between two or more people and regulating police interception. It punishes with three to five years' imprisonment anyone who arbitrarily, covertly or fraudulently records or learns of a communication between others, interrupts or prevents it, or discloses its content (Art. 2); anyone who installs equipment without authorisation to record or prevent other people's communications (Art. 3); and anyone who forges or alters the content of a communication and uses it (Art. 4). It also punishes disturbing a person's peace with information obtained in this way (Art. 5). The police may prevent, interrupt, intercept or record communications only to investigate offences against State security, against public property, drug offences, kidnapping and extortion, with a reasoned authorisation from a criminal judge for up to sixty days, renewable; in urgent cases they may act first and inform the judge within eight hours; interception outside this procedure is unlawful, has no evidential value and is punished (Arts. 6-7). Authorised recordings are reserved to the investigating authorities and disclosing them carries a heavier penalty (Art. 8).",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6e6007cc-ad91-4d97-87a6-6a81fc665bcf",
+      "catalogSlug": "ve-ley-proteccion-privacidad-comunicaciones-1991",
+      "catalogUpdatedAt": "2026-12-14"
     },
     {
       "id": "CYBERLAW-GB-COMPUTER-MISUSE-ACT-1990",
@@ -45314,10 +45812,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-13",
-    "lastChecked": "2026-12-14",
+    "catalogUpdatedAt": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-13"
+    "standardsUpdatedAt": "2026-12-14"
   }
 }
