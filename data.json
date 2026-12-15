@@ -1550,9 +1550,51 @@
       "name": "Official issuer source · www.ppc.go.jp",
       "url": "https://www.ppc.go.jp/",
       "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.whitehouse.gov",
+      "url": "https://www.whitehouse.gov/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.fcc.gov",
+      "url": "https://www.fcc.gov/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.fsa.go.jp",
+      "url": "https://www.fsa.go.jp/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.gov.cn",
+      "url": "https://www.gov.cn/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
     }
   ],
   "items": [
+    {
+      "jurisdiction": "Japan",
+      "regulator": "Financial Services Agency",
+      "title": "Advancing Cybersecurity for Financial Institutions in the Age of AI",
+      "instrumentType": "Report",
+      "status": "Guidance",
+      "publicationDate": "2026-12-15",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Financial cybersecurity; artificial intelligence",
+      "sourceUrl": "https://www.fsa.go.jp/en/news/2026/20261215-2/20261215-2.html",
+      "summary": "On 15 December 2026 the Financial Services Agency published a Japanese report, with an English overview, prepared by a working group under a public-private coordination meeting. The English page describes the report as reference material for financial institutions advancing cybersecurity measures in the age of AI. It is presented as a published report and recommendations overview, not as a statute, cabinet order, or supervisory amendment.",
+      "officialTitle": "AI時代における金融機関等のサイバーセキュリティ対策の高度化",
+      "showInCountryFilters": true,
+      "id": "GROK-DCB7492829B0DCB6",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
     {
       "id": "US-FR-2026-25395",
       "jurisdiction": "United States · Federal",
@@ -1607,6 +1649,28 @@
         {
           "date": "2026-12-12",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "The White House",
+      "title": "National Security Presidential Memorandum/NSPM-19 on Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "instrumentType": "Presidential memorandum",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-11",
+      "adoptedDate": "2026-12-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity; artificial intelligence",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "summary": "NSPM-19, signed 11 December 2026, directs federal civilian agencies to use super-intelligence models and tools where authorized, appropriate, and effective to inventory internet-facing IT and operational-technology systems within 30 days, assess risks within 90 days, remediate or control vulnerabilities, and remove internet exposure that is not operationally necessary. It also sets internal deadlines for outdated-system roadmaps, critical-infrastructure outreach, a review of whether certain federal funding should be conditioned on minimum cybersecurity practices, incident-response playbook updates, and policies on enforcement discretion and conditional civil-penalty relief for prompt disclosure and correction of eligible cybersecurity deficiencies. The memorandum says it creates no enforceable right or benefit and is to be implemented consistent with applicable law and available appropriations.",
+      "officialTitle": "National Security Presidential Memorandum/NSPM-19",
+      "showInCountryFilters": true,
+      "id": "GROK-5F9C00A6B2484C9F",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -1683,6 +1747,50 @@
       ]
     },
     {
+      "jurisdiction": "United States · Federal",
+      "regulator": "Securities and Exchange Commission",
+      "title": "Order approving OCC proposed rule change revising Rule 213 cybersecurity obligations (SR-OCC-2026-010)",
+      "instrumentType": "SEC approval order",
+      "status": "Enacted",
+      "publicationDate": "2026-12-04",
+      "adoptedDate": "2026-12-01",
+      "effectiveDate": "",
+      "topic": "Financial-market cybersecurity",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/html/2026-24584.htm",
+      "summary": "On 1 December 2026 the SEC approved OCC proposed rule change SR-OCC-2026-010, published in the Federal Register on 4 December 2026. The order describes amendments to OCC Rule 213 that revise definitions, change clearing-member notification of certain cybersecurity events, establish procedures for declaring a Major Clearing Member System Event, amend OCC's authority to respond, and revise requirements for reconnecting a clearing member to OCC's systems. The Commission stated that it received no comments. The order text reviewed does not state a separate effectiveness date.",
+      "officialTitle": "Self-Regulatory Organizations; The Options Clearing Corporation; Order Approving Proposed Rule Change by The Options Clearing Corporation Concerning Revisions to OCC Rule 213—Cybersecurity Obligations",
+      "showInCountryFilters": true,
+      "id": "GROK-D305CB585785C353",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "Federal Communications Commission",
+      "title": "Public notice placing certain RETN US LLC communications services on the FCC Covered List (DA-26-1275)",
+      "instrumentType": "Public notice",
+      "status": "Enacted",
+      "publicationDate": "2026-12-02",
+      "adoptedDate": "2026-12-02",
+      "effectiveDate": "",
+      "topic": "Communications supply-chain security",
+      "sourceUrl": "https://www.fcc.gov/document/fcc-places-retn-us-llc-communications-services-covered-list",
+      "summary": "On 2 December 2026 the FCC Public Safety and Homeland Security Bureau released public notice DA-26-1275 announcing placement of certain communications services provided by RETN US LLC on the FCC Covered List. The FCC document page identifies the item as a public notice in dockets 18-89, 21-232, and 21-233, issued and released on 2 December 2026. The page does not itself restate the Commerce prohibition dates or the service categories.",
+      "officialTitle": "FCC's Public Safety and Homeland Security Bureau Announces the Placement of Certain Communications Services Provided by RETN US LLC on the FCC Covered List",
+      "showInCountryFilters": true,
+      "id": "GROK-08B9C3FB6968F8B9",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
       "id": "US-FR-2026-24372",
       "jurisdiction": "United States · Federal",
       "regulator": "Federal Deposit Insurance Corporation",
@@ -1698,6 +1806,28 @@
         {
           "date": "2026-12-02",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "Bureau of Industry and Security, U.S. Department of Commerce",
+      "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+      "instrumentType": "Final determination",
+      "status": "Enacted",
+      "publicationDate": "2026-12-01",
+      "adoptedDate": "",
+      "effectiveDate": "2027-01-01",
+      "topic": "ICT supply-chain security",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/html/2026-24367.htm",
+      "summary": "The Commerce Department's Office of Information and Communications Technology and Services, within the Bureau of Industry and Security, published a final determination that ICTS transactions involving RETN US LLC and its affiliates, subsidiaries, and parent companies pose undue and unacceptable risks under E.O. 13873. The notice prohibits specified U.S. or U.S.-person transactions in internet connectivity, private network services, cloud or data-center interconnection services including colocation, and distributed-denial-of-service mitigation services. It requires customer notice by 12:00 a.m. EDT on 2 December 2026 and states that equipment removal, service termination, and cessation of the prohibited transactions take effect at 12:00 a.m. EDT on 1 January 2027. Submarine-cable infrastructure regulated by the FCC is excluded to the extent stated in the notice.",
+      "officialTitle": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+      "showInCountryFilters": true,
+      "id": "GROK-6FDF902E73966E90",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -1769,6 +1899,28 @@
         {
           "date": "2026-11-26",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "China",
+      "regulator": "Cyberspace Administration of China and ten other departments",
+      "title": "Provisions on the interoperable and mutually recognized application of distributed digital identity",
+      "instrumentType": "Departmental provisions",
+      "status": "Enacted",
+      "publicationDate": "2026-11-27",
+      "adoptedDate": "",
+      "effectiveDate": "2027-03-01",
+      "topic": "Digital identity; cybersecurity and personal-information protection",
+      "sourceUrl": "https://www.cac.gov.cn/2026-11/27/c_1797537998599677.htm",
+      "summary": "The Cyberspace Administration of China announced on 27 November 2026 that it and ten other departments jointly published the Provisions on the interoperable and mutually recognized application of distributed digital identity, effective 1 March 2027. The announcement says the provisions address principles and participant definitions, registration, credential issuance and verification, identifier and key management, and applications including finance, tax, transport, customs, public-resource bidding, and agent identity identifiers. It also says participants must comply with cybersecurity, data-security, and personal-information protection law. The separate full text of the provisions was not retrieved; this summary is limited to the official announcement.",
+      "officialTitle": "分布式数字身份互通互认应用规定",
+      "showInCountryFilters": true,
+      "id": "GROK-294CFC932223D501",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -2045,6 +2197,28 @@
       "history": [
         {
           "date": "2026-11-24",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "China",
+      "regulator": "Ministry of Housing and Urban-Rural Development and eight other departments",
+      "title": "Opinions on implementing the Artificial Intelligence plus urban governance action",
+      "instrumentType": "Policy opinion",
+      "status": "Adopted policy",
+      "publicationDate": "",
+      "adoptedDate": "2026-11-19",
+      "effectiveDate": "",
+      "topic": "Artificial intelligence; urban governance",
+      "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087865.htm",
+      "summary": "Nine departments, led by the Ministry of Housing and Urban-Rural Development, issued Jian Ban [2026] No. 71, dated 19 November 2026, as an opinion on implementing an artificial-intelligence-plus urban-governance action. The State Council policy-library text sets a 2030 direction for pilot projects, urban-governance agents, datasets, city information modeling, and safety and resilience uses. It also calls for data-security and cybersecurity measures, algorithm filing, and security assessment of sector models under relevant national rules. The text is a policy opinion, not a statute. The library page states the instrument date but not a separate website publication day; the file path is in the December 2026 policy library.",
+      "officialTitle": "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见",
+      "showInCountryFilters": true,
+      "id": "GROK-72DC3A95D0BF2993",
+      "history": [
+        {
+          "date": "2026-12-15",
           "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
