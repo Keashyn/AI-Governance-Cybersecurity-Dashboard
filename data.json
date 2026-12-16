@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-16",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -5541,6 +5541,32 @@
       "catalogRecordId": "7195c4ef-ceaf-5794-9c4a-3ee3dc2e25fa",
       "catalogSlug": "iso-iec-27017-27018",
       "catalogUpdatedAt": "2026-11-25"
+    },
+    {
+      "id": "CYBERLAW-EU-OCCURRENCE-REPORTING-UAS-INFORMATION-SECURITY-2026-1821",
+      "jurisdiction": "European Union",
+      "regulator": "European Commission",
+      "title": "Aviation occurrence reporting: drones, U-space and information security",
+      "officialTitle": "Commission Implementing Regulation (EU) 2026/1821 of 27 July 2026 amending Implementing Regulation (EU) 2015/1018 laying down a list classifying occurrences in civil aviation to be mandatorily reported, as regards Unmanned Aircraft Systems (UAS), U-space occurrences, part-IS occurrences, and the removal of certain aviation security occurrences from mandatory reporting requirements",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-07-27",
+      "effectiveDate": "2026-08-17",
+      "topic": "Cybersecurity · aviation · incident response · ot cps",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg_impl/2026/1821/oj",
+      "summary": "The regulation replaces Annexes I-V of Implementing Regulation (EU) 2015/1018, which lists the civil aviation occurrences to be reported mandatorily under Regulation (EU) No 376/2014, and adds an Annex VI on occurrences specific to unmanned aircraft system (drone) operations. Its link to cybersecurity is direct: in every annex (flight operations, airworthiness and maintenance, air navigation, aerodromes and drones) the list of reportable occurrences now includes “abnormal system behaviour due to an information security incident”, with examples such as compromised data, malware and DDoS attacks. According to recitals 12 and 13, accidental or unintentional information security incidents can create risks for flight safety and must therefore be reported in the safety reporting system; the reference is deliberately generic. The regulation also removes some aviation security occurrences, which move to the reporting system of Regulation (EU) 2026/247.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "dd3aad7b-9400-5faa-b3e5-cad175782cb8",
+      "catalogSlug": "eu-occurrence-reporting-uas-information-security-2026-1821",
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "EU-REG-2026-1744",
@@ -24398,6 +24424,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-DO-DECRETO-685-22-CIBERSEGURIDAD-SECTOR-PUBLICO-2022",
+      "jurisdiction": "Dominican Republic",
+      "regulator": "Presidencia de la República Dominicana",
+      "title": "Decree 685-22 on public sector cybersecurity",
+      "officialTitle": "Decreto núm. 685-22 que establece los principios y lineamientos generales para la adopción de controles, políticas y estándares de madurez cibernética en el sector público, la notificación obligatoria de eventos e incidentes de ciberseguridad y el intercambio de información sobre amenazas cibernéticas",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-11-18",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · incident reporting · incident response · governance · critical infrastructure · data protection",
+      "sourceUrl": "https://cncs.gob.do/wp-content/uploads/2022/12/Decreto-685-22.pdf",
+      "summary": "The decree, adopted to implement the National Cybersecurity Strategy 2030, sets cybersecurity rules for public administration bodies under the executive branch. Bodies must adopt cybersecurity rules, policies and procedures aligned with the OGTIC General Information Security Standard, manage cyber risks with an annual assessment, set up incident and vulnerability management processes and appoint a security officer as single point of contact. Incidents are classified in four levels (low, medium, high, critical) according to impact. They must be reported immediately and in any case within 24 hours of detection to the National Cybersecurity Centre (CNCS), the sector authority or the sector CSIRT, even if already resolved, with supplementary reports when new information emerges; data breaches must be reported to CSIRT-RD and communicated to the individuals affected. The decree protects responsible vulnerability disclosure made under CNCS guidelines, allows the CNCS to require information and measures to protect critical systems, and requires incidents of criminal relevance to be reported to the Public Prosecution.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f570deaf-130b-4eb0-a748-3db61fb23147",
+      "catalogSlug": "do-decreto-685-22-ciberseguridad-sector-publico-2022",
+      "catalogUpdatedAt": "2026-12-15"
+    },
+    {
       "id": "CYBERLAW-EU-PART-IS-AVIATION-INFORMATION-SECURITY-2023-203",
       "jurisdiction": "European Union",
       "regulator": "European Commission",
@@ -24424,7 +24476,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "e338d0bd-ce51-54cf-adcd-01c97e0e54b5",
       "catalogSlug": "eu-part-is-aviation-information-security-2023-203",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-16",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -25772,6 +25824,32 @@
       "catalogUpdatedAt": "2026-12-09"
     },
     {
+      "id": "CYBERLAW-SV-NRP-32-CIBERSEGURIDAD-CANALES-DIGITALES-2022",
+      "jurisdiction": "El Salvador",
+      "regulator": "Banco Central de Reserva de El Salvador, Comité de Normas (Standards Committee of the Central Reserve Bank)",
+      "title": "NRP-32 – Cybersecurity of banking digital channels (SV)",
+      "officialTitle": "Normas Técnicas sobre Medidas de Ciberseguridad en Canales Digitales (NRP-32)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-02-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident response · cryptography · digital identity",
+      "sourceUrl": "https://www.bcr.gob.sv/regulaciones/upload/NRP-32.pdf",
+      "summary": "The Central Reserve Bank's technical standards set the cybersecurity measures that banks and other intermediaries must apply to the digital channels through which they offer financial products and services, such as online banking, apps, telephone banking and ATMs. They require monitoring of networks and infrastructure with threat intelligence (Art. 4), vulnerability management with penetration tests and scans (Art. 5), timely patching (Art. 6), multi-factor authentication for Internet access and privileged accounts (Art. 7), tools against phishing and identity theft, anti-malware, data loss prevention and encryption of critical information (Arts. 8-15) and tested incident response plans, coordinated with standards NRP-23 (Art. 18). For customers they require at least three authentication factors from those listed (Art. 21), rules on passwords, sessions and transaction confirmations (Arts. 22-32), immediate blocking of the channel when the customer reports a problem (Art. 26) and automatic preventive blocking of anomalous operations (Art. 35).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7d986d41-0228-4790-9b5b-5d5cc00e395d",
+      "catalogSlug": "sv-nrp-32-ciberseguridad-canales-digitales-2022",
+      "catalogUpdatedAt": "2026-12-15"
+    },
+    {
       "id": "CYBERLAW-BE-LOI-SECURITE-5G-2022",
       "jurisdiction": "Belgium",
       "regulator": "Chambre des représentants / Kamer van volksvertegenwoordigers (Federal Parliament of Belgium)",
@@ -26063,6 +26141,32 @@
           "change": "Record verified against the CAC official text."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-PY-LEY-6822-SERVICIOS-CONFIANZA-2021",
+      "jurisdiction": "Paraguay",
+      "regulator": "Congreso de la Nación Paraguaya (National Congress of Paraguay)",
+      "title": "Law 6822/2021 – Trust services and e-signatures (PY)",
+      "officialTitle": "Ley N.º 6822 de los servicios de confianza para las transacciones electrónicas, del documento electrónico y los documentos transmisibles electrónicos",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-12-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · incident reporting · cryptography",
+      "sourceUrl": "https://www.bacn.gov.py/leyes-paraguayas/10318/ley-n-6822-de-los-servicios-de-confianza-para-las-transacciones-electr-nicas-del-documento-electr-nico-y-los-documentos-transmisibles-electr-nicos",
+      "summary": "The Law sets the legal framework for electronic identification, electronic signatures, seals and time stamps, electronic documents and case files, certified electronic delivery, website authentication certificates, electronic transferable records and electronic transactions, and replaces Law No. 4017/2010 on electronic and digital signatures. Qualified and non-qualified trust service providers must take technical and organisational measures proportionate to the risk to the security of their services, manage incidents with mechanisms for prevention, detection, analysis and resolution, and notify security breaches (Arts. 13 and 20). Breaches with a significant impact on the service or on personal data must be notified without undue delay and in any case within 24 hours of becoming aware of them to the enforcement authority and to the MITIC Cyber Incident Response Centre, and also to customers who may be harmed (Art. 20). The Law also sets low, substantial and high assurance levels for electronic identification schemes (Art. 31) and creates Paraguay's public key infrastructure (Art. 97).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7a3e887c-a16b-492a-859f-40850f213d4d",
+      "catalogSlug": "py-ley-6822-servicios-confianza-2021",
+      "catalogUpdatedAt": "2026-12-15"
     },
     {
       "id": "CYBERLAW-CN-CYBERSECURITY-REVIEW-MEASURES-2021",
@@ -26424,6 +26528,32 @@
       "catalogSlug": "mu-cybersecurity-cybercrime-act-2021",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-DO-INDOTEL-RESOLUCION-126-21-REGLAMENTO-CIBERSEGURIDAD-ACCESO-INTERNET-2021",
+      "jurisdiction": "Dominican Republic",
+      "regulator": "Consejo Directivo del Instituto Dominicano de las Telecomunicaciones (INDOTEL)",
+      "title": "INDOTEL – Internet access cybersecurity regulation (2021)",
+      "officialTitle": "Reglamento de Ciberseguridad para la Prestación del Servicio de Acceso a Internet (Resolución núm. 126-2021 del Consejo Directivo del INDOTEL)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-11-18",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident reporting · incident response · governance · supply chain · cloud",
+      "sourceUrl": "https://indotel.gob.do/wp-content/uploads/2022/10/res_126-2021_reglamento_de_ciberseguridad_servicio_de_internet__version_final_.pdf",
+      "summary": "The telecommunications regulator's Regulation, adopted under General Telecommunications Law No. 153-98, sets cybersecurity measures for internet access providers and active infrastructure providers regardless of market share. It requires a governance framework with a cybersecurity policy and risk management, training, management of assets, identities, privileged access and authentication, network security and resilience, malware protection, secure configuration, backups, secure development, vulnerability, event, threat and incident management, supply chain and cloud security, independent reviews and audits. Incidents above the thresholds set by INDOTEL must be reported to INDOTEL within 2, 3 or 4 hours of detection depending on severity; affected persons must be informed within 72 hours and a response report sent within 48 hours of resolution. Providers send quarterly metrics on incidents and network availability (at least 99.99% for the core and 99.50% for access). Infringements carry the sanctions of the Telecommunications Law.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "36a9da66-6adb-440b-948c-ab6bf1c4e355",
+      "catalogSlug": "do-indotel-resolucion-126-21-reglamento-ciberseguridad-acceso-internet-2021",
+      "catalogUpdatedAt": "2026-12-15"
     },
     {
       "id": "CYBERLAW-GB-TELECOMMUNICATIONS-SECURITY-ACT-2021",
@@ -29623,6 +29753,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-SV-NRP-23-GESTION-SEGURIDAD-INFORMACION-2020",
+      "jurisdiction": "El Salvador",
+      "regulator": "Banco Central de Reserva de El Salvador, Comité de Normas (Standards Committee of the Central Reserve Bank)",
+      "title": "NRP-23 – Information security in the financial sector (SV)",
+      "officialTitle": "Normas Técnicas para la Gestión de la Seguridad de la Información (NRP-23)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-04-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · supply chain",
+      "sourceUrl": "https://www.bcr.gob.sv/regulaciones/upload/NRP-23.pdf",
+      "summary": "The Central Reserve Bank's technical standards set minimum requirements for information security and cybersecurity management at the Salvadoran financial-sector entities supervised by the Superintendency of the Financial System. They require a dedicated organisational structure, responsibility of the board and senior management, a risk committee and an information security unit (Arts. 4-9), a documented information security management system (Art. 10), a cybersecurity function covering identification, protection, detection, response and recovery (Arts. 12 and 16) and controls on personnel, physical security, the inventory of information assets, operations, development and replacement of systems and backups (Arts. 17-25). Incidents exceeding the approved risk limits must be reported to the Superintendency as soon as they become known, with full documentation within seven business days, and customers must be informed of incidents that affected the confidentiality or integrity of their data (Art. 13). Outsourcing of IT activities is subject to the conditions in Annex 1 and prior notice to the Superintendency (Art. 26).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f2fc4052-72b9-47bc-87b7-7b38d6d4dfd3",
+      "catalogSlug": "sv-nrp-23-gestion-seguridad-informacion-2020",
+      "catalogUpdatedAt": "2026-12-15"
+    },
+    {
       "id": "CYBERLAW-MK-ZAKON-ZASTITA-LICNI-PODATOCI-2020",
       "jurisdiction": "North Macedonia",
       "regulator": "Собрание на Република Северна Македонија (Assembly of the Republic of North Macedonia)",
@@ -31804,6 +31960,32 @@
       "catalogSlug": "rs-zakon-zastita-podataka-licnosti-2018",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-DO-REGLAMENTO-SEGURIDAD-CIBERNETICA-INFORMACION-JUNTA-MONETARIA-2018",
+      "jurisdiction": "Dominican Republic",
+      "regulator": "Junta Monetaria",
+      "title": "Cyber and Information Security Regulation for the financial sector (Dominican Republic)",
+      "officialTitle": "Reglamento de Seguridad Cibernética y de la Información (Segunda Resolución de la Junta Monetaria de fecha 1 de noviembre de 2018)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-11-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident response · supply chain",
+      "sourceUrl": "https://sb.gob.do/media/dtydqoiv/20181101_segunda-resolucion_reglamento_seguridad_cibernetica_de_la_informacion.pdf",
+      "summary": "The Regulation, approved by the Monetary Board under Monetary and Financial Law No. 183-02 and within the National Cybersecurity Strategy 2018-2021, sets the principles and guidelines for cyber and information security in the financial system. Entities must have a security programme approved by the board, a security committee and unit with a cyber and information security officer, and manage technology risks. The Regulation lays down controls on information assets, access, networks, vulnerabilities, incident management and forensic investigations, mobile devices, external providers, systems development, physical security and operational continuity, and requires PCI standards for card payments and the SWIFT customer security controls framework to be followed (Arts. 44-45). It establishes the Sector Council for Incident Response and the financial sector CSIRT, headed by a professional appointed by the Central Bank, and provides for periodic self-assessments. Infringements carry the sanctions of the Monetary and Financial Law; the Central Bank may suspend participation in the payment system.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "37529ca3-55bd-4667-88d7-2b27cdb824d0",
+      "catalogSlug": "do-reglamento-seguridad-cibernetica-informacion-junta-monetaria-2018",
+      "catalogUpdatedAt": "2026-12-15"
     },
     {
       "id": "CYBERSTANDARD-COBIT-2019",
@@ -35512,7 +35694,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "07832183-5768-52af-a867-548404d75dd7",
       "catalogSlug": "sv-ley-especial-delitos-informaticos-2016",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-15",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -35720,6 +35902,32 @@
       "catalogRecordId": "131408a8-407b-5949-b292-7a2411fe5f5d",
       "catalogSlug": "eu-psd2-directive-2015-2366",
       "catalogUpdatedAt": "2026-11-16"
+    },
+    {
+      "id": "CYBERLAW-SV-LEY-FIRMA-ELECTRONICA-2015",
+      "jurisdiction": "El Salvador",
+      "regulator": "Asamblea Legislativa de El Salvador",
+      "title": "Ley de Firma Electrónica (Decreto Legislativo N.° 133)",
+      "officialTitle": "Ley de Firma Electrónica (Decreto Legislativo N.° 133)",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2015-10-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · incident reporting",
+      "sourceUrl": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2015/10/B3DFE.PDF",
+      "summary": "The Law equates simple and certified electronic signatures with handwritten signatures and gives legal effect to certified electronic signatures, electronic seals, time stamps, electronic documents and data messages. It regulates and supervises providers of certification services and electronic document storage services, which must be accredited by the Electronic Signature Unit of the Ministry of Economy, the root registration and accreditation authority (Arts. 35-37). Providers must ensure the security of certificates and systems, inform holders and the public of information security or cybersecurity incidents that affected the confidentiality or integrity of their information (Art. 48(h)) and report to the Unit incidents that exceed their risk limits (Art. 48(r)). Legislative Decree No. 100 of 2021 rewrote much of the Law, adding among other things the electronic seal, time stamps and the incident obligations.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0e59c7ba-f7a4-46dc-a646-72d05147ceea",
+      "catalogSlug": "sv-ley-firma-electronica-2015",
+      "catalogUpdatedAt": "2026-12-15"
     },
     {
       "id": "CYBERLAW-BO-DS-2514-AGETIC-CGII-2015",
@@ -37556,6 +37764,32 @@
       "catalogUpdatedAt": "2026-12-03"
     },
     {
+      "id": "CYBERLAW-PA-ACUERDO-SBP-3-2012-RIESGO-TECNOLOGIA-INFORMACION",
+      "jurisdiction": "Panama",
+      "regulator": "Superintendencia de Bancos de Panamá, Junta Directiva (Board of the Superintendency of Banks)",
+      "title": "SBP Agreement 3-2012 – Banks' IT risk (PA)",
+      "officialTitle": "Acuerdo No. 003-2012 (de 22 de mayo de 2012) por el cual se establecen lineamientos para la gestión del riesgo de la tecnología de la información",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2012-05-22",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident reporting · supply chain",
+      "sourceUrl": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2012/Acuerdo_3-2012.pdf",
+      "summary": "The agreement of the Superintendency of Banks of Panama sets requirements for information technology risk management at banks. It requires an IT governance structure approved by the board, IT objectives and controls aligned with business objectives, an IT committee and management of IT risk by the risk committee and risk unit (Arts. 3-10). The information security unit must keep policies and procedures up to date with international standards, analyse risks, protect systems against threats and vulnerabilities, coordinate penetration and vulnerability tests, monitor and handle incidents and notify the Superintendency of attacks suffered using the prescribed form (Art. 11). The business continuity plan must include stress tests, alternative processing and recovery of critical IT services (Art. 12), and IT outsourcing contracts must give the Superintendency access to infrastructure, systems and databases (Art. 14).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f409e05a-3624-4f00-88ac-0fa8cc42f4c3",
+      "catalogSlug": "pa-acuerdo-sbp-3-2012-riesgo-tecnologia-informacion",
+      "catalogUpdatedAt": "2026-12-15"
+    },
+    {
       "id": "CYBERLAW-GH-DATA-PROTECTION-ACT-2012",
       "jurisdiction": "Ghana",
       "regulator": "Parliament of Ghana",
@@ -37704,6 +37938,32 @@
       "catalogRecordId": "ccd25481-1bed-47ca-ab7d-33ef6ab6908f",
       "catalogSlug": "eu-child-sexual-abuse-directive-2011-93",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-PA-ACUERDO-SBP-6-2011-BANCA-ELECTRONICA",
+      "jurisdiction": "Panama",
+      "regulator": "Superintendencia de Bancos de Panamá, Junta Directiva (Board of the Superintendency of Banks)",
+      "title": "SBP Agreement 6-2011 – Electronic banking (PA)",
+      "officialTitle": "Acuerdo No. 006-2011 (de 6 de diciembre de 2011) por medio del cual se establecen lineamientos sobre banca electrónica y la gestión de riesgos relacionados",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011-12-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · digital identity · cryptography",
+      "sourceUrl": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2011/Compilado_Acuerdo_6-2011.pdf",
+      "summary": "The agreement of the Superintendency of Banks of Panama regulates electronic banking and the management of related risks, including information security risks. Banks must obtain the Superintendency's authorisation for electronic banking services (Art. 3), assign responsibility for them to the board and senior management, maintain continuity and recovery plans, undergo external reviews and carry out penetration and vulnerability tests (Arts. 4-10). They must manage electronic banking risks in an integrated way, including incident response and communication plans, log access and transactions and apply security controls such as customer authentication (Arts. 11-16). Any fraud event or attempt affecting electronic banking services must be reported to the Superintendency on the prescribed form, even if its origin is not yet known (Art. 17), and the confidentiality of customer information must be protected with encryption and other controls (Art. 18).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9aac2e4d-5ba5-40d3-8d5f-9ba2a8d67989",
+      "catalogSlug": "pa-acuerdo-sbp-6-2011-banca-electronica",
+      "catalogUpdatedAt": "2026-12-15"
     },
     {
       "id": "CYBERLAW-HR-KAZNENI-ZAKON-RACUNALNI-SUSTAVI",
@@ -37936,7 +38196,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection",
       "sourceUrl": "https://laws.gov.tt/ttdll-web/revision/download/105996?type=act",
-      "summary": "The act sets general privacy principles for the handling of personal information and governs in separate parts data protection by public bodies and the private sector, transfers abroad, data matching and complaints. It establishes the Office of the Information Commissioner, with investigative powers and the power to decide appeals. It creates offences punishable by fines of up to 100,000 dollars and imprisonment for individuals, fines of up to 500,000 dollars for bodies corporate and penalties of up to 10% of annual turnover for enterprises. Only part of the act is in force: Part I with the general principles and sections 7–18, 22, 23, 25(1), 26 and 28 since 6 January 2012; the operative rules for public bodies and the private sector and the enforcement regime still await proclamation. It sets no personal data breach notification duty.",
+      "summary": "The act sets general privacy principles for the handling of personal information and governs in separate parts data protection by public bodies and the private sector, transfers abroad, data matching and complaints. It establishes the Office of the Information Commissioner, with investigative powers and the power to decide appeals. It creates offences punishable by fines of up to 100,000 dollars and imprisonment for individuals, fines of up to 500,000 dollars for bodies corporate and penalties of up to 10% of annual turnover for enterprises. Only part of the act is in force: Part I with the general principles and sections 7–18, 22, 23, 25(1), 26 and 28 since 6 January 2012, and section 42(a) and (b) on disclosure of personal information by public bodies since 23 August 2021; the operative rules for public bodies and the private sector and the enforcement regime still await proclamation. It sets no personal data breach notification duty.",
       "history": [
         {
           "date": "2026-11-08",
@@ -37945,12 +38205,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-16",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "470823fa-1f78-4ebd-826c-a046ed6e9255",
       "catalogSlug": "tt-data-protection-act-2011",
-      "catalogUpdatedAt": "2026-11-04",
+      "catalogUpdatedAt": "2026-12-15",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -37978,6 +38242,32 @@
       "catalogRecordId": "6f8750fe-515b-5aa7-85d4-52abb6523564",
       "catalogSlug": "es-rd-704-2011-reglamento-pic",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-TT-ELECTRONIC-TRANSACTIONS-ACT-2011",
+      "jurisdiction": "Trinidad and Tobago",
+      "regulator": "Parliament of Trinidad and Tobago",
+      "title": "Electronic Transactions Act 2011 (Trinidad and Tobago)",
+      "officialTitle": "Electronic Transactions Act, 2011 (Act No. 6 of 2011)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011-04-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · telecommunications",
+      "sourceUrl": "https://www.ttparliament.org/publication/the-electronic-transactions-act-2011/",
+      "summary": "The Act gives legal effect to electronic documents, records and signatures and to electronic transactions: it governs the recognition of information in electronic form, retention, contract formation and the time and place of dispatch and receipt of data messages. It regulates electronic signatures and qualified electronic authentication products, which may only be issued to the public by electronic authentication service providers registered with an authority designated by the Minister, subject to requirements, audits, confidentiality duties and immediate revocation on request. It limits the liability of intermediaries and telecommunications service providers acting as mere conduits, with a procedure for unlawful content, allows public bodies to accept and issue documents in electronic form, and protects consumers in e-commerce, including against unsolicited commercial communications. Offences are punishable by fines of up to 250,000 dollars and imprisonment of up to five years, up to 500,000 dollars for bodies corporate, and the court may add a penalty of up to 10% of annual turnover.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "945c966a-9db4-4b46-b6de-9819af365a71",
+      "catalogSlug": "tt-electronic-transactions-act-2011",
+      "catalogUpdatedAt": "2026-12-15"
     },
     {
       "id": "CYBERLAW-ES-LEY-8-2011-INFRAESTRUCTURAS-CRITICAS",
@@ -38126,6 +38416,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-LC-ELECTRONIC-TRANSACTIONS-ACT-2011",
+      "jurisdiction": "Saint Lucia",
+      "regulator": "Parliament of Saint Lucia",
+      "title": "Electronic Transactions Act 2011 (Saint Lucia)",
+      "officialTitle": "Electronic Transactions Act (Act 16 of 2011)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · public administration",
+      "sourceUrl": "https://attorneygeneralchambers.com/laws-of-saint-lucia/electronic-transaction-act",
+      "summary": "It is the Saint Lucia law giving legal effect to electronic communications, records, contracts and signatures. It provides that information is not denied legal effect solely because it is in electronic form, regulates the time, place and attribution of electronic communications (Part 2) and sets out when an electronic communication satisfies requirements for writing, signature, retention and originals, provided the integrity of the information is maintained (ss. 12-34); an electronic signature is presumed reliable where it is linked only to the signatory, under the signatory's sole control and any later alteration is detectable (s. 23). Public bodies may deal with information electronically and, when they accept electronic documents, specify formats, the type of signature and control processes to ensure their integrity, security and confidentiality (s. 35). It regulates electronic contracts (Part 4) and protects consumers: online suppliers must disclose, among other things, their security procedures and privacy policy for payments and personal information (s. 45), and consumers may cancel within 7 days (s. 46). Intermediaries and internet service providers are not liable for content if they have no knowledge of it or, on becoming aware, follow the procedures set by the Regulations (s. 47).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "2de1b4ef-e322-4c89-82bd-475559688964",
+      "catalogSlug": "lc-electronic-transactions-act-2011",
+      "catalogUpdatedAt": "2026-12-15"
+    },
+    {
       "id": "CYBERLAW-LC-DATA-PROTECTION-ACT-2011",
       "jurisdiction": "Saint Lucia",
       "regulator": "Parliament of Saint Lucia",
@@ -38184,6 +38500,32 @@
       "catalogSlug": "lc-computer-misuse-act-2011",
       "catalogUpdatedAt": "2026-11-08",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-KN-ELECTRONIC-TRANSACTIONS-ACT-2011",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "regulator": "National Assembly of Saint Christopher and Nevis",
+      "title": "Electronic Transactions Act 2011 (Saint Kitts and Nevis)",
+      "officialTitle": "Electronic Transactions Act (Cap. 18.44)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · public administration",
+      "sourceUrl": "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-18_44-Electronic-Transactions-Act.pdf",
+      "summary": "It is the Saint Kitts and Nevis law giving legal effect to electronic records, contracts and signatures. It recognises electronic records, writing, delivery, originals and electronic retention, provided appropriate steps are taken to ensure the security of the records, and their admissibility in evidence (Part II); ministries and public bodies may accept and issue documents, licences and payments electronically, specifying by Gazette notice formats and integrity, security and confidentiality requirements (Part III). It regulates electronic contracts and electronic signatures (Parts IV-V) and punishes publishing a digital signature certificate that is invalid or revoked (up to three years' imprisonment or 20,000 dollars) or creating one for a fraudulent purpose (up to five years or 30,000 dollars) (ss. 23-24). Certification service providers may be entered in a register kept by the Minister and must use reliable systems, procedures and human resources and provide a means to report a compromised signature device and a timely revocation service (ss. 25-28). Intermediaries are not liable for content they merely transmit and have no general duty to monitor (ss. 32-35).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bd83d822-9c39-492a-ae99-e500e83ac2e3",
+      "catalogSlug": "kn-electronic-transactions-act-2011",
+      "catalogUpdatedAt": "2026-12-15"
     },
     {
       "id": "CYBERLAW-VE-SUDEBAN-RESOLUCION-641-10-BANCA-ELECTRONICA-2010",
@@ -39344,6 +39686,32 @@
       "catalogSlug": "th-computer-related-crime-act-2007",
       "catalogUpdatedAt": "2026-12-03",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-PA-CODIGO-PENAL-DELITOS-INFORMATICOS-2007",
+      "jurisdiction": "Panama",
+      "regulator": "Asamblea Nacional (National Assembly of Panama)",
+      "title": "Criminal Code – Computer crimes (PA)",
+      "officialTitle": "Código Penal de la República de Panamá (Ley 14 de 18 de mayo de 2007), Título VIII: Delitos contra la Seguridad Jurídica de los Medios Electrónicos",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2007-05-18",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · financial sector",
+      "sourceUrl": "https://ministeriopublico.gob.pa/wp-content/uploads/2016/09/CODIGO-PENAL-2019-FINAL-1.pdf",
+      "summary": "Panama's 2007 Criminal Code punishes computer crime mainly in Title VIII, \"Offences against the Legal Security of Electronic Media\", and in other scattered provisions. Chapter I of Title VIII punishes unlawfully entering or using a database, network or computer system (Art. 289) and unlawfully taking, copying, using or modifying data in transit or stored, or interfering with, intercepting or blocking their transmission (Art. 290), with heavier penalties for systems of public offices, public services, banks, insurers and financial institutions, for profit-making purposes (Art. 291) and for those who administer the system or have authorised access to it (Art. 292). Other provisions punish violation of e-mail and interception of telecommunications (Arts. 164, 165, 167), damage caused by computer means (Art. 230), fraud by manipulating programs, databases or systems (Art. 226) and fraud and financial offences committed by computer means (Arts. 220, 243), child pornography distributed over the Internet and electronic solicitation of minors (Arts. 184, 185, 187), disclosure of business secrets on computer media (Art. 288), terrorism by cyber means (Art. 293), forgery of computer data, electronic documents or certificates (Art. 366-A) and access to the State's computer security (Art. 429).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "94a88c29-26e5-427e-83a9-4968a03ffddd",
+      "catalogSlug": "pa-codigo-penal-delitos-informaticos-2007",
+      "catalogUpdatedAt": "2026-12-15"
     },
     {
       "id": "CYBERLAW-US-MARYLAND-DATA-BREACH-NOTIFICATION-2007",
@@ -45812,10 +46180,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-14",
-    "lastChecked": "2026-12-15",
+    "catalogUpdatedAt": "2026-12-16",
+    "lastChecked": "2026-12-16",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-14"
+    "standardsUpdatedAt": "2026-12-16"
   }
 }
