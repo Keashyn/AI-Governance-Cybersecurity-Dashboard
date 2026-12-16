@@ -5256,7 +5256,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "2620d7d5-283a-40d6-8cdf-eb5a5b4834ff",
       "catalogSlug": "tl-despacho-comissao-ciberseguranca-2026",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-16",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -7914,6 +7914,32 @@
           "change": "Verified against Colorado Session Laws ch. 131 (SB 26-189), Section 5: the act takes effect 1 January 2027 except the rulemaking, insurance-rule, and appropriation provisions, which took effect on passage (14 May 2026). Effective date, title, and summary updated."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-AM-GOVERNMENT-DECISION-662-N-CYBERSECURITY-STANDARDS-2026",
+      "jurisdiction": "Armenia",
+      "regulator": "Government of the Republic of Armenia",
+      "title": "Decision 662-N of 2026 – Cybersecurity standards",
+      "officialTitle": "ՀՀ կառավարության որոշումը կիբեռանվտանգության ոլորտում կիրառելի միջազգային ստանդարտների ցանկը սահմանելու մասին",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-05-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · certification · ot cps · supply chain",
+      "sourceUrl": "https://www.arlis.am/hy/acts/225047",
+      "summary": "Decision of the Government of Armenia, adopted to implement the Law on Cybersecurity (Arts. 17, 19 and 20), setting the international standards that critical information infrastructure, cybersecurity service providers and cybersecurity audits must meet. For critical infrastructure in the 14 vital sectors (including energy, transport, water, communications, finance, health, digital infrastructure and public administration) it requires ISO/IEC 27001 with ISO/IEC 27002 as guidance, plus ISO/IEC 27701 for communications and ISO/IEC 27799 and ISO 13485 for health; regardless of sector, PCI DSS applies to payment card data, ISO/IEC 27701 to personal data processing and the ISA/IEC 62443 series to OT and ICS systems. For service providers it lists standards by type of service, for example ISO/IEC 27001, 27005 and 27032 in general and ISO/IEC 20000-1, 27035 and 27039 for security operations centres (SOC) and managed services; standards apply in their latest edition in force.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "059adcd7-f1e2-43a1-b160-ac823e475fa4",
+      "catalogSlug": "am-government-decision-662-n-cybersecurity-standards-2026",
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "US-FR-2026-09382",
@@ -11130,6 +11156,32 @@
       "catalogSlug": "am-law-on-cybersecurity-2025",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-AM-LAW-INFORMATION-SYSTEMS-REGULATORY-BODY-2025",
+      "jurisdiction": "Armenia",
+      "regulator": "National Assembly of the Republic of Armenia",
+      "title": "Law HO-444-N on the Information Systems Regulatory Body",
+      "officialTitle": "«Տեղեկատվական համակարգերի կարգավորման մարմնի մասին» Հայաստանի Հանրապետության օրենք",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-12-04",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · public administration · digital identity",
+      "sourceUrl": "https://www.arlis.am/hy/acts/230423",
+      "summary": "Armenia's law establishing and governing the Information Systems Regulatory Body, i.e. the Information Systems Regulatory Commission, the autonomous body provided for by the Law on Cybersecurity adopted on the same day. The Commission, made up of five independent members appointed by the National Assembly for five years, carries out the tasks assigned to it in the field of information systems and cybersecurity, organises and coordinates information system security measures and runs the State's digital infrastructure, such as the national electronic identification, digital signature and encryption system, the hartak.am platform and the data exchange layer (Arts. 2 and 4). It monitors compliance with the laws and its own acts through conformity assessments and monitoring, applies the liability measures provided by law and may restrict the use of information systems by those who fail to comply with its lawful requests (Arts. 28-37); it cooperates with other regulatory and supervisory bodies regarding the entities they supervise (Art. 3) and issues opinions on State information system and cybersecurity matters (Arts. 38-39).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "92307674-04af-4725-baa5-bc451329e455",
+      "catalogSlug": "am-law-information-systems-regulatory-body-2025",
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "CYBERLAW-TW-HIGH-RISK-APPS-GOVERNMENT-BAN-2025",
@@ -16496,6 +16548,84 @@
       "catalogSlug": "us-bod-25-01-cloud-secure-practices-2024",
       "catalogUpdatedAt": "2026-11-26",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-MV-PENAL-CODE-SIXTH-AMENDMENT-CYBERCRIME-2024",
+      "jurisdiction": "Maldives",
+      "regulator": "People's Majlis",
+      "title": "Law 33/2024 – Computer offences in the Penal Code (Maldives)",
+      "officialTitle": "ޤާނޫނު ނަންބަރު 9/2014 (ދިވެހިރާއްޖޭގެ ޤާނޫނުލްޢުޤޫބާތު) އަށް 6 ވަނަ އިޞްލާޙު ގެނައުމުގެ ޤާނޫނު",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-12-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://gazette.gov.mv/gazette/7159",
+      "summary": "The Law adds Chapter 240 on computer and computer-related offences to the Maldives Penal Code (Law No. 9/2014), the first comprehensive set of cybercrime provisions. It criminalises unauthorised access to a computer system, including access with intent to commit a further offence, unauthorised interception of data, interference with data and systems, misuse of devices and programs, computer-related forgery and fraud, and infringement of copyright and related rights. The section on cyber violence criminalises distributing, producing and possessing child sexual abuse material, threats to release images to obtain sexual acts, sharing intimate images without consent and cyber stalking. Penalties are higher when an attack hits computer systems of critical infrastructure, and the Law defines the computer terms it uses.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6ce0dc08-1c40-4f99-989c-a302e5003708",
+      "catalogSlug": "mv-penal-code-sixth-amendment-cybercrime-2024",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
+      "id": "CYBERLAW-MV-MUTUAL-LEGAL-ASSISTANCE-ACT-FIRST-AMENDMENT-2024",
+      "jurisdiction": "Maldives",
+      "regulator": "People's Majlis",
+      "title": "Law 35/2024 – Mutual legal assistance and e-evidence (Maldives)",
+      "officialTitle": "ޤާނޫނު ނަންބަރު 2/2015 (ޖިނާއީ މައްސަލަތަކުގައި ޤާނޫނީ އެހީތެރިކަން ބަދަލުކުރުމުގެ ޤާނޫނު) އަށް 1 ވަނަ އިޞްލާޙު ގެނައުމުގެ ޤާނޫނު",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-12-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · international cooperation",
+      "sourceUrl": "https://gazette.gov.mv/gazette/7161",
+      "summary": "The Law amends the Maldives Mutual Legal Assistance in Criminal Matters Act (Law No. 2/2015) and adds a part on assistance concerning electronic evidence and offences committed through computer systems. At a foreign State's request, the Prosecutor General may have computer data preserved expeditiously, disclose preserved traffic data, grant access to stored data, collect traffic data in real time and intercept the content of communications, subject to the safeguards and limits set by the Law. It also governs cross-border access to publicly available data or data obtained with the consent of the person entitled to disclose it, cooperation with international 24/7 networks and the use of electronic evidence obtained in this way.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "2058cf77-6d21-4530-b168-bfd3f7f478cd",
+      "catalogSlug": "mv-mutual-legal-assistance-act-first-amendment-2024",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
+      "id": "CYBERLAW-MV-CRIMINAL-PROCEDURE-CODE-FIFTH-AMENDMENT-2024",
+      "jurisdiction": "Maldives",
+      "regulator": "People's Majlis",
+      "title": "Law 34/2024 – Criminal Procedure Code amendment (Maldives)",
+      "officialTitle": "ޤާނޫނު ނަންބަރު 12/2016 (ޖިނާއީ އިޖުރާއަތުގެ ޤާނޫނު) އަށް 5 ވަނަ އިޞްލާޙު ގެނައުމުގެ ޤާނޫނު",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-12-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · financial sector · telecommunications",
+      "sourceUrl": "https://gazette.gov.mv/gazette/7160",
+      "summary": "The Law amends the Maldives Criminal Procedure Code (Law No. 12/2016) and, alongside rules on detention, bail, freezing of accounts and appeals, introduces investigative powers over computer data to accompany the new computer offences in the Penal Code. With a court order, law enforcement may intercept private communications for the listed serious offences, obtain subscriber and communications data from service providers and, through a production order, computer data in their possession. They may order the expedited preservation of stored computer data and partial disclosure of traffic data, search computer systems and storage media and seize their data, and collect traffic data in real time, for limited and renewable periods. The Law also requires a real-time information exchange system between law enforcement and financial institutions, to be set up within three months.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ce9f7c42-9d91-4f73-9f83-f7b0030cb44c",
+      "catalogSlug": "mv-criminal-procedure-code-fifth-amendment-2024",
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "CYBERLAW-HU-2024-LXXXIV-KRITIKUS-SZERVEZETEK",
@@ -23082,6 +23212,32 @@
       "catalogUpdatedAt": "2026-12-11"
     },
     {
+      "id": "CYBERLAW-TJ-LAW-ELECTRONIC-DOCUMENT-SIGNATURE-2023",
+      "jurisdiction": "Tajikistan",
+      "regulator": "Majlisi Oli (Parliament of Tajikistan)",
+      "title": "Law 1965 of 2023 – Electronic documents and signatures",
+      "officialTitle": "Закон Республики Таджикистан «Об электронном документе и электронной подписи»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-03-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "http://www.portali-huquqi.tj/publicadliya/view_qonunhoview.php?showdetail=&asosi_id=27270&language=ru",
+      "summary": "Tajikistan's law governing the circulation and use of electronic documents and the creation and use of electronic signatures, replacing the 2002 Electronic Document Law and the 2007 Digital Signature Law (Art. 37). It distinguishes three types of signature: simple (login and password, codes, SMS), enhanced and protected, the latter being equivalent to a handwritten signature and based on a key certificate issued by a certification centre (Arts. 18-19). Anyone creating, processing, transmitting and storing electronic documents must use software and hardware that protect them against unauthorised changes (Art. 13); protected signature tools are subject to mandatory certification and uncertified tools may not be used (Art. 29). Certification centres issuing protected signature certificates require a licence (Art. 31); the Government designates the supervisory bodies for electronic document flow and electronic signatures (Art. 4).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "cc642af8-5a7e-4985-8421-35f64c8c6f29",
+      "catalogSlug": "tj-law-electronic-document-signature-2023",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
       "id": "CYBERLAW-EU-IRIS2-SECURE-CONNECTIVITY-PROGRAMME-2023-588",
       "jurisdiction": "European Union",
       "regulator": "European Parliament and Council of the European Union",
@@ -25516,6 +25672,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-TM-CRIMINAL-CODE-CHAPTER-33-INFORMATICS-COMMUNICATIONS-2022",
+      "jurisdiction": "Turkmenistan",
+      "regulator": "Mejlis of Turkmenistan",
+      "title": "Turkmen Criminal Code – Computer crime (ch. XXXIII)",
+      "officialTitle": "Türkmenistanyň Jenaýat kodeksi – XXXIII bap. Maglumatlaşdyrmak we aragatnaşyk çygryndaky jenaýatlar",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-04-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://mejlis.gov.tm/single-code/27?lang=tm",
+      "summary": "Chapter XXXIII of Turkmenistan's Criminal Code, the only chapter of Section XIII on crimes in the field of informatics and communications, in the new version of the Code in force since 1 January 2023. It punishes unlawful access to protected information, information systems or telecommunication networks (Art. 373), coercion to hand over information (Art. 374), unlawful destruction or modification of information and the entry of false data (Art. 375), acts aimed at disrupting the normal operation of systems and networks (Art. 376), unlawful appropriation of information, including by copying (Art. 377), dissemination of knowingly falsified information (Art. 378), the creation, use and distribution of malicious programs (Art. 379), unlawful dissemination of restricted information, including personal data (Art. 380), hosting Internet resources pursuing unlawful aims (Art. 381) and unlawful modification of the identification code of mobile devices and SIM cards (Art. 382). Penalties are higher when the acts target national electronic information resources, the national information system or critical objects of the information and communication infrastructure, up to ten years' imprisonment.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1454fc31-bb84-497c-b6a0-f4098a0eb014",
+      "catalogSlug": "tm-criminal-code-chapter-33-informatics-communications-2022",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
       "id": "CYBERLAW-UZ-QONUN-KIBERXAVFSIZLIK-2022",
       "jurisdiction": "Uzbekistan",
       "regulator": "Oliy Majlis",
@@ -27904,6 +28086,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-AM-CRIMINAL-CODE-CHAPTER-38-COMPUTER-CRIMES-2021",
+      "jurisdiction": "Armenia",
+      "regulator": "National Assembly of the Republic of Armenia",
+      "title": "Armenian Criminal Code – Computer crime (ch. 38)",
+      "officialTitle": "Հայաստանի Հանրապետության քրեական օրենսգիրք – Գլուխ 38. Համակարգչային համակարգի և համակարգչային տվյալների անվտանգության դեմ ուղղված հանցագործությունները",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-05-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.arlis.am/hy/acts/232729",
+      "summary": "Chapter 38 of Armenia's Criminal Code, in force since 1 July 2022, contains the crimes against the security of computer systems and computer data (Arts. 359-365). It punishes unauthorised access to a computer, computer system or network that negligently causes destruction, modification, blocking or copying of data or significant damage, with heavier penalties where protection systems are overcome, special technical means are used or data protected by law are targeted (Art. 359), unauthorised modification of data (Art. 360), computer sabotage, i.e. destroying, damaging or blocking data (Art. 361), unlawful interception or acquisition of computer data, including during transmission (Art. 362), producing, acquiring, distributing and using programs or tools for committing these crimes, including malicious programs (Art. 363), computer forgery (Art. 364) and breaches of the rules for operating computers and networks by persons with access to them (Art. 365). Penalties reach eight years' imprisonment for sabotage with serious consequences.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "54085ca0-76f0-4e43-9fb9-8598331fcd6c",
+      "catalogSlug": "am-criminal-code-chapter-38-computer-crimes-2021",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
       "id": "CYBERLAW-EU-DIGITAL-EUROPE-PROGRAMME-2021-694",
       "jurisdiction": "European Union",
       "regulator": "European Parliament and Council of the European Union",
@@ -28376,7 +28584,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "560051d5-43bf-4c3f-bb42-4ba90cd8af29",
       "catalogSlug": "mm-electronic-transactions-law-amendment-2021",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-16",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -29777,6 +29985,32 @@
       "catalogRecordId": "f2fc4052-72b9-47bc-87b7-7b38d6d4dfd3",
       "catalogSlug": "sv-nrp-23-gestion-seguridad-informacion-2020",
       "catalogUpdatedAt": "2026-12-15"
+    },
+    {
+      "id": "CYBERLAW-TM-LAW-ELECTRONIC-DOCUMENT-DIGITAL-SERVICES-2020",
+      "jurisdiction": "Turkmenistan",
+      "regulator": "Mejlis of Turkmenistan",
+      "title": "Law 226-VI of 2020 – Electronic documents and digital signature",
+      "officialTitle": "Elektron resminama, elektron resminama dolanyşygy we sanly hyzmatlar hakynda Türkmenistanyň Kanuny",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-03-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · public administration · certification",
+      "sourceUrl": "https://mejlis.gov.tm/single-law/31?lang=tm",
+      "summary": "Turkmenistan's law on the legal status of electronic documents, electronic document management and digital services, including those provided by public bodies, electronic payments and e-commerce. It governs the form, structure, original and legal force of electronic documents, their storage and use as evidence, document flow between administrations and the electronic digital signature, with certificates and signature registration and certification centres. Every electronic document must be created, processed, stored and transmitted with the required level of protection against unauthorised access, disclosure, destruction, modification, copying and blocking; the parties must protect documents against unauthorised access and safeguard the personal data they access, and the owners of the systems and networks used are responsible for their level of protection (Art. 11).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ad026411-f169-4a92-a731-ebb0519f280b",
+      "catalogSlug": "tm-law-electronic-document-digital-services-2020",
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "CYBERLAW-MK-ZAKON-ZASTITA-LICNI-PODATOCI-2020",
@@ -32504,6 +32738,32 @@
       "catalogRecordId": "7f580d46-4a8d-49e3-9123-ef2efa3f2b6b",
       "catalogSlug": "us-ohio-data-protection-act-2018",
       "catalogUpdatedAt": "2026-12-02"
+    },
+    {
+      "id": "CYBERLAW-TJ-LAW-PERSONAL-DATA-PROTECTION-2018",
+      "jurisdiction": "Tajikistan",
+      "regulator": "Majlisi Oli (Parliament of Tajikistan)",
+      "title": "Law 1537 of 2018 – Personal data protection",
+      "officialTitle": "Закон Республики Таджикистан «О защите персональных данных»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-08-03",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · certification",
+      "sourceUrl": "http://www.portali-huquqi.tj/publicadliya/view_qonunhoview.php?showdetail=&asosi_id=21268&language=ru",
+      "summary": "Tajikistan's general law on the collection, processing and protection of personal data. It sets the principles of processing, the conditions for collecting and processing data with or without the data subject's consent, confidentiality, storage, dissemination, biometric data, transfers abroad (allowed to States ensuring adequate protection, otherwise only in listed cases) and destruction of data. Processing requires a certificate of conformity from the State body responsible for personal data protection and information security, and measures must be taken against unauthorised leaks, copying, theft, loss, alteration or destruction (Art. 5). Owners, operators and third parties must prevent unauthorised access, detect it promptly and minimise its consequences (Art. 25), notify the data subject within three working days when they pass the data to third parties (Art. 21) and answer the subject's requests within three working days. The law contains no personal data breach notification duty and refers to general legislation for sanctions (Art. 26).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "aaec9ff2-0b20-4743-ad1a-d430af4f06f2",
+      "catalogSlug": "tj-law-personal-data-protection-2018",
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "CYBERLAW-LU-LOI-2018-08-01-PROTECTION-DONNEES",
@@ -36915,6 +37175,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-TM-LAW-INFORMATION-AND-ITS-PROTECTION-2014",
+      "jurisdiction": "Turkmenistan",
+      "regulator": "Mejlis of Turkmenistan",
+      "title": "Law 72-V of 2014 – Information and its protection",
+      "officialTitle": "Maglumat we ony goramak hakynda Türkmenistanyň Kanuny",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-05-03",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · public administration · certification · telecommunications",
+      "sourceUrl": "https://mejlis.gov.tm/single-law/157?lang=tm",
+      "summary": "Turkmenistan's general law on the right to seek, receive, produce, store, disseminate and use information, on the use of information technologies and on the protection of information. It covers public and restricted information, information systems, including State ones, and the use of telecommunication networks, with possible mandatory identification of those using them for business (Art. 14). Protection of information means legal, organisational and technical measures against unlawful access, destruction, modification, blocking, copying and dissemination (Art. 15): information owners and system operators must, where the law so provides, prevent unauthorised access, detect it promptly, prevent its adverse consequences, prevent interference with technical equipment, be able to restore information immediately and continuously monitor the level of protection. Requirements for State information systems are set by the Cabinet of Ministers and supervised by the national security bodies; technical and protection tools of State systems must be certified (Art. 13).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b739e341-0ff5-4e76-be56-8f4455b907e1",
+      "catalogSlug": "tm-law-information-and-its-protection-2014",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
       "id": "CYBERLAW-BR-MARCO-CIVIL-INTERNET-LEI-12965-2014",
       "jurisdiction": "Brazil",
       "regulator": "Congresso Nacional (National Congress of Brazil)",
@@ -38982,6 +39268,32 @@
       "catalogRecordId": "616bb1df-7d3e-5d7d-8483-c1d595629ed3",
       "catalogSlug": "kr-credit-information-act-2009",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-TL-CODIGO-PENAL-2009",
+      "jurisdiction": "Timor-Leste",
+      "regulator": "Government of Timor-Leste (Council of Ministers)",
+      "title": "Criminal Code (DL 19/2009) – Computer crimes (TL)",
+      "officialTitle": "Código Penal (aprovado pelo Decreto-Lei n.º 19/2009, de 8 de Abril)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2009-03-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.mj.gov.tl/jornal/files/Codigo_Penal.pdf",
+      "summary": "Timor-Leste's Criminal Code, approved by the Government by decree-law under a parliamentary authorisation to replace the Indonesian Penal Code, which contains the country's few criminal provisions applicable to offences committed with computer systems. Computer fraud punishes with up to three years' imprisonment or a fine anyone who, for gain, causes financial loss by interfering with data processing, incorrectly structuring a program or using data without authorisation (art. 268), with three to ten years in aggravated cases (art. 269). The Code also punishes child pornography, including the distribution and possession of material by any means of communication (art. 176), intrusion into telephone or other telecommunications and disclosure of their content (art. 187), and the disclosure of facts of private life (art. 183). The Code has no offences of illegal access or of data and system interference: the Government is preparing a cybercrime law.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6a9db0b9-f40b-423a-bece-916ab974dfa8",
+      "catalogSlug": "tl-codigo-penal-2009",
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "CYBERLAW-US-GUAM-DATA-BREACH-NOTIFICATION-2009",
@@ -41276,6 +41588,32 @@
       "catalogUpdatedAt": "2026-12-08"
     },
     {
+      "id": "CYBERLAW-TJ-LAW-PROTECTION-OF-INFORMATION-2002",
+      "jurisdiction": "Tajikistan",
+      "regulator": "Majlisi Oli (Parliament of Tajikistan)",
+      "title": "Law 71 of 2002 – Protection of information",
+      "officialTitle": "Закон Республики Таджикистан «О защите информации»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2002-12-02",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · certification · cryptography · public administration",
+      "sourceUrl": "http://www.portali-huquqi.tj/publicadliya/view_qonunhoview.php?showdetail=&asosi_id=1684&language=ru",
+      "summary": "Tajikistan's framework law on the protection of information, setting the aims of protection (preventing unauthorised leaks, theft, loss, alteration, forgery, copying and blocking) and the organisation of the State information security system. A State body designated by the Government pursues a single technical policy, drafts requirements and technical rules, issues licences, organises testing and certification of protection tools and supervises the implementation of measures (Art. 9); public bodies may set up information protection units (Art. 11). Protection requirements for State-owned information or information whose protection is guaranteed by the State are binding (Art. 14). Protection tools must be certified: certification is mandatory for tools protecting State secrets and other restricted information and those used to control environmentally hazardous facilities, and includes the attestation of information systems (Arts. 15-16).",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "12c8f4d6-eee2-412f-997c-41dfc0060462",
+      "catalogSlug": "tj-law-protection-of-information-2002",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
       "id": "CYBERLAW-LV-ELEKTRONISKO-DOKUMENTU-LIKUMS-2002",
       "jurisdiction": "Latvia",
       "regulator": "Saeima",
@@ -42192,7 +42530,7 @@
       "adoptedDate": "1998-05-21",
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime",
-      "sourceUrl": "https://sherloc.unodc.org/cld/document/tjk/1998/criminal_code_of_the_republic_of_tajikistan_ru.html",
+      "sourceUrl": "http://www.portali-huquqi.tj/publicadliya/view_qonunhoview.php?showdetail=&asosi_id=335&language=ru",
       "summary": "Chapter 28 of the Criminal Code, the only chapter of Section XII on crimes against information security, sets out seven offences. It punishes unlawful access to information stored in a computer system, network or storage medium where a protection system is breached (Art. 298), the modification of information or the entry of false information causing significant damage or creating a threat of it (Art. 299), computer sabotage, i.e. destroying or blocking information and programs and disabling equipment, systems and networks (Art. 300), the unlawful taking of information, including copying, interception of computer communications and coercion to hand it over (Art. 301), the production and sale of tools for unlawful access to protected systems (Art. 302), the development, use and distribution of malicious programs (Art. 303), and breaches of the rules for operating systems and networks that negligently cause significant damage (Art. 304). Penalties range from fines set in calculation indicators to ten years' imprisonment for aggravated unlawful taking.",
       "history": [
         {
@@ -42206,12 +42544,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-16",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "01e8c12d-0eb9-496c-9867-41b3c295209d",
       "catalogSlug": "tj-criminal-code-chapter-28-information-security",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "CYBERLAW-PL-KODEKS-KARNY-1997-PRZESTEPSTWA-KOMPUTEROWE",
@@ -45954,6 +46296,84 @@
       "catalogSlug": "cy-kdp-204-2025-cer",
       "catalogUpdatedAt": "2026-11-26",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-BT-PENAL-CODE-2004",
+      "jurisdiction": "Bhutan",
+      "regulator": "Parliament of Bhutan",
+      "title": "Penal Code 2004 – Computer offences (BT)",
+      "officialTitle": "Penal Code of Bhutan 2004",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.judiciary.gov.bt/storage/files/1/Penal-Code-of-Bhutan-2004_English-version_.pdf",
+      "summary": "Bhutan's Penal Code, whose Chapter 31 sets out the country's first computer offences and Chapter 30 the offences against privacy. Chapter 31 makes it a fourth-degree felony to interfere with, alter or destroy data, hack into another person's computer system or program or plant a virus without the right to do so (ss. 472-473), a petty misdemeanour to knowingly possess copies of computer data procured by someone else for one's own or another's benefit (ss. 474-475), and a misdemeanour to publish and distribute obscene pictures on a computer or the internet, including for internet service providers that knowingly host or transmit pornographic material (ss. 476-477). Chapter 30 punishes eavesdropping, including intercepting or accessing an electronic communication (ss. 468-469). Other computer-related conduct is punished by the Information, Communications and Media Act 2018, which refers back to the Code for some offences.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ee02b291-1371-42af-a916-11946bfdf053",
+      "catalogSlug": "bt-penal-code-2004",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
+      "id": "CYBERLAW-BT-INFORMATION-COMMUNICATIONS-MEDIA-ACT-2018",
+      "jurisdiction": "Bhutan",
+      "regulator": "Parliament of Bhutan",
+      "title": "ICM Act 2018 – Communications, cybersecurity and cybercrime",
+      "officialTitle": "Information, Communications and Media Act of Bhutan 2018",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · cybercrime · data protection · critical infrastructure · incident response · digital identity",
+      "sourceUrl": "https://www.bicma.gov.bt/?page_id=31",
+      "summary": "Bhutan's framework law on the information, communications and media sectors, which besides licensing, spectrum, broadcasting and the press governs e-government and e-commerce, electronic signatures, privacy, cybersecurity, data protection and computer offences. It confirms the BICMA regulator and the ministry's functions. Chapter 20 allows the Minister, with a court warrant, to order the blocking, interception, monitoring or decryption of information and the collection of traffic data, allows ICT and media infrastructure to be declared critical information infrastructure, and requires the Government to establish the Bhutan Computer Incident Response Team (BtCIRT) as the national coordinating agency and point of contact. Chapter 17 requires ICT service providers and online vendors to have a privacy policy, to limit the collection, use and disclosure of data and to maintain security controls in line with industry standards; Chapter 21 requires written consent to collect personal data and the deletion of obsolete data. Chapter 22 punishes, among other things, unauthorised access to computers and critical infrastructure, interference with data and systems, identity theft, child sexual abuse material, online harassment and cyber terrorism.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e2d87123-1f89-4dc9-ae96-eaadee6490c0",
+      "catalogSlug": "bt-information-communications-media-act-2018",
+      "catalogUpdatedAt": "2026-12-16"
+    },
+    {
+      "id": "CYBERLAW-BT-BICMA-CYBERSECURITY-CODE-OF-PRACTICE-2024",
+      "jurisdiction": "Bhutan",
+      "regulator": "Bhutan InfoComm and Media Authority (BICMA)",
+      "title": "BICMA Code 2024 – Cybersecurity of ICT and telecom providers",
+      "officialTitle": "Code of Practice for Information Security, Cybersecurity and Privacy Protection for ICT/Telecommunication Service Providers",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · critical infrastructure · incident response · data protection · governance · supply chain",
+      "sourceUrl": "https://www.bicma.gov.bt/?page_id=242",
+      "summary": "Code of practice issued by BICMA under section 58 of the Information, Communications and Media Act 2018, setting minimum information security, cybersecurity and personal data protection requirements for telecom operators and other ICT providers with critical information infrastructure. It requires an information security management system with management accountability, a CISO and documented policies, rules on customers' personal data and the confidentiality of communications, and oversight of outsourcing and vendors. It sets technical measures on asset and risk management, business continuity and backup, access control, DNSSEC, network segregation, secure coding, remote access, patching, malware, DoS/DDoS attacks, cryptographic keys and physical security. It requires monitoring and logs kept for at least two months, internal audits with a remediation plan sent to the Authority within 30 working days of the audit report, vulnerability assessments and penetration tests at least once a year, threat information sharing with the authorities, an incident response plan with a CIRT or SOC, annual exercises and training programmes.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3c14c673-f1c3-42d3-8c36-1c6c3440f6c4",
+      "catalogSlug": "bt-bicma-cybersecurity-code-of-practice-2024",
+      "catalogUpdatedAt": "2026-12-16"
     },
     {
       "id": "CYBERLAW-BG-NAKAZATELEN-KODEKS-KOMPYUTARNI-PRESTAPLENIYA",
