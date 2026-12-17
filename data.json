@@ -1550,9 +1550,103 @@
       "name": "Official issuer source · www.ppc.go.jp",
       "url": "https://www.ppc.go.jp/",
       "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "United States · Congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
+      "status": "Official source for S.5171, Children's Artificial Intelligence Toy Safety Act of 2026"
+    },
+    {
+      "name": "United States · Congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4407",
+      "status": "Official source for S.4407, CHATBOT Act"
+    },
+    {
+      "name": "United States · Congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4199",
+      "status": "Official source for S.4199, Youth AI Privacy Act"
+    },
+    {
+      "name": "United States · Congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5508",
+      "status": "Official source for S.5508, Telecommunications Cybersecurity and Resilience Act"
+    },
+    {
+      "name": "United States · Congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9381",
+      "status": "Official source for H.R.9381, AWARE Act"
+    },
+    {
+      "name": "European Union · EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng",
+      "status": "Official source for Commission guidance on the application of the Cyber Resilience Act (C/2026/6013)"
+    },
+    {
+      "name": "France · Sénat",
+      "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+      "status": "Official source for the projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (pjl24-033)"
+    },
+    {
+      "name": "United Kingdom · GOV.UK (DCMS)",
+      "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "status": "Official source for the DCMS consultation on AI chatbots and the Online Safety Act illegal-content duties"
+    },
+    {
+      "name": "United Kingdom · Information Commissioner's Office (ICO)",
+      "url": "https://ico.org.uk/for-organisations/automated-decision-making-including-profiling/",
+      "status": "Official source for ICO guidance on automated decision-making, including profiling"
+    },
+    {
+      "name": "Japan · Digital Agency",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "status": "Official source for the AI-Driven Development Practice Guidebook (DS-930)"
+    },
+    {
+      "name": "Japan · Prime Minister's Office (Kantei)",
+      "url": "https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html",
+      "status": "Official source for the AI and Digital Reform Interim Summary (7 December 2026)"
+    },
+    {
+      "name": "Japan · Digital Agency",
+      "url": "https://www.digital.go.jp/councils/ai_digital",
+      "status": "Official source for the AI and Digital Reform Promotion Council decisions, including the AI and Digital Reform Interim Summary"
+    },
+    {
+      "name": "Kenya · Office of the Data Protection Commissioner (ODPC)",
+      "url": "https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf",
+      "status": "Official source for the ODPC Guidance Note on Artificial Intelligence"
+    },
+    {
+      "name": "South Korea · Korea Internet & Security Agency (KISA)",
+      "url": "https://www.kisa.or.kr/2060204/form?postSeq=25&page=1",
+      "status": "Official source for 에이전틱 AI 제로트러스트 안내서 (Agentic AI Zero Trust Guide)"
+    },
+    {
+      "name": "Australia · Queensland Government Enterprise Architecture (QGEA)",
+      "url": "https://www.forgov.qld.gov.au/information-technology/queensland-government-enterprise-architecture-qgea/qgea-directions-and-guidance/qgea-policies-standards-and-guidelines/artificial-intelligence-governance-policy",
+      "status": "Official source for the Queensland Artificial intelligence governance policy (v2.0.0)"
     }
   ],
   "items": [
+    {
+      "id": "JP-DIGITAL-AI-DRIVEN-DEV-GUIDEBOOK-2026",
+      "jurisdiction": "Japan",
+      "regulator": "デジタル庁 (Digital Agency)",
+      "title": "AI駆動開発実践ガイドブック（DS-930） (AI-Driven Development Practice Guidebook)",
+      "instrumentType": "Guidance",
+      "status": "Guidance",
+      "publicationDate": "2026-12-17",
+      "effectiveDate": "—",
+      "topic": "AI · government systems development · security by design",
+      "sourceUrl": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "summary": "A practical guidebook published by Japan's Digital Agency on 17 December 2026 as part of its standard guidelines for promoting a digital society (DS-930). It sets out how government staff and contractors can use AI to develop government information systems, on the basis that AI performs much of the development work while humans remain responsible for judgement. It covers quality (test-driven development, verification by a mechanism separate from the implementing AI) and security (security by design, vulnerability checks at each change, SBOM and CBOM, third-party assessments, technical limits on AI permissions and separation from production). The agency presents it as current best practice to be reviewed regularly; it does not impose statutory obligations.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Digital Agency, www.digital.go.jp)."
+        }
+      ]
+    },
     {
       "id": "US-FR-2026-25395",
       "jurisdiction": "United States · Federal",
@@ -1630,6 +1724,44 @@
       ]
     },
     {
+      "id": "UK-ICO-ADM-GUIDANCE-2026",
+      "jurisdiction": "United Kingdom",
+      "regulator": "Information Commissioner's Office (ICO)",
+      "title": "Automated decision-making, including profiling",
+      "instrumentType": "Regulatory guidance",
+      "status": "Guidance",
+      "publicationDate": "2026-12-09",
+      "effectiveDate": "—",
+      "topic": "Data protection · automated decision-making · AI",
+      "sourceUrl": "https://ico.org.uk/for-organisations/automated-decision-making-including-profiling/",
+      "summary": "Final ICO guidance, published 9 December 2026, on automated decision-making (ADM), including profiling, under Articles 22A–D of the UK GDPR as amended by recent changes to UK data protection law. It helps organisations work out whether they are making solely automated decisions, for example scoring, ranking or prioritising people or deciding eligibility for services, and what safeguards they need, including letting people understand and challenge automated decisions. The ICO says the guidance will inform parts of its planned statutory code of practice on AI and ADM, due for consultation in 2027. It is regulator guidance, not a new legal obligation.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Information Commissioner's Office, ico.org.uk)."
+        }
+      ]
+    },
+    {
+      "id": "UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026",
+      "jurisdiction": "United Kingdom",
+      "regulator": "Department for Digital, Culture, Media and Sport (DCMS)",
+      "title": "AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties",
+      "instrumentType": "Consultation",
+      "status": "Consultation",
+      "publicationDate": "2026-12-08",
+      "effectiveDate": "—",
+      "topic": "Online safety · AI chatbots · illegal content duties",
+      "sourceUrl": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "summary": "A DCMS technical consultation, published 8 December 2026 and closing at 11:59pm on 26 January 2027, on proposals to use powers under section 216A of the Online Safety Act 2023 (inserted by section 248 of the Crime and Policing Act 2026) to bring relevant generative AI chatbot services into scope of the Act's illegal-content duties. It also seeks evidence on how those duties should be adapted, using the same power, so they work effectively and proportionately for AI services. These are proposals; no regulations have been made.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (GOV.UK, www.gov.uk (Department for Digital, Culture, Media and Sport))."
+        }
+      ]
+    },
+    {
       "id": "CYBERSTANDARD-NIST-PRIVACY-FRAMEWORK-1-0",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -1683,6 +1815,25 @@
       ]
     },
     {
+      "id": "JP-AI-DIGITAL-REFORM-INTERIM-SUMMARY-2026",
+      "jurisdiction": "Japan",
+      "regulator": "内閣官房 · AI・デジタル改革推進会議 (AI and Digital Reform Promotion Council)",
+      "title": "ＡＩ・デジタル改革 中間整理 (AI and Digital Reform Interim Summary)",
+      "instrumentType": "Government policy document",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-07",
+      "effectiveDate": "—",
+      "topic": "AI governance · regulatory reform · AI agents",
+      "sourceUrl": "https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html",
+      "summary": "Interim summary of AI and digital reform compiled at the second meeting of the AI and Digital Reform Promotion Council, chaired by Chief Cabinet Secretary Kihara, at the Prime Minister's Office on 7 December 2026. The Chief Cabinet Secretary said it will be reflected in the Japan Growth Strategy implementation plan. He directed the AI Strategy minister to report a policy on reviewing and strengthening related systems, including the AI Act, to the next AI Strategy Headquarters meeting and to start strengthening AI governance. Other directions: redesign work that assumes only humans can do it, with guidelines, by fiscal year-end; clarify how AI agents are treated under the Civil Code and other laws; and integrate the AI Basic Plan with the Priority Plan for a digital society. A final summary is targeted for summer 2027. It is a non-binding government policy document.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Prime Minister's Office of Japan, www.kantei.go.jp; Digital Agency council page, www.digital.go.jp)."
+        }
+      ]
+    },
+    {
       "id": "US-FR-2026-24372",
       "jurisdiction": "United States · Federal",
       "regulator": "Federal Deposit Insurance Corporation",
@@ -1698,6 +1849,196 @@
         {
           "date": "2026-12-02",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "id": "EU-CRA-GUIDANCE-C-2026-6013-2026",
+      "jurisdiction": "European Union",
+      "regulator": "European Commission",
+      "title": "Communication from the Commission – Commission guidance on the application of Regulation (EU) 2024/2847 (Cyber Resilience Act)",
+      "instrumentType": "Commission guidance (Communication)",
+      "status": "Guidance",
+      "publicationDate": "2026-11-17",
+      "effectiveDate": "—",
+      "topic": "Cybersecurity · Cyber Resilience Act · products with digital elements",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng",
+      "summary": "Commission guidance published in the Official Journal (C series, C/2026/6013) on 17 November 2026 under Article 26 of the Cyber Resilience Act. It aims to help economic operators, especially micro, small and medium-sized enterprises, apply the CRA and to support market surveillance authorities, notifying authorities and notified bodies. It covers scope (placing on the market, software, remote data processing, complex systems and legacy products), free and open-source software and open-source software stewards, substantial modifications and spare parts, support periods, and the CRA's interplay with other EU law, with illustrative examples. It was prepared after a public consultation from 3 March to 13 April 2026. The guidance states that it is not binding; only the Court of Justice of the EU can give an authoritative interpretation of the CRA.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (EUR-Lex, eur-lex.europa.eu (OJ C, C/2026/6013))."
+        }
+      ]
+    },
+    {
+      "id": "KR-KISA-AGENTIC-AI-ZERO-TRUST-GUIDE-2026",
+      "jurisdiction": "South Korea",
+      "regulator": "Korea Internet & Security Agency (KISA) · Ministry of Science and ICT (MSIT)",
+      "title": "에이전틱 AI 제로트러스트 안내서 (Agentic AI Zero Trust Guide)",
+      "instrumentType": "Guidance",
+      "status": "Guidance",
+      "publicationDate": "2026-11-06",
+      "effectiveDate": "—",
+      "topic": "AI security · agentic AI · zero trust",
+      "sourceUrl": "https://www.kisa.or.kr/2060204/form?postSeq=25&page=1",
+      "summary": "A guide published by KISA, with MSIT, on 6 November 2026 to help Korean companies apply zero trust security when adopting and operating agentic AI. It was developed with industry, academic and research experts after analysing major domestic and international AI security and zero trust guidance. It extends the four-level maturity model of Zero Trust Guideline 2.0 to agentic AI environments, and sets out an agentic AI zero trust architecture, maturity-level criteria, and adoption and operation procedures with scenarios. The guide calls for controlling individual agent actions, including tool calls, delegation and external communication, across five action types (input, internal execution, physical commands, delegation and external communication), with human approval or pre-approved policies for irreversible actions. The guide is non-binding.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Korea Internet & Security Agency, www.kisa.or.kr)."
+        }
+      ]
+    },
+    {
+      "id": "KE-ODPC-AI-GUIDANCE-NOTE-2026",
+      "jurisdiction": "Kenya",
+      "regulator": "Office of the Data Protection Commissioner (ODPC)",
+      "title": "Guidance Note on Artificial Intelligence",
+      "instrumentType": "Regulatory guidance",
+      "status": "Guidance",
+      "publicationDate": "2026-11",
+      "effectiveDate": "—",
+      "topic": "Data protection · AI · automated decision-making",
+      "sourceUrl": "https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf",
+      "summary": "Guidance from Kenya's data protection regulator, dated November 2026 (foreword by Data Commissioner Immaculate Kassait dated 11 November 2026), for data controllers, processors, developers and deployers of AI systems. It explains how the Data Protection Act (Cap 411C) and its regulations apply to AI processing of personal data: data protection principles, lawful bases including for training, fine-tuning and evaluation, data subject rights, automated decision-making and profiling, sensitive data, and accountability measures such as impact assessments. The foreword asks organisations to treat it as a minimum standard. It interprets existing law and is guidance, not new legislation.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Office of the Data Protection Commissioner, www.odpc.go.ke)."
+        }
+      ]
+    },
+    {
+      "id": "US-S5508-2026",
+      "jurisdiction": "United States · Federal",
+      "regulator": "U.S. Congress — Senate",
+      "title": "S.5508, Telecommunications Cybersecurity and Resilience Act",
+      "instrumentType": "Bill",
+      "status": "Proposed",
+      "publicationDate": "2026-09-24",
+      "effectiveDate": "—",
+      "topic": "Cybersecurity · telecommunications · supply chain",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5508",
+      "summary": "S.5508, Telecommunications Cybersecurity and Resilience Act, introduced in the Senate on 2026-09-24 by Sen. Mark R. Warner [D-VA] (119th Congress). The official title is 'A bill to establish a public-private working group to develop cybersecurity best practices for telecommunications carriers and related supply chain participants, and for other purposes.' Current stage: ordered reported by the Senate Commerce, Science, and Transportation Committee on 18 Nov 2026; reported with an amendment in the nature of a substitute, without written report, on 30 Nov 2026 and placed on the Senate Legislative Calendar (Calendar No. 738). The bill is not law.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Library of Congress, Congress.gov; verified via the official GovInfo BILLSTATUS XML, govinfo.gov)."
+        }
+      ]
+    },
+    {
+      "id": "AU-QLD-AI-GOVERNANCE-POLICY-2026",
+      "jurisdiction": "Australia · Queensland",
+      "regulator": "Queensland Government (QGEA; administered by the Department of Customer Services, Open Data and Small and Family Business)",
+      "title": "Artificial intelligence governance policy",
+      "instrumentType": "Policy",
+      "status": "Adopted policy",
+      "publicationDate": "2026-08",
+      "effectiveDate": "2026-08",
+      "topic": "AI governance · public sector · risk assessment",
+      "sourceUrl": "https://www.forgov.qld.gov.au/information-technology/queensland-government-enterprise-architecture-qgea/qgea-directions-and-guidance/qgea-policies-standards-and-guidelines/artificial-intelligence-governance-policy",
+      "summary": "Version 2.0.0 of the Queensland Government's mandatory QGEA policy on AI governance (status 'Current Mandated', effective August 2026). It applies to all Queensland Government departments and, for internal controls and risk management, to certain accountable officers and statutory bodies. Agencies must set up AI governance arrangements with regard to ISO 38507 and must align with Australia's AI Ethics Principles by preparing a Foundational AI risk assessment (FAIRA), or an agreed equivalent, when evaluating AI solutions; a FAIRA LITE may be used for low-risk use cases such as proofs of concept. It has ICT-profiling reporting requirements. It is binding administrative policy for Queensland agencies, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Queensland Government Enterprise Architecture, www.forgov.qld.gov.au)."
+        }
+      ]
+    },
+    {
+      "id": "US-S5171-2026",
+      "jurisdiction": "United States · Federal",
+      "regulator": "U.S. Congress — Senate",
+      "title": "S.5171, Children's Artificial Intelligence Toy Safety Act of 2026",
+      "instrumentType": "Bill",
+      "status": "Proposed",
+      "publicationDate": "2026-07-29",
+      "effectiveDate": "—",
+      "topic": "AI · AI-enabled toys · child safety",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
+      "summary": "S.5171, Children's Artificial Intelligence Toy Safety Act of 2026, introduced in the Senate on 2026-07-29 by Sen. Tammy Duckworth [D-IL] (119th Congress). The official title is 'A bill to require a study of AI-enabled toys and development of a joint action plan regarding the marketing and sale of AI-enabled toys.' Current stage: reported by the Senate Commerce, Science, and Transportation Committee with an amendment in the nature of a substitute (S. Rept. 119-170) on 30 Nov 2026; passed the Senate with an amendment by unanimous consent on 10 Dec 2026; received in the House and held at the desk on 11 Dec 2026. The bill is not law.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Library of Congress, Congress.gov; verified via the official GovInfo BILLSTATUS XML, govinfo.gov)."
+        }
+      ]
+    },
+    {
+      "id": "US-HR9381-2026",
+      "jurisdiction": "United States · Federal",
+      "regulator": "U.S. Congress — House (Bureau of Labor Statistics)",
+      "title": "H.R.9381, AWARE Act",
+      "instrumentType": "Bill",
+      "status": "Proposed",
+      "publicationDate": "2026-06-22",
+      "effectiveDate": "—",
+      "topic": "AI · workplace · labor statistics",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9381",
+      "summary": "H.R.9381, AWARE Act, introduced in the House on 2026-06-22 by Rep. Tim Walberg [R-MI-5] (119th Congress). The official title is 'To direct the Bureau of Labor Statistics to report on the usage of artificial intelligence in the workplace.' Current stage: ordered reported, as amended, by the House Education and Workforce Committee 19-14 on 25 Jun 2026; reported (amended) with H. Rept. 119-887 and placed on the Union Calendar (Calendar No. 782) on 18 Nov 2026. The bill is not law.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Library of Congress, Congress.gov; verified via the official GovInfo BILLSTATUS XML, govinfo.gov)."
+        }
+      ]
+    },
+    {
+      "id": "US-S4407-2026",
+      "jurisdiction": "United States · Federal",
+      "regulator": "U.S. Congress — Senate",
+      "title": "S.4407, CHATBOT Act",
+      "instrumentType": "Bill",
+      "status": "Proposed",
+      "publicationDate": "2026-04-28",
+      "effectiveDate": "—",
+      "topic": "AI · chatbots · children and parental consent",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4407",
+      "summary": "S.4407, CHATBOT Act, introduced in the Senate on 2026-04-28 by Sen. Ted Cruz [R-TX] (119th Congress). The official title is 'A bill to require the creation of family accounts for children to be able to use artificial intelligence chatbots, to require verifiable parental consent for teens using artificial intelligence chatbots, and for other purposes.' Current stage: reported by the Senate Commerce, Science, and Transportation Committee with an amendment in the nature of a substitute (S. Rept. 119-179) on 3 Dec 2026 and placed on the Senate Legislative Calendar (Calendar No. 754). The bill is not law.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Library of Congress, Congress.gov; verified via the official GovInfo BILLSTATUS XML, govinfo.gov)."
+        }
+      ]
+    },
+    {
+      "id": "US-S4199-2026",
+      "jurisdiction": "United States · Federal",
+      "regulator": "U.S. Congress — Senate",
+      "title": "S.4199, Youth AI Privacy Act",
+      "instrumentType": "Bill",
+      "status": "Proposed",
+      "publicationDate": "2026-03-25",
+      "effectiveDate": "—",
+      "topic": "AI · chatbots · minors' privacy and safe design",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4199",
+      "summary": "S.4199, Youth AI Privacy Act, introduced in the Senate on 2026-03-25 by Sen. Edward J. Markey [D-MA] (119th Congress). The official title is 'A bill to require entities that make artificial intelligence chatbots available to minors to implement certain safe design features, and for other purposes.' Current stage: reported by the Senate Commerce, Science, and Transportation Committee with an amendment in the nature of a substitute (S. Rept. 119-178) on 3 Dec 2026 and placed on the Senate Legislative Calendar (Calendar No. 753). The bill is not law.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Library of Congress, Congress.gov; verified via the official GovInfo BILLSTATUS XML, govinfo.gov)."
+        }
+      ]
+    },
+    {
+      "id": "FR-RESILIENCE-CYBERSECURITY-BILL-2024",
+      "jurisdiction": "France",
+      "regulator": "Parlement (Sénat · Assemblée nationale) · Gouvernement",
+      "title": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+      "instrumentType": "Bill",
+      "status": "Proposed",
+      "publicationDate": "2024-10-15",
+      "effectiveDate": "—",
+      "topic": "Cybersecurity · NIS2 / CER / DORA transposition · critical infrastructure",
+      "sourceUrl": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+      "summary": "Government bill, under the accelerated procedure, to transpose the EU Critical Entities Resilience Directive (EU) 2022/2557, the NIS2 Directive (EU) 2022/2555 and the DORA Directive (EU) 2022/2556. Tabled in the Senate on 15 October 2024 and adopted by the Senate at first reading on 12 March 2025, it was adopted with amendments by the Assemblée nationale on 17 November 2026. A joint committee (CMP) reached agreement on 10 December 2026; the Assemblée nationale adopted the CMP text on 14 December 2026 and the Senate on 15 December 2026, so the text is definitively adopted by Parliament. The Senate notes it should be promulgated within 15 days unless referred to the Conseil constitutionnel. It is not yet promulgated law.",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "change": "Added after verification against the official source (Sénat, www.senat.fr (dossier législatif pjl24-033))."
         }
       ]
     },
@@ -2268,16 +2609,20 @@
       "regulator": "European Commission",
       "title": "Commission Implementing Regulation (EU) 2026/2487 laying down rules for the application of Regulation (EU) 2024/1689 as regards the establishment, development, implementation, operation and supervision of AI regulatory sandboxes",
       "instrumentType": "Implementing regulation",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-11-11",
       "effectiveDate": "2026-12-01",
       "topic": "AI Act · AI regulatory sandboxes · innovation",
       "sourceUrl": "https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj",
-      "summary": "An implementing regulation adopted on 10 November 2026 under Article 58(1) of the AI Act and published in OJ L on 11 November 2026. It sets common rules and detailed arrangements for all AI regulatory sandboxes established under Article 57: application and selection, participation, written proof and exit reports, follow-up after participation, extension and suspension of sandbox projects, and evaluation. Entry into force is on the twentieth day after publication (Art. 10); EUR-Lex gives the date of effect as 1 December 2026. It is binding and directly applicable in all Member States.",
+      "summary": "An implementing regulation adopted on 10 November 2026 under Article 58(1) of the AI Act and published in OJ L on 11 November 2026. It sets common rules and detailed arrangements for all AI regulatory sandboxes established under Article 57: application and selection, participation, written proof and exit reports, follow-up after participation, extension and suspension of sandbox projects, and evaluation. Entry into force is on the twentieth day after publication (Art. 10); EUR-Lex gives the date of effect as 1 December 2026, which has now passed. It is binding and directly applicable in all Member States.",
       "history": [
         {
           "date": "2026-11-16",
           "change": "Added after verification against the official source (EUR-Lex, eur-lex.europa.eu)."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Date of effect per EUR-Lex (entry into force on the twentieth day after OJ publication, Art. 10); status changed from Enacted to In force."
         }
       ]
     },
@@ -2326,11 +2671,19 @@
       "effectiveDate": "—",
       "topic": "Online platforms · elections · generative AI · deepfakes · DSA Article 35",
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa",
-      "summary": "The Commission opened a targeted consultation on 10 November 2026, closing on 23 November 2026, on draft revised guidelines for VLOPs and VLOSEs on mitigating systemic risks to electoral processes under DSA Article 35. The drafts update the April 2024 guidelines. They propose five main changes: (1) stronger defences against foreign information manipulation and interference, including early detection of coordinated inauthentic behaviour; (2) recommender-system expectations, such as testing algorithms for manipulation before every national election and recording changes in the six months before a vote; (3) safeguards for AI-generated content, so deepfakes are clearly labelled, keep their labels when shared, and illegal deepfakes of candidates are removed fast; (4) dedicated channels and protections for candidates; and (5) reporting to the Commission and national authorities within 30 days of an election, plus a public version of that report. These are draft guidelines and are not yet adopted.",
+      "summary": "The Commission opened a targeted consultation on 10 November 2026 on draft revised guidelines for VLOPs and VLOSEs on mitigating systemic risks to electoral processes under DSA Article 35. The drafts update the April 2024 guidelines. The deadline for input, first set for 23 November 2026, was extended to 1 December 2026, and the consultation is now closed. The drafts propose five main changes: (1) stronger defences against foreign information manipulation and interference, including early detection of coordinated inauthentic behaviour; (2) recommender-system expectations, such as testing algorithms for manipulation before every national election and recording changes in the six months before a vote; (3) safeguards for AI-generated content, so deepfakes are clearly labelled, keep their labels when shared, and illegal deepfakes of candidates are removed fast; (4) dedicated channels and protections for candidates; and (5) reporting to the Commission and national authorities within 30 days of an election, plus a public version of that report. As of 17 December 2026 the Commission had not published adopted revised guidelines; these remain draft guidelines.",
       "history": [
         {
           "date": "2026-11-16",
           "change": "Added after verification against the official source (European Commission, digital-strategy.ec.europa.eu)."
+        },
+        {
+          "date": "2026-11-24",
+          "change": "Commission page updated: the deadline for submitting input was extended to 1 December 2026 (page shows 'Closing: 01 December 2026')."
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Consultation closed. No adopted revised guidelines had been published as of 17 December 2026."
         }
       ]
     },
@@ -11747,11 +12100,23 @@
       "effectiveDate": "—",
       "topic": "Cybersecurity · critical infrastructure · incident reporting",
       "sourceUrl": "https://bills.parliament.uk/bills/4035",
-      "summary": "A government bill to amend the Network and Information Systems Regulations 2018 and make further provision for the security and resilience of network and information systems used for essential activities. It was introduced in the Commons on 12 November 2025, carried over and reintroduced on 14 May 2026, passed the Commons on 16 June 2026 and had its Lords third reading on 2 November 2026. It now awaits Commons consideration of Lords amendments. A DSIT factsheet (updated 3 November 2026) says the government will consult on using the bill's delegated powers to add requirements on 'agentic loss of control' incidents, covering security measures, notice to affected parties, evidence preservation and post-incident reviews. Any such measures would need secondary legislation under the affirmative procedure after Royal Assent. The bill is not yet law.",
+      "summary": "A government bill to amend the Network and Information Systems Regulations 2018 and make further provision for the security and resilience of network and information systems used for essential activities. It was introduced in the Commons on 12 November 2025, carried over and reintroduced on 14 May 2026, passed the Commons on 16 June 2026 and had its Lords third reading on 2 November 2026. Both Houses then dealt with amendments: the Commons considered Lords amendments on 24 November 2026, the Lords considered Commons amendments and reasons on 7 December 2026, and the Commons considered the Lords message on 14 December 2026. The bill page lists Royal Assent as the next stage, with the date to be announced. A DSIT factsheet (updated 3 November 2026) says the government will consult on using the bill's delegated powers to add requirements on 'agentic loss of control' incidents; any such measures would need secondary legislation after Royal Assent. The bill is not yet law.",
       "history": [
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (UK Parliament · Department for Science, Innovation and Technology, bills.parliament.uk)."
+        },
+        {
+          "date": "2026-11-24",
+          "change": "Commons consideration of Lords amendments (with a programme motion)."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "Lords consideration of Commons amendments and/or reasons; current bill version is 'Bill 201 2026-27 Lords Non-Insistence and Amendment in Lieu' (8 December 2026)."
+        },
+        {
+          "date": "2026-12-14",
+          "change": "Commons consideration of Lords message. Royal Assent listed as 'Date to be announced'; the bill is not yet an Act."
         }
       ]
     },
@@ -15286,9 +15651,10 @@
       "instrumentType": "Bill",
       "status": "Proposed",
       "publicationDate": "2025-03-17",
+      "effectiveDate": "—",
       "topic": "AI framework · risk-based duties · rights",
       "sourceUrl": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
-      "summary": "Brazil's proposed horizontal AI framework. The Chamber of Deputies' official tracking page lists the bill as awaiting the rapporteur's report in the Special Committee on Artificial Intelligence; it has not been enacted.",
+      "summary": "Brazil's proposed horizontal AI framework, a Senate bill (author Senator Rodrigo Pacheco) under review in the Chamber of Deputies. On 16 December 2026 the Chamber plenary approved an urgency request (REQ 4689/2026, Art. 155 of the Chamber's Rules), which moved the bill to the urgency regime. Deputy Aguinaldo Ribeiro (PP-PB) was designated rapporteur and presented two preliminary plenary opinions the same day. The Chamber's tracking page lists the bill as awaiting deliberation in the plenary; it was not voted on 14–16 December. It has not been enacted.",
       "history": [
         {
           "date": "2025-03-17",
@@ -15301,6 +15667,10 @@
         {
           "date": "2026-11-08",
           "change": "Official Chamber tracking page checked; status remains proposed and awaiting committee report."
+        },
+        {
+          "date": "2026-12-16",
+          "change": "Chamber plenary approved urgency request REQ 4689/2026 (Art. 155 RICD); regime changed to urgency; Dep. Aguinaldo Ribeiro designated rapporteur and presented preliminary plenary opinions PRLP 1 and 2. Awaiting plenary deliberation."
         }
       ]
     },
