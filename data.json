@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-18",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -2829,7 +2829,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "c9694384-26dc-583c-be7c-febc05430211",
       "catalogSlug": "en-40000",
-      "catalogUpdatedAt": "2026-11-19"
+      "catalogUpdatedAt": "2026-12-18"
     },
     {
       "id": "US-FR-2026-22174",
@@ -10041,6 +10041,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-UZ-QONUN-SUNIY-INTELLEKT-ZRU-1115-2026",
+      "jurisdiction": "Uzbekistan",
+      "regulator": "Oliy Majlis",
+      "title": "Law ZRU-1115 – Artificial intelligence",
+      "officialTitle": "Ўзбекистон Республикасининг Қонуни «Сунъий интеллектни қўллаш орқали юзага келадиган муносабатлар тартибга солиниши муносабати билан Ўзбекистон Республикасининг айрим қонун ҳужжатларига қўшимча ва ўзгартиришлар киритиш тўғрисида»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-01-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · artificial intelligence · data protection",
+      "sourceUrl": "https://lex.uz/docs/8008401",
+      "summary": "Uzbek law introducing the first rules on artificial intelligence by amending the Law on Informatisation (No. 560-II of 2003) and the Code of Administrative Liability. It defines artificial intelligence and adds Article 7¹ to the Law on Informatisation, under which information resources created with AI and systems running on AI must not harm people's life, health, freedom, honour and dignity, and legally significant decisions affecting people's rights may not rely solely on the conclusions of such systems. The link with data security is in Article 12¹ of the Law on Informatisation, which requires owners of websites and other information resources, including bloggers, not to allow them to be used for unlawfully processing personal data with AI technologies or disseminating it, and in the new second paragraph of Article 46² of the Administrative Code, which punishes it with a fine of 50 to 100 base calculation units and confiscation of the means used.",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f21a9004-55a6-4dbb-8b45-74a8211ac61c",
+      "catalogSlug": "uz-qonun-suniy-intellekt-zru-1115-2026",
+      "catalogUpdatedAt": "2026-12-17"
+    },
+    {
       "id": "CYBERLAW-KR-AI-BASIC-ACT-ENFORCEMENT-DECREE-2026",
       "jurisdiction": "South Korea",
       "regulator": "President of the Republic of Korea (Presidential Decree)",
@@ -13015,6 +13041,32 @@
           "change": "Added from the official citizen participation portal; strategy process remains in co-creation."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-UZ-MARKAZIY-BANK-3669-AXBOROT-XAVFSIZLIGI-2025",
+      "jurisdiction": "Uzbekistan",
+      "regulator": "Central Bank of the Republic of Uzbekistan",
+      "title": "Central Bank – Bank cybersecurity requirements (No. 3669)",
+      "officialTitle": "Ўзбекистон Республикаси тижорат банкларининг ахборот хавфсизлиги ва киберхавфсизлигига доир минимал талаблар тўғрисидаги низом",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-08-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · critical infrastructure",
+      "sourceUrl": "https://lex.uz/docs/7689673",
+      "summary": "Regulation of the Central Bank of Uzbekistan setting minimum information security and cybersecurity requirements for commercial banks, including microfinance banks, replacing the 2020 regulation on information protection in automated banking systems. Every bank, with its branches, must have an information security and cybersecurity service responsible for protecting information assets and preventing unlawful changes to payment data. Its 24 chapters cover confidentiality, incidents, monitoring, access control, databases, network and e-mail security, endpoints (with EDR and file integrity monitoring), electronic signatures and encryption keys, business continuity, data centres and server rooms, third parties, remote access, vulnerabilities and the system life cycle; banks' data processing centres must be connected to the monitoring system of the Central Bank's CERT-CBU cybersecurity centre. The bank informs the Central Bank and the authorised state body of every incident without delay (para. 35) and, within one day, informs the Central Bank and the Inspectorate for Informatisation and Telecommunications of fake websites and accounts using its name (para. 85).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "499a6bbe-7433-43fd-ac74-fe07bb56a51a",
+      "catalogSlug": "uz-markaziy-bank-3669-axborot-xavfsizligi-2025",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "TZ-DRAFT-NAI-STRATEGY-2025",
@@ -17980,6 +18032,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-UZ-QAROR-PQ-358-SUNIY-INTELLEKT-STRATEGIYASI-2024",
+      "jurisdiction": "Uzbekistan",
+      "regulator": "President of the Republic of Uzbekistan",
+      "title": "PQ-358 – Artificial intelligence strategy to 2030",
+      "officialTitle": "Сунъий интеллект технологияларини 2030 йилга қадар ривожлантириш стратегиясини тасдиқлаш тўғрисида",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-10-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · artificial intelligence · financial sector · data protection",
+      "sourceUrl": "https://lex.uz/docs/7158604",
+      "summary": "Resolution of the President of Uzbekistan approving the strategy for the development of artificial intelligence technologies until 2030, implementing the \"Digital Uzbekistan 2030\" strategy. It sets targets such as raising the value of AI-based products and services to USD 1.5 billion, the share of AI-based services on the single public services portal to 10% and the number of research laboratories to 20, and entering the top 50 of the Government AI Readiness Index. The link with cybersecurity is in paragraph 5, which calls for a \"big data\" base for projects and research with all the information security measures required by law and with data provided in compliance with personal data legislation, including in anonymised form, and in paragraph 10, which tasks the Central Bank's Cybersecurity Centre with introducing AI to prevent fraud and manage payment systems and risks. The annexes contain the strategy, the roadmap and the list of data to be provided.",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6ba22b9d-fd43-4817-98c3-ecc50d1f1b29",
+      "catalogSlug": "uz-qaror-pq-358-suniy-intellekt-strategiyasi-2024",
+      "catalogUpdatedAt": "2026-12-17"
+    },
+    {
       "id": "CYBERSTANDARD-EUROCAE-ED-202B-2024",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -18722,7 +18800,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c9c7a30e-762c-5062-9586-5dc21ff53ebf",
       "catalogSlug": "kg-zakon-kiberbezopasnost-121-2024",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-17",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -22256,6 +22334,32 @@
       "catalogUpdatedAt": "2026-12-02"
     },
     {
+      "id": "CYBERLAW-AZ-KRITIK-INFORMASIYA-INFRASTRUKTURU-QAYDALARI-229-2023",
+      "jurisdiction": "Azerbaijan",
+      "regulator": "Azərbaycan Respublikasının Nazirlər Kabineti",
+      "title": "Decision 229/2023 – Critical infrastructure security rules",
+      "officialTitle": "\"Azərbaycan Respublikasında kritik informasiya infrastrukturunun təhlükəsizliyinin təmin edilməsi qaydaları\"nın təsdiq edilməsi haqqında Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-07-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident response · incident reporting · governance",
+      "sourceUrl": "https://nk.gov.az/uploads/doc/docs/64b64ffd3a16c.pdf",
+      "summary": "Rules of the Cabinet of Ministers of Azerbaijan, adopted to implement the Law on Information, Informatisation and Protection of Information, setting the procedure for identifying critical information infrastructure, the general security requirements and the requirements for cybersecurity service providers. The authorised body is the State Security Service, with its Cybersecurity Operations Centre (National Cyber Centre), together with the State Service of Special Communication and Information Security for State bodies (point 1.2). Owners must manage risks, personnel, physical and operational security, business continuity and incidents, run an information security management system, ensure 24/7 monitoring through a security operations centre (SOC), carry out penetration tests at least once a year with seven days' notice to the National Cyber Centre and immediately inform the competent cyber centre of incidents and response measures (point 8.9.16). Critical infrastructure status is reviewed at least every three years (point 3.5) and the staff of cybersecurity service providers must be Azerbaijani citizens (point 6.2).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c73a621e-2512-4fc3-9e2b-3dfe1cc02f3d",
+      "catalogSlug": "az-kritik-informasiya-infrastrukturu-qaydalari-229-2023",
+      "catalogUpdatedAt": "2026-12-17"
+    },
+    {
       "id": "CN-GENAI-2023",
       "jurisdiction": "China",
       "regulator": "Cyberspace Administration of China and other departments",
@@ -22758,6 +22862,32 @@
           "change": "Record verified against Argentina's official legal database."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-UZ-QAROR-PQ-167-MUHIM-AXBOROT-INFRATUZILMASI-2023",
+      "jurisdiction": "Uzbekistan",
+      "regulator": "President of the Republic of Uzbekistan",
+      "title": "PQ-167 – Critical information infrastructure security",
+      "officialTitle": "Ўзбекистон Республикасининг муҳим ахборот инфратузилмаси объектлари киберхавфсизлигини таъминлаш тизимини такомиллаштиришга доир қўшимча чора-тадбирлар тўғрисида",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-05-31",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · incident response · governance",
+      "sourceUrl": "https://lex.uz/docs/6479190",
+      "summary": "Resolution of the President of Uzbekistan approving the regulation on cybersecurity of critical information infrastructure (Annex 1) and the general security requirements for such objects (Annex 2). The State Security Service, as the authorised body, oversees the level of protection, sets the rules for its assessment and monitoring and takes part in inspections with the Inspectorate for Informatisation and Telecommunications. The regulation defines critical infrastructure across many sectors (government and public services, defence, energy including nuclear, chemicals, metallurgy, water, agriculture, health, banking and finance, transport, ICT, environment, mining) and requires its owners to notify incidents without delay to the authorised body and its working body, install detection and prevention tools at their own expense, respond to incidents under the authorised body's procedures and take part in exercises. Staff responsible for the cybersecurity of critical infrastructure are certified every three years by the State Security Service.",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ad3a9a68-a41e-4c41-82e7-0cf20a755339",
+      "catalogSlug": "uz-qaror-pq-167-muhim-axborot-infratuzilmasi-2023",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-EU-MICA-REGULATION-2023-1114",
@@ -24096,6 +24226,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-LA-LAW-ELECTRONIC-TRANSACTIONS-2022",
+      "jurisdiction": "Laos",
+      "regulator": "National Assembly of the Lao PDR",
+      "title": "Law on Electronic Transactions (2022)",
+      "officialTitle": "ກົດໝາຍວ່າດ້ວຍ ທຸລະກໍາທາງເອເລັກໂຕຣນິກ (ສະບັບປັບປຸງ)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-12-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity",
+      "sourceUrl": "https://laoofficialgazette.gov.la/index.php?r=site/display&id=2023",
+      "summary": "Amended version of Laos' law on electronic transactions, replacing Law No. 20/NA of 7 December 2012. It recognises the legal value of data messages, electronic contracts and electronic documents and sets the rules for sending, receiving and keeping them. It distinguishes four reliability levels of data messages according to the security measures used (Article 10), regulates electronic time-stamping (Article 12) and related services, and sets the rights and duties of providers and users of electronic transaction services. Violations are punished with educational measures, fines, disciplinary sanctions or, in the most serious cases, criminal penalties (Article 73); implementation lies with the Government, through the Ministry of Technology and Communications (Article 74).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7d2af02f-c359-4d75-8cfb-6dc186ee34cd",
+      "catalogSlug": "la-law-electronic-transactions-2022",
+      "catalogUpdatedAt": "2026-12-17"
+    },
+    {
       "id": "CYBERLAW-US-FEDRAMP-AUTHORIZATION-ACT-2022",
       "jurisdiction": "United States · Federal",
       "regulator": "United States Congress",
@@ -24789,6 +24945,32 @@
       "catalogRecordId": "551a4226-1a9c-5dac-8251-1c478f2fae42",
       "catalogSlug": "gb-t-39204-2022",
       "catalogUpdatedAt": "2026-11-25"
+    },
+    {
+      "id": "CYBERLAW-UZ-QONUN-ELEKTRON-RAQAMLI-IMZO-2022",
+      "jurisdiction": "Uzbekistan",
+      "regulator": "Oliy Majlis",
+      "title": "Law ZRU-793 – Electronic digital signature",
+      "officialTitle": "Ўзбекистон Республикасининг Қонуни «Электрон рақамли имзо тўғрисида»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-10-12",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://lex.uz/docs/6234904",
+      "summary": "Uzbekistan's law on electronic digital signatures, in 34 articles, replacing Law No. 562-II of 2003. It gives an electronic digital signature the same value as a handwritten one when its authenticity is confirmed, the certificate is valid and the signature is used for the purposes stated in the certificate (Art. 4), and requires signature tools to be certified against information security requirements (Art. 5). Key registration centres must be accredited, use certified hardware and software, protect their systems against unauthorised access and keep certificates in a single state register (Arts. 9-21); the law also covers the use of keys in the cloud, the rights and duties of key holders and the trusted third-party service that verifies signatures and recognises foreign certificates (Art. 28).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9e315f17-f549-4249-9a27-dbfd4d38f481",
+      "catalogSlug": "uz-qonun-elektron-raqamli-imzo-2022",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-US-BOD-23-01-ASSET-VISIBILITY-2022",
@@ -26605,6 +26787,32 @@
           "change": "Enforcement began after implementation delay."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-LA-BOL-DECISION-696-IT-SYSTEM-MANAGEMENT-2021",
+      "jurisdiction": "Laos",
+      "regulator": "Bank of the Lao PDR",
+      "title": "BOL Decision on IT systems of financial providers (2021)",
+      "officialTitle": "ຂໍ້ຕົກລົງ ວ່າດ້ວຍການບໍລິຫານລະບົບເຕັກໂນໂລຊີຂໍ້ມູນຂ່າວສານ ຂອງຜູ້ໃຫ້ບໍລິການທາງດ້ານການເງິນ",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-12-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident response · critical infrastructure",
+      "sourceUrl": "https://laoofficialgazette.gov.la/index.php?r=site/display&id=1823",
+      "summary": "Decision of the central bank of Laos setting minimum requirements for the management and security of the IT systems of financial service providers, in 24 articles in seven chapters. It requires them to manage IT risk, protect data, networks, servers and applications (with firewalls, intrusion detection and prevention systems and data loss prevention tools), share threat information (Article 16), test the disaster recovery plan at least once a year and carry out penetration tests (Article 18), ensure the availability of critical systems, manage abnormal events by informing the parties concerned (Article 21) and keep continuity plans with recovery time and recovery point objectives (Article 22). Supervision lies with the Bank of the Lao PDR.",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6113bed2-fed6-48c9-bced-bbf96eb6b945",
+      "catalogSlug": "la-bol-decision-696-it-system-management-2021",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-ZW-CYBER-DATA-PROTECTION-ACT-2021",
@@ -29282,6 +29490,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-BH-MARSOUM-65-2020-MARKAZ-WATANI-AMN-SAYBARANI",
+      "jurisdiction": "Bahrain",
+      "regulator": "King of the Kingdom of Bahrain",
+      "title": "Decree 65/2020 – National Cyber Security Center",
+      "officialTitle": "مرسوم رقم (65) لسنة 2020 بتعديل بعض أحكام المرسوم رقم (69) لسنة 2004 بإعادة تنظيم وزارة الداخلية",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-10-13",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident response",
+      "sourceUrl": "https://www.lloc.gov.bh/Legislation/id/D6520",
+      "summary": "The royal decree places the National Cyber Security Center among the units of the Ministry of Interior by adding item 18 to Article 1 of Decree No. 69 of 2004 on its reorganisation. The Center is headed by a chief executive with the rank of undersecretary, to whom report a deputy for cyber operations, with the cyber protection and national response directorates, and the directorates for coordination and analysis, computer support and operations, security systems development, follow-up and awareness, and cyber policies. Bahrain has no general cyber security law: the Center, which prepared the national strategies, operates on the basis of this organisational placement.",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d7537c3d-3486-4901-afc7-c9ff2edc92de",
+      "catalogSlug": "bh-marsoum-65-2020-markaz-watani-amn-saybarani",
+      "catalogUpdatedAt": "2026-12-17"
+    },
+    {
       "id": "CYBERSTANDARD-IEC-63096-2020",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -31799,6 +32033,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-LA-LAW-ELECTRONIC-SIGNATURE-2018",
+      "jurisdiction": "Laos",
+      "regulator": "National Assembly of the Lao PDR",
+      "title": "Law on Electronic Signature (2018)",
+      "officialTitle": "ກົດໝາຍ ວ່າດ້ວຍລາຍເຊັນເອເລັກໂຕຣນິກ",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-12-12",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://laoofficialgazette.gov.la/index.php?r=site/display&id=1495",
+      "summary": "Laos' law on electronic signatures. It defines electronic signatures and the terms of the public key infrastructure (Articles 2 and 3: private and public key, electronic certificate, certification authority), and regulates the use of electronic signatures and electronic certificates and the activity of certification service providers. It provides civil and criminal sanctions for violations (Articles 79 and 80); implementation lies with the Government, through the Ministry of Technology and Communications (Article 81).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "90276a9a-eb4b-4bb2-8628-f7d0d719a7b7",
+      "catalogSlug": "la-law-electronic-signature-2018",
+      "catalogUpdatedAt": "2026-12-17"
+    },
+    {
       "id": "CYBERLAW-EE-ISIKUANDMETE-KAITSE-SEADUS-2018",
       "jurisdiction": "Estonia",
       "regulator": "Riigikogu (Parliament of Estonia)",
@@ -32049,6 +32309,32 @@
       "catalogRecordId": "80fed48b-cb85-5b10-a9c3-ae785f25b92f",
       "catalogSlug": "au-apra-cps-234-information-security-2018",
       "catalogUpdatedAt": "2026-11-26"
+    },
+    {
+      "id": "CYBERLAW-BH-MARSOUM-BIQANUN-54-2018-KHITABAT-MUAMALAT-ILIKTRUNIYA",
+      "jurisdiction": "Bahrain",
+      "regulator": "King of the Kingdom of Bahrain",
+      "title": "Legislative Decree 54/2018 – Electronic transactions",
+      "officialTitle": "مرسوم بقانون رقم (54) لسنة 2018 بإصدار قانون الخطابات والمعاملات الإلكترونية",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-11-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cybercrime",
+      "sourceUrl": "https://www.lloc.gov.bh/Legislation/id/L5418",
+      "summary": "It is Bahrain's law on electronic communications and transactions, which replaced Legislative Decree No. 28 of 2002 and recognises the legal and evidential value of electronic records, signatures, seals and contracts. The law governs contract formation and the sending and receipt of electronic communications, the use of electronic means by public bodies, trust services (electronic signatures and seals, time stamps, registered delivery and website authentication), the accreditation of national and foreign trust service providers, the electronic identification system, the liability of trust service providers and intermediaries and the registration of .bh domain names. Article 26 punishes with imprisonment of up to ten years and fines of up to BHD 100,000 unauthorised access to, copying or use of another person's signature or seal creation devices, the use of certificates and trust services for fraudulent purposes and the forgery of electronic records, up to BHD 150,000 for public records; legal persons are liable to a fine of up to twice that amount (Art. 27).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8171b0db-7f94-4d0b-86a1-013f77a0853a",
+      "catalogSlug": "bh-marsoum-biqanun-54-2018-khitabat-muamalat-iliktruniya",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-TW-CYBER-SECURITY-RESPONSIBILITY-LEVELS-REGULATIONS-2018",
@@ -34895,7 +35181,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9eac4b72-0e6b-48a7-bb13-16a2ba4e115a",
       "catalogSlug": "la-law-electronic-data-protection-2017",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-17",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36243,14 +36529,14 @@
       "jurisdiction": "Laos",
       "regulator": "National Assembly of the Lao PDR",
       "title": "Law on Prevention and Combating Cyber Crime (2015)",
-      "officialTitle": "Law on Prevention and Combating Cyber Crime (No. 61/NA)",
+      "officialTitle": "ກົດໝາຍ ວ່າດ້ວຍ ການຕ້ານ ແລະ ສະກັດກັ້ນອາຊະຍາກຳທາງລະບົບຄອມພິວເຕີ",
       "instrumentType": "Law",
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2015-07-15",
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime · incident response",
-      "sourceUrl": "https://www.laocert.gov.la/ftp_upload/Cyber_Crime_Law_EnVersion.pdf",
+      "sourceUrl": "https://laoofficialgazette.gov.la/index.php?r=site/display&id=861",
       "summary": "The Law sets the principles and measures to prevent and combat cybercrime in Laos and protect systems, servers and data. It lists ten offences, including unauthorised access, interception of data, system interference, forgery and destruction of data, damage caused through social media, dissemination of pornography and trading in tools for cybercrime. It assigns prevention and response duties to the Ministry of Post and Telecommunications and the Lao Computer Emergency Response Team.",
       "history": [
         {
@@ -36264,12 +36550,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: title, summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-18",
+          "change": "Catalog update: officialTitle, sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4c88a029-2fbe-5d2e-b3de-41e875fe5e91",
       "catalogSlug": "la-law-prevention-combating-cyber-crime-2015",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-17",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -37304,6 +37594,32 @@
       "catalogRecordId": "e225613d-fd17-4411-b84a-32f2a0d8ce45",
       "catalogSlug": "us-kentucky-data-breach-notification-2014",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-KW-QANUN-20-2014-MUAMALAT-ILIKTRUNIYA",
+      "jurisdiction": "Kuwait",
+      "regulator": "Amir of the State of Kuwait",
+      "title": "Law 20/2014 on electronic transactions (Kuwait)",
+      "officialTitle": "قانون رقم 20 لسنة 2014 في شأن المعاملات الإلكترونية",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-02-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · data protection · cybercrime",
+      "sourceUrl": "https://pp.moj.gov.kw/ar/LawsPP/ElectronicTransactionLaw.pdf",
+      "summary": "It is Kuwait's electronic transactions law, which recognises the legal and evidential value of electronic documents, records, messages and signatures in civil, commercial and administrative transactions. It governs protected electronic signatures and licensed electronic certificates and certification services, the use of electronic documents and payments by public bodies and the obligations of financial institutions offering electronic payments. The chapter on privacy and data protection (Arts. 32-36) prohibits public and private bodies from accessing without right the personal data recorded in their electronic systems or disclosing them without the data subject's consent or a reasoned court order, requires them to collect data only for the stated purpose, keep them accurate and up to date and protect them against loss, damage, disclosure or alteration, and gives data subjects rights of access and rectification or erasure. Article 37 punishes with imprisonment of up to three years and fines of KWD 5,000 to 20,000 unauthorised access to electronic processing systems, blocking access or causing damage, unlawful use of payment card data, forgery and use of forged electronic signatures and documents, interception or disruption of systems, unlicensed certification and breaches of the personal data rules, with penalties doubled for repeat offences.",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ad129d0d-fb30-49af-a3d0-05650c147356",
+      "catalogSlug": "kw-qanun-20-2014-muamalat-iliktruniya",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-FR-CODE-DEFENSE-SECURITE-SYSTEMES-INFORMATION",
@@ -42351,6 +42667,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-AZ-CINAYET-MECELLESI-KIBERCINAYETLER-1999",
+      "jurisdiction": "Azerbaijan",
+      "regulator": "Azərbaycan Respublikasının Milli Məclisi",
+      "title": "Azerbaijani Criminal Code – Cybercrimes (ch. 30)",
+      "officialTitle": "Azərbaycan Respublikasının Cinayət Məcəlləsi – Otuzuncu fəsil. Kibercinayətlər",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1999-12-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://e-qanun.az/framework/46947",
+      "summary": "Chapter 30 of Azerbaijan's Criminal Code, rewritten by Law No. 408-IVQD of 29 June 2012 under the heading \"Cybercrimes\", contains the offences against computer systems and data (Arts. 271-273-2). It punishes intentional access without right to a computer system by breaching security measures or in order to obtain data (Art. 271), interception by technical means of non-public computer data transmitted to, from or within a system, including electromagnetic emissions (Art. 272), damaging, deleting, altering or blocking data causing significant harm, and seriously hindering the functioning of a system (Art. 273), producing, importing, selling and distributing devices, programs, passwords and access codes designed for these offences (Art. 273-1) and computer forgery (Art. 273-2). Penalties rise to four to six years' imprisonment where the access, interception or interference targets the system of an infrastructure facility of public importance, such as State bodies, banks, insurers and financial market operators (Arts. 271.3, 272.3 and 273.4).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b4fc9c05-24a3-4551-b934-12a1a8559afa",
+      "catalogSlug": "az-cinayet-mecellesi-kibercinayetler-1999",
+      "catalogUpdatedAt": "2026-12-17"
+    },
+    {
       "id": "CYBERLAW-AU-ELECTRONIC-TRANSACTIONS-ACT-1999",
       "jurisdiction": "Australia",
       "regulator": "Parliament of Australia",
@@ -42457,6 +42799,32 @@
       "catalogRecordId": "8448bcc5-ba76-4ff1-905a-5573cb265769",
       "catalogSlug": "jp-unauthorized-computer-access-act-1999",
       "catalogUpdatedAt": "2026-11-15"
+    },
+    {
+      "id": "CYBERLAW-GE-CRIMINAL-CODE-CHAPTER-35-CYBERCRIME-1999",
+      "jurisdiction": "Georgia",
+      "regulator": "Parliament of Georgia",
+      "title": "Georgian Criminal Code – Cybercrime (ch. XXXV)",
+      "officialTitle": "საქართველოს სისხლის სამართლის კოდექსი – თავი XXXV. კიბერდანაშაული",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1999-07-22",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://matsne.gov.ge/en/document/view/16426",
+      "summary": "Chapter XXXV of Georgia's Criminal Code contains the cybercrime offences (Arts. 284-286²), as rewritten by Law No. 460-IVმს-Xმპ of 27 April 2021. It punishes unauthorised access to a computer system (Art. 284), producing, acquiring, storing, selling and distributing programs, devices, passwords or access codes intended for committing the offences of the chapter (Art. 285), unauthorised damaging, deleting, altering or concealing of computer data and hindering the functioning of a system (Art. 286), the same conduct committed for financial gain and causing financial loss to another (Art. 286¹) and creating false official computer data to be used as genuine (Art. 286²). Penalties reach three to seven years' imprisonment where the acts target a critical information system subject (Arts. 284-286) and up to eleven years for the most serious forms of Art. 286¹; legal persons can also be punished with a fine, a ban on activity or liquidation.",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "2c471a2e-e617-4073-8a13-319608f079cf",
+      "catalogSlug": "ge-criminal-code-chapter-35-cybercrime-1999",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-BY-UGOLOVNYY-KODEKS-GLAVA-31-1999",
@@ -42577,6 +42945,32 @@
       "catalogRecordId": "01e8c12d-0eb9-496c-9867-41b3c295209d",
       "catalogSlug": "tj-criminal-code-chapter-28-information-security",
       "catalogUpdatedAt": "2026-12-16"
+    },
+    {
+      "id": "CYBERLAW-AZ-INFORMASIYA-MUHAFIZESI-QANUNU-460-IQ-1998",
+      "jurisdiction": "Azerbaijan",
+      "regulator": "Azərbaycan Respublikasının Milli Məclisi",
+      "title": "Law 460-IQ – Information and critical infrastructure",
+      "officialTitle": "\"İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında\" Azərbaycan Respublikasının Qanunu",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1998-04-03",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident reporting · incident response · public administration · financial sector",
+      "sourceUrl": "https://e-qanun.az/framework/3525",
+      "summary": "Azerbaijan's framework law on information resources and systems and on the protection of information, which since 2022 also contains the critical information infrastructure regime and since 2026 the cybersecurity regime for information infrastructure. Chapter V-I, added by Laws No. 539-VIQD of 27 May 2022 and No. 861-VIQD of 11 April 2023, defines critical infrastructure (systems in public administration, defence, health, financial markets, energy, transport, IT, telecommunications, water supply and ecology) and requires its owners to set up an information security management system, appoint a responsible person, report threats, attacks and incidents to the authorised body (Art. 20-3) and have an external audit carried out at least once a year by a cybersecurity service provider, whose managers and staff must be Azerbaijani citizens (Arts. 20-3.5 and 20-6.8). Chapter V-II, added by Law No. 454-VIIQD of 14 July 2026, establishes the National CERT and the Government CERT, the register of CERTs and SOCs and the digital forensics centre, entrusts the Central Bank with the cybersecurity of supervised financial entities and requires every owner of information infrastructure to report incidents and attacks to the National CERT immediately after detecting them (Art. 20-11.2) and to answer its requests within 24 hours (Art. 20-10.9).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "89c3d6d1-cf29-4150-a2c7-aa8a002b4522",
+      "catalogSlug": "az-informasiya-muhafizesi-qanunu-460-iq-1998",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-PL-KODEKS-KARNY-1997-PRZESTEPSTWA-KOMPUTEROWE",
@@ -42853,6 +43247,32 @@
       "catalogRecordId": "902c3f2b-b23b-4c22-907c-8d2dd36796b9",
       "catalogSlug": "us-calea-1994",
       "catalogUpdatedAt": "2026-12-02"
+    },
+    {
+      "id": "CYBERLAW-UZ-JINOYAT-KODEKSI-AXBOROT-TEXNOLOGIYALARI-1994",
+      "jurisdiction": "Uzbekistan",
+      "regulator": "Oliy Majlis",
+      "title": "Uzbek Criminal Code – IT crimes (ch. XX¹)",
+      "officialTitle": "Ўзбекистон Республикасининг Жиноят кодекси – XX¹ боб. Ахборот технологиялари соҳасидаги жиноятлар",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "1994-09-22",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://lex.uz/docs/111453",
+      "summary": "Chapter XX¹ of Uzbekistan's Criminal Code groups the crimes in the field of information technology; it was added to the Code in 2007 and has been amended several times, most recently with offences on crypto-assets. It punishes breaches of informatisation rules, that is creating and running information systems and databases without the prescribed protection measures where this causes major damage (Art. 278¹), unlawful access to computer information that results in its destruction, blocking, modification, copying or interception (Art. 278²), making for sale and distributing tools for unlawful access to protected computer systems and telecommunication networks (Art. 278³), unlawful modification of computer information and entry of false data (Art. 278⁴), computer sabotage (Art. 278⁵), the creation, use and distribution of malicious programs (Art. 278⁶) and unlawful access to a telecommunication network to route international traffic bypassing protection systems (Art. 278⁷). Articles 278⁸ and 278⁹ cover unlawful dealings in crypto-assets and unauthorised mining; penalties reach five years' imprisonment.",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b85ccca7-90d7-4a2f-92ba-c50b755d9716",
+      "catalogSlug": "uz-jinoyat-kodeksi-axborot-texnologiyalari-1994",
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-CN-COMPUTER-INFORMATION-SYSTEM-SECURITY-REGULATIONS-1994",
@@ -44530,7 +44950,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "2cccda26-58af-53f4-bb6b-7ec8a352b627",
       "catalogSlug": "iec-63452",
-      "catalogUpdatedAt": "2026-11-25"
+      "catalogUpdatedAt": "2026-12-17"
     },
     {
       "id": "CYBERLAW-ZA-JOINT-STANDARD-2-2024-CYBERSECURITY-CYBER-RESILIENCE",
@@ -45757,6 +46177,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-JO-CYBER-SECURITY-LAW-16-2019",
+      "jurisdiction": "Jordan",
+      "regulator": "Parliament of the Hashemite Kingdom of Jordan",
+      "title": "Law 16/2019 on cyber security (Jordan)",
+      "officialTitle": "قانون الأمن السيبراني رقم (16) لسنة 2019",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · incident reporting · certification",
+      "sourceUrl": "https://www.ncsc.jo/ebv4.0/root_storage/ar/eb_list_page/cyber_security_law_2019_ar.pdf",
+      "summary": "It is Jordan's cyber security law: it establishes the National Cyber Security Council, which approves strategies, policies and standards, and the National Cyber Security Center, a body with financial and administrative independence linked to the Prime Minister. The Center prepares strategies, policies and standards, develops cyber security operations and coordinates incident response, classifies incidents through its own instructions, licenses cyber security service providers, identifies critical infrastructure networks and their requirements, and assesses the security of e-government services and incident response teams (Arts. 5-6). Ministries, public bodies and private and civil society organisations must follow the Center's policies and standards, provide it with the information it needs and report to it any incident threatening cyber security (Art. 8); for incidents endangering the security of the Kingdom the Center directs the response and everyone must follow its instructions (Art. 9). No one may provide cyber security services without a licence (Art. 10). The Center's officials have judicial police, inspection and seizure powers (Art. 13), and the Center may impose measures ranging from a warning to blocking the networks used in an incident, suspending a licence and fines of JOD 500 to 100,000, doubled for repeat violations (Art. 16).",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e82b4f0f-44cd-44c4-ab96-9c90128f07b5",
+      "catalogSlug": "jo-cyber-security-law-16-2019",
+      "catalogUpdatedAt": "2026-12-17"
+    },
+    {
       "id": "CYBERLAW-IN-BLOCKING-59-MOBILE-APPS-2020",
       "jurisdiction": "India",
       "regulator": "Ministry of Electronics and Information Technology (MeitY), Government of India",
@@ -46624,7 +47070,7 @@
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
     "catalogUpdatedAt": "2026-12-17",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-18",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
     "standardsUpdatedAt": "2026-12-17"
