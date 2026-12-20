@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-19",
+  "lastChecked": "2026-12-20",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -47089,7 +47089,7 @@
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
     "catalogUpdatedAt": "2026-12-17",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-20",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
     "standardsUpdatedAt": "2026-12-17"
