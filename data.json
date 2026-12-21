@@ -1550,6 +1550,16 @@
       "name": "Official issuer source · www.ppc.go.jp",
       "url": "https://www.ppc.go.jp/",
       "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.edpb.europa.eu",
+      "url": "https://www.edpb.europa.eu/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.eba.europa.eu",
+      "url": "https://www.eba.europa.eu/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
     }
   ],
   "items": [
@@ -1588,6 +1598,72 @@
         {
           "date": "2026-12-17",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "European Union",
+      "regulator": "European Banking Authority, European Insurance and Occupational Pensions Authority, and European Securities and Markets Authority",
+      "title": "2026 designation of critical ICT third-party providers under DORA",
+      "instrumentType": "Regulatory designation",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-16",
+      "adoptedDate": "2026-12-16",
+      "effectiveDate": "",
+      "topic": "DORA; critical ICT third-party oversight",
+      "sourceUrl": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "summary": "On 16 December 2026 the three European Supervisory Authorities published the annual list of 19 ICT third-party service providers designated as critical under the Digital Operational Resilience Act. The press release states that the 19 providers will be subject to the ESAs’ joint DORA oversight, with the EBA as Lead Overseer. It also states that, compared with the 2025 designation, Oracle EMEA Holdings Limited and Digital Realty Trust are designated from 2027, replacing previously designated group entities. This is an administrative designation under existing DORA, not a new regulation. A single effective date for every listed provider was not stated.",
+      "officialTitle": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "showInCountryFilters": true,
+      "id": "GROK-13AD55DF4413B197",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "European Union",
+      "regulator": "European Data Protection Board",
+      "title": "EDPB Opinion 38/2026 on the processing of personal data under Article 10 GDPR",
+      "instrumentType": "Opinion",
+      "status": "Guidance",
+      "publicationDate": "2026-12-15",
+      "adoptedDate": "2026-12-15",
+      "effectiveDate": "",
+      "topic": "GDPR Article 10; criminal-offence data",
+      "sourceUrl": "https://www.edpb.europa.eu/system/files/2026-12/edpb_opinion_202638_scopeofarticle10gdpr_en_.pdf",
+      "summary": "Opinion adopted by the EDPB on 15 December 2026 under Article 64(2) GDPR, at the request of the Swedish supervisory authority. The Board concludes that Article 10 GDPR applies only to processing of information concerning an individual which is about criminal legal proceedings. It states that allegations or suspicions of possible criminal conduct that are not about such proceedings may still pose high risks and must be handled in compliance with the other GDPR requirements. The opinion is guidance on consistent application; it is not a legislative amendment.",
+      "officialTitle": "Opinion 38/2026 on the processing of personal data under Article 10 GDPR",
+      "showInCountryFilters": true,
+      "id": "GROK-FD5C3D8D07915444",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "European Union",
+      "regulator": "European Data Protection Board",
+      "title": "EDPB Opinion 39/2026 on the French DPA GDPR Processor certification criteria as a European Data Protection Seal",
+      "instrumentType": "Opinion",
+      "status": "Guidance",
+      "publicationDate": "2026-12-15",
+      "adoptedDate": "2026-12-15",
+      "effectiveDate": "",
+      "topic": "GDPR certification; processor accountability",
+      "sourceUrl": "https://www.edpb.europa.eu/system/files/2026-12/edpb_opinion_202639_fr-sa-for-processors_eu_seal_en.pdf",
+      "summary": "Opinion adopted by the EDPB on 15 December 2026 concerning the French supervisory authority’s GDPR Processor certification criteria, version 2.0, submitted for approval as a European Data Protection Seal under Article 42(5) GDPR. The opinion states that the criteria were drafted by the CNIL and submitted on 8 October 2026, that the criteria apply to processors established in the EU or EEA, and that the certification is not an Article 46(2)(f) transfer tool. It also recalls that certification is voluntary and does not reduce controller or processor responsibility under the GDPR. The opinion is not itself a statute.",
+      "officialTitle": "Opinion 39/2026 on the FR SA “GDPR Processor” certification criteria regarding their approval by the Board as European Data Protection Seal pursuant to Article 42(5) GDPR",
+      "showInCountryFilters": true,
+      "id": "GROK-9F259BF9C210B788",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -1645,6 +1721,50 @@
         {
           "date": "2026-12-12",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "National Institute of Standards and Technology",
+      "title": "NIST IR 8605A (Initial Public Draft), Controls for Securing Predictive SI Systems",
+      "instrumentType": "Draft NIST Interagency Report",
+      "status": "Consultation",
+      "publicationDate": "2026-12-11",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Predictive SI system cybersecurity and privacy controls",
+      "sourceUrl": "https://csrc.nist.gov/pubs/ir/8605/a/ipd",
+      "summary": "NIST released an initial public draft of IR 8605A on 11 December 2026, with comments due 12 February 2027. The draft applies the IR 8605 overlay methodology to propose a starting set of SP 800-53 controls for cybersecurity and privacy risks specific to predictive SI systems, with supplemental guidance across the SI system life cycle. It is a voluntary draft open for comment, not a final standard and not a binding rule.",
+      "officialTitle": "Control Overlays for Securing SI Systems: Controls for Securing Predictive SI Systems",
+      "showInCountryFilters": true,
+      "id": "GROK-F677FD40B9693595",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "National Institute of Standards and Technology",
+      "title": "NIST IR 8605 (Initial Public Draft), Control Overlays for Securing SI Systems: Overview and Methodology",
+      "instrumentType": "Draft NIST Interagency Report",
+      "status": "Consultation",
+      "publicationDate": "2026-12-11",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "SI system cybersecurity and privacy controls",
+      "sourceUrl": "https://csrc.nist.gov/pubs/ir/8605/ipd",
+      "summary": "NIST released an initial public draft of IR 8605 on 11 December 2026, with comments due 12 February 2027. The draft describes a methodology for Control Overlays for SI Systems, including scope definition, notional risk assessment, risk-to-control mapping, control tailoring and continuous maintenance, and an overview of the SI system life cycle. It is a voluntary draft extending NIST SP 800-53 concepts. It is not a final standard and is not a binding rule. NIST states that further volumes on generative and agentic systems and secure software development are planned for 2027.",
+      "officialTitle": "Control Overlays for Securing SI Systems: Overview and Methodology",
+      "showInCountryFilters": true,
+      "id": "GROK-C1AC938C30FB65AC",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -1717,6 +1837,72 @@
         {
           "date": "2026-12-05",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Singapore",
+      "regulator": "Cyber Security Agency of Singapore",
+      "title": "Advisory AD-2026-020: Recent post-quantum cryptography research findings and quantum-safe migration",
+      "instrumentType": "Advisory",
+      "status": "Guidance",
+      "publicationDate": "2026-12-04",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Post-quantum cryptography; quantum-safe migration",
+      "sourceUrl": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/",
+      "summary": "CSA advisory dated 4 December 2026 discusses recent research on AI-assisted attacks on lattice-based cryptography and states that the findings do not currently pose a practical threat to existing ML-KEM and ML-DSA standards. CSA states that its quantum-safe migration recommendations and timelines remain unchanged: critical information infrastructure owners are required to complete migration of CII systems by end-2031, and other organisations reliant on digital systems are encouraged to complete migration by 2035. The advisory recommends continued migration to recommended post-quantum standards, prioritisation of higher-risk systems, and crypto-agility. It is guidance, not a new statute.",
+      "officialTitle": "Recent Post-Quantum Cryptography Research Findings Emphasise Need to Accelerate Quantum-Safe Migration",
+      "showInCountryFilters": true,
+      "id": "GROK-6F86A5736AD775A0",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "European Union",
+      "regulator": "Council of the European Union",
+      "title": "Council Decision (EU) 2026/569 on the security rules for protecting EU classified information",
+      "instrumentType": "Council Decision",
+      "status": "Enacted",
+      "publicationDate": "2026-12-02",
+      "adoptedDate": "2026-11-19",
+      "effectiveDate": "2026-12-22",
+      "topic": "EU classified information security",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/dec/2026/569/oj/eng",
+      "summary": "Council Decision (EU) 2026/569, adopted on 19 November 2026 and published in the Official Journal on 2 December 2026, sets security rules for protecting EU classified information and repeals Decision 2013/488/EU. The decision states that it enters into force on the twentieth day after publication, which the EUR-Lex header records as 22 December 2026. Article 6(9) and Article 29(6) and (7) apply from 23 June 2027. Decision 2013/488/EU is repealed with effect from 22 December 2026, except paragraphs 15 and 16 of Annex II, which are repealed from 23 June 2027. The rules cover risk management, classified meetings, security incidents and compromise of EU classified information. This is an information-security instrument for EU institutions, not a general private-sector cybersecurity law.",
+      "officialTitle": "Council Decision (EU) 2026/569 of 19 November 2026 on the security rules for protecting EU classified information and repealing Decision 2013/488/EU",
+      "showInCountryFilters": true,
+      "id": "GROK-7EB8014023F73E20",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United States · Federal",
+      "regulator": "National Institute of Standards and Technology",
+      "title": "NIST IR 8546 (Second Public Draft), Cybersecurity Framework Version 2.0 Semiconductor Manufacturing Profile",
+      "instrumentType": "Draft NIST community profile",
+      "status": "Consultation",
+      "publicationDate": "2026-12-02",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Semiconductor manufacturing cybersecurity",
+      "sourceUrl": "https://csrc.nist.gov/pubs/ir/8546/2pd",
+      "summary": "NIST released a second public draft of IR 8546 on 2 December 2026. Comments are formally open until 4 March 2027. The draft is a voluntary CSF 2.0 community profile for managing cybersecurity activities in semiconductor manufacturing. NIST states that it supplements, and does not replace, existing cybersecurity standards, industry guidelines and organizational practices, and that the revised draft clarifies its voluntary, non-regulatory nature and its relationship to the CSF 2.0 Manufacturing Profile. It is not a law and not a final standard.",
+      "officialTitle": "Cybersecurity Framework Version 2.0 Semiconductor Manufacturing Profile",
+      "showInCountryFilters": true,
+      "id": "GROK-2307130E97ED7E16",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -1807,6 +1993,28 @@
         {
           "date": "2026-11-26",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "China",
+      "regulator": "Cyberspace Administration of China, with ten other departments",
+      "title": "Provisions on the interoperable application of distributed digital identity",
+      "instrumentType": "Administrative provisions",
+      "status": "Enacted",
+      "publicationDate": "2026-11-27",
+      "adoptedDate": "",
+      "effectiveDate": "2027-03-01",
+      "topic": "Digital identity; cybersecurity; personal information",
+      "sourceUrl": "https://www.cac.gov.cn/2026-11/27/c_1797537998599677.htm",
+      "summary": "On 27 November 2026 the Cyberspace Administration of China announced that it and ten other departments had jointly promulgated the Provisions on the interoperable application of distributed digital identity, effective 1 March 2027. The announcement says the provisions promote interoperable use of distributed digital identity, establish a public-service system, and support national blockchain-network common services. It states that they define participants and basic principles, regulate registration, credential issuance and use management, set requirements for identifiers, key management, credential use and self-management, and encourage use in finance, tax, transport, customs, public-resource bidding and agent identity. It also states that participants must comply with cybersecurity, data-security and personal-information protection law. The separate full text of the provisions was not located; this record relies on the official promulgation announcement and does not restate article-level duties.",
+      "officialTitle": "分布式数字身份互通互认应用规定",
+      "showInCountryFilters": true,
+      "id": "GROK-294CFC932223D501",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
