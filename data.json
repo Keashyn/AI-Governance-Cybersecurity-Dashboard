@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20",
+  "lastChecked": "2026-12-21",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -7070,6 +7070,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-NA-BON-PSD-12-CYBERSECURITY-PAYMENT-SYSTEM-2026",
+      "jurisdiction": "Namibia",
+      "regulator": "Bank of Namibia",
+      "title": "PSD-12 – Payment system cybersecurity (Namibia, 2026)",
+      "officialTitle": "Determination on the Operational and Cybersecurity Standards within the National Payment System (PSD-12) – Payment System Management Act, 2023",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-06-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident response · incident reporting · supply chain",
+      "sourceUrl": "https://www.bon.com.na/Bank/National-Payment-System/Legal-Framework/Determinations.aspx",
+      "summary": "Bank of Namibia determination, issued under section 45 of the Payment System Management Act, 2023, setting operational and cybersecurity standards for payment service providers and payment system operators. The board and senior management are accountable for a cyber and fraud risk management framework; entities must manage vulnerabilities across identification, protection, detection, response and recovery, oversee third-party providers, apply risk-based multi-factor authentication, test response and recovery plans at least twice a year and backups quarterly, be able to resume critical operations within two hours, and keep primary and disaster recovery data centres geographically separate. Every successful cyberattack must be notified to the Bank within 24 hours using the preliminary report in Annexure A, with updates as new information emerges, followed within one month by an impact assessment of financial, data and availability losses and the closure report. It replaces the 2022 PSD-12.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d2f8fe98-3b78-4152-9c71-8b17bf259003",
+      "catalogSlug": "na-bon-psd-12-cybersecurity-payment-system-2026",
+      "catalogUpdatedAt": "2026-12-19"
+    },
+    {
       "id": "CA-NAIS-AIFORALL-2026",
       "jurisdiction": "Canada",
       "regulator": "Innovation, Science and Economic Development Canada",
@@ -9301,6 +9327,32 @@
           "change": "Strategy scope and date checked against MINTEL’s official release."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-BI-LOI-PROTECTION-DONNEES-PERSONNELLES-2026",
+      "jurisdiction": "Burundi",
+      "regulator": "Président de la République",
+      "title": "Law 1/03 of 2026 on personal data protection",
+      "officialTitle": "Loi n°1/03 du 10 mars 2026 portant protection des données à caractère personnel",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-03-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting",
+      "sourceUrl": "https://arct.gov.bi/wp-content/uploads/2026/03/Loi-n%C2%B01_03-2026-protection-des-donnees-a-caractere-personnel_compressed.pdf",
+      "summary": "Burundi's first general personal data protection law, which applies to automated and non-automated processing by natural persons, the State, local authorities and public and private legal persons, including those established abroad that use processing means in Burundi. It sets out the principles of lawfulness, fairness, transparency and purpose limitation, data protection by design, a ban on processing sensitive data subject to exceptions, rules on sub-processors and on transfers to States with adequate protection, and the rights to information, access, rectification, objection, erasure and portability, with replies due within one month. Major controllers (companies with more than 200 employees, public authorities and bodies, and private legal persons regularly processing data needed to protect human life, to establish or defend legal claims, for emergency medical care or for health research) must register with the authority, keep a record of processing, appoint a data protection officer and carry out impact assessments. Every controller must protect the integrity and confidentiality of data through access control, traceability, protection of media and backups, notify breaches to the Personal Data Protection Agency within 48 hours and, where the risk is high, inform data subjects within 96 hours. Violations are criminal offences punishable by imprisonment for natural persons and by fines of up to 20 million Burundian francs for legal persons, doubled for major controllers in cases of unlawful processing.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ca2dcda5-5aec-4b03-9c4a-612f3d0fea11",
+      "catalogSlug": "bi-loi-protection-donnees-personnelles-2026",
+      "catalogUpdatedAt": "2026-12-18"
     },
     {
       "id": "CYBERLAW-US-EO-14390-CYBERCRIME-FRAUD-2026",
@@ -14944,6 +14996,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-OM-ELECTRONIC-TRANSACTIONS-LAW-2025",
+      "jurisdiction": "Oman",
+      "regulator": "Sultan of Oman",
+      "title": "Royal Decree 39/2025 – Electronic Transactions Law",
+      "officialTitle": "قانون المعاملات الإلكترونية الصادر بالمرسوم السلطاني رقم 39/2025",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-04-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://www.mtcit.gov.om/library-3/legislations-policies-8/laws-75/electronic-transactions-law-1031",
+      "summary": "Oman's new law on electronic transactions, replacing the 2008 law and governing electronic documents, signatures, electronic contracts and trust services. Electronic documents have the value of written documents, and advanced and approved electronic signatures have evidential force where they are linked to the signatory and reveal any later change. Trust services (certificates, approved signatures, seals, electronic identity verification, electronic delivery) require a licence from the Ministry of Transport, Communications and Information Technology; a Ministry committee approves the rules and standards for electronic identity systems, root keys and audits of providers. Providers must use reliable means and protect certificates from forgery and damage, and technical intermediaries are not liable for third-party content if they block it as soon as they learn it is unlawful. Offences include unlawful disclosure of decryption keys, use of another person's signature tools and providing trust services without a licence, punishable by up to five years' imprisonment and OMR 50,000.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1504926a-e676-4993-a203-75aabc2993ed",
+      "catalogSlug": "om-electronic-transactions-law-2025",
+      "catalogUpdatedAt": "2026-12-18"
+    },
+    {
       "id": "CYBERLAW-ZM-CYBER-SECURITY-ACT-2025",
       "jurisdiction": "Zambia",
       "regulator": "Parliament of Zambia",
@@ -17687,6 +17765,32 @@
       "catalogUpdatedAt": "2026-12-07"
     },
     {
+      "id": "CYBERLAW-PS-DECREE-LAW-17-ELECTRONIC-TRANSACTIONS-TRUST-SERVICES-2024",
+      "jurisdiction": "Palestine",
+      "regulator": "President of the State of Palestine",
+      "title": "Decree-Law 17/2024 – Electronic transactions and trust services",
+      "officialTitle": "قرار بقانون رقم (17) لسنة 2024م بشأن المعاملات الإلكترونية وخدمات الثقة",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-10-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · incident reporting · cryptography",
+      "sourceUrl": "https://info.wafa.ps/files/pdf/00e2cc0e-443a-40ba-b259-103210b93919.pdf",
+      "summary": "The decree-law regulates electronic transactions and trust services, gives legal effect to electronic writing, records, contracts, signatures and seals, and also aims to curb fraud and forgery in electronic transactions. It establishes the Supervisory Authority for Trust Service Providers, attached to the Council of Ministers and run by a board chaired by the Minister of Telecommunications and Digital Economy, which issues, suspends and revokes licences and qualified status, inspects and audits providers, sets technical and security standards, assurance levels for electronic identification and digital identity and data retention rules, and informs the relevant bodies and the public of security breaches and data losses affecting trust services. It distinguishes advanced and qualified electronic signatures and seals, based on qualified certificates and qualified devices, and governs time stamps, electronic delivery and electronic evidence in court. Providers must manage security risks to their services, protect personal data and notify the Authority, the competent bodies and the subscriber immediately of any breach of data security; subscribers must report at once any compromise of their services or digital identity. The Authority can suspend services and revoke licences; providing trust services without a licence is punishable by one to three years' imprisonment or, for legal persons, fines of 20,000 to 50,000 Jordanian dinars.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a55c1eb9-2e91-4529-97d2-65679f1465b8",
+      "catalogSlug": "ps-decree-law-17-electronic-transactions-trust-services-2024",
+      "catalogUpdatedAt": "2026-12-18"
+    },
+    {
       "id": "CYBERLAW-EU-DORA-RTS-OVERSIGHT-CONDITIONS-2025-295",
       "jurisdiction": "European Union",
       "regulator": "European Commission",
@@ -18576,6 +18680,32 @@
       "catalogRecordId": "35f1284d-7a99-5070-af16-dd9cf6ff3547",
       "catalogSlug": "uy-ley-20327-ciberdelincuencia-2024",
       "catalogUpdatedAt": "2026-12-02"
+    },
+    {
+      "id": "CYBERLAW-BI-CODE-COMMUNICATIONS-ELECTRONIQUES-POSTALES-2024",
+      "jurisdiction": "Burundi",
+      "regulator": "Président de la République",
+      "title": "Electronic Communications and Postal Code 2024",
+      "officialTitle": "Loi n°1/22 du 22 août 2024 portant Code des Communications Électroniques et Postales",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-08-22",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident response · digital identity · data protection · governance",
+      "sourceUrl": "https://arct.gov.bi/wp-content/uploads/2024/09/LOI_COMMUNICATIONS-ELECTRONIQUES.pdf",
+      "summary": "Code governing electronic communications, postal services and electronic transactions in Burundi, including e-commerce and e-government, with the responsible ministry, the ICT Executive Secretariat (SETIC) and the telecommunications regulator ARCT (Autorité de Régulation et de Contrôle des Télécommunications) as the institutional framework. It governs licences, authorisations and declarations, spectrum, numbering and domain names, interconnection, universal service and user protection, and recognises the legal value of data messages and of advanced electronic signatures based on a qualified certificate. It provides for a national computer emergency response team (CERT) under the responsibility of ARCT, and for sectoral centres, notably in the financial and security sectors. The cybersecurity chapter requires information system operators to manage risks continuously with standardised systems, protect availability, integrity, authenticity and confidentiality, detect intrusions, inform users about risks and keep connection and traffic data for ten years, and subjects networks and systems to a mandatory security audit carried out every year by ARCT. It also protects the confidentiality of communications and traffic data, while authorised officers may obtain retained data to prevent crime.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7fd6a33a-15fa-4b0b-93fa-58e441ba85c1",
+      "catalogSlug": "bi-code-communications-electroniques-postales-2024",
+      "catalogUpdatedAt": "2026-12-18"
     },
     {
       "id": "CYBERLAW-IN-SEBI-CSCRF-2024",
@@ -19501,7 +19631,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d2100e77-f181-562e-9d6d-800dc6732721",
       "catalogSlug": "lt-kibernetinio-saugumo-istatymas-2024",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-21",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -23466,7 +23596,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "3bba836c-4a2a-553e-8c57-288d18dcdb98",
       "catalogSlug": "cd-code-du-numerique-2023",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-19",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -24567,7 +24697,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "b19d4d55-b8fe-501c-9bcd-b639ad9e50cc",
       "catalogSlug": "ro-legea-354-2022-antivirus-rusia",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-20",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -26068,7 +26198,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ceb48131-cca0-4506-a9f5-ee8103ba71d8",
       "catalogSlug": "lk-personal-data-protection-act-2022",
-      "catalogUpdatedAt": "2026-11-07",
+      "catalogUpdatedAt": "2026-12-18",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -26136,7 +26266,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9aef19bf-e691-5a4d-88e4-4ac6359d648f",
       "catalogSlug": "bi-loi-cybercriminalite-2022",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-18",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -26691,8 +26821,34 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "17b93e3f-7f94-5351-8933-5c6c56480564",
       "catalogSlug": "mn-kiber-ayulgui-baidlyn-tukhai-khuuli-2021",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-18",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-MN-ERGUUGIIN-KHUULI-26-DUGAAR-BULEG-2021",
+      "jurisdiction": "Mongolia",
+      "regulator": "State Great Khural of Mongolia",
+      "title": "Mongolian Criminal Code – Cyber crimes (ch. 26)",
+      "officialTitle": "Эрүүгийн хуульд нэмэлт, өөрчлөлт оруулах тухай (Кибер аюулгүй байдлын эсрэг гэмт хэрэг)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-12-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://www.parliament.mn/files/62efbae4e2bd4d63b92c00186b945c32/?d=1",
+      "summary": "Law of 17 December 2021 rewriting Chapter 26 of Mongolia's Criminal Code, now titled \"Crimes against cyber security\", together with the Law on Cyber Security. Article 26.1 punishes unauthorised access to information systems and networks in cyberspace, the destruction, alteration, copying or blocking of information, rendering systems and networks unusable or seriously disrupting their operation, and destroying the devices that hold the information; penalties increase where the act disrupts the work of a public body. Where the attack is committed by an organised criminal group or targets systems holding state secrets, the State's unified information network or an organisation with critical information infrastructure, imprisonment ranges from five to twelve years. Article 26.2 punishes preparing, selling, using or distributing software and tools for unlawful access to systems.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b0cc1cb0-d7e9-4cd2-820d-4f61c8eb7b2a",
+      "catalogSlug": "mn-erguugiin-khuuli-26-dugaar-buleg-2021",
+      "catalogUpdatedAt": "2026-12-18"
     },
     {
       "id": "CYBERSTANDARD-IEC-81001-5-1-2021",
@@ -27936,6 +28092,32 @@
       "catalogRecordId": "ae537f4e-81d0-4d6f-ad7b-83e5c6bab2b2",
       "catalogSlug": "ru-federalnyy-zakon-236-fz-inostrannye-litsa-internet-2021",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-KM-LOI-CYBERSECURITE-CYBERCRIMINALITE-2021",
+      "jurisdiction": "Comoros",
+      "regulator": "Assemblée de l'Union des Comores",
+      "title": "Law 21-012/AU of 2021 on cybersecurity and cybercrime",
+      "officialTitle": "Loi n°21-012/AU du 25 juin 2021 relative à la Cyber Sécurité et à la Lutte contre la Cybercriminalité en Union des Comores",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-06-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure · incident reporting · governance · digital identity · cryptography",
+      "sourceUrl": "https://justice.gouv.km/texte/decret-n22-003-pr-promulgation-de-la-loi-n21-012-au-relative-a-la-cyber-securite-et-a-la-lutte-contre-la-cybercriminalite/",
+      "summary": "Comoros law that sets the security framework for electronic communications networks and information systems, governs trust services, cryptography and digital evidence, and supplements the Criminal Code with computer offences and the related procedural rules. It gives the National Agency for Digital Development (ANADEN) responsibility for overseeing the security of systems and networks, authorising and supervising trust service providers, approving cryptographic means, issuing alerts and setting technical security standards. Every public or private operator of a computer system or network must inform ANADEN immediately of attacks, intrusions and other disruptions; public bodies' systems are subject to a mandatory periodic security audit; operators of vital and critical digital infrastructure, listed by ANADEN, must adopt a security plan approved by the agency, comply with its standards, undergo its audits and send it data and reports on incidents within 48 hours. The criminal part punishes fraudulent access to and remaining in systems, attacks on the integrity of systems and data, interception, sabotage and hacking, theft of information, identity theft, cyber harassment, distribution of intimate images, child sexual abuse material, computer forgery and fraud, spam, phishing, racist content, threats, false information, and treason and espionage through information systems. It also governs ten-year retention of subscriber data, expedited preservation, production orders, search and seizure of computer data and real-time collection of traffic and content data.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "51fc1adc-2e57-494e-9322-59887f55cc92",
+      "catalogSlug": "km-loi-cybersecurite-cybercriminalite-2021",
+      "catalogUpdatedAt": "2026-12-18"
     },
     {
       "id": "CYBERLAW-AR-DECISION-ADMINISTRATIVA-641-2021-REQUISITOS-MINIMOS-SEGURIDAD",
@@ -30413,6 +30595,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-NP-NTA-CYBER-SECURITY-BYELAW-2077-2020",
+      "jurisdiction": "Nepal",
+      "regulator": "Nepal Telecommunications Authority (NTA)",
+      "title": "Cyber Security Byelaw, 2077 (2020)",
+      "officialTitle": "Cyber Security Byelaw, 2077 (2020)",
+      "titleTranslationSource": "",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · incident response · governance · cloud",
+      "sourceUrl": "https://nta.gov.np/page/nta-bylaws",
+      "summary": "Regulation of the Nepal Telecommunications Authority, made under section 62 of the Telecommunication Act 1997, setting minimum cyber security standards for the ICT infrastructure and information systems of licensed telecommunications operators. It requires asset inventories, board-approved ICT security policies reviewed every year, access control and password rules, risk management, business continuity and disaster recovery plans, and physical, network, data and cloud security. Operators must run penetration tests and vulnerability assessments every three months, send the internal audit report to the Authority every six months and have an annual information system audit carried out by auditors designated by the Authority or the Government. They must also set up an incident response team (CERT) and a security operations centre running 24/7, work with the Authority's task force when an incident occurs and use the Authority's information-sharing platform.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f1336197-0263-4d93-b1e6-03e1543e2b49",
+      "catalogSlug": "np-nta-cyber-security-byelaw-2077-2020",
+      "catalogUpdatedAt": "2026-12-18"
+    },
+    {
       "id": "CYBERLAW-ML-LOI-2019-056-CYBERCRIMINALITE",
       "jurisdiction": "Mali",
       "regulator": "Assemblée nationale du Mali",
@@ -30565,6 +30773,32 @@
       "catalogSlug": "ke-data-protection-act-2019",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-NA-ELECTRONIC-TRANSACTIONS-ACT-2019",
+      "jurisdiction": "Namibia",
+      "regulator": "Parliament of the Republic of Namibia",
+      "title": "Electronic Transactions Act 2019 (No. 4 of 2019)",
+      "officialTitle": "Electronic Transactions Act, 2019 (Act No. 4 of 2019)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-11-07",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography · governance",
+      "sourceUrl": "https://www.cran.na/download/electronic-transactions-act-4-of-2019/",
+      "summary": "Namibia's framework law on electronic transactions, giving legal effect to data messages, electronic writing, signatures and record retention and governing computer evidence. It sets up the Electronic Information Systems Management Advisory Council, governs online contract formation, dispatch and receipt of data messages and automated message systems, and protects consumers in e-commerce (mandatory information, cooling-off, unsolicited commercial communications, complaints to an Online Consumer Affairs Committee). It gives the Communications Regulatory Authority of Namibia (CRAN) responsibility for voluntary accreditation of security products and services, such as encryption, data integrity, access control and intrusion detection, and punishes false claims of accreditation. It limits the liability of service providers acting as mere conduit, caching, hosting or information location tools, with a take-down notice procedure. It repeals the Computer Evidence Act, 1985.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bcc6c9e2-038d-42eb-943e-9933122fe274",
+      "catalogSlug": "na-electronic-transactions-act-2019",
+      "catalogUpdatedAt": "2026-12-19"
     },
     {
       "id": "CYBERLAW-ES-RDL-14-2019-SEGURIDAD-PUBLICA-DIGITAL",
@@ -34574,6 +34808,32 @@
       "catalogUpdatedAt": "2026-11-22"
     },
     {
+      "id": "CYBERLAW-CF-LOI-COMMUNICATIONS-ELECTRONIQUES-2018",
+      "jurisdiction": "Central African Republic",
+      "regulator": "Assemblée nationale de la République centrafricaine",
+      "title": "Law 18.002 on electronic communications (Central African Rep.)",
+      "officialTitle": "Loi n°18.002 régissant les communications électroniques en République centrafricaine",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-01-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection · incident reporting · cybercrime",
+      "sourceUrl": "https://arcep.cf/documents/textes/lois/Loi_18_002_regissant_les_communications_electroniques_en_RCA.pdf",
+      "summary": "The Central African Republic's framework law on the electronic communications sector, setting the rules for installing and operating networks and services, interconnection and access, scarce resources, universal service and user protection. It entrusts regulation and dispute settlement to the Electronic Communications and Postal Regulatory Authority (ARCEP), which can fine operators up to 5% of turnover and propose suspending or withdrawing their licence. Operators must respect the secrecy of correspondence and users' privacy, erase or anonymise traffic data, with a deferral of up to one year for criminal investigations, and hand over retained data to authorised officers with the authorisation of the public prosecutor. They must also take appropriate technical and organisational measures to ensure the security, integrity and continuity of their networks and cybersecurity against illegal access and interception and attacks on data integrity. The law punishes breaches of the secrecy of correspondence, fraudulent use of networks, disruption of services and unauthorised import of cryptology means, as well as failing to report a prolonged disruption or interruption of service within twelve hours.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3bb0e0f9-5c67-5ff2-aad6-08ae839f5149",
+      "catalogSlug": "cf-loi-communications-electroniques-2018",
+      "catalogUpdatedAt": "2026-12-19"
+    },
+    {
       "id": "CYBERLAW-RU-PRIKAZ-FSTEK-239-BEZOPASNOST-ZNACHIMYKH-OBEKTOV-KII-2017",
       "jurisdiction": "Russia",
       "regulator": "ФСТЭК России",
@@ -36436,7 +36696,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "db4dff68-757e-56f3-baef-3676608cc37f",
       "catalogSlug": "us-cybersecurity-information-sharing-act-2015",
-      "catalogUpdatedAt": "2026-12-13",
+      "catalogUpdatedAt": "2026-12-20",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -39430,6 +39690,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-NA-COMMUNICATIONS-ACT-2009",
+      "jurisdiction": "Namibia",
+      "regulator": "Parliament of the Republic of Namibia",
+      "title": "Communications Act 2009 (No. 8 of 2009)",
+      "officialTitle": "Communications Act, 2009 (Act No. 8 of 2009)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2009-10-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · governance",
+      "sourceUrl": "https://www.cran.na/download/communications-act-no-8-of-2009/",
+      "summary": "Namibian law regulating telecommunications, broadcasting, postal services and radio spectrum and establishing the Communications Regulatory Authority of Namibia (CRAN). It governs licensing, interconnection, carriers' rights over infrastructure, consumer protection, equipment approval and numbering, and creates the association that manages the .na internet domain. Part 6 of Chapter V on interception of telecommunications provides for interception centres set up by the President and headed by the intelligence service, requires service providers to make communications interceptable, to store at their own cost prescribed information on origin, destination and content and to identify customers, and punishes unlawful disclosure or misuse of the information obtained with a fine of up to N$100,000 or imprisonment of up to ten years. The Minister may prohibit possessing or dealing in equipment and software used to intercept, or to prevent interception, without a permit.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "10c35c36-c374-4208-a003-0c813a9d5efb",
+      "catalogSlug": "na-communications-act-2009",
+      "catalogUpdatedAt": "2026-12-19"
+    },
+    {
       "id": "CYBERLAW-FI-LAKI-VAHVASTA-SAHKOISESTA-TUNNISTAMISESTA-617-2009",
       "jurisdiction": "Finland",
       "regulator": "Eduskunta (Parliament of Finland)",
@@ -40605,7 +40891,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a56c194e-35ed-4585-bdc5-35c800c2d323",
       "catalogSlug": "np-electronic-transactions-act-2063-2006",
-      "catalogUpdatedAt": "2026-11-24"
+      "catalogUpdatedAt": "2026-12-18"
     },
     {
       "id": "CYBERLAW-RU-FEDERALNYY-ZAKON-152-FZ-PERSONALNYE-DANNYE-2006",
@@ -42654,6 +42940,32 @@
       "catalogSlug": "ca-pipeda-2000",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-BN-ELECTRONIC-TRANSACTIONS-ACT-CAP-196",
+      "jurisdiction": "Brunei",
+      "regulator": "Government of Brunei Darussalam",
+      "title": "Electronic Transactions Act, Cap. 196 (Brunei)",
+      "officialTitle": "Electronic Transactions Act (Chapter 196)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2000",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography",
+      "sourceUrl": "https://www.agc.gov.bn/documents/electronic-transactions-act/",
+      "summary": "The Act gives legal effect to electronic records, contracts and signatures and sets rules for their security: an electronic record satisfies a writing requirement if it remains accessible, an electronic signature meets legal signature requirements and records may be retained electronically. It governs the formation of contracts by electronic means and the time and place of dispatch and receipt, limits the liability of network service providers for third-party content, defines secure electronic records and signatures and certificate-based digital signatures, with presumptions of authenticity and integrity, and sets the duties of certification authorities (trustworthy systems, suspension and revocation of certificates) and of subscribers, including control of the private key. It also provides for government use of electronic records, powers of investigation and access to computers, and offences such as publishing certificates for fraudulent purposes and breach of confidentiality, punishable by fines of up to 20,000 Brunei dollars and imprisonment.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7f79ceb6-8776-434c-85b3-56b1f48fc5f0",
+      "catalogSlug": "bn-electronic-transactions-act-cap-196",
+      "catalogUpdatedAt": "2026-12-18"
     },
     {
       "id": "CYBERLAW-BN-COMPUTER-MISUSE-ACT-CAP-194-2000",
@@ -45802,6 +46114,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-NA-BON-BID-30-INFORMATION-SECURITY-2026",
+      "jurisdiction": "Namibia",
+      "regulator": "Bank of Namibia",
+      "title": "BID-30 – Information security for banks (Namibia, 2026)",
+      "officialTitle": "Determination on Information Security (BID-30) – Banking Institutions Act, 2023 (Act No. 13 of 2023)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident response · incident reporting · cloud",
+      "sourceUrl": "https://www.bon.com.na/Regulations/Banking-Institutions-Amendment-Act-2010/Determinations.aspx",
+      "summary": "Bank of Namibia determination, issued under section 108(3)(b) of the Banking Institutions Act, 2023, setting information and cyber security principles for banking institutions and microfinance banking institutions. The board is accountable for security governance and its integration into enterprise risk management; institutions must inventory and classify information assets, including those held by third parties and in the cloud, restrict access on a least-privilege basis with at least quarterly reviews, encrypt and protect data, keep activity logs of critical systems for at least one year, carry out penetration tests at least annually and vulnerability assessments, and maintain threat intelligence capabilities. Response and recovery plans must be tested at least twice a year and backups at least quarterly. Every material incident must be reported to the Bank immediately, by telephone or in writing, and then on the Bank's form within 24 hours of detection; materiality is assessed against the thresholds in Table 1 and Annexure A (transactions and clients affected, service downtime, economic impact, escalation, effects on other institutions and reputation). It replaces the 2017 BID-30 determination.",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a3956a65-f194-4076-8b25-6832ffdd2bcd",
+      "catalogSlug": "na-bon-bid-30-information-security-2026",
+      "catalogUpdatedAt": "2026-12-19"
+    },
+    {
       "id": "CYBERLAW-MX-LFPDPPP-2025",
       "jurisdiction": "Mexico",
       "regulator": "Congreso de la Unión (Federal Congress of Mexico)",
@@ -47088,10 +47426,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-17",
-    "lastChecked": "2026-12-20",
+    "catalogUpdatedAt": "2026-12-21",
+    "lastChecked": "2026-12-21",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-17"
+    "standardsUpdatedAt": "2026-12-21"
   }
 }
