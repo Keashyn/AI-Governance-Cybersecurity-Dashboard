@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-21",
+  "lastChecked": "2026-12-22",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -9408,7 +9408,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "bea52a85-f5bc-4f4d-8877-405b8d8b876c",
       "catalogSlug": "ro-oug-14-2026-dora",
-      "catalogUpdatedAt": "2026-12-05"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-EE-KUBERINTSIDENDIST-TEAVITAMISE-MAARUS-7-2026",
@@ -13533,7 +13533,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "12a87ca0-1e00-4e68-be46-a289eefbe74e",
       "catalogSlug": "dj-code-numerique-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-21",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -15048,7 +15048,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c3ad2495-aef5-56b6-828b-f34e5df9afaf",
       "catalogSlug": "zm-cyber-security-act-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": ""
     },
     {
@@ -16039,7 +16039,7 @@
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2025-01-30",
-      "effectiveDate": "2025-10",
+      "effectiveDate": "2025-10-04",
       "topic": "Cybersecurity · data protection · incident reporting",
       "sourceUrl": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
       "summary": "State-level law of Bosnia and Herzegovina on personal data protection, aligned with the GDPR and with Directive (EU) 2016/680 on processing for police and criminal justice purposes. It replaces the 2006 law and sets the principles and legal bases for processing, data subjects' rights, the obligations of controllers and processors (data protection by design, impact assessments, data protection officers) and transfers abroad. Controllers must notify personal data breaches to the Personal Data Protection Agency without undue delay and no later than 72 hours after becoming aware of them (Article 35). The Agency is the supervisory authority; fines reach 40 million convertible marks (KM) or, for undertakings, 4% of worldwide annual turnover of the preceding financial year, whichever is higher (Article 113(5)). Controllers and processors have two years from entry into force to bring existing processing into line (Article 116).",
@@ -16059,12 +16059,16 @@
         {
           "date": "2026-12-12",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-22",
+          "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "fb5d16e2-2030-45f3-85f2-472c7b2a4e38",
       "catalogSlug": "ba-zakon-o-zastiti-licnih-podataka-2025",
-      "catalogUpdatedAt": "2026-12-11",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -17114,7 +17118,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d7c8dd28-3abf-4ffa-9c29-7e075af5cbed",
       "catalogSlug": "mc-loi-1565-protection-donnees-personnelles-2024",
-      "catalogUpdatedAt": "2026-12-12",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -18679,7 +18683,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "35f1284d-7a99-5070-af16-dd9cf6ff3547",
       "catalogSlug": "uy-ley-20327-ciberdelincuencia-2024",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-BI-CODE-COMMUNICATIONS-ELECTRONIQUES-POSTALES-2024",
@@ -23810,6 +23814,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-BJ-DECRET-2023-060-PROTECTION-INFRASTRUCTURES-INFORMATION-CRITIQUES-2023",
+      "jurisdiction": "Benin",
+      "regulator": "Présidence de la République",
+      "title": "Benin Decree 2023-060 on critical information infrastructure",
+      "officialTitle": "Décret n° 2023-060 du 22 février 2023 portant approbation des règles de politique de protection des infrastructures d'information critiques en République du Bénin",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-02-22",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · incident response · governance",
+      "sourceUrl": "https://sgg.gouv.bj/doc/decret-2023-060/",
+      "summary": "Beninese decree approving the rules of the policy for the protection of critical information infrastructures (PPIIC), i.e. systems and networks whose disruption would seriously affect citizens' health, safety, security or economic well-being or the functioning of the State and the economy. Public and private operators designated by the Council of Ministers, on a list reviewed every three years, are primarily responsible for the security of their infrastructures: they must apply the minimum security requirements set out in the annexes, submit a map, a security policy and an action plan to the Information Systems and Digital Agency (ASIN) and undergo compliance audits. Incidents affecting the confidentiality, integrity or availability of critical information infrastructures must be notified to ASIN through bjCSIRT within 48 hours of detection, and critical ones without delay on discovery (Annex IV). Failure to notify is punishable by a fine of 10 million CFA francs, obstructing audits by 15 million and a finding of non-compliance with critical requirements by 25 to 50 million, where the operator has taken no corrective action three months after a formal notice (Arts. 4 and 6).",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b76ecbd5-1180-4060-99f1-6e9cf8ad5885",
+      "catalogSlug": "bj-decret-2023-060-protection-infrastructures-information-critiques-2023",
+      "catalogUpdatedAt": "2026-12-21"
+    },
+    {
       "id": "CYBERLAW-US-NCUA-CYBER-INCIDENT-NOTIFICATION-RULE-2023",
       "jurisdiction": "United States · Federal",
       "regulator": "National Credit Union Administration (NCUA)",
@@ -24824,7 +24854,7 @@
       "adoptedDate": "2022-11-27",
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · incident reporting",
-      "sourceUrl": "https://media.tanzlii.org/media/legislation/376041/source_file/b6ac2610a78cbbe3/tz-act-gn-2023-395b-1-publication-document.pdf",
+      "sourceUrl": "https://tanzlii.org/akn/tz/act/2022/11/eng@2022-12-02",
       "summary": "It is Tanzania's general personal data protection law and applies to Mainland Tanzania and to Tanzania Zanzibar, where it does not cover non-union matters. It sets the principles of processing and rules on the collection, use, disclosure, retention and correction of data, prohibits the processing of sensitive personal data save for exceptions, and allows transfers abroad to countries with adequate protection or in specified cases. It establishes the Personal Data Protection Commission (PDPC), which registers data controllers and processors, monitors compliance, handles complaints and cooperates with foreign authorities. Anyone collecting or processing personal data must register with the Commission (registration lasts five years and public institutions are deemed registered), appoint a data protection officer and adopt a code of ethics or policy to be approved by the Commission. The data controller must notify the Commission, without undue delay, of any security breach affecting personal data. Data subjects have the rights of access, to prevent harmful processing and direct marketing, not to be subject to solely automated decisions, to rectification and erasure, and to compensation. The Commission may impose administrative fines of up to 100 million shillings; unlawful disclosure of data is punishable by fines of up to 20 million shillings or up to ten years' imprisonment for individuals and by fines of up to 5 billion shillings for companies.",
       "history": [
         {
@@ -24838,12 +24868,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: adoptedDate. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-22",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "0d507700-48c8-4199-a2a7-a3ff0b742af1",
       "catalogSlug": "tz-personal-data-protection-act-2022",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -26705,6 +26739,32 @@
       "catalogUpdatedAt": "2026-12-15"
     },
     {
+      "id": "CYBERLAW-GA-LOI-025-2021-TRANSACTIONS-ELECTRONIQUES",
+      "jurisdiction": "Gabon",
+      "regulator": "Parlement de la République gabonaise",
+      "title": "Law 025/2021 on electronic transactions",
+      "officialTitle": "Loi n° 025/2021 portant réglementation des transactions électroniques en République Gabonaise",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-12-28",
+      "effectiveDate": "2022-07",
+      "topic": "Cybersecurity · digital identity · certification · cryptography · public administration",
+      "sourceUrl": "https://www.journal-officiel.ga/18190-025-2021-/",
+      "summary": "Gabon's law on electronic transactions, which applies to information society services, e-commerce, the dematerialisation of administrative and judicial procedures and the online publication of public information. It governs the duties of online communication service providers, which must help combat child sexual abuse material, incitement to racial hatred and the glorification of crimes against humanity, report illegal activities to the authorities without delay and retain data identifying content authors, as well as electronic advertising, contracts and payments. It gives evidential value to electronic writing and signatures, with qualified certificates issued by providers accredited by the regulatory authority, and governs electronic archiving for ten years. The use of cryptography for authentication and integrity is free, while importing, exporting and supplying cryptographic means for confidentiality require prior authorisation from the regulatory authority, which also approves cryptology service providers. Archiving, time-stamping, electronic registered mail, certification and cryptology providers are subject to impartiality, confidentiality, insurance and security duties; public buyers must ensure the security of electronic procurement. A copy of the data of electronic transactions with effects in Gabon must be hosted on national territory.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6fd654c5-0863-47a7-8b73-ca5d036dc5d9",
+      "catalogSlug": "ga-loi-025-2021-transactions-electroniques",
+      "catalogUpdatedAt": "2026-12-21"
+    },
+    {
       "id": "CYBERLAW-CN-CYBERSECURITY-REVIEW-MEASURES-2021",
       "jurisdiction": "China",
       "regulator": "Cyberspace Administration of China (CAC) and 12 other State Council departments",
@@ -27360,6 +27420,32 @@
       "catalogSlug": "ad-llei-29-2021-proteccio-dades-personals-2021",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-BJ-DECRET-2021-550-POLITIQUE-SECURITE-SYSTEMES-INFORMATION-ETAT-2021",
+      "jurisdiction": "Benin",
+      "regulator": "Présidence de la République",
+      "title": "Benin Decree 2021-550 on State information systems security",
+      "officialTitle": "Décret n° 2021-550 du 27 octobre 2021 portant approbation des règles de Politique de Sécurité des Systèmes d'Information de l'État en République du Bénin",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-10-27",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · governance · incident response · incident reporting · supply chain",
+      "sourceUrl": "https://sgg.gouv.bj/doc/decret-2021-550/",
+      "summary": "Beninese decree approving the rules of the State Information Systems Security Policy (PSSIE), mandatory for all public administrations, public bodies and State-owned companies, their staff and third parties operating their systems. The policy sets 23 security objectives, each with mandatory rules classified as critical or normal and recommendations: security organisation and the information systems security officer, human resources, asset management and classification, access control, physical security, networks, workstations and mobile devices, operations, development, e-services and web applications, cryptography, suppliers, cloud, incident management, continuity, compliance and audit. Each body must formalise an incident reporting procedure that provides for significant incidents to be reported to the national information systems security agency, now merged into the Information Systems and Digital Agency (ASIN), and may call on bjCSIRT for digital investigations. The agency supports the bodies, monitors implementation of the policy and reports on it each year to the digital minister.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "64cb4e7b-9813-4b3d-84b4-0040e4b2034f",
+      "catalogSlug": "bj-decret-2021-550-politique-securite-systemes-information-etat-2021",
+      "catalogUpdatedAt": "2026-12-21"
     },
     {
       "id": "CYBERLAW-US-FCC-CHINA-TELECOM-AMERICAS-REVOCATION-2021",
@@ -28692,7 +28778,7 @@
       "title": "Law 001-2021/AN on personal data protection",
       "officialTitle": "Loi n°001-2021/AN portant protection des personnes à l'égard du traitement des données à caractère personnel",
       "instrumentType": "Law",
-      "status": "In force",
+      "status": "Repealed",
       "publicationDate": "",
       "adoptedDate": "2021-03-30",
       "effectiveDate": "",
@@ -28707,12 +28793,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-22",
+          "change": "Catalog update: status. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "6eefeb3f-c157-4434-ad99-524fd02ae8c5",
       "catalogSlug": "bf-loi-001-2021-protection-donnees-personnelles-2021",
-      "catalogUpdatedAt": "2026-11-04",
+      "catalogUpdatedAt": "2026-12-21",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -28952,7 +29042,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5f9986be-da93-4c2c-8f08-a640cff87d64",
       "catalogSlug": "mc-ordonnance-8504-amsn-2021",
-      "catalogUpdatedAt": "2026-12-12",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -29291,7 +29381,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "39df717b-1421-503c-bd9d-f6ccf2aa4b4f",
       "catalogSlug": "ma-loi-43-20-services-confiance-2020",
-      "catalogUpdatedAt": "2026-11-24"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-GH-CYBERSECURITY-ACT-2020",
@@ -29316,7 +29406,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4769a4ad-234c-5b72-9bdf-7e8b66b466e5",
       "catalogSlug": "gh-cybersecurity-act-2020",
-      "catalogUpdatedAt": "2026-12-03"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERSTANDARD-ISO-IEC-TS-27100-2020",
@@ -29764,17 +29854,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime · international cooperation",
       "sourceUrl": "https://agm.gov.bz/uploads/laws/63976d192f056_CAP_106.01_Cybercrime_Act.pdf",
-      "summary": "It is Belize's law on cybercrime, which creates computer offences, sets their penalties and governs investigations, electronic evidence and international cooperation. It punishes illegal access to a computer system or computer data (sections 3 and 4), data and system interference (sections 5 and 6), producing and distributing illegal devices and codes (section 7), computer-related forgery (section 8), identity-related fraud and theft (sections 9 and 10), child luring (section 11), capturing or sharing images of a person's private areas without consent (section 12), coercion, harassment and false statements through a computer system (section 15) and infringements of copyright, patents, designs and trademarks (section 16). Service providers must keep subscribers' traffic data until ninety days after the end of the service agreement (section 14). On application by the prosecution the court may issue storage directions for traffic data, search and seizure warrants, production orders, expedited preservation orders for up to ninety days, removal or disablement of data orders and remote forensic tools orders (sections 19-29). Penalties reach fines of 15,000 dollars and ten years' imprisonment; an offence under any other law committed through a computer system carries four times the fine laid down in that law (section 41).",
+      "summary": "It is Belize's law on cybercrime, which creates computer offences, sets their penalties and governs investigations, electronic evidence and international cooperation. It punishes illegal access to a computer system or computer data (sections 3 and 4), data and system interference (sections 5 and 6), producing and distributing illegal devices and codes (section 7), computer-related forgery (section 8), identity-related fraud and theft (sections 9 and 10), child luring (section 11), capturing or sharing images of a person's private areas without consent (section 12), coercion, harassment and false statements through a computer system (section 15) and infringements of copyright, patents, designs and trademarks (section 16). Service providers must keep subscribers' traffic data until ninety days after the end of the service agreement (section 14). On application by the prosecution the court may issue storage directions for traffic data, search and seizure warrants, production orders, expedited preservation orders for up to ninety days, removal or disablement of data orders and remote forensic tools orders (sections 19-29). Penalties for the offences reach fines of 15,000 dollars and ten years' imprisonment; the fine rises to 20,000 dollars for providers that fail to keep traffic data (section 14) and for officers of liable companies (section 42); an offence under any other law committed through a computer system carries four times the fine laid down in that law (section 41).",
       "history": [
         {
           "date": "2026-12-15",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-22",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "cab302f0-ea5d-45d5-9569-080d3101c897",
       "catalogSlug": "bz-cybercrime-act-2020",
-      "catalogUpdatedAt": "2026-12-14"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-CH-DATENSCHUTZGESETZ-DSG-2020",
@@ -30017,7 +30111,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "994d510a-4d3d-5565-a31f-df9c149b33da",
       "catalogSlug": "ma-loi-05-20-cybersecurite-2020",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -30243,6 +30337,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-GA-CODE-PENAL-LOI-006-2020",
+      "jurisdiction": "Gabon",
+      "regulator": "Parlement de la République gabonaise",
+      "title": "Penal Code 2020 – Computer offences (GA)",
+      "officialTitle": "Loi n° 006/2020 portant modification de la loi n° 042/2018 du 05 juillet 2019 portant Code pénal de la République Gabonaise",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-06-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.journal-officiel.ga/4704-006-2020-/",
+      "summary": "Gabon's Penal Code, adopted by Law No. 006/2020, which fully replaces the 2019 Code (Law No. 042/2018); this entry covers its computer crime provisions. The title on attacks against automated data processing systems punishes fraudulent access and remaining (up to two years and 100 million CFA francs, five years where data are deleted or altered or the system's operation is impaired), obstructing a system's operation, fraudulently inputting, extracting, holding, copying, transmitting, deleting or altering data (up to five years), holding or supplying without legitimate reason tools and programs designed to commit these offences, and conspiracy to prepare them. Penalties rise to ten years where the system processes personal data on behalf of the State, and to twenty years' imprisonment and 500 million CFA francs where an organised group targets such a system; legal persons face fines of up to 500 million. The Code also punishes grooming of minors through electronic communication, producing, distributing, habitually viewing and possessing child sexual abuse images, with heavier penalties when spread online, recording and disclosing private words and images, devices for intercepting them, and identity theft, including online.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6b948370-b122-47e5-98ea-4d36ea4d172f",
+      "catalogSlug": "ga-code-penal-loi-006-2020",
+      "catalogUpdatedAt": "2026-12-21"
+    },
+    {
       "id": "CYBERLAW-OM-ROYAL-DECREE-64-2020-CYBER-DEFENCE-CENTRE",
       "jurisdiction": "Oman",
       "regulator": "Sultan of Oman",
@@ -30273,7 +30393,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "548252b0-fe71-52a6-bfbd-83c01987b33e",
       "catalogSlug": "om-royal-decree-64-2020-cyber-defence-centre",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -34607,7 +34727,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8bc9a7d1-19c3-4517-a7f5-410220ea0179",
       "catalogSlug": "us-south-dakota-data-breach-notification-2018",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-CA-BREACH-OF-SECURITY-SAFEGUARDS-REGULATIONS-2018",
@@ -34692,7 +34812,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "58e19a3a-8acf-55d4-94b6-e5e3ddafa78d",
       "catalogSlug": "fr-loi-2018-133-transposition-nis",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -35718,6 +35838,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-AO-LEI-7-17-PROTECCAO-REDES-SISTEMAS-INFORMATICOS-2017",
+      "jurisdiction": "Angola",
+      "regulator": "Assembleia Nacional (National Assembly)",
+      "title": "Angola Law 7/17 on Networks and Information Systems",
+      "officialTitle": "Lei n.º 7/17, de 16 de Fevereiro – Lei de Protecção das Redes e Sistemas Informáticos",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-12-31",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident response · cybercrime · telecommunications · data protection",
+      "sourceUrl": "https://apd.ao/fotos/frontend_1/editor2/170216_lei_7-17_de_16_fevereiro-proteccao_sistemas_informaticos.pdf",
+      "summary": "Angolan law setting out the measures to protect the national cyberspace against attacks, computer theft, cyberattacks and computer incidents. Operators and service providers of cyberspace networks and critical infrastructures must apply logical and physical security, prevention, detection, response and recovery measures; before starting their activity they must submit an accident and incident management plan to the data protection authority and to the body promoting the information society and, in the event of an attack, disseminate alerts and warnings, while the national CERT runs the alert services. The law governs expedited preservation of data and the retention of traffic and location data for 12 months by electronic communications operators (6 months for hosting providers), their transmission to magistrates and lawful interception on a reasoned order, and provides for a computer incident monitoring and response team. Breaches are punishable by fines of 1 to 200 million kwanzas, imposed by the Data Protection Agency (Art. 42); computer crimes remain governed by the Penal Code (Art. 44).",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7d23f50d-9b84-4b13-9f83-4b4a773f2217",
+      "catalogSlug": "ao-lei-7-17-proteccao-redes-sistemas-informaticos-2017",
+      "catalogUpdatedAt": "2026-12-21"
+    },
+    {
       "id": "CYBERLAW-GB-INVESTIGATORY-POWERS-ACT-2016",
       "jurisdiction": "United Kingdom",
       "regulator": "UK Parliament",
@@ -35778,7 +35924,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4d554acd-91ae-473e-8462-e9b0577f1df2",
       "catalogSlug": "mc-loi-1435-criminalite-technologique-2016",
-      "catalogUpdatedAt": "2026-12-12",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36014,6 +36160,32 @@
       "catalogUpdatedAt": "2026-12-01"
     },
     {
+      "id": "CYBERLAW-GN-DECRET-2016-266-ANSSI",
+      "jurisdiction": "Guinea",
+      "regulator": "Présidence de la République",
+      "title": "Decree 266/2016 – Establishment of ANSSI (Guinea)",
+      "officialTitle": "Décret D/266/PRG/SGG/2016 portant création et fonctionnement de l'Agence nationale de la sécurité des systèmes d'information",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-08-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident response · awareness",
+      "sourceUrl": "https://anssi.gov.gn/wp-content/uploads/2025/12/DECRET_CREATION_ANSSI.pdf",
+      "summary": "Decree of the President of the Republic of Guinea establishing the National Information Systems Security Agency (ANSSI), a public administrative body based in Conakry under the technical supervision of the Ministry of Posts, Telecommunications and the Digital Economy. ANSSI is the technical body responsible for securing public and private information systems, preventing intrusions and raising user awareness. Its tasks include risk assessment and threat mapping, audits and penetration tests, forensic analysis of compromises, cyber crisis management and support for business continuity, centralising requests for assistance after incidents, handling alerts and exchanging information with other countries, a vulnerability database and coordination with operators, internet access providers and national and international CERTs. The decree governs its seven-member board, its directorate-general, resources and financial control.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9e06ffd8-27ac-4905-bc38-720b89b10403",
+      "catalogSlug": "gn-decret-2016-266-anssi",
+      "catalogUpdatedAt": "2026-12-21"
+    },
+    {
       "id": "CYBERLAW-SM-LEGGE-114-REATI-INFORMATICI-2016",
       "jurisdiction": "San Marino",
       "regulator": "Consiglio Grande e Generale",
@@ -36200,6 +36372,32 @@
       "catalogRecordId": "aea465b2-a1ef-4cd9-a4f0-8f97d7e6fd44",
       "catalogSlug": "us-ppd-41-cyber-incident-coordination-2016",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-GN-LOI-L-2016-035-TRANSACTIONS-ELECTRONIQUES",
+      "jurisdiction": "Guinea",
+      "regulator": "Assemblée nationale",
+      "title": "Law L/2016/035 on electronic transactions",
+      "officialTitle": "Loi L/2016/035/AN relative aux transactions électroniques en République de Guinée",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-07-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · governance · financial sector",
+      "sourceUrl": "https://anssi.gov.gn/nproject/loi-l035-2016-relative-aux-transactions-electroniques/",
+      "summary": "Guinea's law governing electronic transactions, setting the rules for their implementation and security, the offences, the penalties and the means of proof. It imposes information and liability duties on those engaged in e-commerce, regulates online advertising and bans automated direct marketing without prior consent, and recognises electronic writing and electronic registered mail. A secure electronic signature based on a qualified certificate has the same value as a handwritten one; certificates from foreign providers are recognised if they comply with the law and an agreement with the foreign State so provides. Electronic documents must be kept for ten years in a way that ensures their integrity and authenticity. The Posts and Telecommunications Regulatory Authority (ARPT) oversees the security of networks, computer systems and electronic transactions, audits and certifies the networks and systems of those carrying out electronic transactions and issues electronic certificates; fraud and breaches are punishable by up to six years' imprisonment and fines of up to 250 million Guinean francs, which may be doubled for repeat offences.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "822ceb64-714e-4ae5-a9b5-ece281c1d153",
+      "catalogSlug": "gn-loi-l-2016-035-transactions-electroniques",
+      "catalogUpdatedAt": "2026-12-21"
     },
     {
       "id": "CYBERLAW-BE-LOI-SERVICES-CONFIANCE-EIDAS-2016",
@@ -36606,7 +36804,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4e578968-f1b1-4526-9993-c7f88a52de6d",
       "catalogSlug": "mw-electronic-transactions-cyber-security-act-2016",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -37088,7 +37286,7 @@
       "adoptedDate": "2015-04-25",
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime · critical infrastructure · telecommunications · international cooperation",
-      "sourceUrl": "https://media.tanzlii.org/media/legislation/319642/source_file/95f20660c5a26ca8/2015-14.pdf",
+      "sourceUrl": "https://tanzlii.org/akn/tz/act/2015/14/eng@2015-05-22",
       "summary": "The Act criminalises offences related to computer systems and information and communication technologies and governs the investigation, collection and use of electronic evidence. It punishes illegal access and remaining, interception, data and system interference, data espionage, illegal devices, computer-related forgery and fraud, identity-related crimes and offences against critical information infrastructure, as well as content offences such as child pornography, publication of false information, racist and xenophobic material, unsolicited messages and cyber bullying. It allows the Minister to declare critical information infrastructure and set rules for its protection. It governs search and seizure, expedited preservation, collection of traffic and content data and the use of forensic tools by court order. It sets out the liability of access, hosting, caching, hyperlink and search engine providers and a take-down procedure.",
       "history": [
         {
@@ -37098,12 +37296,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-22",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "33715a21-50f7-4fee-a1cf-221eac1a7dbb",
       "catalogSlug": "tz-cybercrimes-act-2015",
-      "catalogUpdatedAt": "2026-11-09",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -37219,8 +37421,34 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5785efc5-a13f-5240-a8f7-4e088bb6504b",
       "catalogSlug": "td-loi-009-pr-2015-cybersecurite-cybercriminalite",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-21",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-TD-LOI-008-PR-2015-TRANSACTIONS-ELECTRONIQUES",
+      "jurisdiction": "Chad",
+      "regulator": "Assemblée nationale du Tchad",
+      "title": "Law 008/PR/2015 on electronic transactions (Chad)",
+      "officialTitle": "Loi n°008/PR/2015 portant sur les transactions électroniques",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2015-02-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · certification · digital identity · public administration · cryptography",
+      "sourceUrl": "https://arcep.td/sites/default/files/Loi-N%C2%B0-08-PR-2015.pdf",
+      "summary": "Chad's law on electronic transactions, governing exchanges in the form of an electronic message or document: information society services, e-commerce, the dematerialisation of administrative procedures and the online publication of public information. It recognises the legal value of electronic writing and electronic signatures, and sets out providers' information duties, rules on advertising and e-mail marketing, distance contracts and consumers' right of withdrawal, and the liability of technical intermediaries. It regulates trust service providers (electronic archiving, time-stamping, electronic registered mail and certification with qualified certificates), which must meet technical and cryptographic security requirements and, for qualified certificates, be accredited by the National Agency for IT Security and Electronic Certification (ANSICE). ANSICE supervises accredited providers and can withdraw accreditation, and breaches carry prison sentences and fines of 1 to 5 million CFA francs.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6404e958-d2e4-464d-935b-6bfc78c8b658",
+      "catalogSlug": "td-loi-008-pr-2015-transactions-electroniques",
+      "catalogUpdatedAt": "2026-12-21"
     },
     {
       "id": "CYBERLAW-TD-LOI-007-PR-2015-PROTECTION-DONNEES-PERSONNELLES",
@@ -37645,6 +37873,32 @@
       "catalogRecordId": "a00aead1-7cb2-4492-9199-9d3e34af3acb",
       "catalogSlug": "cz-zakon-181-2014-kyberneticka-bezpecnost",
       "catalogUpdatedAt": "2026-12-04"
+    },
+    {
+      "id": "CYBERLAW-DJ-LOI-66-AN-14-CYBERSECURITE-CYBERCRIMINALITE",
+      "jurisdiction": "Djibouti",
+      "regulator": "Assemblée nationale de la République de Djibouti",
+      "title": "Law 66/AN/14 on cybersecurity and cybercrime",
+      "officialTitle": "Loi n° 66/AN/14/7ème L relative au cyber sécurité et à la lutte contre la cybercriminalité",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-07-20",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.journalofficiel.dj/texte-juridique/loi-n66-an-14-7eme-l-relative-au-cyber-securite-et-a-la-lutte-contre-la-cybercriminalite/",
+      "summary": "Djibouti's first cybercrime law, which supplements the articles of the 1995 Penal Code on infringements of personal rights arising from computer processing (Arts. 441-445) and on computer offences (Arts. 548-555). It punishes with up to five years' imprisonment and fines of up to 25 million francs fraudulent access to and remaining in a computer system, fraudulent input of data, disrupting a system's operation, interception, damage to and falsification of computer data, use of falsified data and computer fraud, as well as tools and access codes designed to commit these offences and conspiracy to commit them. It punishes with up to ten years the production, distribution, import and possession of child sexual abuse material through a computer system and racist and xenophobic content, threats, insults and denial of genocide or crimes against humanity committed online, and provides for the criminal liability of legal persons and the blocking of websites. On procedure, it allows the investigating judge to search computer systems, including connected ones, to copy and seize data, to order the expedited preservation of data for up to two years and to collect the content of communications in real time with the assistance of service providers.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "5ef90375-b89c-40b3-9751-051c0aba9c3e",
+      "catalogSlug": "dj-loi-66-an-14-cybersecurite-cybercriminalite",
+      "catalogUpdatedAt": "2026-12-21"
     },
     {
       "id": "CYBERLAW-MG-LOI-2014-006-CYBERCRIMINALITE",
@@ -38642,6 +38896,32 @@
       "catalogUpdatedAt": "2026-12-03"
     },
     {
+      "id": "CYBERLAW-CM-DECRET-2012-1643-AUDIT-SECURITE",
+      "jurisdiction": "Cameroon",
+      "regulator": "Premier Ministre, Chef du Gouvernement",
+      "title": "Decree 2012/1643/PM – Mandatory security audits",
+      "officialTitle": "Décret n° 2012/1643/PM du 14 juin 2012 fixant les conditions et les modalités d'audit de sécurité obligatoire des réseaux de communications électroniques et des systèmes d'information",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2012-06-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident reporting · telecommunications · certification · governance",
+      "sourceUrl": "https://www.antic.cm/images/stories/data/IMG/pdf/decrets/Decret-2012-1643-PM-du-14-juin-2012.pdf",
+      "summary": "Cameroonian decree implementing Law No. 2010/012 on cybersecurity and cybercrime, which governs the mandatory, periodic security audit of electronic communications networks and information systems. The audit, held at least once every twelve months at the audited body's expense, is carried out by the National Agency for Information and Communication Technologies (ANTIC) or by expert auditors it has approved, and covers security organisation, procedures and tools, technical analysis, penetration testing and risk classification; the report goes to the minister for telecommunications and the Telecommunications Regulatory Board. Every public or private body operating a network or information system must inform ANTIC of attacks, intrusions and other disruptions liable to hinder the operation of another network or system and apply the measures it sets; the minister may order the network or system to be isolated. The decree also sets the conditions for approving expert auditors, their continuing training and the withdrawal of approval.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0f3a3df7-9d50-47bc-a622-53137388e888",
+      "catalogSlug": "cm-decret-2012-1643-audit-securite",
+      "catalogUpdatedAt": "2026-12-21"
+    },
+    {
       "id": "CYBERLAW-GE-LAW-INFORMATION-SECURITY-2012",
       "jurisdiction": "Georgia",
       "regulator": "Parliament of Georgia",
@@ -39122,6 +39402,58 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-AO-LEI-23-11-COMUNICACOES-ELECTRONICAS-SOCIEDADE-INFORMACAO-2011",
+      "jurisdiction": "Angola",
+      "regulator": "Assembleia Nacional (National Assembly)",
+      "title": "Angola Law 23/11 on Electronic Communications",
+      "officialTitle": "Lei n.º 23/11, de 20 de Junho – Lei das Comunicações Electrónicas e dos Serviços da Sociedade da Informação",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011-06-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection · incident reporting · public administration",
+      "sourceUrl": "https://apd.ao/fotos/frontend_1/editor2/110620_lei_23-11_de_20_junho-das_comunicacoes_electronicas_e_dos_servicos.pdf",
+      "summary": "Angola's framework law on information and communication technologies, electronic communications and information society services, which replaced the 2001 basic telecommunications law. It sets the principles of and measures to promote ICT, e-government, the regime for electronic communications networks and services and universal service. The title on privacy and data protection in communications requires operators of publicly available electronic communications to take technical, management and organisational measures ensuring the integrity, confidentiality, physical and logical security and availability of their services and network, and to notify the Data Protection Agency and the communications regulator without undue delay of security breaches affecting personal data, keeping a record of them (Art. 55). It also governs the confidentiality of communications, traffic and location data and their retention and transmission to the authorities; breaches are contraventions punishable by fines of up to USD 150,000, tripled for legal persons and imposed by the Data Protection Agency (Arts. 70-73).",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "51852aa3-b747-4195-93f4-99611891e1b0",
+      "catalogSlug": "ao-lei-23-11-comunicacoes-electronicas-sociedade-informacao-2011",
+      "catalogUpdatedAt": "2026-12-21"
+    },
+    {
+      "id": "CYBERLAW-AO-LEI-22-11-PROTECCAO-DADOS-PESSOAIS-2011",
+      "jurisdiction": "Angola",
+      "regulator": "Assembleia Nacional (National Assembly)",
+      "title": "Angola Law 22/11 on Personal Data Protection",
+      "officialTitle": "Lei n.º 22/11, de 17 de Junho – Lei da Protecção de Dados Pessoais",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011-06-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting · governance",
+      "sourceUrl": "https://apd.ao/fotos/frontend_1/editor2/110617_lei_22-11_de_17_junho-proteccao_dados_pessoais.pdf",
+      "summary": "Angola's general personal data protection law, which applies to automated and manual processing by public, private and cooperative entities established in Angola or using means located in the country. It sets the principles of transparency, lawfulness, proportionality, purpose limitation, accuracy and limited retention, the conditions for processing sensitive, health and credit data, video surveillance and call recording, the rights to information, access, objection and rectification, and the rules on transfers abroad. Controllers must take technical and organisational measures and security levels appropriate to the risk, draw up a document on security measures and procedures and apply special measures to sensitive data (Arts. 30-31); processing must be notified to or authorised by the Data Protection Agency (APD), which the law establishes as the supervisory authority (Art. 44). Contraventions are punishable by fines of up to USD 150,000, tripled for legal persons, and the law creates the offences of unauthorised access, alteration or destruction of personal data and breach of secrecy (Arts. 51-59).",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6f861239-ec32-47a7-981f-5d9744da3992",
+      "catalogSlug": "ao-lei-22-11-proteccao-dados-pessoais-2011",
+      "catalogUpdatedAt": "2026-12-21"
+    },
+    {
       "id": "CYBERLAW-ES-RD-704-2011-REGLAMENTO-PIC",
       "jurisdiction": "Spain",
       "regulator": "Government of Spain – Ministry of the Interior",
@@ -39484,7 +39816,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "83ffd058-b200-5e06-9f96-f862f516d3d2",
       "catalogSlug": "cm-loi-2010-012-cybersecurite-cybercriminalite",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-21",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -40551,7 +40883,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "1d35626e-65a7-41cb-a64d-15bb8934033a",
       "catalogSlug": "us-massachusetts-data-breach-notification-2007",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-LK-COMPUTER-CRIME-ACT-24-2007",
@@ -41373,7 +41705,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "071cc527-1ce6-4218-8f3b-da1c1fdbd00f",
       "catalogSlug": "us-delaware-data-breach-notification-2005",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-US-CONNECTICUT-DATA-BREACH-NOTIFICATION-2005",
@@ -43155,7 +43487,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "2c471a2e-e617-4073-8a13-319608f079cf",
       "catalogSlug": "ge-criminal-code-chapter-35-cybercrime-1999",
-      "catalogUpdatedAt": "2026-12-17"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-BY-UGOLOVNYY-KODEKS-GLAVA-31-1999",
@@ -45284,6 +45616,32 @@
       "catalogUpdatedAt": "2026-12-17"
     },
     {
+      "id": "CYBERLAW-ZW-SI-155-2024-DATA-CONTROLLERS-DPO-REGULATIONS-2024",
+      "jurisdiction": "Zimbabwe",
+      "regulator": "Minister of Information Communication Technology, Postal and Courier Services",
+      "title": "Zimbabwe SI 155 of 2024 – data controller licences and DPOs",
+      "officialTitle": "Cyber and Data Protection (Licensing of Data Controllers and Appointment of Data Protection Officers) Regulations, 2024 (Statutory Instrument 155 of 2024)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting · governance",
+      "sourceUrl": "https://www.potraz.gov.zw/wp-content/uploads/2025/02/sI-155-of-2024-Cyber-and-Data-Protection-Normal_240913_1250178.pdf",
+      "summary": "Implementing regulations under Zimbabwe's Cyber and Data Protection Act (Chapter 12:07), made by the ICT Minister in consultation with the Data Protection Authority (POTRAZ). Anyone who determines the purposes and means of processing must obtain an annual data controller licence, in four tiers based on the number of data subjects (from 50 to over 500,000), and appoint a certified data protection officer; personal and household processing is exempt, while law enforcement and journalism need only register. Controllers must take risk-based technical and organisational measures that ensure confidentiality, integrity and availability and the timely restoration of data after an incident, and the Cyber Security and Monitoring of Interception of Communications Centre and the national CIRT (zw-CIRT) may give technical advice. Personal data breaches must be reported to the Authority within 24 hours on form DP3 and to data subjects within 72 hours where they pose a high risk; the breach investigation must be concluded with a report within 21 days of notification. Contraventions are punishable by a fine of up to level 11 or imprisonment of up to seven years.",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "dfecf0ee-c2d4-45cf-8823-706afea2bfba",
+      "catalogSlug": "zw-si-155-2024-data-controllers-dpo-regulations-2024",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "CYBERLAW-ZA-JOINT-STANDARD-2-2024-CYBERSECURITY-CYBER-RESILIENCE",
       "jurisdiction": "South Africa",
       "regulator": "Financial Sector Conduct Authority (FSCA) and Prudential Authority (PA)",
@@ -46227,7 +46585,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "0eac1467-932b-412f-980b-79fb6630e6a9",
       "catalogSlug": "mx-codigo-penal-federal-delitos-informaticos",
-      "catalogUpdatedAt": "2026-12-03"
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-MT-SL-591-06-CYBER-RESILIENCE-REGULATIONS-2026",
@@ -47426,10 +47784,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-21",
-    "lastChecked": "2026-12-21",
+    "catalogUpdatedAt": "2026-12-22",
+    "lastChecked": "2026-12-22",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-21"
+    "standardsUpdatedAt": "2026-12-22"
   }
 }
