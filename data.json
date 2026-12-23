@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-22",
+  "lastChecked": "2026-12-23",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -4025,6 +4025,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-ML-ORDONNANCE-2026-031-ANSSI",
+      "jurisdiction": "Mali",
+      "regulator": "Président de la Transition, Chef de l'État",
+      "title": "Ordinance 2026-031 – National cybersecurity agency (ANSSI)",
+      "officialTitle": "Ordonnance n°2026-031/PT-RM du 25 septembre 2026 portant création de l'Agence nationale de la Sécurité des Systèmes d'Information",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-09-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · certification · cryptography",
+      "sourceUrl": "https://sgg-mali.ml/JO/2026/mali-jo-2026-24.pdf",
+      "summary": "The Ordinance creates Mali's National Information Systems Security Agency (ANSSI), a public administrative body responsible for cybersecurity and the security of information systems and electronic communications, which takes over the tasks of Mali-CERT and of the Electronic Certification and Signature Service. The agency contributes to the national strategy, monitors and detects incidents, coordinates incident and crisis response, carries out forensic investigations, issues national security guides and frameworks, sets and checks protection measures for State systems and operators of vital importance (OIV), and certifies and authorises security providers, cryptography means and trust service providers. It can carry out audits, order compliance and impose sanctions, suspend the commissioning or use of vulnerable systems, require compromised systems to be disconnected and ban vulnerable technologies or obsolete protocols (Art. 4); OIVs are subject to security requirements set by the agency (Art. 6).",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "23c0e435-5105-420c-9382-816c571b1cc1",
+      "catalogSlug": "ml-ordonnance-2026-031-anssi",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "US-FR-2026-19535",
       "jurisdiction": "United States · Federal",
       "regulator": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
@@ -6696,7 +6722,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cryptography · public administration · supply chain · critical infrastructure · research innovation",
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
-      "summary": "The order speeds up the move of federal systems to NIST's post-quantum cryptography (PQC) standards, to protect them against future quantum computers and against attacks that harvest encrypted data today to decrypt it later. High value assets and high-impact systems must adopt PQC for key establishment by 31 December 2030 and for digital signatures by 31 December 2031, following migration plans submitted by each agency. The order provides for a NIST pilot project, faster validation of cryptographic modules, CISA guidance on a cryptographic bill of materials and amendments to procurement rules to bind contractors. Sector risk management agencies must help critical infrastructure operators prepare their own plans.",
+      "summary": "The order speeds up the move of federal systems to NIST's post-quantum cryptography (PQC) standards, to protect them against future quantum computers and against attacks that harvest encrypted data today to decrypt it later. High value assets and high-impact systems must adopt PQC for key establishment by 31 December 2030 and for digital signatures by 31 December 2031, following migration plans submitted by each agency. The order provides for a NIST pilot project, faster validation of cryptographic modules, CISA (federal cybersecurity agency) guidance on a cryptographic bill of materials and amendments to procurement rules to bind contractors. Sector risk management agencies must help critical infrastructure operators prepare their own plans.",
       "history": [
         {
           "date": "2026-11-08",
@@ -6705,12 +6731,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9a3c4bd1-df8b-5c78-a7d5-403a21f82002",
       "catalogSlug": "us-eo-14412-post-quantum-cryptography-2026",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -7014,7 +7044,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · software security",
       "sourceUrl": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
-      "summary": "Binding operational directive issued by CISA on 10 June 2026 under FISMA, superseding and revoking BOD 19-02 and BOD 22-01. It requires federal civilian executive branch agencies to remediate vulnerabilities in order of risk rather than treating them all alike, noting that artificial intelligence may shorten the time between a patch release and exploitation. Urgency depends on four variables: public exposure of the asset, presence in the Known Exploited Vulnerabilities (KEV) Catalog, whether exploitation can be automated, and technical impact (partial or total control). With immediate effect, agencies update their procedures, remediate KEV Catalog vulnerabilities within CISA's timeframes and report status through the CDM Dashboard; within 60 days they extend their processes to the CVE database, and within 180 days they apply the Table 1 timelines and tag their internet-reachable assets. The most serious cases must be fixed within three days, together with forensic triage.",
+      "summary": "Binding operational directive issued by CISA on 10 June 2026 under FISMA (federal law on agency information security), superseding and revoking BOD 19-02 and BOD 22-01. It requires federal civilian executive branch agencies to remediate vulnerabilities in order of risk rather than treating them all alike, noting that artificial intelligence may shorten the time between a patch release and exploitation. Urgency depends on four variables: public exposure of the asset, presence in the Known Exploited Vulnerabilities (KEV) Catalog, whether exploitation can be automated, and technical impact (partial or total control). With immediate effect, agencies update their procedures, remediate KEV Catalog vulnerabilities within CISA's timeframes and report status through the CDM Dashboard; within 60 days they extend their processes to the CVE database, and within 180 days they apply the Table 1 timelines and tag their internet-reachable assets. The most serious cases must be fixed within three days, together with forensic triage.",
       "history": [
         {
           "date": "2026-11-08",
@@ -7023,12 +7053,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "cecc8419-68dc-5e3c-86f1-3356adb162cd",
       "catalogSlug": "us-bod-26-04-security-updates-risk-2026",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -7094,6 +7128,32 @@
       "catalogRecordId": "d2f8fe98-3b78-4152-9c71-8b17bf259003",
       "catalogSlug": "na-bon-psd-12-cybersecurity-payment-system-2026",
       "catalogUpdatedAt": "2026-12-19"
+    },
+    {
+      "id": "CYBERLAW-NE-DECRET-2026-311-ANSI-2026",
+      "jurisdiction": "Niger",
+      "regulator": "Présidence de la République",
+      "title": "Decree 2026-311 – Information Society Agency (ANSI)",
+      "officialTitle": "Décret n° 2026-311/PRN/MC/NTI du 08 juin 2026 portant création d'un Etablissement Public à caractère Administratif dénommé « Agence Nationale pour la Société de l'Information », en abrégé ANSI",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-06-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · cyber defence · incident response · critical infrastructure · public administration",
+      "sourceUrl": "https://mcnti.gouv.ne/wp-content/uploads/2026/08/DECRET-N%C2%B0-2026-311-CREATION-ANSI-1.pdf",
+      "summary": "Nigerien decree establishing the National Agency for the Information Society (ANSI), a public administrative body under the technical supervision of the minister for telecommunications, responsible for implementing Niger's digital sovereignty strategies, programmes and projects. Among its cybersecurity tasks, the agency ensures national cyber defence and runs the national security operations centre (national SOC), safeguards the security of State information systems and infrastructure of vital importance, defines and implements the State information systems security policy, protects and hosts the State's sensitive and strategic data and conducts incident response and cyber monitoring for State institutions. It also runs the government intranet, the State data centre, the \".gouv.ne\" domain, the national internet exchange point and the universal access fund, and steers e-government and the digitalisation of procedures. The agency is run by a Strategic Digital Steering Council and a Directorate General and takes over the assets of the agency of the same name set up in 2017.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0eeba923-f6d5-4517-aa3b-0ec62e1051cd",
+      "catalogSlug": "ne-decret-2026-311-ansi-2026",
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CA-NAIS-AIFORALL-2026",
@@ -7273,7 +7333,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · artificial intelligence · public administration · critical infrastructure · cybercrime · skills",
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
-      "summary": "The executive order seeks to promote advanced artificial intelligence innovation and security by modernising public and private information systems and hardening them against external threats, in collaboration with the private sector. Within 30 days the Committee on National Security Systems and the Department of War must prioritise the cyber defence of their systems; CISA must issue Binding Operational Directives and other guidance to protect federal civilian systems, expand AI-enabled defensive tools and facilitate access to them for state and local authorities and critical infrastructure operators such as rural hospitals, community banks and local utilities. The Treasury, with the NSA and CISA, must form a voluntary AI cybersecurity clearinghouse with the AI industry and critical infrastructure operators to scan for, validate and remediate software vulnerabilities. Within 60 days agencies must develop a classified benchmarking process for the advanced cyber capabilities of AI models, setting the threshold at which a model becomes a covered frontier model, and a voluntary framework through which developers can give the government access to such models up to 30 days before release to other trusted partners, while ruling out any mandatory licensing or preclearance. The Attorney General must prioritise prosecuting anyone who uses AI, including AI agents, to access computer systems or data unlawfully.",
+      "summary": "The executive order seeks to promote advanced artificial intelligence innovation and security by modernising public and private information systems and hardening them against external threats, in collaboration with the private sector. Within 30 days the Committee on National Security Systems and the Department of War must prioritise the cyber defence of their systems; CISA (federal cybersecurity agency) must issue Binding Operational Directives and other guidance to protect federal civilian systems, expand AI-enabled defensive tools and facilitate access to them for state and local authorities and critical infrastructure operators such as rural hospitals, community banks and local utilities. The Treasury, with the NSA (US National Security Agency) and CISA, must form a voluntary AI cybersecurity clearinghouse with the AI industry and critical infrastructure operators to scan for, validate and remediate software vulnerabilities. Within 60 days agencies must develop a classified benchmarking process for the advanced cyber capabilities of AI models, setting the threshold at which a model becomes a covered frontier model, and a voluntary framework through which developers can give the government access to such models up to 30 days before release to other trusted partners, while ruling out any mandatory licensing or preclearance. The Attorney General must prioritise prosecuting anyone who uses AI, including AI agents, to access computer systems or data unlawfully.",
       "history": [
         {
           "date": "2026-11-09",
@@ -7286,12 +7346,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9caecd4a-bb1a-56d5-b223-c0b393a7b2b5",
       "catalogSlug": "us-eo-14409-ai-innovation-security-2026",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -9367,7 +9431,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime · international cooperation · financial sector",
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/03/combating-cybercrime-fraud-and-predatory-schemes-against-american-citizens/",
-      "summary": "The executive order makes countering cybercrime and fraud organised from abroad a federal priority, with a response that includes law enforcement, diplomacy and potential offensive actions. The Departments of State, the Treasury, War, Justice and Homeland Security, with the Office of the National Cyber Director, must review the available frameworks and submit an action plan against the transnational criminal organisations behind scam centres and cybercrime, with an operational cell within the National Coordination Center. The plan must draw on the technical capabilities and threat intelligence of commercial cybersecurity firms to attribute attacks and disrupt criminal infrastructure, while CISA supports state, local, tribal and territorial partners with training and technical assistance. The Attorney General must recommend a restoration programme for victims funded by assets taken from criminal organisations, and the State Department must press foreign governments, up to sanctions and visa restrictions for countries that tolerate such activity.",
+      "summary": "The executive order makes countering cybercrime and fraud organised from abroad a federal priority, with a response that includes law enforcement, diplomacy and potential offensive actions. The Departments of State, the Treasury, War, Justice and Homeland Security, with the Office of the National Cyber Director, must review the available frameworks and submit an action plan against the transnational criminal organisations behind scam centres and cybercrime, with an operational cell within the National Coordination Center. The plan must draw on the technical capabilities and threat intelligence of commercial cybersecurity firms to attribute attacks and disrupt criminal infrastructure, while CISA (federal cybersecurity agency) supports state, local, tribal and territorial partners with training and technical assistance. The Attorney General must recommend a restoration programme for victims funded by assets taken from criminal organisations, and the State Department must press foreign governments, up to sanctions and visa restrictions for countries that tolerate such activity.",
       "history": [
         {
           "date": "2026-11-08",
@@ -9376,12 +9440,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "3cd19386-32b7-5ad8-ad67-e8583eb1408f",
       "catalogSlug": "us-eo-14390-cybercrime-fraud-2026",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -9695,6 +9763,32 @@
           "change": "Added from official government or regulator source."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-DZ-LOI-26-02-SERVICES-DE-CONFIANCE-IDENTIFICATION-ELECTRONIQUE-2026",
+      "jurisdiction": "Algeria",
+      "regulator": "Président de la République algérienne démocratique et populaire",
+      "title": "Law 26-02 on trust services and electronic identification",
+      "officialTitle": "Loi n° 26-02 du 29 Chaâbane 1447 correspondant au 17 février 2026 fixant les règles générales relatives aux services de confiance pour les transactions électroniques et à l'identification électronique",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-02-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "https://www.joradp.dz/FTP/jo-francais/2026/F2026014.pdf",
+      "summary": "The Law lays down Algeria's general rules on trust services for electronic transactions and on electronic identification and repeals Law No. 15-04 of 2015 on electronic signatures and certification. It governs advanced and qualified electronic signatures and seals, the validation and preservation of signatures, time stamps, registered electronic delivery and website authentication certificates; only a qualified electronic signature is equivalent to a handwritten one (Art. 7). Trust service providers in the economic sector must be authorised, host the data they collect in Algeria and use reliable systems and products protected against alteration and theft of data (Arts. 27, 33 and 44), under the supervision of a new National Electronic Certification Authority. For electronic identification it provides for three assurance levels, whose criteria are set by the national body responsible for information systems security, which also certifies the identification means (Arts. 73-75).",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f78ba0eb-95d5-404f-92fc-fd188ca41501",
+      "catalogSlug": "dz-loi-26-02-services-de-confiance-identification-electronique-2026",
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "IN-AI-GOVERNANCE-GUIDELINES-2026",
@@ -10291,6 +10385,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-DZ-DECRET-26-07-STRUCTURE-SECURITE-SYSTEMES-INFORMATION-2026",
+      "jurisdiction": "Algeria",
+      "regulator": "Président de la République algérienne démocratique et populaire",
+      "title": "Decree 26-07 – Security units in public bodies",
+      "officialTitle": "Décret présidentiel n° 26-07 du 18 Rajab 1447 correspondant au 7 janvier 2026 portant création d'une structure responsable de la sécurité des systèmes d'information et de la protection des données dans les institutions, les administrations et les organismes publics, et fixant ses missions, son organisation et son fonctionnement",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-01-07",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · governance · incident reporting · data protection",
+      "sourceUrl": "https://www.joradp.dz/FTP/jo-francais/2026/F2026004.pdf",
+      "summary": "The Decree requires every Algerian public institution, administration and body to set up a unit responsible for information systems security and data protection, independent of the unit running the information systems and reporting directly to the head of the organisation. The unit drafts the information systems security policy, maps risks and remediation plans, manages security and cyber-resilience solutions, carries out audits and checks, monitors the systems continuously, immediately reports any cyber incident to the competent authorities and ensures compliance with personal data rules (Art. 4). It works with the Information Systems Security Agency and the National Authority for the Protection of Personal Data and comprises a head and officers for security operations and monitoring, audit and risk, data protection, and training.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "b40e5f22-312c-4b24-ae6d-52a6e4f81269",
+      "catalogSlug": "dz-decret-26-07-structure-securite-systemes-information-2026",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "SA-NATIONAL-AI-RMF-2026",
       "jurisdiction": "Saudi Arabia",
       "regulator": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
@@ -10447,6 +10567,32 @@
       "catalogSlug": "ar-decreto-941-centro-nacional-ciberseguridad-2025",
       "catalogUpdatedAt": "2026-12-03",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-CG-DECRET-2025-512-INFRASTRUCTURES-INFORMATION-CRITIQUES",
+      "jurisdiction": "Congo (Republic of the)",
+      "regulator": "Présidence de la République",
+      "title": "Decree 2025-512 – Critical information infrastructure",
+      "officialTitle": "Décret n° 2025-512 du 29 décembre 2025 fixant le régime juridique applicable aux infrastructures d'information critiques et aux opérateurs d'importance vitale",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-12-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · governance · certification",
+      "sourceUrl": "https://sgg.cg/JO/2026/congo-jo-2026-16.pdf",
+      "summary": "Congolese decree setting the legal regime and cybersecurity obligations for critical information infrastructure and operators of vital importance, designated by sector by the National Information Systems Security Agency (ANSSI). It sets the designation criteria (essential services such as telecommunications, banking and finance, public services, transport, public key infrastructure, health and public safety) and classifies information systems into three classes according to the impact of an incident; sensitive data must be hosted in the country unless ANSSI grants an exemption. Responsible entities send ANSSI the list of their sensitive systems and vital points, update the classification at least every two years, appoint a security officer, notify major changes in advance, report every incident without delay to ANSSI and the sectoral CERT, undergo periodic audits and adopt a security and continuity plan. Breaches of certain obligations can lead to suspension and then cessation of activities, ordered by the Director General of ANSSI.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0b28e038-0e16-4f8e-bace-e8c87dfc4e53",
+      "catalogSlug": "cg-decret-2025-512-infrastructures-information-critiques",
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-RU-PRIKAZ-FSB-547-INFORMIROVANIE-O-KOMPYUTERNYKH-INCIDENTAKH-2025",
@@ -15173,7 +15319,7 @@
       "effectiveDate": "2025-06-01",
       "topic": "Cybersecurity · cybercrime · financial sector · telecommunications · public administration",
       "sourceUrl": "http://publication.pravo.gov.ru/document/0001202504010010",
-      "summary": "The law creates the state information system to prevent, detect and stop offences and crimes committed using information and communication technologies, run by the federal ministry responsible for information technology (the Ministry of Digital Development). The system's regulation is approved by the Government in agreement with the FSB, and its users include the Prosecutor General's Office, the Investigative Committee, the Central Bank, banks and communications operators (Article 1). It amends thirteen laws: banks must check suspicious cash withdrawals at ATMs and limit them (to 50,000 roubles a day for 48 hours), operators must show who is calling on behalf of businesses, mass calls and mailings require the subscriber's consent, transferring mobile numbers to third parties is banned except to family members, and anyone can bar, through the public services portal, the conclusion of mobile contracts in their name. Public bodies, state-controlled companies, banks, communications operators and large platforms may not use foreign-owned messaging services to inform citizens (Article 15).",
+      "summary": "The law creates the state information system to prevent, detect and stop offences and crimes committed using information and communication technologies, run by the federal ministry responsible for information technology (the Ministry of Digital Development). The system's regulation is approved by the Government in agreement with the FSB (Russian Federal Security Service), and its users include the Prosecutor General's Office, the Investigative Committee, the Central Bank, banks and communications operators (Article 1). It amends thirteen laws: banks must check suspicious cash withdrawals at ATMs and limit them (to 50,000 roubles a day for 48 hours), operators must show who is calling on behalf of businesses, mass calls and mailings require the subscriber's consent, transferring mobile numbers to third parties is banned except to family members, and anyone can bar, through the public services portal, the conclusion of mobile contracts in their name. Public bodies, state-controlled companies, banks, communications operators and large platforms may not use foreign-owned messaging services to inform citizens (Article 15).",
       "history": [
         {
           "date": "2026-11-29",
@@ -15182,12 +15328,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "61e74562-f9de-491d-b1ea-cbce9cc2dd4b",
       "catalogSlug": "ru-federalnyy-zakon-41-fz-antifrod-2025",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERSTANDARD-NZISM-V3-9",
@@ -15280,6 +15430,32 @@
       "titleTranslationSource": ""
     },
     {
+      "id": "CYBERLAW-CG-LOI-5-2025-COMMISSION-PROTECTION-DONNEES",
+      "jurisdiction": "Congo (Republic of the)",
+      "regulator": "Parlement de la République du Congo",
+      "title": "Law 5-2025 – Data Protection Commission (CNPD)",
+      "officialTitle": "Loi n° 5-2025 du 29 mars 2025 portant création de la commission nationale pour la protection des données à caractère personnel",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-03-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · governance",
+      "sourceUrl": "https://sgg.cg/JO/2025/congo-jo-2025-15.pdf",
+      "summary": "Congolese law establishing the National Commission for the Protection of Personal Data (CNPD), an independent administrative authority with legal personality and financial autonomy provided for by Law No. 29-2019 on data protection. The Commission receives prior formalities for processing and complaints, inspects processing, imposes penalties on controllers under the conditions set by the data protection law, authorises cross-border transfers, keeps the public register of processing, informs the public prosecutor of offences it becomes aware of and cooperates with the authorities of other countries. It has sixteen members appointed by State institutions, the judiciary, the bar and civil society for a five-year term renewable once; they cannot be removed and take no instructions from any authority. Its decisions may be challenged before the administrative courts.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "29bd2d96-4f45-4519-97d4-f24aaf466164",
+      "catalogSlug": "cg-loi-5-2025-commission-protection-donnees",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "KE-AI-STRATEGY-2025-2030",
       "jurisdiction": "Kenya",
       "regulator": "Ministry of Information, Communications and the Digital Economy",
@@ -15359,7 +15535,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7b2ad979-072e-5773-b1fa-5bd20520670a",
       "catalogSlug": "eu-dora-rts-subcontracting-2025-532",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CN-CAC-FACIAL-RECOGNITION-SECURITY-MEASURES-2025",
@@ -15601,7 +15777,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "e9285a1c-e29d-51eb-bb14-0faf3f3bf426",
       "catalogSlug": "cn-ai-generated-content-labelling-measures-2025",
-      "catalogUpdatedAt": "2026-11-16"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-CH-CYBERSICHERHEITSVERORDNUNG-CSV-2025",
@@ -15971,7 +16147,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "e9e3e484-1568-5a40-83e8-06e43795c085",
       "catalogSlug": "eu-ehds-regulation-2025-327",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-AU-PSPF-DIRECTION-DEEPSEEK-2025",
@@ -17198,7 +17374,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f23d4680-2ba6-551b-9b6d-abca4fd7d5fa",
       "catalogSlug": "eu-dora-its-register-of-information-2024-2956",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-AU-CYBER-SECURITY-ACT-2024",
@@ -17769,6 +17945,32 @@
       "catalogUpdatedAt": "2026-12-07"
     },
     {
+      "id": "CYBERLAW-CI-DECRET-2024-958-ANSSI-2024",
+      "jurisdiction": "Côte d’Ivoire",
+      "regulator": "Présidence de la République",
+      "title": "Decree 2024-958 – Establishment of ANSSI",
+      "officialTitle": "Décret n° 2024-958 du 30 octobre 2024 portant création, attributions, organisation et fonctionnement de l'Agence Nationale de la Sécurité des Systèmes d'Information",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-10-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · cyber defence · certification · cryptography",
+      "sourceUrl": "https://anssi.gouv.ci/documents/39/Decret_N2024-958_du_30_octobre_2024_portant_creation_ANSSI.pdf",
+      "summary": "Ivorian decree establishing the National Information Systems Security Agency (ANSSI), an implementing agency with financial autonomy under the supervision of the minister for the digital transition for cybersecurity governance and of the minister for security for matters of criminal relevance or affecting State security. The agency implements action plans, coordinates cyber crisis management and the protection of critical infrastructure and public and private information systems, and steers prevention, protection, monitoring, detection and incident response; it may help secure critical infrastructure and, if necessary, take control of it. It drafts and implements the national cybersecurity strategies, proposes improvements to the legal framework, audits the security of the systems of the State and of public and private operators of vital importance, approves, accredits and certifies security providers, certifies electronic signature devices and authorises cryptology providers. It also contributes to cybercrime investigations and may conduct counter-attacks using cyber capabilities when the country's interests are attacked.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "80a987ca-cde3-4669-a45c-47c5653a8796",
+      "catalogSlug": "ci-decret-2024-958-anssi-2024",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "CYBERLAW-PS-DECREE-LAW-17-ELECTRONIC-TRANSACTIONS-TRUST-SERVICES-2024",
       "jurisdiction": "Palestine",
       "regulator": "President of the State of Palestine",
@@ -17981,7 +18183,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "aeceb0bb-223d-573a-ac1f-e2bf7184ad7c",
       "catalogSlug": "eu-cyber-resilience-act-2024-2847",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -18245,7 +18447,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8e08e05d-e3d1-42fb-a105-f0bc8e963480",
       "catalogSlug": "ee-hadaolukorra-seaduse-muutmine-2024-cer",
-      "catalogUpdatedAt": "2026-10-29",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -18442,7 +18644,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "40676eb6-af3f-5f32-b79f-6aef20cf00c2",
       "catalogSlug": "it-dlgs-138-2024-nis2",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -19970,7 +20172,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "14b54df5-581e-5d6b-a0e3-23ee877a8aa0",
       "catalogSlug": "eu-ai-act-2024-1689",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -20366,17 +20568,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · governance",
       "sourceUrl": "https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2024/04/30/national-security-memorandum-on-critical-infrastructure-security-and-resilience/",
-      "summary": "The memorandum updates national critical infrastructure policy around a risk-based approach and minimum security and resilience requirements, to be established also through regulation, with accountability and enforcement mechanisms. The Secretary of Homeland Security coordinates the national effort and, acting through CISA as the National Coordinator for the Security and Resilience of Critical Infrastructure, assesses cross-sector risk and regularly identifies Systemically Important Entities, organisations whose disruption would cause nationally significant and cascading impacts. It confirms 16 critical infrastructure sectors and designates the Sector Risk Management Agencies for each, which must assess sector risk and prepare a sector risk management plan every two years; on that basis DHS submits a National Infrastructure Risk Management Plan to the President every two years. Regulators must use their authorities to set minimum requirements, and agencies may use grants, loans and procurement to require or encourage them; the intelligence community must improve the collection and sharing of intelligence on threats to critical infrastructure.",
+      "summary": "The memorandum updates national critical infrastructure policy around a risk-based approach and minimum security and resilience requirements, to be established also through regulation, with accountability and enforcement mechanisms. The Secretary of Homeland Security coordinates the national effort and, acting through CISA (federal cybersecurity agency) as the National Coordinator for the Security and Resilience of Critical Infrastructure, assesses cross-sector risk and regularly identifies Systemically Important Entities, organisations whose disruption would cause nationally significant and cascading impacts. It confirms 16 critical infrastructure sectors and designates the Sector Risk Management Agencies for each, which must assess sector risk and prepare a sector risk management plan every two years; on that basis DHS (Department of Homeland Security) submits a National Infrastructure Risk Management Plan to the President every two years. Regulators must use their authorities to set minimum requirements, and agencies may use grants, loans and procurement to require or encourage them; the intelligence community must improve the collection and sharing of intelligence on threats to critical infrastructure.",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "53b4771c-31eb-46eb-9092-a8b243b2bc30",
       "catalogSlug": "us-nsm-22-critical-infrastructure-2024",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-ES-RD-443-2024-ENS-5G",
@@ -20876,7 +21082,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9ac3e57d-6722-506d-b0e6-140305b67482",
       "catalogSlug": "eu-dora-rts-ict-third-party-policy-2024-1773",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-EU-DORA-RTS-ICT-RISK-MANAGEMENT-2024-1774",
@@ -20939,7 +21145,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f6383af4-e43d-50a6-a759-2028170c0dd1",
       "catalogSlug": "eu-network-code-cybersecurity-electricity-2024-1366",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -21056,7 +21262,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4df6453c-8607-5305-af8e-de38e2778630",
       "catalogSlug": "eu-dora-critical-ict-provider-criteria-2024-1502",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERSTANDARD-ISO-IEC-29100-2024",
@@ -21781,7 +21987,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "27d38a95-2b28-5521-a3cd-6e519b06a4bf",
       "catalogSlug": "eu-institutions-cybersecurity-regulation-2023-2841",
-      "catalogUpdatedAt": "2026-11-23",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -22189,6 +22395,32 @@
       "catalogRecordId": "66a08e59-a0a6-48bf-a724-d5c87e922f73",
       "catalogSlug": "pk-cert-rules-2023",
       "catalogUpdatedAt": "2026-12-10"
+    },
+    {
+      "id": "CYBERLAW-CV-DECRETO-LEI-27-2023-SERVICOS-CONFIANCA",
+      "jurisdiction": "Cabo Verde",
+      "regulator": "Conselho de Ministros",
+      "title": "Decree-Law 27/2023 – Trust services and electronic documents",
+      "officialTitle": "Decreto-lei n.º 27/2023, de 20 de outubro, que estabelece as normas aplicáveis aos serviços de confiança e regula a validade, eficácia e valor probatório dos documentos eletrónicos, o reconhecimento e aceitação, na ordem jurídica cabo-verdiana, dos meios de identificação eletrónica de pessoas singulares e coletivas e prevê as normas aplicáveis ao Sistema de Certificação Eletrónica",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-09-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · incident reporting · certification · cryptography · public administration",
+      "sourceUrl": "https://boe.incv.cv/Bulletins/View/61371",
+      "summary": "The decree-law sets Cabo Verde's rules on trust services and governs the validity, effect and evidential value of electronic documents, the recognition of electronic identification means for natural and legal persons and the State Electronic Certification System. Besides electronic signatures, it covers electronic seals, time stamps, website authentication certificates, electronic archiving, electronic attestations of attributes, remote management of signature creation devices and electronic ledgers, distinguishing qualified and non-qualified providers. All providers must take appropriate technical and organisational measures to manage the security risks of their services and notify the accreditation authority without undue delay, and in any case within 24 hours, of any security breach or loss of integrity with a significant impact on the service or on the personal data it holds, also informing customers likely to be harmed (Art. 21). Qualified providers obtain their status from the accreditation authority and undergo periodic conformity assessment audits; the accreditation, supervision and inspection functions are assigned to the electronic communications regulator (Art. 82), which imposes the penalties.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "94eaac10-02de-4ab7-9628-6bf6934c9cee",
+      "catalogSlug": "cv-decreto-lei-27-2023-servicos-confianca",
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-CN-MINORS-ONLINE-PROTECTION-REGULATIONS-2023",
@@ -22889,7 +23121,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c07a4a3e-f87a-55e5-8dae-e04ff7c2b5d9",
       "catalogSlug": "eu-machinery-regulation-2023-1230",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -23366,17 +23598,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · telecommunications · incident reporting · data protection",
       "sourceUrl": "https://www.gesetze.li/konso/2023216000",
-      "summary": "This is Liechtenstein's electronic communications act, which implements the European Electronic Communications Code within the EEA framework and replaced the 2006 Act. Article 15 requires providers of networks and services to take technical and organisational measures appropriate to the security risks, including encryption where appropriate, and to notify security incidents with a significant impact to the regulatory authority without delay. Providers must inform users exposed to a particular and significant threat and tell them what measures they can take; the authority can inspect premises and issue binding instructions, in coordination with the Stabsstelle Cyber-Sicherheit and the Datenschutzstelle. The Act also governs the confidentiality of communications and the notification of personal data breaches to the Datenschutzstelle.",
+      "summary": "This is Liechtenstein's electronic communications act, which implements the European Electronic Communications Code within the EEA (European Economic Area) framework and replaced the 2006 Act. Article 15 requires providers of networks and services to take technical and organisational measures appropriate to the security risks, including encryption where appropriate, and to notify security incidents with a significant impact to the regulatory authority without delay. Providers must inform users exposed to a particular and significant threat and tell them what measures they can take; the authority can inspect premises and issue binding instructions, in coordination with the Stabsstelle Cyber-Sicherheit and the Datenschutzstelle. The Act also governs the confidentiality of communications and the notification of personal data breaches to the Datenschutzstelle.",
       "history": [
         {
           "date": "2026-12-09",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ae60d18d-afa3-42b5-9236-a2193766a47a",
       "catalogSlug": "li-kommunikationsgesetz-2023",
-      "catalogUpdatedAt": "2026-12-08"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-AU-PSPF-DIRECTION-TIKTOK-2023",
@@ -24387,7 +24623,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · supply chain · public administration",
       "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-117publ328",
-      "summary": "Division R of the Consolidated Appropriations Act, 2023, enacted on 29 December 2022, requires the removal of TikTok from the information technology of federal executive agencies. The ban covers the TikTok social networking service and any successor application or service developed or provided by ByteDance Limited or an entity it owns. Within 60 days the Director of the Office of Management and Budget, in consultation with GSA, CISA, the Director of National Intelligence and the Secretary of Defense and consistently with FISMA, had to issue standards and guidelines requiring agencies to remove the application. Exceptions are allowed for law enforcement, national security interests and activities and security researchers, with documented risk mitigation measures for each authorised use.",
+      "summary": "Division R of the Consolidated Appropriations Act, 2023, enacted on 29 December 2022, requires the removal of TikTok from the information technology of federal executive agencies. The ban covers the TikTok social networking service and any successor application or service developed or provided by ByteDance Limited or an entity it owns. Within 60 days the Director of the Office of Management and Budget, in consultation with GSA, CISA (federal cybersecurity agency), the Director of National Intelligence and the Secretary of Defense and consistently with FISMA (federal law on agency information security), had to issue standards and guidelines requiring agencies to remove the application. Exceptions are allowed for law enforcement, national security interests and activities and security researchers, with documented risk mitigation measures for each authorised use.",
       "history": [
         {
           "date": "2026-11-08",
@@ -24396,12 +24632,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a7d8cc7f-a5e2-509e-bc65-4965e7cfe3c5",
       "catalogSlug": "us-no-tiktok-on-government-devices-act-2022",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -24504,17 +24744,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cryptography · public administration",
       "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-117publ260",
-      "summary": "The Act launches the migration of federal government information technology to post-quantum cryptography, to protect it against adversaries harvesting encrypted data today to decrypt it once sufficiently powerful quantum computers are available. Within 180 days the Office of Management and Budget (OMB), with the National Cyber Director and in consultation with CISA, must issue guidance requiring each agency to keep a current inventory of information technology vulnerable to decryption by quantum computers, with prioritization criteria; agencies submit it to OMB, CISA and the National Cyber Director within one year and on an ongoing basis thereafter. Within one year after NIST issues post-quantum cryptography standards, OMB must require each agency to prioritize systems for migration and develop a migration plan, ensuring interoperability. OMB reports to Congress on the strategy, the funding needed and progress until five years after the standards are issued. The Act does not apply to national security systems (sec. 5).",
+      "summary": "The Act launches the migration of federal government information technology to post-quantum cryptography, to protect it against adversaries harvesting encrypted data today to decrypt it once sufficiently powerful quantum computers are available. Within 180 days the Office of Management and Budget (OMB), with the National Cyber Director and in consultation with CISA (federal cybersecurity agency), must issue guidance requiring each agency to keep a current inventory of information technology vulnerable to decryption by quantum computers, with prioritization criteria; agencies submit it to OMB, CISA and the National Cyber Director within one year and on an ongoing basis thereafter. Within one year after NIST (US standards institute) issues post-quantum cryptography standards, OMB must require each agency to prioritize systems for migration and develop a migration plan, ensuring interoperability. OMB reports to Congress on the strategy, the funding needed and progress until five years after the standards are issued. The Act does not apply to national security systems (sec. 5).",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8fc7f562-b347-47ef-bd61-a53186a68da6",
       "catalogSlug": "us-quantum-computing-cybersecurity-preparedness-act-2022",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-NE-LOI-2022-59-PROTECTION-DONNEES",
@@ -24633,7 +24877,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "458c52e3-14d5-5d18-9736-02e895aec43e",
       "catalogSlug": "eu-nis2-directive-2022-2555",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -24663,7 +24907,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "76e1341d-193d-5e8b-a22b-3ecffa9c57db",
       "catalogSlug": "eu-dora-2022-2554",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -24693,7 +24937,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "0a8a09e8-94d0-539b-b2fd-72d291a7f1a7",
       "catalogSlug": "eu-cer-directive-2022-2557",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -25156,6 +25400,32 @@
       "catalogUpdatedAt": "2026-12-17"
     },
     {
+      "id": "CYBERLAW-LY-LAW-6-ELECTRONIC-TRANSACTIONS-2022",
+      "jurisdiction": "Libya",
+      "regulator": "House of Representatives of Libya",
+      "title": "قانون رقم (6) لسنة 2022م بشأن المعاملات الإلكترونية",
+      "officialTitle": "قانون رقم (6) لسنة 2022م بشأن المعاملات الإلكترونية",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-10-04",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · data protection · financial sector",
+      "sourceUrl": "https://parliament.ly/wp-content/uploads/2023/03/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-6-%D9%84%D8%B3%D9%86%D8%A9-2022-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9.pdf",
+      "summary": "Law of the Libyan House of Representatives, issued in Tobruk on 4 October 2022, which regulates and protects electronic transactions to strengthen public trust in their validity and security. It gives legal effect to electronic messages, records and signatures, allows public bodies to use electronic means and governs e-commerce, payment cards, electronic money and electronic cheques, the latter under Central Bank rules. It entrusts the National Information Security and Safety Authority (NISSA) with accrediting and supervising electronic certification and websites, licensing certification service providers and checking the means that ensure the security of signatures and certificates (Arts. 27-28). A chapter on personal data limits their collection by public bodies and certification providers to the purpose of the certificate, with the data subject's explicit consent, and regulates transfers abroad (Arts. 73-78).",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c266da25-bc8c-44da-9c3d-11bc40d810b8",
+      "catalogSlug": "ly-law-6-electronic-transactions-2022",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "CYBERLAW-US-BOD-23-01-ASSET-VISIBILITY-2022",
       "jurisdiction": "United States · Federal",
       "regulator": "Cybersecurity and Infrastructure Security Agency (CISA)",
@@ -25599,17 +25869,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · telecommunications · incident reporting · supply chain · data protection",
       "sourceUrl": "https://island.is/stjornartidindi/nr/071f9e66-7028-4720-85c3-9e6293658c98",
-      "summary": "This is Iceland's electronic communications act, based on the European Electronic Communications Code, which replaced Act No. 81/2003. Chapter XII requires operators of public networks and services to have a documented security policy, regular risk assessments and response and continuity plans (Art. 78) and to notify serious security incidents without delay to the computer security incident response team CERT-IS (Art. 80). Article 87 allows diversity of suppliers to be required in mobile networks and sensitive parts of networks to be reserved for equipment from security-partner or EEA countries. Chapter XIII protects the confidentiality of communications and governs assistance with criminal investigations.",
+      "summary": "This is Iceland's electronic communications act, based on the European Electronic Communications Code, which replaced Act No. 81/2003. Chapter XII requires operators of public networks and services to have a documented security policy, regular risk assessments and response and continuity plans (Art. 78) and to notify serious security incidents without delay to the computer security incident response team CERT-IS (Art. 80). Article 87 allows diversity of suppliers to be required in mobile networks and sensitive parts of networks to be reserved for equipment from security-partner or EEA (European Economic Area) countries. Chapter XIII protects the confidentiality of communications and governs assistance with criminal investigations.",
       "history": [
         {
           "date": "2026-12-09",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "b50e1428-4683-477a-b70f-42a597104067",
       "catalogSlug": "is-fjarskiptalog-70-2022",
-      "catalogUpdatedAt": "2026-12-08"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-ES-LEY-11-2022-TELECOMUNICACIONES",
@@ -25909,7 +26183,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cryptography · research innovation · public administration",
       "sourceUrl": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/05/04/national-security-memorandum-on-promoting-united-states-leadership-in-quantum-computing-while-mitigating-risks-to-vulnerable-cryptographic-systems/",
-      "summary": "The memorandum sets out United States policy on quantum computing. In detail: maintaining leadership in quantum information science and mitigating the threat of a cryptanalytically relevant quantum computer (CRQC), capable of breaking much of the public-key cryptography in use, through a timely transition of cryptographic systems to quantum-resistant cryptography, with the goal of mitigating as much of the risk as is feasible by 2035 and an emphasis on cryptographic agility. It directs NIST to launch an open working group with industry and a \"Migration to Post-Quantum Cryptography\" project at the National Cybersecurity Center of Excellence, and to propose a timeline for deprecating quantum-vulnerable cryptography in standards. OMB must set requirements for inventorying civilian agencies' cryptographic systems, which submit a list of vulnerable systems every year, and require migration plans once NIST standards are released; CISA works with critical infrastructure operators and the NSA leads the transition of national security systems. The memorandum also provides for measures to protect US quantum research, intellectual property and technologies.",
+      "summary": "The memorandum sets out United States policy on quantum computing. In detail: maintaining leadership in quantum information science and mitigating the threat of a cryptanalytically relevant quantum computer (CRQC), capable of breaking much of the public-key cryptography in use, through a timely transition of cryptographic systems to quantum-resistant cryptography, with the goal of mitigating as much of the risk as is feasible by 2035 and an emphasis on cryptographic agility. It directs NIST (US standards institute) to launch an open working group with industry and a \"Migration to Post-Quantum Cryptography\" project at the National Cybersecurity Center of Excellence, and to propose a timeline for deprecating quantum-vulnerable cryptography in standards. OMB (White House management and budget office) must set requirements for inventorying civilian agencies' cryptographic systems, which submit a list of vulnerable systems every year, and require migration plans once NIST standards are released; CISA (federal cybersecurity agency) works with critical infrastructure operators and the NSA leads the transition of national security systems. The memorandum also provides for measures to protect US quantum research, intellectual property and technologies.",
       "history": [
         {
           "date": "2026-11-29",
@@ -25918,12 +26192,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "3af7fec1-9333-435f-b10f-ae302266baa6",
       "catalogSlug": "us-nsm-10-quantum-computing-2022",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-ES-RD-311-2022-ENS",
@@ -25977,17 +26255,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · critical infrastructure · incident response · supply chain · public administration",
       "sourceUrl": "http://publication.pravo.gov.ru/document/0001202205010023",
-      "summary": "Presidential decree strengthening the security of the information resources of federal and regional bodies, state funds and corporations, strategic enterprises, systemically important companies and critical information infrastructure entities. Their heads must assign responsibility for information security, including detecting and responding to computer attacks, to a deputy head, set up or designate a dedicated internal unit and hire only providers licensed for technical protection of confidential information or accredited centres of the GosSOPKA system; they are personally responsible (points 1 and 2). The bodies must give the FSB access, including remote access, to their internet-facing resources for security monitoring and implement the measures decided by the FSB and FSTEC. From 1 January 2025 they may not use information security tools originating from states that commit unfriendly acts against Russia or made by organisations under their jurisdiction or control (point 6).",
+      "summary": "Presidential decree strengthening the security of the information resources of federal and regional bodies, state funds and corporations, strategic enterprises, systemically important companies and critical information infrastructure entities. Their heads must assign responsibility for information security, including detecting and responding to computer attacks, to a deputy head, set up or designate a dedicated internal unit and hire only providers licensed for technical protection of confidential information or accredited centres of the GosSOPKA system; they are personally responsible (points 1 and 2). The bodies must give the FSB (Russian Federal Security Service) access, including remote access, to their internet-facing resources for security monitoring and implement the measures decided by the FSB and FSTEC. From 1 January 2025 they may not use information security tools originating from states that commit unfriendly acts against Russia or made by organisations under their jurisdiction or control (point 6).",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "226eee63-091e-4b99-8a57-8df067deb07f",
       "catalogSlug": "ru-ukaz-250-informatsionnaya-bezopasnost-2022",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "ET-CMR-510-2022-AI-INSTITUTE",
@@ -26316,7 +26598,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · incident response · incident reporting",
       "sourceUrl": "https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/cyber-incident-reporting-critical-infrastructure-act-2022-circia",
-      "summary": "The law requires critical infrastructure entities to report covered cyber incidents to CISA within 72 hours after they reasonably believe the incident has occurred and ransom payments within 24 hours after the payment is made. It tasks CISA with defining, through rulemaking, the covered entities and reporting procedures. It aims to give the federal government a timely picture of threats so it can warn other potential targets.",
+      "summary": "The law requires critical infrastructure entities to report covered cyber incidents to CISA (federal cybersecurity agency) within 72 hours after they reasonably believe the incident has occurred and ransom payments within 24 hours after the payment is made. It tasks CISA with defining, through rulemaking, the covered entities and reporting procedures. It aims to give the federal government a timely picture of threats so it can warn other potential targets.",
       "history": [
         {
           "date": "2026-11-08",
@@ -26329,12 +26611,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "41e74d01-0d7a-57aa-a8d2-1b8cdc6ad24c",
       "catalogSlug": "us-circia-2022",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -26587,17 +26873,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cyber defence · public administration · cryptography · incident reporting",
       "sourceUrl": "https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2022/01/19/memorandum-on-improving-the-cybersecurity-of-national-security-department-of-defense-and-intelligence-community-systems/",
-      "summary": "The memorandum sets requirements for National Security Systems (NSS), including all Department of Defense and Intelligence Community systems, that are equivalent to or exceed the cybersecurity requirements set for federal civilian systems by Executive Order 14028. The Director of the National Security Agency, as National Manager for NSS, exercises for these systems the authorities that the order gives to OMB and DHS. Agencies must adopt cloud and zero trust architecture plans, implement multifactor authentication and encryption of data at rest and in transit within 180 days, use NSA-approved cryptographic protocols and identify non-compliant encryption, including encryption that is not quantum resistant. Agencies must inventory their NSS and report any known or suspected compromise to the National Manager, who may issue emergency directives and binding operational directives for NSS. Exceptions for unique mission needs are authorized by the head of the agency and reported to the National Manager (sec. 3).",
+      "summary": "The memorandum sets requirements for National Security Systems (NSS), including all Department of Defense and Intelligence Community systems, that are equivalent to or exceed the cybersecurity requirements set for federal civilian systems by Executive Order 14028. The Director of the National Security Agency, as National Manager for NSS, exercises for these systems the authorities that the order gives to OMB (White House management and budget office) and DHS. Agencies must adopt cloud and zero trust architecture plans, implement multifactor authentication and encryption of data at rest and in transit within 180 days, use NSA-approved cryptographic protocols and identify non-compliant encryption, including encryption that is not quantum resistant. Agencies must inventory their NSS and report any known or suspected compromise to the National Manager, who may issue emergency directives and binding operational directives for NSS. Exceptions for unique mission needs are authorized by the head of the agency and reported to the National Manager (sec. 3).",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8957164b-9883-42be-bb7c-9a4fb35a6639",
       "catalogSlug": "us-nsm-8-national-security-systems-2022",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "ZW-NATIONAL-ICT-POLICY-AI-2022-2027",
@@ -26789,6 +27079,32 @@
       "catalogRecordId": "4fdbf5d2-a808-5386-bff7-6ba4b095432e",
       "catalogSlug": "cn-cybersecurity-review-measures-2021",
       "catalogUpdatedAt": "2026-11-16"
+    },
+    {
+      "id": "CYBERLAW-CI-DECRET-2021-916-RGSSI-PPIC-2021",
+      "jurisdiction": "Côte d’Ivoire",
+      "regulator": "Présidence de la République",
+      "title": "Decree 2021-916 – RGSSI and critical infrastructure protection",
+      "officialTitle": "Décret n° 2021-916 du 22 décembre 2021 portant adoption du Référentiel Général de Sécurité des Systèmes d'Information et du Plan de Protection des Infrastructures Critiques",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-12-22",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · governance · certification",
+      "sourceUrl": "https://anssi.gouv.ci/documents/25/d%C3%A9cret_2021-916_du_22_d%C3%A9cembre_2021_RGSSI_et_PPIC_1_0FfYvkc.pdf",
+      "summary": "Ivorian decree adopting the General Information Systems Security Framework (RGSSI, Annex I) and the Critical Infrastructure Protection Plan (PPIC, Annex II), with which public bodies and private companies must comply. The PPIC aims to ensure the availability of the goods and services essential to the functioning of society: it lists the critical sectors (energy, information technology and communications, water, health, finance, safety and public order, transport, civil administration) and governs the identification and notification of critical information infrastructure operators. Designated operators must carry out a risk analysis, conclude an agreement with the national CERT (CI-CERT), appoint a cybersecurity lead, detect incidents and report them without delay, keep technical records for at least six months, carry out an annual audit, certify their information system, adopt a continuity plan and a crisis unit and train their staff. The minister for the digital economy may revise the RGSSI and the PPIC by ministerial order.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6cfd9cde-b28a-408a-a6c6-e5f7efad6766",
+      "catalogSlug": "ci-decret-2021-916-rgssi-ppic-2021",
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-US-ED-22-02-APACHE-LOG4J-2021",
@@ -28008,7 +28324,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9b283428-5b7e-4bcb-8165-f81202ed3a36",
       "catalogSlug": "vu-cybercrime-act-2021",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -28137,7 +28453,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · governance",
       "sourceUrl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2021&bill_num=6607",
-      "summary": "A Connecticut State law that protects businesses with a cybersecurity program. In tort actions alleging that a business's failure to implement reasonable cybersecurity controls resulted in a breach of personal or restricted information, the Superior Court may not assess punitive damages if the business created, maintained and complied with a written cybersecurity program conforming to an industry-recognised framework (section 1(b)). The recognised frameworks are the NIST Cybersecurity Framework, NIST SP 800-171 and 800-53/53A, the FedRAMP Security Assessment Framework, the CIS Critical Security Controls and the ISO/IEC 27000 series; for regulated entities, the security requirements of HIPAA, Title V of the Gramm-Leach-Bliley Act, FISMA and the HITECH Act; PCI DSS only together with another framework (section 1(c)). When a framework or regulation changes, the business has six months to conform. The program must protect the security and confidentiality of the information and be scaled to the size, activities, sensitivity of the data and cost of tools (section 1(d)). The protection does not apply where the failure resulted from gross negligence or wilful or wanton conduct.",
+      "summary": "A Connecticut State law that protects businesses with a cybersecurity program. In tort actions alleging that a business's failure to implement reasonable cybersecurity controls resulted in a breach of personal or restricted information, the Superior Court may not assess punitive damages if the business created, maintained and complied with a written cybersecurity program conforming to an industry-recognised framework (section 1(b)). The recognised frameworks are the NIST Cybersecurity Framework, NIST SP 800-171 and 800-53/53A, the FedRAMP Security Assessment Framework, the CIS Critical Security Controls and the ISO/IEC 27000 series; for regulated entities, the security requirements of HIPAA (federal health data law), Title V of the Gramm-Leach-Bliley Act, FISMA and the HITECH Act; PCI DSS only together with another framework (section 1(c)). When a framework or regulation changes, the business has six months to conform. The program must protect the security and confidentiality of the information and be scaled to the size, activities, sensitivity of the data and cost of tools (section 1(d)). The protection does not apply where the failure resulted from gross negligence or wilful or wanton conduct.",
       "history": [
         {
           "date": "2026-11-29",
@@ -28146,12 +28462,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "3b41913d-a0a1-4f6e-9c21-5caf48c00d91",
       "catalogSlug": "us-connecticut-cybersecurity-safe-harbor-act-2021",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-RU-FEDERALNYY-ZAKON-236-FZ-INOSTRANNYE-LITSA-INTERNET-2021",
@@ -28476,7 +28796,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · supply chain · incident response",
       "sourceUrl": "https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity",
-      "summary": "The order sets cybersecurity measures for federal information systems and for software bought by the federal government. Federal procurement clauses (FAR) are to be revised so that IT and OT service providers, including cloud providers, share threat and incident data with agencies, CISA and the FBI and report incidents within graduated time periods, no later than 3 days after detection for the most severe (Sec. 2). Agencies plan zero trust architecture and adopt multi-factor authentication and encryption within 180 days (Sec. 3). NIST develops guidance on software supply chain security: critical software, the software bill of materials (SBOM), attestation of secure development and pilot labelling programmes for IoT devices and software (Sec. 4). The order also provides for the Cyber Safety Review Board (Sec. 5), a standard incident response playbook (Sec. 6), endpoint detection and response tools (EDR, Sec. 7), logging requirements (Sec. 8) and equivalent requirements for National Security Systems (Sec. 9).",
+      "summary": "The order sets cybersecurity measures for federal information systems and for software bought by the federal government. Federal procurement clauses (FAR) are to be revised so that IT and OT service providers, including cloud providers, share threat and incident data with agencies, CISA (federal cybersecurity agency) and the FBI and report incidents within graduated time periods, no later than 3 days after detection for the most severe (Sec. 2). Agencies plan zero trust architecture and adopt multi-factor authentication and encryption within 180 days (Sec. 3). NIST (US standards institute) develops guidance on software supply chain security: critical software, the software bill of materials (SBOM), attestation of secure development and pilot labelling programmes for IoT devices and software (Sec. 4). The order also provides for the Cyber Safety Review Board (Sec. 5), a standard incident response playbook (Sec. 6), endpoint detection and response tools (EDR, Sec. 7), logging requirements (Sec. 8) and equivalent requirements for National Security Systems (Sec. 9).",
       "history": [
         {
           "date": "2026-11-08",
@@ -28493,12 +28813,16 @@
         {
           "date": "2026-12-01",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5829dd26-c000-5ee8-b04f-d54703dac986",
       "catalogSlug": "us-eo-14028-2021",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -28699,17 +29023,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · financial sector · incident reporting",
       "sourceUrl": "https://www.cbr.ru/Queries/UniDbQuery/File/90134/2334",
-      "summary": "Bank of Russia regulation setting mandatory information protection requirements for non-credit financial institutions (insurers, securities market participants, pension funds, market infrastructures and others), aimed at preventing illegal financial transactions. It protects electronic transaction messages, client authentication data, transaction information and cryptographic keys (point 1.1). Each year the institution determines its protection level under national standard GOST R 57580.1-2017: enhanced for central counterparties, the central depository and financial transaction registrars, standard or minimum for others depending on their category (point 1.4). Institutions record security incidents and inform the Bank of Russia of incidents on the list of types agreed with the FSB and of the response measures taken (points 1.14 and 1.15); Chapters 2 and 3 contain specific rules for financial platform operators, transaction registrars and digital financial asset issuance systems.",
+      "summary": "Bank of Russia regulation setting mandatory information protection requirements for non-credit financial institutions (insurers, securities market participants, pension funds, market infrastructures and others), aimed at preventing illegal financial transactions. It protects electronic transaction messages, client authentication data, transaction information and cryptographic keys (point 1.1). Each year the institution determines its protection level under national standard GOST R 57580.1-2017: enhanced for central counterparties, the central depository and financial transaction registrars, standard or minimum for others depending on their category (point 1.4). Institutions record security incidents and inform the Bank of Russia of incidents on the list of types agreed with the FSB (Russian Federal Security Service) and of the response measures taken (points 1.14 and 1.15); Chapters 2 and 3 contain specific rules for financial platform operators, transaction registrars and digital financial asset issuance systems.",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "878a76a6-95c6-45f1-b7fa-8dd04bb2a738",
       "catalogSlug": "ru-polozhenie-banka-rossii-757-p-2021",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-IT-DPCM-81-2021-PERIMETRO-NOTIFICHE",
@@ -29106,7 +29434,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "560051d5-43bf-4c3f-bb42-4ba90cd8af29",
       "catalogSlug": "mm-electronic-transactions-law-amendment-2021",
-      "catalogUpdatedAt": "2026-12-16",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -29512,7 +29840,7 @@
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2020-12-17",
-      "effectiveDate": "",
+      "effectiveDate": "2021-12",
       "topic": "Cybersecurity · governance · critical infrastructure · incident reporting · incident response · public administration",
       "sourceUrl": "https://boe.incv.cv/Bulletins/View/48589",
       "summary": "The decree-law sets Cabo Verde's legal framework for cybersecurity to ensure a high level of security of networks and information systems, adopting the relevant ECOWAS directives. It implements the 2016 National Cybersecurity Strategy and sets up the cyberspace security structure: a National Cybersecurity Unit advising the Prime Minister, a National Cybersecurity Centre attached to the National Security Office, which acts as the national authority, and the CSIRT.CV incident response team. It imposes security requirements and obligations to notify incidents with a significant impact on public administration, critical infrastructure operators, operators of essential services and digital service providers: the notification deadline is set by regulation for the administration and for operators of critical infrastructure and of essential services (Arts. 16 and 18), while digital service providers notify as soon as possible (Art. 20). It provides for supervision and administrative fines.",
@@ -29528,12 +29856,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: adoptedDate, summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "2637cdaa-6598-586d-8318-b1e837f010b5",
       "catalogSlug": "cv-decreto-lei-9-2021-ciberseguranca",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -29579,7 +29911,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · supply chain · incident response",
       "sourceUrl": "https://www.cisa.gov/news-events/directives/ed-21-01-mitigate-solarwinds-orion-code-compromise-closed",
-      "summary": "Emergency directive issued by CISA on 13 December 2020 after the compromise of SolarWinds Orion code, versions 2019.4 through 2020.2.1 HF1, activity later attributed by the US government to the Russian Foreign Intelligence Service (SVR). Federal agencies had to take forensic images of affected systems where they had the capability, immediately disconnect or power down Orion products, block external traffic, remove threat actor accounts and persistence mechanisms and, by 12 pm on 14 December 2020, report indicators of compromise and submit a status report attested by the CIO. Supplemental guidance issued in December 2020 and January 2021 clarified the affected versions, sorted networks into three categories and set 12 conditions for agencies accepting the risk of running Orion. Supplemental Direction V4 of 22 April 2021 required networks with follow-on threat actor activity to carry out eviction instructions by 16 July 2021.",
+      "summary": "Emergency directive issued by CISA on 13 December 2020 after the compromise of SolarWinds Orion code, versions 2019.4 through 2020.2.1 HF1, activity later attributed by the US government to the Russian Foreign Intelligence Service (SVR). Federal agencies had to take forensic images of affected systems where they had the capability, immediately disconnect or power down Orion products, block external traffic, remove threat actor accounts and persistence mechanisms and, by 12 pm on 14 December 2020, report indicators of compromise and submit a status report attested by the CIO (chief information officer). Supplemental guidance issued in December 2020 and January 2021 clarified the affected versions, sorted networks into three categories and set 12 conditions for agencies accepting the risk of running Orion. Supplemental Direction V4 of 22 April 2021 required networks with follow-on threat actor activity to carry out eviction instructions by 16 July 2021.",
       "history": [
         {
           "date": "2026-11-08",
@@ -29588,12 +29920,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "0062bae0-c753-54ee-af2f-8f6f1c2bdd79",
       "catalogSlug": "us-ed-21-01-solarwinds-orion-2020",
-      "catalogUpdatedAt": "2026-11-02",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -29609,7 +29945,7 @@
       "effectiveDate": "2022-12-04",
       "topic": "Cybersecurity · iot · public administration · supply chain",
       "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-116publ207",
-      "summary": "The Act sets minimum security requirements for Internet of Things (IoT) devices owned or controlled by the United States federal government. It directs NIST to publish standards and guidelines on agencies' use and management of IoT devices, covering secure development, identity management, patching and configuration management, to be reviewed at least every five years, and OMB to align agency information security policies with them, excluding national security systems. NIST must also publish guidelines on reporting and resolving security vulnerabilities in federal information systems, which also apply to contractors and subcontractors, aligned with ISO/IEC 29147 and 30111. From 4 December 2022 agencies may not procure, renew contracts for or use IoT devices that prevent compliance with these rules, unless a waiver is granted for national security, research or alternative security measures.",
+      "summary": "The Act sets minimum security requirements for Internet of Things (IoT) devices owned or controlled by the United States federal government. It directs NIST (US standards institute) to publish standards and guidelines on agencies' use and management of IoT devices, covering secure development, identity management, patching and configuration management, to be reviewed at least every five years, and OMB (White House management and budget office) to align agency information security policies with them, excluding national security systems. NIST must also publish guidelines on reporting and resolving security vulnerabilities in federal information systems, which also apply to contractors and subcontractors, aligned with ISO/IEC 29147 and 30111. From 4 December 2022 agencies may not procure, renew contracts for or use IoT devices that prevent compliance with these rules, unless a waiver is granted for national security, research or alternative security measures.",
       "history": [
         {
           "date": "2026-11-08",
@@ -29618,12 +29954,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "02f688ef-0593-4486-85cc-b3bd78ec1255",
       "catalogSlug": "us-iot-cybersecurity-improvement-act-2020",
-      "catalogUpdatedAt": "2026-11-04",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -29804,7 +30144,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d7537c3d-3486-4901-afc7-c9ff2edc92de",
       "catalogSlug": "bh-marsoum-65-2020-markaz-watani-amn-saybarani",
-      "catalogUpdatedAt": "2026-12-17"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERSTANDARD-IEC-63096-2020",
@@ -30621,6 +30961,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-CI-DECRET-2020-128-CI-CERT-2020",
+      "jurisdiction": "Côte d’Ivoire",
+      "regulator": "Présidence de la République",
+      "title": "Decree 2020-128 – CI-CERT",
+      "officialTitle": "Décret n° 2020-128 du 29 janvier 2020 portant création, organisation et fonctionnement du centre de veille et de réponse aux incidents de sécurité informatique dénommé Côte d'Ivoire Computer Emergency Response Team",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-01-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · incident response · incident reporting · governance",
+      "sourceUrl": "https://anssi.gouv.ci/documents/63/decret_2020-128_creation_ci-cert_BQ2Lz3E.pdf",
+      "summary": "Ivorian decree establishing within the telecommunications regulator (ARTCI) the computer security incident monitoring and response centre CI-CERT, coordination centre for the sectoral CERTs and national focal point for cybersecurity. CI-CERT coordinates incident response, monitors the security of networks and systems, contributes to the security of critical information infrastructure, collects and handles incidents, acts as focal point for cybercrime cases, raises user awareness and develops training and cooperation. Every public or private operator of a network or information system must immediately inform CI-CERT of attacks, intrusions and other disruptions liable to hinder the operation of another network or system, providing the information needed to handle the incident. CI-CERT intervenes on third-party systems only at the explicit request of the owner or under agreements, and sectoral CERTs may be set up by interministerial order.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "82d0b1bf-1a9e-4a66-81e3-f87e18e252e0",
+      "catalogSlug": "ci-decret-2020-128-ci-cert-2020",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "CYBERLAW-DZ-DECRET-20-05-DISPOSITIF-NATIONAL-SECURITE-SYSTEMES-INFORMATION",
       "jurisdiction": "Algeria",
       "regulator": "Président de la République algérienne démocratique et populaire",
@@ -31064,6 +31430,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-CG-LOI-30-2019-ANSSI",
+      "jurisdiction": "Congo (Republic of the)",
+      "regulator": "Parlement de la République du Congo",
+      "title": "Law 30-2019 – Establishment of ANSSI",
+      "officialTitle": "Loi n° 30-2019 du 10 octobre 2019 portant création de l'agence nationale de sécurité des systèmes d'information",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-10-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident response · certification · cryptography",
+      "sourceUrl": "https://sgg.cg/JO/2019/congo-jo-2019-42.pdf",
+      "summary": "Congolese law establishing the National Information Systems Security Agency (ANSSI), a public administrative body under the supervision of the Presidency of the Republic which monitors, on behalf of the State, activities relating to the security of information systems and electronic communication networks and safeguards the national cyberspace. The agency must reduce the vulnerability of cyberspace, handle security incidents, coordinate IT security plans and programmes, regularly inspect networks and systems, carry out audits, issue alerts and recommendations, publish technical guides and reference frameworks and contribute to the national network and information systems security policy. It approves security bodies, accredits auditors, authorises services securing electronic transactions and the export of cryptology means, certifies security equipment and may impose administrative penalties. Its organisation and functioning are set by statutes approved by decree in the Council of Ministers.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c7f14799-8fca-4a91-8f27-16486d4e2bfa",
+      "catalogSlug": "cg-loi-30-2019-anssi",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "CYBERLAW-CG-LOI-29-2019-PROTECTION-DONNEES",
       "jurisdiction": "Congo (Republic of the)",
       "regulator": "Parlement (Parliament of the Republic of the Congo)",
@@ -31094,7 +31486,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "47814e4c-ab04-4c0a-bcb5-64e03a762728",
       "catalogSlug": "cg-loi-29-2019-protection-donnees",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -31218,7 +31610,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "97f17193-3625-5256-b710-e558cbaa24ac",
       "catalogSlug": "it-dl-105-2019-perimetro",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -31415,17 +31807,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · incident reporting",
       "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/899-AA",
-      "summary": "The 2019 SHIELD Act expanded New York's data breach notification law (General Business Law § 899-aa) and introduced a general data security duty (§ 899-bb). Any person or business that owns or licenses computerized data including private information of New York residents must notify affected persons of unauthorized access or acquisition in the most expedient time possible and within 30 days after discovery, subject to delays for criminal investigations; it must also notify the Attorney General, the Department of State and the State Police, the Department of Financial Services where it is a 23 NYCRR 500 covered entity, and consumer reporting agencies where more than 5,000 residents are notified. Private information includes personal information combined with a Social Security, driver's license, account or card number, biometric, medical or health insurance information, as well as a username or email address with a password. Section 899-bb requires reasonable administrative, technical and physical safeguards, scaled for small businesses; entities that comply with GLBA, HIPAA or 23 NYCRR 500 are deemed compliant. The Attorney General may seek an injunction, damages and, for knowing or reckless notification violations, a civil penalty of the greater of 5,000 dollars or up to 20 dollars per failed notification, capped at 250,000 dollars.",
+      "summary": "The 2019 SHIELD Act expanded New York's data breach notification law (General Business Law § 899-aa) and introduced a general data security duty (§ 899-bb). Any person or business that owns or licenses computerized data including private information of New York residents must notify affected persons of unauthorized access or acquisition in the most expedient time possible and within 30 days after discovery, subject to delays for criminal investigations; it must also notify the Attorney General, the Department of State and the State Police, the Department of Financial Services where it is a 23 NYCRR 500 covered entity, and consumer reporting agencies where more than 5,000 residents are notified. Private information includes personal information combined with a Social Security, driver's license, account or card number, biometric, medical or health insurance information, as well as a username or email address with a password. Section 899-bb requires reasonable administrative, technical and physical safeguards, scaled for small businesses; entities that comply with GLBA, HIPAA (federal health data law) or 23 NYCRR 500 are deemed compliant. The Attorney General may seek an injunction, damages and, for knowing or reckless notification violations, a civil penalty of the greater of 5,000 dollars or up to 20 dollars per failed notification, capped at 250,000 dollars.",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5830a132-c8af-4eff-b602-210dea037d70",
       "catalogSlug": "us-new-york-shield-act-2019",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-BG-NAREDBA-MINIMALNI-IZISKVANIYA-MIS-2019",
@@ -32008,6 +32404,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-NE-LOI-2019-03-TRANSACTIONS-ELECTRONIQUES-2019",
+      "jurisdiction": "Niger",
+      "regulator": "Assemblée nationale du Niger",
+      "title": "Law 2019-03 – Electronic transactions",
+      "officialTitle": "Loi n° 2019-03 du 30 avril 2019 portant sur les transactions électroniques au Niger",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-04-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · public administration",
+      "sourceUrl": "https://mcnti.gouv.ne/wp-content/uploads/2025/11/Loi-2019-03-du-30-avril-2019-portant-sur-les-transactions-electroniques-au-Niger.pdf",
+      "summary": "Nigerien law laying down the rules for electronic transactions and services, including the digitalisation of administrative procedures, implementing the 2010 ECOWAS Supplementary Act on electronic transactions. It governs e-commerce, electronic advertising, contracts concluded online and the liability of suppliers of goods and services, electronic communications operators, hosting providers and online service publishers. It refers to the ECOWAS Act for the admissibility of electronic signatures and regulates trust service providers (certification, archiving, time-stamping and registered electronic delivery), including the liability of issuers of qualified certificates. It establishes, under the minister for electronic communications, the Niger Electronic Certification Authority (ANCE), which supervises trust service providers, and provides for penalties.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "912cf9f4-5252-4740-a196-c6c0492cfc59",
+      "catalogSlug": "ne-loi-2019-03-transactions-electroniques-2019",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "CYBERLAW-US-BOD-19-02-VULNERABILITY-REMEDIATION-2019",
       "jurisdiction": "United States · Federal",
       "regulator": "Cybersecurity and Infrastructure Security Agency (CISA)",
@@ -32094,7 +32516,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f89066b8-106d-5d3f-b151-9a1c23d77c6a",
       "catalogSlug": "eu-cybersecurity-act-2019-881",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -33405,7 +33827,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · governance",
       "sourceUrl": "https://codes.ohio.gov/ohio-revised-code/chapter-1354",
-      "summary": "An Ohio State law that imposes no security obligations but offers a safe harbor. A business that creates, maintains and complies with a written cybersecurity program, with administrative, technical and physical safeguards for personal information (and, optionally, restricted information), is entitled to an affirmative defense in tort actions alleging that a failure to implement reasonable information security controls resulted in a data breach (§ 1354.02). The program must reasonably conform to an industry-recognised framework: the NIST Cybersecurity Framework, NIST SP 800-171 or 800-53/53A, the FedRAMP security assessment framework, the CIS Critical Security Controls or the ISO/IEC 27000 family; for regulated entities the security requirements of HIPAA, Title V of the Gramm-Leach-Bliley Act, FISMA or the HITECH Act suffice, while PCI DSS counts only together with one of the listed frameworks (§ 1354.03). When a framework is revised, the program must conform within one year. The scale and scope of the program are judged by the size and complexity of the business, the nature of its activities, the sensitivity of the information, the cost of tools and the resources available. The law creates no private right of action (§ 1354.04).",
+      "summary": "An Ohio State law that imposes no security obligations but offers a safe harbor. A business that creates, maintains and complies with a written cybersecurity program, with administrative, technical and physical safeguards for personal information (and, optionally, restricted information), is entitled to an affirmative defense in tort actions alleging that a failure to implement reasonable information security controls resulted in a data breach (§ 1354.02). The program must reasonably conform to an industry-recognised framework: the NIST Cybersecurity Framework, NIST SP 800-171 or 800-53/53A, the FedRAMP security assessment framework, the CIS Critical Security Controls or the ISO/IEC 27000 family; for regulated entities the security requirements of HIPAA (federal health data law), Title V of the Gramm-Leach-Bliley Act, FISMA or the HITECH Act suffice, while PCI DSS counts only together with one of the listed frameworks (§ 1354.03). When a framework is revised, the program must conform within one year. The scale and scope of the program are judged by the size and complexity of the business, the nature of its activities, the sensitivity of the information, the cost of tools and the resources available. The law creates no private right of action (§ 1354.04).",
       "history": [
         {
           "date": "2026-11-29",
@@ -33414,12 +33836,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7f580d46-4a8d-49e3-9123-ef2efa3f2b6b",
       "catalogSlug": "us-ohio-data-protection-act-2018",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-TJ-LAW-PERSONAL-DATA-PROTECTION-2018",
@@ -34324,7 +34750,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7839c67f-b36e-5ae3-b55f-73eab092acb7",
       "catalogSlug": "ke-computer-misuse-cybercrimes-act-2018",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -34430,7 +34856,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · governance",
       "sourceUrl": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
-      "summary": "Binding operational directive issued by the Department of Homeland Security on 7 May 2018 under FISMA, superseding and revoking BOD 16-01 and strengthening the High Value Asset (HVA) initiative launched in 2015. All federal agencies must designate a point of contact and at least one backup within 7 days and submit within 30 days, through the HSIN network, a prioritised list of their high value assets, to be reviewed quarterly and validated annually with DHS. Agencies selected by OMB and DHS must take part, without restrictions, in DHS-led risk and vulnerability assessments and security architecture reviews, including penetration testing that mimics advanced threat actors. Major or critical weaknesses identified must be remediated within 30 days of the report; otherwise a remediation plan signed by the senior official for risk management is required, with milestones within one year and reports every 30 days.",
+      "summary": "Binding operational directive issued by the Department of Homeland Security on 7 May 2018 under FISMA (federal law on agency information security), superseding and revoking BOD 16-01 and strengthening the High Value Asset (HVA) initiative launched in 2015. All federal agencies must designate a point of contact and at least one backup within 7 days and submit within 30 days, through the HSIN network, a prioritised list of their high value assets, to be reviewed quarterly and validated annually with DHS. Agencies selected by OMB (White House management and budget office) and DHS must take part, without restrictions, in DHS-led risk and vulnerability assessments and security architecture reviews, including penetration testing that mimics advanced threat actors. Major or critical weaknesses identified must be remediated within 30 days of the report; otherwise a remediation plan signed by the senior official for risk management is required, with milestones within one year and reports every 30 days.",
       "history": [
         {
           "date": "2026-11-08",
@@ -34439,12 +34865,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "fdc2c3c5-1aa8-594c-94cb-e97ca653863e",
       "catalogSlug": "us-bod-18-02-high-value-assets-2018",
-      "catalogUpdatedAt": "2026-11-02",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -34512,7 +34942,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "18034f79-6bc8-4e34-98e7-7070012b7bb0",
       "catalogSlug": "ps-decree-law-10-cybercrime-2018",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -34717,17 +35147,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · incident reporting",
       "sourceUrl": "https://sdlegislature.gov/Statutes/22-40-20",
-      "summary": "A South Dakota State law requiring any person or business that conducts business in the state and owns or licenses computerised personal or protected information of residents (information holder) to disclose a breach of system security to residents whose information was, or is reasonably believed to have been, acquired by an unauthorised person (§ 22-40-20). Personal information means a name combined with a Social Security number, a driver's licence or other government identification number, an account or card number with its code, password, PIN or other access information, health information as defined under HIPAA, or an employer-assigned identification number with an access code or biometric data; protected information covers a user name or email with a password or security answer for an online account and an account or card number with its access code (§ 22-40-19). Disclosure must be made within 60 days after discovery, unless law enforcement requests a delay, and is not required if, after an investigation and notice to the Attorney General, the holder reasonably determines that the breach will not likely result in harm, a determination to be documented and kept for three years. Breaches exceeding 250 residents must be disclosed to the Attorney General by mail or email, and for every notifiable breach the consumer reporting agencies must be notified without unreasonable delay (§ 22-40-24). The Attorney General prosecutes failures to disclose as deceptive acts or practices and may seek a civil penalty of up to USD 10,000 per day per violation (§ 22-40-25).",
+      "summary": "A South Dakota State law requiring any person or business that conducts business in the state and owns or licenses computerised personal or protected information of residents (information holder) to disclose a breach of system security to residents whose information was, or is reasonably believed to have been, acquired by an unauthorised person (§ 22-40-20). Personal information means a name combined with a Social Security number, a driver's licence or other government identification number, an account or card number with its code, password, PIN or other access information, health information as defined under HIPAA (federal health data law), or an employer-assigned identification number with an access code or biometric data; protected information covers a user name or email with a password or security answer for an online account and an account or card number with its access code (§ 22-40-19). Disclosure must be made within 60 days after discovery, unless law enforcement requests a delay, and is not required if, after an investigation and notice to the Attorney General, the holder reasonably determines that the breach will not likely result in harm, a determination to be documented and kept for three years. Breaches exceeding 250 residents must be disclosed to the Attorney General by mail or email, and for every notifiable breach the consumer reporting agencies must be notified without unreasonable delay (§ 22-40-24). The Attorney General prosecutes failures to disclose as deceptive acts or practices and may seek a civil penalty of up to USD 10,000 per day per violation (§ 22-40-25).",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8bc9a7d1-19c3-4517-a7f5-410220ea0179",
       "catalogSlug": "us-south-dakota-data-breach-notification-2018",
-      "catalogUpdatedAt": "2026-12-22"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-CA-BREACH-OF-SECURITY-SAFEGUARDS-REGULATIONS-2018",
@@ -35142,7 +35576,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · cryptography",
       "sourceUrl": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
-      "summary": "Binding operational directive issued by the Department of Homeland Security on 16 October 2017 under FISMA to strengthen the security of federal agencies' email and websites. Agencies had to submit a plan of action to DHS within 30 days and, within 90 days, configure all internet-facing mail servers to offer STARTTLS and publish valid SPF and DMARC records for their second-level domains. Within 120 days they had to make all federal websites and web services HTTPS-only with HSTS, disable SSLv2, SSLv3 and the 3DES and RC4 ciphers, and identify domains eligible for HSTS preloading. Within one year the DMARC policy had to move to p=reject. Agencies reported to DHS at 60 days and then every 30 days until implementation was complete.",
+      "summary": "Binding operational directive issued by the Department of Homeland Security on 16 October 2017 under FISMA (federal law on agency information security) to strengthen the security of federal agencies' email and websites. Agencies had to submit a plan of action to DHS within 30 days and, within 90 days, configure all internet-facing mail servers to offer STARTTLS and publish valid SPF and DMARC records for their second-level domains. Within 120 days they had to make all federal websites and web services HTTPS-only with HSTS, disable SSLv2, SSLv3 and the 3DES and RC4 ciphers, and identify domains eligible for HSTS preloading. Within one year the DMARC policy had to move to p=reject. Agencies reported to DHS at 60 days and then every 30 days until implementation was complete.",
       "history": [
         {
           "date": "2026-11-08",
@@ -35151,12 +35585,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "0959de30-528e-5fa1-864f-b6d26b15c93d",
       "catalogSlug": "us-bod-18-01-email-web-security-2017",
-      "catalogUpdatedAt": "2026-11-02",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -35597,17 +36035,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · critical infrastructure · governance · skills",
       "sourceUrl": "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-executive-order-strengthening-cybersecurity-federal-networks-critical-infrastructure/",
-      "summary": "The order holds the heads of federal agencies accountable to the President for managing cybersecurity risk and requires each agency, effective immediately, to use the NIST Framework for Improving Critical Infrastructure Cybersecurity, or any successor document, to manage its risk. Each agency had to send DHS and OMB within 90 days a report on its risk mitigation and acceptance choices and a plan to implement the Framework; the order also expresses a preference for shared IT services, including email, cloud and cybersecurity services. For critical infrastructure it calls for identifying ways to support the entities at greatest risk, assessing market transparency on cybersecurity risk management, reducing threats from botnets and other automated attacks, and assessing readiness for a prolonged power outage caused by a cyber incident and the risks facing the defense industrial base. The third part deals with deterrence, international cooperation and cybersecurity workforce development.",
+      "summary": "The order holds the heads of federal agencies accountable to the President for managing cybersecurity risk and requires each agency, effective immediately, to use the NIST Framework for Improving Critical Infrastructure Cybersecurity, or any successor document, to manage its risk. Each agency had to send DHS and OMB (White House management and budget office) within 90 days a report on its risk mitigation and acceptance choices and a plan to implement the Framework; the order also expresses a preference for shared IT services, including email, cloud and cybersecurity services. For critical infrastructure it calls for identifying ways to support the entities at greatest risk, assessing market transparency on cybersecurity risk management, reducing threats from botnets and other automated attacks, and assessing readiness for a prolonged power outage caused by a cyber incident and the risks facing the defense industrial base. The third part deals with deterrence, international cooperation and cybersecurity workforce development.",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "e09f9a16-9d4e-4163-8904-a32a585bcc8b",
       "catalogSlug": "us-eo-13800-federal-networks-critical-infrastructure-2017",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-CN-SPC-SPP-INTERPRETATION-PERSONAL-INFORMATION-CRIMES-2017",
@@ -36034,7 +36476,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · incident reporting",
       "sourceUrl": "https://www.cisa.gov/news-events/directives/bod-16-03-2016-agency-cybersecurity-reporting-requirements",
-      "summary": "Binding operational directive issued by the Department of Homeland Security on 17 October 2016 to set out, as FISMA requires, additional specifications for federal agency reports. FISMA requires agencies to report security incidents to DHS's federal incident centre, US-CERT, part of the NCCIC, and to submit annual information security reports to OMB, DHS and Congress. The directive requires agencies to report incidents to US-CERT under its current guidelines, updated as necessary, to include the CIO, Inspector General and Senior Agency Official for Privacy metrics in their FY2016 FISMA reports, to submit them through CyberScope by 10 November 2016, and to prepare to report the FY2017 CIO metrics. DHS tracks submissions and follows up with OMB or the agency on non-compliance.",
+      "summary": "Binding operational directive issued by the Department of Homeland Security on 17 October 2016 to set out, as FISMA requires, additional specifications for federal agency reports. FISMA requires agencies to report security incidents to DHS's federal incident centre, US-CERT, part of the NCCIC, and to submit annual information security reports to OMB (White House management and budget office), DHS and Congress. The directive requires agencies to report incidents to US-CERT under its current guidelines, updated as necessary, to include the CIO (chief information officer), Inspector General and Senior Agency Official for Privacy metrics in their FY2016 FISMA reports, to submit them through CyberScope by 10 November 2016, and to prepare to report the FY2017 CIO metrics. DHS tracks submissions and follows up with OMB or the agency on non-compliance.",
       "history": [
         {
           "date": "2026-11-08",
@@ -36043,12 +36485,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c55a84a8-14f6-5891-9d77-2400346e88e1",
       "catalogSlug": "us-bod-16-03-agency-reporting-2016",
-      "catalogUpdatedAt": "2026-11-02",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36090,7 +36536,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · software security",
       "sourceUrl": "https://www.cisa.gov/news-events/directives/bod-16-02-threat-network-infrastructure-devices",
-      "summary": "Binding operational directive issued by the Department of Homeland Security on 27 September 2016 under FISMA, because network infrastructure devices have become a preferred attack vector for sophisticated threat actors. It names three urgent issues, described in NCCIC Analysis Report AR-16-20173 and its Technical Annexes: hacking tools targeting firewalls, Cisco Adaptive Security Appliances and Cisco ROM Monitor integrity. The vulnerabilities in the report are deemed critical for the purposes of BOD 15-01. Within 45 days federal agencies had to perform all actions in the \"Solution\" sections of the Technical Annexes and report to DHS, through the OMB MAX Connect portal, either full mitigation or a plan of action with compensating controls, then report every 30 days until fully mitigated. The same deadlines apply to any future Technical Annex, from its issuance date.",
+      "summary": "Binding operational directive issued by the Department of Homeland Security on 27 September 2016 under FISMA (federal law on agency information security), because network infrastructure devices have become a preferred attack vector for sophisticated threat actors. It names three urgent issues, described in NCCIC Analysis Report AR-16-20173 and its Technical Annexes: hacking tools targeting firewalls, Cisco Adaptive Security Appliances and Cisco ROM Monitor integrity. The vulnerabilities in the report are deemed critical for the purposes of BOD 15-01. Within 45 days federal agencies had to perform all actions in the \"Solution\" sections of the Technical Annexes and report to DHS, through the OMB MAX Connect portal, either full mitigation or a plan of action with compensating controls, then report every 30 days until fully mitigated. The same deadlines apply to any future Technical Annex, from its issuance date.",
       "history": [
         {
           "date": "2026-11-08",
@@ -36099,12 +36545,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7993ee74-dd00-57a7-92b0-eb5ca751e3fd",
       "catalogSlug": "us-bod-16-02-network-infrastructure-devices-2016",
-      "catalogUpdatedAt": "2026-11-02",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36216,7 +36666,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ae8c95d8-ff3f-59ad-ba2f-f5c27d4668a9",
       "catalogSlug": "sm-legge-114-reati-informatici-2016",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36439,17 +36889,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · telecommunications · cybercrime · cryptography",
       "sourceUrl": "http://publication.pravo.gov.ru/document/0001201607070016",
-      "summary": "Together with Law No. 375-FZ amending the Criminal Code, it forms the so-called \"Yarovaya package\" of counter-terrorism measures. Two provisions matter most for communications security. Communications operators must store in Russia for three years data on the receipt, transmission and processing of calls and messages, and for up to six months the content of communications itself, and make it available to bodies conducting operational-search or security activities (Article 13, amending Article 64 of Communications Law No. 126-FZ). Organisers of information dissemination on the internet must store in Russia for one year data on communications and users and for up to six months the messages, provide them to the same authorities and, where they use or offer additional encryption of messages, give the FSB the information needed to decode them (Article 15, amending Article 10.1 of Law No. 149-FZ). The law also introduces fines of up to one million roubles for failing to provide this information (Article 13.31 of the Code of Administrative Offences) and amends many other laws on security, transport and missionary activity.",
+      "summary": "Together with Law No. 375-FZ amending the Criminal Code, it forms the so-called \"Yarovaya package\" of counter-terrorism measures. Two provisions matter most for communications security. Communications operators must store in Russia for three years data on the receipt, transmission and processing of calls and messages, and for up to six months the content of communications itself, and make it available to bodies conducting operational-search or security activities (Article 13, amending Article 64 of Communications Law No. 126-FZ). Organisers of information dissemination on the internet must store in Russia for one year data on communications and users and for up to six months the messages, provide them to the same authorities and, where they use or offer additional encryption of messages, give the FSB (Russian Federal Security Service) the information needed to decode them (Article 15, amending Article 10.1 of Law No. 149-FZ). The law also introduces fines of up to one million roubles for failing to provide this information (Article 13.31 of the Code of Administrative Offences) and amends many other laws on security, transport and missionary activity.",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "3f6cc92d-e411-4701-bab0-3fe2508335ca",
       "catalogSlug": "ru-federalnyy-zakon-374-fz-paket-yarovoy-2016",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-EU-NIS-DIRECTIVE-2016-1148",
@@ -36590,7 +37044,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a8d72389-334f-5e04-b73c-25034d423ee1",
       "catalogSlug": "eu-gdpr-2016-679",
-      "catalogUpdatedAt": "2026-11-18",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36708,6 +37162,32 @@
       "catalogRecordId": "064e1f6e-2246-5067-8d2c-d4351ad51f0b",
       "catalogSlug": "iec-61511-1-2016",
       "catalogUpdatedAt": "2026-10-28"
+    },
+    {
+      "id": "CYBERLAW-ST-LEI-3-2016-PROTECAO-DADOS-PESSOAIS",
+      "jurisdiction": "Sao Tome and Principe",
+      "regulator": "Assembleia Nacional de São Tomé e Príncipe",
+      "title": "Law 3/2016 – Data protection",
+      "officialTitle": "Lei n.º 3/2016 – Protecção de Dados Pessoais",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-02-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection",
+      "sourceUrl": "https://www.afapdp.org/wp-content/uploads/2022/02/Loi-de-Protection-des-Donnes-Personnlles-03_2016.pdf",
+      "summary": "It is the general data protection law of São Tomé and Príncipe. It sets the conditions for processing, the limits on sensitive data and the rights to information, access, objection and compensation (Arts. 5-14). Controllers must adopt appropriate technical and organisational measures against unauthorised destruction, loss, alteration, disclosure and access, including in network processing, and choose processors offering sufficient guarantees (Art. 15); sensitive data require controls on premises, media, access and transmission (Art. 16). Automated processing must be notified to the National Agency for Personal Data Protection (ANPDP) at least eight days before it starts (Art. 21), and transfers abroad have their own rules (Arts. 19-20). Unauthorised access to data and their deletion, alteration or destruction are criminal offences (Arts. 37-38). It does not provide for data breach notification.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3331f0e7-e372-4ba7-89f6-eac02255d144",
+      "catalogSlug": "st-lei-3-2016-protecao-dados-pessoais",
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-SV-LEY-ESPECIAL-DELITOS-INFORMATICOS-2016",
@@ -36988,18 +37468,22 @@
       "adoptedDate": "2015-09-09",
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · incident response · incident reporting · governance",
-      "sourceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/153315",
+      "sourceUrl": "https://www.gacetaoficialdebolivia.gob.bo/gob-normas/edicion/789NEC#norma-153315",
       "summary": "The supreme decree establishes the Electronic Government and Information and Communication Technologies Agency (AGETIC), a decentralised public body under the Ministry of the Presidency, and within it the Computer Incident Management Centre (CGII). AGETIC sets technical information security guidelines for public bodies, coordinates computer incident management with them and is the international focal point for public sector information security (Art. 7). The CGII sets incident management policies and guidelines for Institutional Information Security Plans, monitors government websites, assesses and, after notice, tests the security of public bodies' systems, alerts them to incidents and vulnerabilities and coordinates the response with similar bodies abroad (Art. 8). The IT security officers of all public sector bodies must report computer incidents to the CGII within 24 hours of becoming aware of them, provide the necessary information and prepare their Institutional Information Security Plan (Art. 17); each body appoints an IT security officer (Art. 18).",
       "history": [
         {
           "date": "2026-12-13",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f134efe8-3787-41b8-9f9f-c2a98d47cf59",
       "catalogSlug": "bo-ds-2514-agetic-cgii-2015",
-      "catalogUpdatedAt": "2026-12-12"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-LA-LAW-PREVENTION-COMBATING-CYBER-CRIME-2015",
@@ -37066,7 +37550,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7371b72e-7e87-4e13-84d3-036a35b29198",
       "catalogSlug": "kw-qanun-63-2015-mukafahat-jaraim-taqniat-almaalumat",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -37378,17 +37862,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cloud · certification · incident reporting · public administration",
       "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%BB%B4%ED%93%A8%ED%8C%85%EB%B0%9C%EC%A0%84%EB%B0%8F%EC%9D%B4%EC%9A%A9%EC%9E%90%EB%B3%B4%ED%98%B8%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0",
-      "summary": "The Act promotes the development and use of cloud computing and protects the users of cloud services. The Minister of Science and ICT adopts development plans (Art. 5) and may grant security certification of cloud services (CSAP), valid for up to five years, through KISA or designated bodies (Art. 23-2); displaying the certification mark on uncertified services is prohibited. Providers must strive for reliable services (Art. 23) and notify users without delay of a security incident, a leak of their information or an unannounced service interruption longer than the period set by decree or by contract (Art. 25(1)); in the event of a data leak they must also inform the ministry immediately (Art. 25(2)). They may not provide users' information to third parties or use it for other purposes without consent (Art. 27), subject to criminal penalties (Art. 34).",
+      "summary": "The Act promotes the development and use of cloud computing and protects the users of cloud services. The Minister of Science and ICT adopts development plans (Art. 5) and may grant security certification of cloud services (CSAP), valid for up to five years, through KISA (Korea Internet & Security Agency) or designated bodies (Art. 23-2); displaying the certification mark on uncertified services is prohibited. Providers must strive for reliable services (Art. 23) and notify users without delay of a security incident, a leak of their information or an unannounced service interruption longer than the period set by decree or by contract (Art. 25(1)); in the event of a data leak they must also inform the ministry immediately (Art. 25(2)). They may not provide users' information to third parties or use it for other purposes without consent (Art. 27), subject to criminal penalties (Art. 34).",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ffb0a505-13fd-5336-9367-5f629fefb455",
       "catalogSlug": "kr-cloud-computing-act-2015",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-TD-LOI-009-PR-2015-CYBERSECURITE-CYBERCRIMINALITE",
@@ -37621,7 +38109,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · governance · incident response · incident reporting",
       "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-113publ283",
-      "summary": "FISMA 2014 updates the 2002 law on information security in federal agencies. It gives the Office of Management and Budget responsibility for policy and the Secretary of Homeland Security operational support and the power to issue binding operational directives (44 U.S.C. § 3553(b)). Each agency must manage risk under NIST standards, report incidents and report annually to Congress.",
+      "summary": "FISMA 2014 updates the 2002 law on information security in federal agencies. It gives the Office of Management and Budget responsibility for policy and the Secretary of Homeland Security operational support and the power to issue binding operational directives (44 U.S.C. § 3553(b)). Each agency must manage risk under the standards of NIST (US standards institute), report incidents and report annually to Congress.",
       "history": [
         {
           "date": "2026-11-08",
@@ -37634,12 +38122,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "0b0507c8-e00d-5a4f-9d7e-17c1343a2ebe",
       "catalogSlug": "us-fisma-2014",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -37819,7 +38311,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "1620761e-2f28-5f81-af82-a9bd4a7c98d1",
       "catalogSlug": "qa-law-14-2014-cybercrime",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -38261,18 +38753,22 @@
       "adoptedDate": "2013-11-13",
       "effectiveDate": "",
       "topic": "Cybersecurity · digital identity · public administration · certification · data protection",
-      "sourceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/143777",
+      "sourceUrl": "https://www.gacetaoficialdebolivia.gob.bo/gob-normas/edicion/582NEC#norma-143777",
       "summary": "The supreme decree approves the regulation under Law No. 164 on the development of information and communication technologies, which applies to those carrying out activities or providing services in digital certification, e-government, free software, email and digital documents and signatures. It defines information technology security and information security (Art. 3) and requires public bodies to promote IT security to protect data in their systems through their own contingency plans (Art. 8). It regulates digital certificates and signatures and certification entities, which are authorised by the ATT and may be audited by it on their security plans; a certificate is also revoked when the ATT finds technical breaches of the entity's security system (Arts. 24-55, in particular Arts. 31 and 46). Article 56 sets the rules on the processing of personal data in the public and private sectors: express and informed consent, a ban on using data for other purposes or disclosing them to third parties without consent or a court order, and a duty for the controller to adopt technical and organisational measures that guarantee data security and prevent alteration, loss and unauthorised processing. The regulation also covers commercial communications by email (Art. 57) and e-commerce (Arts. 58-59).",
       "history": [
         {
           "date": "2026-12-13",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "71dea49d-f641-4ee9-8646-ffc72d8aa9a2",
       "catalogSlug": "bo-ds-1793-reglamento-tic-2013",
-      "catalogUpdatedAt": "2026-12-12"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-AG-ELECTRONIC-CRIMES-ACT-2013",
@@ -38373,7 +38869,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d28e84bd-3219-51b5-922d-c886483b16bb",
       "catalogSlug": "pe-ley-30096-delitos-informaticos-2013",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -38492,6 +38988,32 @@
       "catalogUpdatedAt": "2026-12-12"
     },
     {
+      "id": "CYBERLAW-CI-LOI-2013-546-TRANSACTIONS-ELECTRONIQUES-2013",
+      "jurisdiction": "Côte d’Ivoire",
+      "regulator": "Assemblée nationale de Côte d'Ivoire",
+      "title": "Law 2013-546 – Electronic transactions",
+      "officialTitle": "Loi n° 2013-546 du 30 juillet 2013 relative aux transactions électroniques",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2013-07-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://anssi.gouv.ci/documents/62/Loi-2013-546_Transaction-electronique_MZAt6Qd.pdf",
+      "summary": "Ivorian law governing electronic transactions: e-commerce, electronic advertising, online contracting, electronic writing and signatures, electronic archiving and cryptology means and services. It gives electronic writing the same evidential value as paper and gives a secure electronic signature, created with a secure device and based on a qualified certificate, the same value as a handwritten signature; certificates issued abroad are recognised under the conditions set by the law. The supply of cryptology services is subject to conditions set by decree, and providers, who are bound by professional secrecy, are liable for damage where the integrity, confidentiality or availability of encrypted data is breached. The law entrusts the telecommunications regulator (ARTCI) with overseeing the security of networks and information systems, auditing and certifying the systems of legal persons engaged in electronic transactions and issuing electronic certificates.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "eed97873-37cd-4a77-adbf-81a7e578753d",
+      "catalogSlug": "ci-loi-2013-546-transactions-electroniques-2013",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "CYBERLAW-CN-TELECOM-INTERNET-USER-PERSONAL-INFORMATION-PROVISIONS-2013",
       "jurisdiction": "China",
       "regulator": "Ministry of Industry and Information Technology (MIIT)",
@@ -38544,7 +39066,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5d2a4713-a2b7-4083-84a5-5e771f0d629e",
       "catalogSlug": "ci-loi-2013-451-cybercriminalite-2013",
-      "catalogUpdatedAt": "2026-11-09",
+      "catalogUpdatedAt": "2026-12-22",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -38676,7 +39198,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ea11aacb-9b56-5682-b85e-5aa4c2c2fe03",
       "catalogSlug": "kz-law-94-v-personal-data-2013",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -38703,7 +39225,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8462b3e9-a191-4808-9ca5-6b69205645ab",
       "catalogSlug": "eu-enisa-regulation-2013-526",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-US-EO-13636-CRITICAL-INFRASTRUCTURE-CYBERSECURITY-2013",
@@ -38719,17 +39241,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · governance",
       "sourceUrl": "https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/executive-order-improving-critical-infrastructure-cybersecurity",
-      "summary": "The order sets the policy of the United States to enhance the security and resilience of critical infrastructure through a partnership with its owners and operators, based on information sharing and risk-based standards. It directs NIST to lead the development of the Cybersecurity Framework, a voluntary, technology-neutral set of standards, methodologies and processes aligned with international standards, with a preliminary version due within 240 days and a final version within one year. It calls for more unclassified reports of cyber threats to targeted entities, the expansion of the Enhanced Cybersecurity Services program to all critical infrastructure sectors and faster security clearances for operators' personnel. The Department of Homeland Security must establish a voluntary program to support adoption of the Framework and identify critical infrastructure where a cybersecurity incident could have catastrophic regional or national effects; regulatory agencies must assess whether existing cybersecurity requirements are sufficient.",
+      "summary": "The order sets the policy of the United States to enhance the security and resilience of critical infrastructure through a partnership with its owners and operators, based on information sharing and risk-based standards. It directs NIST (US standards institute) to lead the development of the Cybersecurity Framework, a voluntary, technology-neutral set of standards, methodologies and processes aligned with international standards, with a preliminary version due within 240 days and a final version within one year. It calls for more unclassified reports of cyber threats to targeted entities, the expansion of the Enhanced Cybersecurity Services program to all critical infrastructure sectors and faster security clearances for operators' personnel. The Department of Homeland Security must establish a voluntary program to support adoption of the Framework and identify critical infrastructure where a cybersecurity incident could have catastrophic regional or national effects; regulatory agencies must assess whether existing cybersecurity requirements are sufficient.",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "77d90fca-94c6-44f2-b804-cca4a2fa1488",
       "catalogSlug": "us-eo-13636-critical-infrastructure-cybersecurity-2013",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-RU-UKAZ-31S-GOSSOPKA-2013",
@@ -38842,6 +39368,58 @@
       "catalogSlug": "co-ley-1581-proteccion-datos-personales-2012",
       "catalogUpdatedAt": "2026-11-04",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-PH-CYBERCRIME-PREVENTION-ACT-2012",
+      "jurisdiction": "Philippines",
+      "regulator": "Congress of the Philippines",
+      "title": "Cybercrime Prevention Act 2012",
+      "officialTitle": "Republic Act No. 10175 – An Act Defining Cybercrime, Providing for the Prevention, Investigation, Suppression and the Imposition of Penalties Therefor and for Other Purposes (Cybercrime Prevention Act of 2012)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2012-09-12",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://docs.congress.hrep.online/legisdocs/ra_15/RA10175.pdf",
+      "summary": "The Act defines cybercrime in the Philippines and the powers to investigate it. It punishes illegal access and interception, data and system interference, misuse of devices and cyber-squatting, computer-related forgery and fraud, identity theft, cybersex, child pornography and online libel (s. 4); for attacks on critical infrastructure the fine starts at 500,000 pesos, with longer imprisonment (s. 8). Service providers must preserve traffic data and subscriber information for at least six months (s. 13) and disclose within 72 hours the data requested under a court warrant (s. 14); searches and examination of data also require a warrant (s. 15). It creates the Office of Cybercrime in the Department of Justice (s. 23) and the Cybercrime Investigation and Coordinating Center (CICC), which draws up the national cybersecurity plan (ss. 24-26).",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a098badc-0af2-40a2-8dd5-1d5f3647df33",
+      "catalogSlug": "ph-cybercrime-prevention-act-2012",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
+      "id": "CYBERLAW-PH-DATA-PRIVACY-ACT-2012",
+      "jurisdiction": "Philippines",
+      "regulator": "Congress of the Philippines",
+      "title": "Data Privacy Act 2012 – Data protection",
+      "officialTitle": "Republic Act No. 10173 – An Act Protecting Individual Personal Information in Information and Communications Systems in the Government and the Private Sector, Creating for this Purpose a National Privacy Commission, and for Other Purposes (Data Privacy Act of 2012)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2012-08-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting",
+      "sourceUrl": "https://privacy.gov.ph/data-privacy-act/",
+      "summary": "It is the general data protection law of the Philippines. It creates the National Privacy Commission (NPC, s. 7), sets the principles and grounds for processing and gives data subjects rights to information, access, correction, erasure, damages and portability (ss. 11-18). Controllers must adopt reasonable organisational, physical and technical measures, including network safeguards, a security policy, vulnerability identification and breach monitoring, and ensure that their processors comply (s. 20). They must promptly notify the Commission and data subjects when sensitive data, or data that may enable identity fraud, are acquired by an unauthorised person and there is a real risk of serious harm (s. 20(f)); the implementing rules set the deadline at 72 hours. The Act punishes with imprisonment and fines unauthorised access and intentional breach of systems (s. 29) and the concealment of a notifiable breach (s. 30).",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a593ba3d-22cb-4603-b6b4-6b52d8f749b0",
+      "catalogSlug": "ph-data-privacy-act-2012",
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-CR-CODIGO-PENAL-DELITOS-INFORMATICOS-LEY-9048-2012",
@@ -39210,7 +39788,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "cb626f19-5c40-4664-bbbd-2660e83582e9",
       "catalogSlug": "py-ley-4439-delitos-informaticos-2011",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -39227,17 +39805,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · incident reporting · governance",
       "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9",
-      "summary": "The presidential decree implements the Personal Information Protection Act. On security it lists the measures every controller must take (Art. 30): an internal management plan, limiting and controlling access with intrusion detection, internet isolation of certain computers for controllers storing the data of one million or more users a day on average, encryption of credentials, identification numbers and data sent over networks, retention of access logs, programs against viruses, spyware and ransomware, and physical measures; the details are set by the Personal Information Protection Commission. It governs the chief privacy officer (Art. 32) and breach reporting: within 72 hours of becoming aware of it, the Commission or KISA must be informed if the breach concerns 1,000 or more people or sensitive or identification data, or results from unlawful external access (Art. 40).",
+      "summary": "The presidential decree implements the Personal Information Protection Act. On security it lists the measures every controller must take (Art. 30): an internal management plan, limiting and controlling access with intrusion detection, internet isolation of certain computers for controllers storing the data of one million or more users a day on average, encryption of credentials, identification numbers and data sent over networks, retention of access logs, programs against viruses, spyware and ransomware, and physical measures; the details are set by the Personal Information Protection Commission. It governs the chief privacy officer (Art. 32) and breach reporting: within 72 hours of becoming aware of it, the Commission or KISA (Korea Internet & Security Agency) must be informed if the breach concerns 1,000 or more people or sensitive or identification data, or results from unlawful external access (Art. 40).",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "fba63850-18a7-5dc7-bc15-fb116b8434dc",
       "catalogSlug": "kr-pipa-enforcement-decree-2011",
-      "catalogUpdatedAt": "2026-11-30"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-BO-LEY-164-TELECOMUNICACIONES-TIC-2011",
@@ -39252,18 +39834,22 @@
       "adoptedDate": "2011-08-08",
       "effectiveDate": "",
       "topic": "Cybersecurity · telecommunications · digital identity · public administration · data protection",
-      "sourceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/139394",
+      "sourceUrl": "https://www.gacetaoficialdebolivia.gob.bo/gob-normas/edicion/287NEC#norma-139394",
       "summary": "The law sets the general regime for telecommunications, information and communication technologies (ICT) and postal services in Bolivia and their regulatory system, entrusted to the Telecommunications and Transport Regulatory and Oversight Authority (ATT). Public network operators and service providers must guarantee the inviolability and secrecy of communications and protect users' personal data and privacy (Arts. 54, 56 and 59); personal email is treated as postal correspondence, with protection covering its creation, transmission, receipt and storage (Art. 89). Title IV promotes e-government and free software \"within the framework of sovereignty and national security\" (Arts. 75-77) and gives legal and evidential validity to digital documents, electronic data messages and digital signatures (Art. 78); the ATT authorises and supervises certification entities and the Agency for the Development of the Information Society (ADSIB) provides certification for the public sector (Arts. 81-83). The regulation on digital signatures must also cover publicity, security and integrity in their use and the processing of personal data (Art. 84). The ATT imposes warnings, seizures, fines and temporary disqualifications (Arts. 92-100).",
       "history": [
         {
           "date": "2026-12-13",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "032692e0-d6b2-43ec-ada3-1fbb796ba105",
       "catalogSlug": "bo-ley-164-telecomunicaciones-tic-2011",
-      "catalogUpdatedAt": "2026-12-12"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-HU-INFOTV-2011-112",
@@ -40074,6 +40660,32 @@
       "catalogUpdatedAt": "2026-12-04"
     },
     {
+      "id": "CYBERLAW-DZ-LOI-09-04-INFRACTIONS-TIC-2009",
+      "jurisdiction": "Algeria",
+      "regulator": "Président de la République algérienne démocratique et populaire",
+      "title": "Law 09-04 on ICT-related offences",
+      "officialTitle": "Loi n° 09-04 du 14 Chaâbane 1430 correspondant au 5 août 2009 portant règles particulières relatives à la prévention et à la lutte contre les infractions liées aux technologies de l'information et de la communication",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2009-08-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · telecommunications · international cooperation",
+      "sourceUrl": "https://www.joradp.dz/FTP/jo-francais/2009/F2009047.pdf",
+      "summary": "The Law sets Algeria's procedural rules for preventing and prosecuting offences related to information and communication technologies, meaning attacks on automated data processing systems defined in the Penal Code and any offence committed or facilitated by a computer or electronic communication system. It governs the surveillance of electronic communications on written authorisation from the judicial authority and the search, including remote search, and seizure of computer data, and requires service providers to assist investigators and to retain traffic data for one year. It sets up the national body for the prevention of and fight against ICT-related crime and governs the jurisdiction of Algerian courts and international mutual legal assistance to gather electronic evidence.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "dec03288-c4d4-495f-9a96-0949bf18a647",
+      "catalogSlug": "dz-loi-09-04-infractions-tic-2009",
+      "catalogUpdatedAt": "2026-12-22"
+    },
+    {
       "id": "CYBERLAW-PT-LEI-109-2009-CIBERCRIME",
       "jurisdiction": "Portugal",
       "regulator": "Assembleia da República",
@@ -40217,7 +40829,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "eea83d23-5dbb-47ae-9116-43b8855b39db",
       "catalogSlug": "ir-computer-crimes-law-2009",
-      "catalogUpdatedAt": "2026-11-15"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-KR-CREDIT-INFORMATION-ACT-2009",
@@ -40449,7 +41061,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "b22b889b-1008-4ad1-9726-57ee875d8b70",
       "catalogSlug": "eu-european-critical-infrastructures-directive-2008-114",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-TR-ELEKTRONIK-HABERLESME-KANUNU-5809-2008",
@@ -41273,17 +41885,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · public administration · incident reporting · data protection · telecommunications",
       "sourceUrl": "http://publication.pravo.gov.ru/document/0001202512290056",
-      "summary": "It is Russia's framework law on information: it defines information, information systems and networks, and governs access to information and its restriction, state information systems and the protection of information. Article 16 requires information holders and system operators, where the law so provides, to prevent unauthorised access, detect it promptly, be able to restore information and continuously monitor the level of security, and to keep databases holding Russian citizens' personal data in Russia; requirements for state systems are set by the federal bodies for security and for technical protection of information. Through later amendments the law has also become the basis of network control: duties of \"organisers of information dissemination\" (Article 10.1), including storing data in Russia, handing it to the authorities and providing the FSB with the information needed to decode messages, the single register of blocked sites (Article 15.1), the ban on VPNs and anonymisers giving access to blocked resources (Article 15.8) and the national domain name system (Article 14.2). Since 1 September 2026 operators of state and public-body information systems must report to the GosSOPKA system computer incidents that led to an unlawful transfer of information (Article 16(7)).",
+      "summary": "It is Russia's framework law on information: it defines information, information systems and networks, and governs access to information and its restriction, state information systems and the protection of information. Article 16 requires information holders and system operators, where the law so provides, to prevent unauthorised access, detect it promptly, be able to restore information and continuously monitor the level of security, and to keep databases holding Russian citizens' personal data in Russia; requirements for state systems are set by the federal bodies for security and for technical protection of information. Through later amendments the law has also become the basis of network control: duties of \"organisers of information dissemination\" (Article 10.1), including storing data in Russia, handing it to the authorities and providing the FSB (Russian Federal Security Service) with the information needed to decode messages, the single register of blocked sites (Article 15.1), the ban on VPNs and anonymisers giving access to blocked resources (Article 15.8) and the national domain name system (Article 14.2). Since 1 September 2026 operators of state and public-body information systems must report to the GosSOPKA system computer incidents that led to an unlawful transfer of information (Article 16(7)).",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ed5b2179-31fa-4300-a34a-26d4232ae503",
       "catalogSlug": "ru-federalnyy-zakon-149-fz-ob-informatsii-2006",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-US-HAWAII-DATA-BREACH-NOTIFICATION-2006",
@@ -41989,7 +42605,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f236dce6-ae65-4239-be3d-d4fb997defc7",
       "catalogSlug": "eu-framework-decision-attacks-information-systems-2005-222",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-CA-SECURE-ELECTRONIC-SIGNATURE-REGULATIONS-2005",
@@ -42154,6 +42770,32 @@
       "catalogRecordId": "70171634-47f9-4332-8b28-865a3b965c2e",
       "catalogSlug": "sr-wet-telecommunicatievoorzieningen-2004",
       "catalogUpdatedAt": "2026-12-14"
+    },
+    {
+      "id": "CYBERLAW-DZ-LOI-04-15-CODE-PENAL-ATTEINTES-SYSTEMES-TRAITEMENT-AUTOMATISE-2004",
+      "jurisdiction": "Algeria",
+      "regulator": "Président de la République algérienne démocratique et populaire",
+      "title": "Law 04-15 – Computer offences in the Penal Code",
+      "officialTitle": "Loi n° 04-15 du 27 Ramadhan 1425 correspondant au 10 novembre 2004 modifiant et complétant l'ordonnance n° 66-156 du 8 juin 1966 portant code pénal",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2004-11-10",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.joradp.dz/FTP/jo-francais/2004/F2004071.pdf",
+      "summary": "The Law adds to Algeria's Penal Code Section 7 bis 'Attacks on automated data processing systems' (Arts. 394 bis-394 nonies), the basis of computer offences in Algeria. It punishes fraudulent access to or remaining in a system, with heavier penalties where data are deleted or modified or the system's operation is impaired; the fraudulent input, deletion or modification of data; the design, distribution or sale of data that can be used to commit these offences and the possession, disclosure or use of data obtained through them. Penalties are heavier when the offence targets national defence or public bodies; a legal person is fined five times the amount set for natural persons, and taking part in a group formed to prepare these offences and attempts are also punished, with confiscation of the tools and closure of the websites.",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a939229f-a736-48e0-80c9-418996627b01",
+      "catalogSlug": "dz-loi-04-15-code-penal-atteintes-systemes-traitement-automatise-2004",
+      "catalogUpdatedAt": "2026-12-22"
     },
     {
       "id": "CYBERLAW-TR-TURK-CEZA-KANUNU-5237-2004",
@@ -42534,7 +43176,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a56c3c25-374e-5621-9f7e-7b88f48320b9",
       "catalogSlug": "to-computer-crimes-act-2003",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": ""
     },
     {
@@ -42944,7 +43586,7 @@
       "effectiveDate": "2026-10-01",
       "topic": "Cybersecurity · incident reporting · incident response · telecommunications · certification · governance · cybercrime",
       "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0",
-      "summary": "The Act governs the use and security of information and communications networks and services in Korea. It requires service providers to take protective measures and appoint a chief information security officer (CISO) chosen from among the executives who meet the criteria set by presidential decree (Art. 45-3); major operators and data centres must obtain information security management system (ISMS) certification. Under the amendment promulgated on 31 March 2026 and in force since 1 October 2026, providers must report intrusions to the Ministry of Science and ICT or KISA within 24 hours of becoming aware of them and notify without delay the users affected by the incidents specified by presidential decree (Art. 48-3). The ministry can order cause analysis and corrective measures, supported by an incident investigation review committee, and impose surcharges of up to 3% of turnover when two or more incidents caused by intent or gross negligence occur within five years (Art. 48-8). The Act also covers spam, illegal content and the protection of minors online.",
+      "summary": "The Act governs the use and security of information and communications networks and services in Korea. It requires service providers to take protective measures and appoint a chief information security officer (CISO) chosen from among the executives who meet the criteria set by presidential decree (Art. 45-3); major operators and data centres must obtain information security management system (ISMS) certification. Under the amendment promulgated on 31 March 2026 and in force since 1 October 2026, providers must report intrusions to the Ministry of Science and ICT or KISA (Korea Internet & Security Agency) within 24 hours of becoming aware of them and notify without delay the users affected by the incidents specified by presidential decree (Art. 48-3). The ministry can order cause analysis and corrective measures, supported by an incident investigation review committee, and impose surcharges of up to 3% of turnover when two or more incidents caused by intent or gross negligence occur within five years (Art. 48-8). The Act also covers spam, illegal content and the protection of minors online.",
       "history": [
         {
           "date": "2026-11-09",
@@ -42961,12 +43603,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "edceb3b0-f4a1-5529-9762-f8bb055a7aae",
       "catalogSlug": "kr-information-communications-network-act-2001",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -43708,18 +44354,22 @@
       "adoptedDate": "1997-03-10",
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime",
-      "sourceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/22174",
+      "sourceUrl": "https://www.gacetaoficialdebolivia.gob.bo/gob-normas/edicion/1984#norma-22174",
       "summary": "Law No. 1768 of 1997 amends Bolivia's Criminal Code and adds Chapter XI of Title XII of Book Two, \"Computer crimes\", with two offences. Article 363 bis punishes with one to five years' imprisonment and a fine of 60 to 200 days anyone who, to obtain an undue benefit for themselves or others, manipulates the processing or transfer of computer data leading to an incorrect result, or prevents a process whose result would have been correct, thereby causing a transfer of assets to the detriment of a third party; the penalty rises to three to ten years where there are multiple victims (Art. 346 bis). Article 363 ter punishes with community service of up to one year or a fine of up to 200 days anyone who without authorisation seizes, accesses, uses, modifies, deletes or disables data stored in a computer or on any computer medium, causing harm to the holder of the information.",
       "history": [
         {
           "date": "2026-12-13",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a593e0e6-6177-4221-818d-e62c82eb16f0",
       "catalogSlug": "bo-ley-1768-codigo-penal-delitos-informaticos-1997",
-      "catalogUpdatedAt": "2026-12-12"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-RU-UGOLOVNYY-KODEKS-GLAVA-28-1996",
@@ -45681,17 +46331,21 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · rail · energy · critical infrastructure · incident reporting",
       "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2024-11-07/html/2024-24704.htm",
-      "summary": "The Transportation Security Administration's proposed rule would make permanent, and more flexible, the cybersecurity requirements so far imposed on pipelines and railroads through security directives. Designated owner/operators of freight railroads, passenger railroads, rail transit and pipeline facilities and systems would need a TSA-approved cyber risk management program with three elements: an annual enterprise-wide evaluation comparing the current cybersecurity profile with a target profile; a Cybersecurity Operational Implementation Plan identifying an accountable executive and Cybersecurity Coordinators, Critical Cyber Systems and the measures to protect them, detect incidents, respond and recover; and a Cybersecurity Assessment Plan with independent assessments and an annual report. All covered owner/operators would need a Cybersecurity Incident Response Plan and would have to report reportable cybersecurity incidents to CISA as soon as practicable and no later than 24 hours after identification; for over-the-road buses the requirement would be limited to incident reporting. TSA estimates that the rule would affect just under 300 owner/operators at a cost of about 2.16 billion dollars over ten years.",
+      "summary": "The Transportation Security Administration's proposed rule would make permanent, and more flexible, the cybersecurity requirements so far imposed on pipelines and railroads through security directives. Designated owner/operators of freight railroads, passenger railroads, rail transit and pipeline facilities and systems would need a TSA-approved cyber risk management program with three elements: an annual enterprise-wide evaluation comparing the current cybersecurity profile with a target profile; a Cybersecurity Operational Implementation Plan identifying an accountable executive and Cybersecurity Coordinators, Critical Cyber Systems and the measures to protect them, detect incidents, respond and recover; and a Cybersecurity Assessment Plan with independent assessments and an annual report. All covered owner/operators would need a Cybersecurity Incident Response Plan and would have to report reportable cybersecurity incidents to CISA (federal cybersecurity agency) as soon as practicable and no later than 24 hours after identification; for over-the-road buses the requirement would be limited to incident reporting. TSA estimates that the rule would affect just under 300 owner/operators at a cost of about 2.16 billion dollars over ten years.",
       "history": [
         {
           "date": "2026-11-29",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5835d05f-bbb2-471e-866b-f7adce2271f2",
       "catalogSlug": "us-tsa-surface-cyber-risk-management-proposed-rule-2024",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-US-NRC-CYBER-SECURITY-RULE-10-CFR-73-54-2009",
@@ -45950,7 +46604,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · supply chain · public administration · cyber defence · artificial intelligence",
       "sourceUrl": "https://sam.gov/exclusion/7933c63b-b9ff-41d3-b0a6-6ca982e43c14/view",
-      "summary": "Order issued under the Federal Acquisition Supply Chain Security Act of 2018 (FASCSA) by the Under Secretary of War for Acquisition and Sustainment of the Department of Defense, following a recommendation of the Federal Acquisition Security Council. It is known from the corresponding record in the System for Award Management (SAM.gov), where the exclusion has been active for an indefinite period since 8 September 2026. It prohibits the procurement of covered articles that implement one or more artificial intelligence models developed or otherwise provided by Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd. and its subordinate, subsidiary or affiliated entities (DeepSeek), and the award of contracts whose performance may involve their use. Covered articles include all applications and services that implement an AI model of DeepSeek or of any successor entity, including the DeepSeek mobile app, applications accessible through DeepSeek's website and third-party applications that implement a DeepSeek model, regardless of where it is hosted. Prime contractors and subcontractors at any tier may not provide or use these articles in the performance of a federal contract. The record describes only a procurement ban: unlike the DHS and ODNI orders, it does not mention the removal of covered articles from information systems.",
+      "summary": "Order issued under the Federal Acquisition Supply Chain Security Act of 2018 (FASCSA) by the Under Secretary of War for Acquisition and Sustainment of the Department of Defense, following a recommendation of the Federal Acquisition Security Council. It is known from the corresponding record in the System for Award Management (SAM.gov), where the exclusion has been active for an indefinite period since 8 September 2026. It prohibits the procurement of covered articles that implement one or more artificial intelligence models developed or otherwise provided by Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd. and its subordinate, subsidiary or affiliated entities (DeepSeek), and the award of contracts whose performance may involve their use. Covered articles include all applications and services that implement an AI model of DeepSeek or of any successor entity, including the DeepSeek mobile app, applications accessible through DeepSeek's website and third-party applications that implement a DeepSeek model, regardless of where it is hosted. Prime contractors and subcontractors at any tier may not provide or use these articles in the performance of a federal contract. The record describes only a procurement ban: unlike the DHS (Department of Homeland Security) and ODNI orders, it does not mention the removal of covered articles from information systems.",
       "history": [
         {
           "date": "2026-11-08",
@@ -45967,12 +46621,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "20e9a786-51e9-50f7-9696-f2a6426d69bd",
       "catalogSlug": "us-fascsa-order-dod-deepseek-2026",
-      "catalogUpdatedAt": "2026-12-02",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -46053,7 +46711,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · supply chain",
       "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2025-01-08/html/2024-31486.htm",
-      "summary": "The Department of Justice rule implements Executive Order 14117 of 28 February 2024. Under the International Emergency Economic Powers Act (IEEPA), it prohibits or restricts transactions through which US persons would give countries of concern or covered persons access to government-related data or bulk US sensitive personal data. The countries of concern are China, Cuba, Iran, North Korea, Russia and Venezuela; the bulk thresholds, measured over the preceding twelve months, range for example from more than 100 persons for human genomic data and more than 1,000 for biometric identifiers or precise geolocation data to more than 10,000 for personal health or financial data and more than 100,000 for covered personal identifiers. Data-brokerage transactions and transactions involving human 'omic data and biospecimens are prohibited, and US persons brokering such data to any foreign person must contractually bar onward sale to countries of concern or covered persons. Vendor, employment and investment agreements with countries of concern or covered persons are allowed only if they meet the CISA security requirements incorporated by reference in the rule, with a data compliance program, annual independent audits, recordkeeping and reporting. Violations carry the civil and criminal penalties of IEEPA.",
+      "summary": "The Department of Justice rule implements Executive Order 14117 of 28 February 2024. Under the International Emergency Economic Powers Act (IEEPA), it prohibits or restricts transactions through which US persons would give countries of concern or covered persons access to government-related data or bulk US sensitive personal data. The countries of concern are China, Cuba, Iran, North Korea, Russia and Venezuela; the bulk thresholds, measured over the preceding twelve months, range for example from more than 100 persons for human genomic data and more than 1,000 for biometric identifiers or precise geolocation data to more than 10,000 for personal health or financial data and more than 100,000 for covered personal identifiers. Data-brokerage transactions and transactions involving human 'omic data and biospecimens are prohibited, and US persons brokering such data to any foreign person must contractually bar onward sale to countries of concern or covered persons. Vendor, employment and investment agreements with countries of concern or covered persons are allowed only if they meet the CISA (federal cybersecurity agency) security requirements incorporated by reference in the rule, with a data compliance program, annual independent audits, recordkeeping and reporting. Violations carry the civil and criminal penalties of IEEPA.",
       "history": [
         {
           "date": "2026-11-29",
@@ -46062,12 +46720,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9db9da8c-ed9d-40bb-b548-3ffc204878d8",
       "catalogSlug": "us-doj-data-security-program-rule-2025",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-US-DFARS-252-204-7012-2016",
@@ -46083,7 +46745,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · supply chain · cyber defence · incident reporting",
       "sourceUrl": "https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.",
-      "summary": "Clause 252.204-7012 of the Defense Federal Acquisition Regulation Supplement (DFARS) is included in Department of Defense contracts. It requires contractors to provide adequate security on information systems that process covered defense information, that is controlled technical information or other controlled unclassified information provided by the Department or handled in performing the contract. Contractor systems must at a minimum meet the requirements of NIST SP 800-171, subject to variances authorised by the DoD CIO, and external cloud services used for this information must meet security requirements equivalent to the FedRAMP Moderate baseline. A contractor that discovers a cyber incident must review whether covered defense information was compromised and rapidly report it, meaning within 72 hours of discovery, through the Department's DIBNet portal using a medium assurance certificate. It must also submit isolated malicious software to the DoD Cyber Crime Center, preserve images of affected systems and monitoring data for at least 90 days, and provide access to the information and equipment needed for forensic analysis. The clause must be flowed down to subcontracts involving covered defense information or operationally critical support, and subcontractors give the prime contractor the incident report number.",
+      "summary": "Clause 252.204-7012 of the Defense Federal Acquisition Regulation Supplement (DFARS) is included in Department of Defense contracts. It requires contractors to provide adequate security on information systems that process covered defense information, that is controlled technical information or other controlled unclassified information provided by the Department or handled in performing the contract. Contractor systems must at a minimum meet the requirements of NIST SP 800-171, subject to variances authorised by the DoD CIO (chief information officer), and external cloud services used for this information must meet security requirements equivalent to the FedRAMP Moderate baseline. A contractor that discovers a cyber incident must review whether covered defense information was compromised and rapidly report it, meaning within 72 hours of discovery, through the Department's DIBNet portal using a medium assurance certificate. It must also submit isolated malicious software to the DoD Cyber Crime Center, preserve images of affected systems and monitoring data for at least 90 days, and provide access to the information and equipment needed for forensic analysis. The clause must be flowed down to subcontracts involving covered defense information or operationally critical support, and subcontractors give the prime contractor the incident report number.",
       "history": [
         {
           "date": "2026-11-29",
@@ -46092,12 +46754,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "62aa35bc-a3d2-4be9-af52-0eba7fcd562d",
       "catalogSlug": "us-dfars-252-204-7012-2016",
-      "catalogUpdatedAt": "2026-12-02"
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-US-COMPUTER-SECURITY-INCIDENT-NOTIFICATION-RULE-2021",
@@ -47784,10 +48450,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-22",
-    "lastChecked": "2026-12-22",
+    "catalogUpdatedAt": "2026-12-23",
+    "lastChecked": "2026-12-23",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-22"
+    "standardsUpdatedAt": "2026-12-23"
   }
 }
