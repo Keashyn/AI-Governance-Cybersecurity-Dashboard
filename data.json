@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2026-12-24",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -15194,7 +15194,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c3ad2495-aef5-56b6-828b-f34e5df9afaf",
       "catalogSlug": "zm-cyber-security-act-2025",
-      "catalogUpdatedAt": "2026-12-22",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": ""
     },
     {
@@ -25725,6 +25725,32 @@
       "catalogUpdatedAt": "2026-12-04"
     },
     {
+      "id": "CYBERLAW-PG-DIGITAL-GOVERNMENT-ACT-2022",
+      "jurisdiction": "Papua New Guinea",
+      "regulator": "National Parliament of Papua New Guinea",
+      "title": "Digital Government Act 2022",
+      "officialTitle": "Digital Government Act 2022 (No. 41 of 2022)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-07-19",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · governance · critical infrastructure · incident response · cloud",
+      "sourceUrl": "https://pdis.parliament.gov.pg/uploads/60e43b06-0197-4711-b5dd-d4b40a61212d",
+      "summary": "The Act organises digital government in Papua New Guinea under the Department of Information and Communications Technology and establishes the National Cyber Security Centre (NCSC), operated jointly with the departments responsible for defence, police, justice and the Prime Minister and the National Intelligence Office (section 18). The NCSC coordinates national cyber security: it conducts defensive operations, hunts threats across networks and end points, investigates breaches, provides incident response support, audits the monitoring systems of public bodies and sets the procedures through which members of the national CERT report cyber attacks and suspected incidents (section 19). It defines the State's critical digital infrastructure, which includes the National Electronic Data Bank, the Central Electronic Data Repository, the Government Private Network, the secured data exchange platform and the NCSC itself, and prohibits changing it without a written direction of the Minister (section 21). It also governs government cloud, digital services, government domains, email and websites, classification and sharing of electronic data and the Department's enforcement powers. It criminalises unauthorised access to, use and dissemination of public bodies' data and damage to their digital infrastructure, with up to 10 years' imprisonment and fines of up to K500,000 for bodies corporate (section 58).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "2caa74db-13f5-439f-9947-4dce8cd549f3",
+      "catalogSlug": "pg-digital-government-act-2022",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
       "id": "CYBERLAW-LV-ELEKTRONISKO-SAKARU-LIKUMS-2022",
       "jurisdiction": "Latvia",
       "regulator": "Saeima",
@@ -25835,6 +25861,32 @@
       "catalogRecordId": "5e2e28a9-a6d6-40eb-883e-1bca41283e4a",
       "catalogSlug": "id-pojk-11-2022-teknologi-informasi-bank-umum",
       "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-TG-ARRETE-2022-040-REGLES-CYBERSECURITE-2022",
+      "jurisdiction": "Togo",
+      "regulator": "Primature de la République togolaise",
+      "title": "Order 2022-040 – Cybersecurity rules for operators",
+      "officialTitle": "Arrêté n° 2022-040/PMRT du 29 juin 2022 portant adoption des règles de cybersécurité en République togolaise",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-06-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident response · supply chain",
+      "sourceUrl": "https://ancy.gouv.tg/wp-content/uploads/2023/12/20220705-Arrete-n%C2%B0-2022-040-PMRT-portant-adoption-des-regles-de-cybersecurite-en-Republique-togolaise.pdf",
+      "summary": "The order adopts the Cybersecurity Rules (version 1.0 of June 2022) that the National Cybersecurity Agency (ANCy) sets, under Article 11 of Decree No. 2019-095/PR, for operators of essential services (OES) and their essential infrastructure. The rules are divided into four domains and fourteen sub-domains, with controls and sub-controls: governance (organisation and information security officer, security policy and operator security plan, compliance and audit, risk management, human resources, suppliers), protection (access, assets, communications, system acquisition and maintenance, operations and physical security), defence (incident management and detection, with round-the-clock monitoring, event logging and retention of metadata for at least six months) and resilience (business continuity). OES must communicate the contact details of their security officer within six months and the list of their essential staff within three months of designation. The company Cyber Defense Africa (CDA), acting on ANCy's behalf, carries out an annual compliance audit leading to accreditation and an update of the security plan. Non-compliance is penalised under Decree No. 2019-095/PR.",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7b380c81-c6ad-4112-8619-5af098dfbee3",
+      "catalogSlug": "tg-arrete-2022-040-regles-cybersecurite-2022",
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CU-RES-94-2022-AI-RESEARCH",
@@ -29134,6 +29186,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-ZM-ELECTRONIC-COMMUNICATIONS-TRANSACTIONS-ACT-2021",
+      "jurisdiction": "Zambia",
+      "regulator": "Parliament of Zambia",
+      "title": "Act No. 4 of 2021 – Electronic Communications and Transactions",
+      "officialTitle": "The Electronic Communications and Transactions Act, 2021 (Act No. 4 of 2021)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-03-23",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · governance",
+      "sourceUrl": "https://www.mots.gov.zm/wp-content/uploads/2022/06/Electronic-Communications-and-Transactions-Act.pdf",
+      "summary": "The Act governs electronic communications and transactions in Zambia, gives legal effect to data messages and electronic signatures and regulates the national public key infrastructure; it repealed and replaced the Electronic Communications and Transactions Act 2009 (section 102). It recognises certificate-based advanced electronic signatures, electronic records as evidence and the electronic filing of documents with public authorities. The Zambia Information and Communications Technology Authority (ZICTA) performs the functions of the National Root Certification Authority: it licenses certification authorities and time-stamping service providers and registers cryptography service providers, which commit an offence if they operate without registration (sections 25-34); certification authorities must use trustworthy systems and undergo audits (sections 38-40). The Act also regulates online consumer protection, domain names, the limited liability of intermediaries with a take-down notification procedure (sections 75-84) and the use of encryption, prohibiting unauthorised decryption and disclosure of keys (sections 85-91).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "1902d613-3350-4233-a3af-c9e7e11d4cad",
+      "catalogSlug": "zm-electronic-communications-transactions-act-2021",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
       "id": "CYBERLAW-ZM-DATA-PROTECTION-ACT-2021",
       "jurisdiction": "Zambia",
       "regulator": "Parliament of Zambia",
@@ -31850,6 +31928,32 @@
       "catalogUpdatedAt": "2026-12-04"
     },
     {
+      "id": "CYBERLAW-TG-DECRET-2019-095-OPERATEURS-SERVICES-ESSENTIELS-2019",
+      "jurisdiction": "Togo",
+      "regulator": "Président de la République togolaise",
+      "title": "Decree 2019-095 – Operators of essential services",
+      "officialTitle": "Décret n° 2019-095/PR du 8 juillet 2019 relatif aux opérateurs de services essentiels, aux infrastructures essentielles et aux obligations y afférentes",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2019-07-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident reporting · certification",
+      "sourceUrl": "https://ancy.gouv.tg/wp-content/uploads/2024/11/Decret_Infrastructures_Essentielles_N_2019-095_PR_du_20190708.pdf",
+      "summary": "The decree implements Law No. 2018-026 on cybersecurity: it sets the criteria and procedure by which the National Cybersecurity Agency (ANCy) designates operators of essential services (OES) and sectoral authorities identify essential infrastructure, and lays down the cybersecurity rules these must follow. Operators are designated where an incident affecting the infrastructure needed for a service listed in the annex would have serious consequences, assessed on users, dependence of other sectors, severity and duration, market share, geographical reach and available alternatives (Arts. 3-6); the annex lists essential services in public administration, energy, transport, banking and financial markets, insurance, health, water, digital infrastructure, education, civil aviation and the Autonomous Port of Lomé. OES appoint a security contact available at all times, submit and update every year the list of their essential infrastructure, apply at their own expense the cybersecurity rules set by ANCy in four areas (governance, protection, defence, resilience) and adopt an operator security plan within one year (Arts. 7-12). ANCy or providers it has qualified may carry out document and on-site inspections at the operators' expense and grant an accreditation where the obligations are met (Art. 15). OES must report to ANCy without delay incidents that have or may have a significant impact on the continuity of their services (Art. 17). Administrative fines range from CFA francs 15 million to 100 million (Art. 19).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8ff6c924-271b-42b9-846d-151b213b80fd",
+      "catalogSlug": "tg-decret-2019-095-operateurs-services-essentiels-2019",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
       "id": "CYBERLAW-TR-BILGI-ILETISIM-GUVENLIGI-GENELGESI-2019-12",
       "jurisdiction": "Türkiye",
       "regulator": "Cumhurbaşkanlığı (Presidency of the Republic)",
@@ -32674,7 +32778,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7595a6ae-fa91-4a45-951d-f8aabeb0635f",
       "catalogSlug": "ug-data-protection-privacy-act-2019",
-      "catalogUpdatedAt": "2026-11-07",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -35902,6 +36006,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-TG-LOI-2017-007-TRANSACTIONS-ELECTRONIQUES-2017",
+      "jurisdiction": "Togo",
+      "regulator": "Assemblée nationale du Togo",
+      "title": "Law 2017-007 – Electronic transactions",
+      "officialTitle": "Loi n° 2017-007 du 22 juin 2017 relative aux transactions électroniques",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2017-06-22",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification · incident reporting",
+      "sourceUrl": "https://ancy.gouv.tg/wp-content/uploads/2024/11/Loi_2017-007_relative_aux_transactions_electroniques-1.pdf",
+      "summary": "It is the Togolese law setting the general rules for any transaction in the form of an electronic message and for services provided by electronic means, including the digitisation of administrative procedures; gambling, legal representation and notarial activities are excluded (Arts. 1-3). It recognises electronic writing, contracts and evidence, with documents kept for twenty years in conditions that ensure their integrity (Arts. 7-22, 39 and 70-75), and governs e-commerce, consumer protection, electronic invoicing and electronic advertising and direct marketing, which requires prior consent (Arts. 23-38). It sets the liability of technical service providers, which must report manifestly unlawful content to the authorities, offer filtering systems and keep for at least one year the data identifying anyone who contributed to content (Arts. 55-66). A secure electronic signature, created with a certified device and based on a qualified certificate, has the same value as a handwritten signature; a certification authority accredits and supervises providers (Arts. 76-88). Trust service providers (certification, archiving, time-stamping and registered electronic delivery) must manage the security risks of their services and notify any security breach or loss of integrity with a significant impact; qualified providers are audited at least every 24 months (Arts. 89-100). Finally, the law governs e-government (Title VIII) and the detection of offences and penalties (Arts. 129-132).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e1701939-6c9e-4886-80bc-014d31f9cc7d",
+      "catalogSlug": "tg-loi-2017-007-transactions-electroniques-2017",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
       "id": "CYBERLAW-BA-KRIVICNI-ZAKONIK-REPUBLIKE-SRPSKE-2017",
       "jurisdiction": "Bosnia and Herzegovina",
       "regulator": "Narodna skupština Republike Srpske (National Assembly of Republika Srpska)",
@@ -36304,6 +36434,32 @@
       "catalogRecordId": "7d23f50d-9b84-4b13-9f83-4b4a773f2217",
       "catalogSlug": "ao-lei-7-17-proteccao-redes-sistemas-informaticos-2017",
       "catalogUpdatedAt": "2026-12-21"
+    },
+    {
+      "id": "CYBERLAW-PG-CYBERCRIME-CODE-ACT-2016",
+      "jurisdiction": "Papua New Guinea",
+      "regulator": "National Parliament of Papua New Guinea",
+      "title": "Cybercrime Code Act 2016",
+      "officialTitle": "Cybercrime Code Act 2016 (No. 35 of 2016)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2016-12-13",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure · international cooperation",
+      "sourceUrl": "https://pdis.parliament.gov.pg/uploads/9eccfdc9-e9f1-440c-8a56-3c8399e2b069",
+      "summary": "It is Papua New Guinea's law defining offences committed through information and communication technology and the investigative powers over electronic evidence. It criminalises unauthorised access, including illegally remaining logged in, illegal interception, data and system interference, with penalties of up to 25 years where critical infrastructure is affected, data espionage, electronic fraud and forgery, identity theft, illegal devices, child pornography and child online grooming, online defamation, cyber bullying, cyber harassment, cyber extortion, unlawful disclosure of confidential communications or sensitive data, spam, cyber attacks with malicious software and online infringements of copyright, trade marks and patents. It governs search and seizure of electronic systems, production orders, expedited preservation of data for 14 days, which can be extended, court-authorised interception, collection of traffic data and remote forensic tools. It makes ICT service providers criminally liable when they fail to cooperate with investigations and refers to the mutual assistance and extradition laws for international cooperation.",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "00f1cf23-f16d-4f9f-b04a-20af1add1e7e",
+      "catalogSlug": "pg-cybercrime-code-act-2016",
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-GB-INVESTIGATORY-POWERS-ACT-2016",
@@ -38513,6 +38669,58 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-BW-ELECTRONIC-RECORDS-EVIDENCE-ACT-2014",
+      "jurisdiction": "Botswana",
+      "regulator": "Parliament of Botswana",
+      "title": "Act 13 of 2014 – Electronic Records (Evidence)",
+      "officialTitle": "Electronic Records (Evidence) Act, 2014 (Act No. 13 of 2014)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-05-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · digital identity · certification",
+      "sourceUrl": "https://elaws.gov.bw/principal-legislation/electronic-records-evidence/",
+      "summary": "It is Botswana's law on the admissibility of electronic records as evidence in civil and criminal legal proceedings. It provides that an electronic record may not be excluded solely because it is in electronic form (section 5) and that it is presumed to have integrity if it was produced by an approved process: the Communications Regulatory Authority (BOCRA) certifies the processes and systems used to create and store electronic records and issues the related certificates (sections 6 and 9). The Act adapts the best evidence rule to electronic evidence and recognises electronic signatures (sections 7-8). Issuing a false certificate is an offence punished with a fine of up to P10,000, imprisonment of up to five years, or both (section 15).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c2f3c307-990a-401b-a22b-4e213151a2ea",
+      "catalogSlug": "bw-electronic-records-evidence-act-2014",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
+      "id": "CYBERLAW-BW-ELECTRONIC-COMMUNICATIONS-TRANSACTIONS-ACT-2014",
+      "jurisdiction": "Botswana",
+      "regulator": "Parliament of Botswana",
+      "title": "Act 14 of 2014 – Electronic Communications and Transactions",
+      "officialTitle": "Electronic Communications and Transactions Act, 2014 (Act No. 14 of 2014)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-05-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · telecommunications",
+      "sourceUrl": "https://elaws.gov.bw/principal-legislation/electronic-communications-and-transactions/",
+      "summary": "It is Botswana's law on the legal value of electronic communications and transactions and on secure electronic signatures. It gives legal effect to data messages, writing and electronic retention (Part II) and governs the formation of contracts by electronic means and the dispatch of messages (Parts III and IV). Part V governs secure electronic signatures: the Communications Regulatory Authority (BOCRA) accredits certification service providers and recognises foreign certificates (section 26). The Act protects online consumers, with a right of cancellation and a refund within 30 days (Part VI), regulates unsolicited commercial communications (section 38) and limits the liability of intermediary service providers (mere conduit, caching, hosting), with a take-down notification procedure for unlawful content and no general obligation to monitor (sections 39-45).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "87b04612-abf3-4722-9ea4-ce34f65d8464",
+      "catalogSlug": "bw-electronic-communications-transactions-act-2014",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
       "id": "CYBERLAW-TM-LAW-INFORMATION-AND-ITS-PROTECTION-2014",
       "jurisdiction": "Turkmenistan",
       "regulator": "Mejlis of Turkmenistan",
@@ -39563,7 +39771,7 @@
       "adoptedDate": "2012-05-10",
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · incident reporting · governance",
-      "sourceUrl": "https://dpc.gov.gh/wp-content/uploads/2025/05/Data-Protection-Act-2012-Act-843.pdf",
+      "sourceUrl": "https://dpc.gov.gh/regulation/instruments/act-843/",
       "summary": "It is Ghana's general personal data protection law. It establishes the Data Protection Commission and sets the principles of processing (accountability, lawfulness of processing, specification of purpose, compatibility of further processing with the purpose of collection, quality of information, openness, data security safeguards, data subject participation), the rights of access, correction and objection, and rules on direct marketing and automated decision-making. Data controllers must register with the Commission and renew every two years, and processing without registration is an offence. Where there are reasonable grounds to believe that personal data have been accessed or acquired by an unauthorised person, the controller or a party processing for it must notify the Commission and the data subject as soon as reasonably practicable after discovery. Offences are punishable by fines in penalty units and imprisonment.",
       "history": [
         {
@@ -39577,12 +39785,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-24",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "1fadbb5a-265d-4b54-a00c-431183ccd783",
       "catalogSlug": "gh-data-protection-act-2012",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -40180,6 +40392,58 @@
       "catalogSlug": "kr-personal-information-protection-act-2011",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-UG-ELECTRONIC-TRANSACTIONS-ACT-2011",
+      "jurisdiction": "Uganda",
+      "regulator": "Parliament of Uganda",
+      "title": "Electronic Transactions Act (Cap. 99)",
+      "officialTitle": "The Electronic Transactions Act (Cap. 99)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011-02-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · governance",
+      "sourceUrl": "https://www.nita.go.ug/sites/default/files/2026-09/Electronic%20Transactions%20Act%20cap%2099.pdf",
+      "summary": "It is Uganda's law providing a legal framework for electronic communications and transactions, giving legal effect to data messages, electronic records and signatures and to contracts concluded online. It governs the admissibility and evidential weight of electronic records, their retention, the time and place of dispatch and receipt of messages, and the use of electronic records by public bodies. It protects consumers in electronic commerce, with information duties, a right to cancel and rules on unsolicited commercial communications, and limits the liability of service providers that carry or host third-party content, with a procedure for notifying unlawful content. Its objects include developing a safe and secure environment for consumers, business and government.",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "516d56cc-c89c-44dc-8a49-69be1eb2888e",
+      "catalogSlug": "ug-electronic-transactions-act-2011",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
+      "id": "CYBERLAW-UG-ELECTRONIC-SIGNATURES-ACT-2011",
+      "jurisdiction": "Uganda",
+      "regulator": "Parliament of Uganda",
+      "title": "Electronic Signatures Act (Cap. 98)",
+      "officialTitle": "The Electronic Signatures Act (Cap. 98)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2011-02-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://www.nita.go.ug/sites/default/files/2026-09/Electronic%20Signatures%20Act%20cap%2098.pdf",
+      "summary": "It is Uganda's law regulating the use of electronic signatures and establishing the public key infrastructure, with the National Information Technology Authority (NITA-U) as Controller of certification service providers. It recognises electronic, advanced and secure electronic signatures and digital signatures, and sets presumptions on their reliability and the duties of signatories, relying parties and providers. No one may operate as a certification service provider without a licence from the Controller, on pain of a fine of up to 240 currency points or imprisonment of up to ten years (s. 21); providers must use trustworthy systems, undergo audits, publish certificates and handle their suspension and revocation. The Controller may investigate providers' activities, and authorised officers have powers of search and seizure and access to computerised data (ss. 83-87).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a048db82-5018-43b6-b38c-7bf72ef1c08d",
+      "catalogSlug": "ug-electronic-signatures-act-2011",
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-IE-COMMUNICATIONS-RETENTION-OF-DATA-ACT-2011",
@@ -41036,6 +41300,32 @@
       "catalogSlug": "kn-electronic-crimes-act-2009",
       "catalogUpdatedAt": "2026-12-03",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-GH-ELECTRONIC-TRANSACTIONS-ACT-2008",
+      "jurisdiction": "Ghana",
+      "regulator": "Parliament of Ghana",
+      "title": "Act 772 – Electronic Transactions Act 2008",
+      "officialTitle": "Electronic Transactions Act, 2008 (Act 772)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2008-12-18",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · digital identity · critical infrastructure · cryptography",
+      "sourceUrl": "https://csa.gov.gh/resources/Electronic%20Transactions%20Act.pdf",
+      "summary": "It is Ghana's electronic transactions law: it gives legal effect to electronic records, digital signatures and electronic contracts and contains the country's first set of cyber offences. It also governs e-government services, online consumer protection, the liability of intermediaries, the .gh domain name registry, the protection of computers and critical databases declared by the Minister, and the licensing of certification service providers. The cyber offences part punishes unauthorised access and interception, interference with electronic records, devices for overcoming security measures, denial of service, spreading viruses, disclosure of access codes, access to protected computers and electronic payment fraud. It gives law enforcement powers of search and seizure and allows service providers to be ordered to preserve and disclose data; providers must keep logs of activities for twelve months.",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d64d77e7-9178-4131-a692-32a1a0f7f270",
+      "catalogSlug": "gh-electronic-transactions-act-2008",
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-EU-EUROPEAN-CRITICAL-INFRASTRUCTURES-DIRECTIVE-2008-114",
@@ -43794,6 +44084,32 @@
       "catalogRecordId": "70089fa9-d417-4eeb-a32e-dc022c7b85aa",
       "catalogSlug": "lt-baudziamasis-kodeksas-elektroniniu-duomenu-nusikaltimai",
       "catalogUpdatedAt": "2026-12-03"
+    },
+    {
+      "id": "CYBERLAW-TN-LOI-2000-83-ECHANGES-COMMERCE-ELECTRONIQUES-2000",
+      "jurisdiction": "Tunisia",
+      "regulator": "Chambre des députés de la République tunisienne",
+      "title": "Law 2000-83 – Electronic exchanges and commerce",
+      "officialTitle": "Loi n° 2000-83 du 9 août 2000, relative aux échanges et au commerce électroniques",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2000-08-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://www.mtc.gov.tn/fileadmin//texte_juridiques/L2000-0083.pdf",
+      "summary": "It is the Tunisian law setting the general rules on electronic exchanges and commerce, electronic signatures and electronic certification services. It gives an electronic document stored in a way that ensures its integrity the same value as a written document (Art. 4) and allows signing with a reliable device whose technical characteristics are set by ministerial order; the signature holder must take minimum precautions against unlawful use of their encryption elements and is liable for damage if they fail to do so (Arts. 5-7). It sets up the National Electronic Certification Agency (ANCE), which authorises and supervises certification service providers and sets the characteristics of signature devices (Arts. 8-11). Providers must use reliable means to issue and store certificates and protect them against counterfeiting and falsification, keep a protected electronic register of certificates, keep the information they receive secret and suspend or revoke compromised certificates (Arts. 12-24). The law also governs consumer information, withdrawal within ten working days and electronic payments (Arts. 25-37) and punishes, among other things, providing certification services without authorisation and unlawful use of another person's signature elements (Arts. 43-53).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e956b417-10d7-4ab9-8eb4-7123d1870558",
+      "catalogSlug": "tn-loi-2000-83-echanges-commerce-electroniques-2000",
+      "catalogUpdatedAt": "2026-12-23"
     },
     {
       "id": "CYBERLAW-GB-RIPA-2000",
@@ -46910,7 +47226,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime · critical infrastructure · financial sector",
       "sourceUrl": "https://www.nita.go.ug/sites/default/files/2026-09/Computer%20Misuse%20Act%20Cap%2096.pdf",
-      "summary": "The Act protects the security of information systems and electronic transactions and criminalises computer misuse. It punishes unauthorised access and interception, interference with data, devices for overcoming security measures, denial-of-service attacks, unauthorised modification, unauthorised use and obstruction of computer services, disclosure of access codes and electronic fraud, with life imprisonment where protected computers are involved, namely those linked to security and defence, communications, banking, public utilities or emergency services. It also creates content offences such as child pornography, cyber harassment and stalking, hate speech, unsolicited or malicious information and misuse of social media under a false identity. It governs data preservation and production orders, search and seizure and the admissibility of electronic evidence, and applies to acts committed outside Uganda.",
+      "summary": "The Act protects the security of information systems and electronic transactions and criminalises computer misuse. It punishes unauthorised access and interception, interference with data, devices for overcoming security measures, denial-of-service attacks, unauthorised modification, unauthorised use and obstruction of computer services, disclosure of access codes and electronic fraud, with life imprisonment where protected computers are involved, namely those linked to security and defence, communications, banking, public utilities or emergency services. It also creates content offences such as child pornography and cyber harassment and stalking; in March 2026 the Constitutional Court declared the 2022 amending Act void and barred enforcement of sections 11, 23 and 26 to 29 of the revised text (unauthorised access as amended, sharing information about children, hate speech, unsolicited or malicious information and misuse of social media). It governs data preservation and production orders, search and seizure and the admissibility of electronic evidence, and applies to acts committed outside Uganda.",
       "history": [
         {
           "date": "2026-11-08",
@@ -46923,12 +47239,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: adoptedDate. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-24",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "f271441c-7834-4f67-85e1-6e23a5d001b5",
       "catalogSlug": "ug-computer-misuse-act-2011",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-23",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -47780,6 +48100,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-GH-BOG-CYBER-INFORMATION-SECURITY-DIRECTIVE-2026",
+      "jurisdiction": "Ghana",
+      "regulator": "Bank of Ghana",
+      "title": "Bank of Ghana – Cyber and Information Security Directive 2026",
+      "officialTitle": "Cyber and Information Security Directive (2026)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Directive",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · incident reporting · cloud · supply chain · artificial intelligence",
+      "sourceUrl": "https://www.bog.gov.gh/reg_directives/cyber-and-information-security-directive-2026/",
+      "summary": "It is the Ghanaian central bank's directive requiring regulated financial institutions to establish, implement, maintain and improve a cyber and information security management system, and it replaces the 2018 directive. It covers governance (board, senior management, internal audit and a chief information security officer, CISO, appointed with the Bank's prior written approval), risk management, assets, network defence, incident response, staff and access control, electronic banking channels, cloud, managed security service providers, artificial intelligence, data centres and a testing regime with penetration tests and red-team exercises. The requirements apply proportionately, according to the five tiers of institutions in Annexure A. Institutions must notify the Bank immediately of serious incidents and send a monthly report on all incidents of the previous month by the 15th, including a nil report where there were none (para. 50).",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "692aa01b-bf48-46b8-8902-cab614e66401",
+      "catalogSlug": "gh-bog-cyber-information-security-directive-2026",
+      "catalogUpdatedAt": "2026-12-23"
+    },
+    {
       "id": "CYBERLAW-GB-TIKTOK-GOVERNMENT-DEVICES-2023",
       "jurisdiction": "United Kingdom",
       "regulator": "Cabinet Office (HM Government)",
@@ -48451,7 +48797,7 @@
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
     "catalogUpdatedAt": "2026-12-23",
-    "lastChecked": "2026-12-23",
+    "lastChecked": "2026-12-24",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
     "standardsUpdatedAt": "2026-12-23"
