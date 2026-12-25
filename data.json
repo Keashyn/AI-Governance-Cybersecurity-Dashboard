@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-25",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -10888,13 +10888,13 @@
       "title": "Privacy Act 2025 (Act 34 of 2025)",
       "officialTitle": "Privacy Act 2025 (Act 34 of 2025)",
       "instrumentType": "Law",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2025-12-16",
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · incident reporting",
       "sourceUrl": "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0052/PrivacyAct2025_1.pdf",
-      "summary": "It is Tonga's general personal data protection law and applies to data controllers and processors established in the Kingdom or processing there, including foreign ones offering goods or services to, or monitoring, people in Tonga; it also binds the State. It sets the lawful bases for processing (with specific rules for sensitive information and for children and people lacking capacity), notice, retention limits, security, impact assessments, transfers abroad and the rights of access, correction, deletion, objection, portability, withdrawal of consent and not to be subject to solely automated decisions. Controllers must notify the Privacy Commission within 72 hours of breaches likely to result in a risk to individuals' rights and inform data subjects without undue delay where the risk is high; processors notify the controller within 72 hours. Pecuniary penalties reach 30,000 paʻanga for an organisation's first contravention and 100,000 for subsequent ones.",
+      "summary": "It is Tonga's general personal data protection law and applies to data controllers and processors established in the Kingdom or processing there, including foreign ones offering goods or services to, or monitoring, people in Tonga; it also binds the State. It sets the lawful bases for processing (with specific rules for sensitive information and for children and people lacking capacity), notice, retention limits, security, impact assessments, transfers abroad and the rights of access, correction, deletion, objection, portability, withdrawal of consent and not to be subject to solely automated decisions. From 14 August 2028, controllers must notify the Privacy Commission within 72 hours of breaches likely to result in a risk to individuals' rights and inform data subjects without undue delay where the risk is high; processors notify the controller within 72 hours. Pecuniary penalties reach 30,000 paʻanga for an organisation's first contravention and 100,000 for subsequent ones.",
       "history": [
         {
           "date": "2026-11-08",
@@ -10903,12 +10903,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-25",
+          "change": "Catalog update: status, summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8fef2a94-fbf4-453a-ad37-c963a0736f7b",
       "catalogSlug": "to-privacy-act-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-24",
       "titleTranslationSource": ""
     },
     {
@@ -12419,8 +12423,34 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "cc102b50-af48-45dc-b0ed-e8b67a7052a9",
       "catalogSlug": "mh-personal-data-protection-act-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-MH-CYBERCRIMES-ACT-2025",
+      "jurisdiction": "Marshall Islands",
+      "regulator": "Nitijela (Parliament of the Republic of the Marshall Islands)",
+      "title": "Cybercrimes Act 2025",
+      "officialTitle": "Cybercrimes Act 2025",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-10-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure · international cooperation",
+      "sourceUrl": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0040/2025-0040_1.pdf",
+      "summary": "The Marshall Islands' cybercrime law, added as Chapter 5 of Title 31 (Crimes and Punishments) of the Code on the model of the Budapest Convention. It makes felonies of unauthorised access, interception of data, interference with data and systems, supplying or possessing tools for these offences, computer-related forgery, computer-related extortion and fraud and child pornography offences, with heavier penalties where critical information infrastructure is affected; it also punishes non-consensual sharing of intimate images. It gives police officers and government prosecutors investigative powers: expedited preservation of stored data and traffic data, production orders, search and seizure, real-time collection of traffic data and interception of content data, under a judge's warrant. It governs international cooperation, with a 24/7 point of contact designated by the Attorney General, and the protection of personal data transferred abroad.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "35be4313-6f19-46b6-8040-a02744c085c9",
+      "catalogSlug": "mh-cybercrimes-act-2025",
+      "catalogUpdatedAt": "2026-12-24"
     },
     {
       "id": "CYBERLAW-CZ-VYHLASKA-408-2025-REGULOVANE-SLUZBY",
@@ -12978,6 +13008,58 @@
           "change": "Record verified against the official gazette; the commencement period has elapsed."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-TO-ELECTRONIC-TRANSACTIONS-ACT-2025",
+      "jurisdiction": "Tonga",
+      "regulator": "King and Legislative Assembly of Tonga",
+      "title": "Electronic Transactions Act 2025 (Tonga)",
+      "officialTitle": "Electronic Transactions Act 2025 (Act 5 of 2025)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-08-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · public administration",
+      "sourceUrl": "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0036/ElectronicTransactionsAct2025_1.pdf",
+      "summary": "The Act gives legal effect to electronic information, communications and signatures in Tonga, reducing uncertainty about their legal effect and the time and place of dispatch and receipt. It provides that information is not denied legal effect solely because it is in electronic form, sets default rules on dispatch, receipt, acceptance of offers and attribution of electronic communications and states when legal requirements for writing, signatures, witnessing, retention, production and originals can be met by electronic means, with the consent of the person concerned and while maintaining the integrity of the information. An electronic signature is presumed reliable where the means of creating it is linked to and under the sole control of the signatory and any later alteration of the signature and, where relevant, of the signed information is detectable. Wills and transfers of real property are excluded; the Minister responsible for digital transformation may provide for further exclusions and may indicate by notice in the Gazette which government agencies accept electronic records, without the Government being obliged to use them.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "2e87e0bc-6670-4549-a5ab-072e01077ee3",
+      "catalogSlug": "to-electronic-transactions-act-2025",
+      "catalogUpdatedAt": "2026-12-24"
+    },
+    {
+      "id": "CYBERLAW-TO-CYBERSECURITY-ACT-2025",
+      "jurisdiction": "Tonga",
+      "regulator": "King and Legislative Assembly of Tonga",
+      "title": "Cybersecurity Act 2025 (Tonga)",
+      "officialTitle": "Cybersecurity Act 2025 (Act 14 of 2025)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-08-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident reporting · incident response",
+      "sourceUrl": "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0037/CybersecurityAct2025_1.pdf",
+      "summary": "It is Tonga's cybersecurity law: it divides functions between a Minister for cybersecurity policy and regulation and a Minister for cybersecurity operations, establishes the Cybersecurity Advisory Board and the Computer Emergency Response Team (CERT) and sets the obligations of operators of critical infrastructure. The policy Minister designates critical infrastructure, publishing designations in the Gazette, among assets, systems and networks essential for national security or economic and social well-being (electronic communications, banking and finance, electrical energy, public transport, public utilities and services, health and emergency services, the functioning of the Government), keeps a register, may issue minimum standards and may carry out audits and inspections. Operators must submit periodic cybersecurity assessments, report cybersecurity incidents to the CERT within 24 hours, take remedial action ordered by the Minister and maintain policies and procedures to detect, share information about, mitigate and respond to threats and incidents. The CERT coordinates the national response, receives reports, issues alerts and assists law enforcement and government agencies. Contraventions attract pecuniary penalties, in civil proceedings brought by the Attorney General, of up to 500,000 paʻanga for individuals and 1 million for bodies corporate.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3420a14d-3496-455d-9c47-aca575a40513",
+      "catalogSlug": "to-cybersecurity-act-2025",
+      "catalogUpdatedAt": "2026-12-24"
     },
     {
       "id": "CYBERLAW-TO-COMPUTER-CRIMES-ACT-2025",
@@ -15043,6 +15125,58 @@
           "change": "Added from the Ministry’s official AI work-plan document."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-MH-TELECOMMUNICATIONS-REFORM-ACT-2025",
+      "jurisdiction": "Marshall Islands",
+      "regulator": "Nitijela (Parliament of the Republic of the Marshall Islands)",
+      "title": "Telecommunications (Reform) Act 2025",
+      "officialTitle": "Telecommunications (Reform) Act 2025",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-04-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection",
+      "sourceUrl": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0028/2025-0028_1.pdf",
+      "summary": "The Marshall Islands' law opening the telecommunications market to competition, added as Chapter 5 of Title 40 (Communications) of the Code. It establishes the office of the Telecommunications Regulator within the Ministry, introduces a notification-based authorisation regime for networks and services, and governs radio frequency licences, numbering, interconnection, competition and consumer protection. Among the eligibility criteria for authorisation, the Minister may set by order those required to meet national security objectives (§516). The uniform terms and conditions of authorisations (Schedule) require providers to protect the confidentiality of consumer information and communications and to make networks and services capable of lawful interception for national security and law enforcement purposes, pursuant to a warrant or court order. Contraventions are punishable by civil penalties of up to $10,000 per violation, sought from the High Court by the Attorney General (§551).",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e8f875b9-8451-4bac-9a34-789936dfddb7",
+      "catalogSlug": "mh-telecommunications-reform-act-2025",
+      "catalogUpdatedAt": "2026-12-24"
+    },
+    {
+      "id": "CYBERLAW-MH-ELECTRONIC-TRANSACTIONS-ACT-2025",
+      "jurisdiction": "Marshall Islands",
+      "regulator": "Nitijela (Parliament of the Republic of the Marshall Islands)",
+      "title": "Electronic Transactions Act 2025",
+      "officialTitle": "Electronic Transactions Act 2025",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-04-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · public administration · cybercrime",
+      "sourceUrl": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0025/2025-0025_1.pdf",
+      "summary": "The Marshall Islands' law recognising the legal validity of electronic transactions, signatures and records, added as Chapter 8 of Title 20 (Business Regulation and Practice) of the Code. It establishes equivalence between electronic and paper records for writing, original form and retention requirements, governs the formation of electronic contracts, the validity of electronic signatures, including foreign ones, and electronic transferable records, and allows public bodies to use electronic transactions and signatures. Its purposes include enhancing public confidence in the integrity, security and reliability of electronic transactions. The Ministry of Transportation, Communications and Information Technology (MTCIT) is the competent authority and coordinates the electronic exchange of information among public bodies in line with the laws on data protection, cybercrime and cybersecurity. The Act punishes misuse of electronic signatures, fraudulent electronic transactions, unauthorised access to and interference with systems and networks used for transactions, and failure to retain electronic records.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3b425341-0779-4e13-8508-b7ff05d908f7",
+      "catalogSlug": "mh-electronic-transactions-act-2025",
+      "catalogUpdatedAt": "2026-12-24"
     },
     {
       "id": "CYBERLAW-RU-PRIKAZ-FSTEK-117-ZASHCHITA-INFORMATSII-GIS-2025",
@@ -17172,6 +17306,32 @@
       "catalogRecordId": "640c6c0c-a7f2-5dff-a3aa-fac21d589082",
       "catalogSlug": "it-dpcm-221-2024-clausola-salvaguardia-nis",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-VU-HARMFUL-DIGITAL-COMMUNICATIONS-ACT-2024",
+      "jurisdiction": "Vanuatu",
+      "regulator": "Parliament of the Republic of Vanuatu",
+      "title": "Act 14/2024 – Harmful digital communications (Vanuatu)",
+      "officialTitle": "Harmful Digital Communications Act No. 14 of 2024",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-12-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · awareness",
+      "sourceUrl": "https://digital.gov.vu/images/legislation/Harmful_Digital_Communications_Act_No14_of_2024-EN.pdf",
+      "summary": "The Act addresses harmful digital communications in Vanuatu, meaning messages, posts, calls, videos and other electronic content causing serious emotional distress, and sets out Communication Principles that digital communications must respect. On application by the affected individual, a parent, a school principal or the police, the Magistrates Court may order the author to remove the material and cease the conduct or publish a correction or an apology, and order the online content host to remove or disable content and release the identity of an anonymous author; an internet protocol address provider may also be ordered to release it. It is an offence to post a digital communication intending to cause harm to a victim where it causes harm and to post an intimate visual recording without consent (up to VT500,000 or two years' imprisonment, VT1 million for bodies corporate), as well as to fail to comply with court orders. An online content host that receives a complaint is protected from liability if it passes it to the author within 48 hours and removes the content where the author does not respond or consents. Oversight lies with the Deputy Commissioner of Harmful Digital Communications appointed under the Digital Safety Authority Act No. 15 of 2024.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "ce17936b-c3ad-4ad4-96b3-3d03aef53920",
+      "catalogSlug": "vu-harmful-digital-communications-act-2024",
+      "catalogUpdatedAt": "2026-12-24"
     },
     {
       "id": "CYBERLAW-VU-DATA-PROTECTION-PRIVACY-ACT-2024",
@@ -22473,6 +22633,32 @@
       "catalogRecordId": "41e91c8a-9530-41bc-949a-323eabf1cf80",
       "catalogSlug": "gb-psti-security-requirements-regulations-2023",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-KI-DIGITAL-GOVERNMENT-ACT-2023",
+      "jurisdiction": "Kiribati",
+      "regulator": "Maneaba ni Maungatabu",
+      "title": "Digital Government Act 2023",
+      "officialTitle": "Digital Government Act 2023",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-08-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · public administration · governance · incident response · critical infrastructure · cloud",
+      "sourceUrl": "https://www.mict.gov.ki/sites/default/files/publications/Digital%20Government%20Act%202023.pdf",
+      "summary": "It is Kiribati's law on digital government, which regulates the use of information technology across the public administration and establishes the Digital Transformation Office (DTO) as the Government's ICT authority. The DTO develops ICT policies and the Digital Government Plan, approves ICT procurement by public bodies, keeps the register of systems and supports national intelligence and security agencies on cybersecurity across government; the Act also sets up a Public Service ICT Audit Committee and a national CERT within the DTO, responsible for defensive operations, incident response, investigating breaches, audits and digital forensic support to the Police Cybercrime Unit. It defines the Government critical digital infrastructure (the central data repository, the Government Secure Network, the secure data exchange platform and others designated by the Minister), which may not be changed without the Minister's written direction. It provides for classifying government data as top secret, confidential or open, with security standards and offences for unlawful use of top secret data (up to 25 years' imprisonment) and confidential data; other contraventions carry fines of up to $35,000 and up to 7 years' imprisonment.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "67441849-bb26-40ea-9b3b-689a63c792fd",
+      "catalogSlug": "ki-digital-government-act-2023",
+      "catalogUpdatedAt": "2026-12-24"
     },
     {
       "id": "CYBERLAW-CR-DECRETO-44196-MSP-MICITT-CIBERSEGURIDAD-5G-2023",
@@ -34790,6 +34976,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-FJ-ONLINE-SAFETY-ACT-2018",
+      "jurisdiction": "Fiji",
+      "regulator": "Parliament of the Republic of Fiji",
+      "title": "Online Safety Act 2018 (Act No. 8 of 2018)",
+      "officialTitle": "Online Safety Act 2018 (Act No. 8 of 2018)",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-05-18",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · awareness",
+      "sourceUrl": "https://www.parliament.gov.fj/wp-content/uploads/2018/05/Act-8-Online-Safety.pdf",
+      "summary": "The Fijian law establishing the Online Safety Commission to promote online safety and deter harmful electronic communications such as cyberbullying, cyber stalking and internet trolling. The Commission runs awareness and education programmes, receives complaints from individuals affected by electronic communications that cause or are intended to cause serious emotional distress, investigates them and may request the removal of content and, if it is not removed, apply to the High Court. The court may order content to be taken down or corrected or the conduct to cease, including by online content hosts. Posting an electronic communication with intent to cause harm and posting, or threatening to post, an intimate visual recording without consent are offences, punishable by fines of up to $20,000 or imprisonment of up to five years for individuals and by higher fines for bodies corporate (sections 24 and 25).",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bf52cf9a-b983-444e-9ca2-1ca6d2b4fe28",
+      "catalogSlug": "fj-online-safety-act-2018",
+      "catalogUpdatedAt": "2026-12-24"
+    },
+    {
       "id": "CYBERLAW-NL-UITVOERINGSWET-AVG-2018",
       "jurisdiction": "Netherlands",
       "regulator": "Staten-Generaal (States General of the Netherlands)",
@@ -39436,6 +39648,32 @@
       "catalogUpdatedAt": "2026-12-23"
     },
     {
+      "id": "CYBERLAW-WS-CRIMES-ACT-2013",
+      "jurisdiction": "Samoa",
+      "regulator": "Legislative Assembly of Samoa",
+      "title": "Crimes Act 2013 – Part 18, electronic systems (Samoa)",
+      "officialTitle": "Crimes Act 2013",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2013-04-05",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://www.ag.gov.ws/wp-content/uploads/2024/02/Crimes-Act-2013.pdf",
+      "summary": "It is Samoa's criminal code, which replaced the Crimes Ordinance 1961; in the absence of a dedicated cybercrime law, computer offences are in Part 18 on electronic systems. Part 18 punishes with up to 7 years' imprisonment unauthorised or dishonest access to and illegal remaining in an electronic system, illegal interception, damaging electronic data, illegal acquisition of protected data, system interference, including with critical infrastructure systems, devices and software for committing these offences, identity fraud and computer-related fraud, and forgery of electronic data. It also punishes deceptive spam to more than 1,000 recipients, solicitation of children through information and communication technology and harassment by means of electronic communication; section 82 punishes producing, distributing and possessing child sexual abuse material, including through electronic systems. The Act contains no specific investigative powers for electronic evidence.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "15bab48b-5116-479a-9231-67c71a5896e0",
+      "catalogSlug": "ws-crimes-act-2013",
+      "catalogUpdatedAt": "2026-12-24"
+    },
+    {
       "id": "CYBERLAW-US-EO-13636-CRITICAL-INFRASTRUCTURE-CYBERSECURITY-2013",
       "jurisdiction": "United States · Federal",
       "regulator": "President of the United States",
@@ -41518,6 +41756,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-WS-ELECTRONIC-TRANSACTIONS-ACT-2008",
+      "jurisdiction": "Samoa",
+      "regulator": "Legislative Assembly of Samoa",
+      "title": "Electronic Transactions Act 2008",
+      "officialTitle": "Electronic Transactions Act 2008",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2008-05-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · financial sector",
+      "sourceUrl": "https://www.ag.gov.ws/wp-content/uploads/2024/02/Electronic-Transactions-Act-2008.pdf",
+      "summary": "It is Samoa's law giving legal effect to electronic records, contracts and signatures. It provides that information is not denied legal effect because it is in electronic form and that requirements for writing, signature or seal, original form and retention are met by electronic records that are accessible, reliable and intact; an electronic signature is presumed reliable if it is linked only to the signatory, is under the signatory's control and any later alteration is detectable. It governs contract formation, attribution of records, acknowledgement of receipt, the time and place of dispatch and receipt, and the admissibility of electronic records as evidence. No one is required to use electronic records without their consent; wills, transfers of real property and matters requiring a deed are excluded.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "877e8263-6ab0-44ae-931b-269aa3793278",
+      "catalogSlug": "ws-electronic-transactions-act-2008",
+      "catalogUpdatedAt": "2026-12-24"
+    },
+    {
       "id": "CYBERLAW-US-OKLAHOMA-DATA-BREACH-NOTIFICATION-2008",
       "jurisdiction": "United States · Oklahoma",
       "regulator": "Oklahoma Legislature",
@@ -42586,6 +42850,32 @@
       "catalogRecordId": "2fa72c5e-777d-4110-b767-9172f53116ea",
       "catalogSlug": "us-louisiana-data-breach-notification-2005",
       "catalogUpdatedAt": "2026-12-02"
+    },
+    {
+      "id": "CYBERLAW-WS-TELECOMMUNICATIONS-ACT-2005",
+      "jurisdiction": "Samoa",
+      "regulator": "Legislative Assembly of Samoa",
+      "title": "Telecommunications Act 2005",
+      "officialTitle": "Telecommunications Act 2005",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2005-06-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · telecommunications · data protection · cybercrime",
+      "sourceUrl": "https://www.ag.gov.ws/wp-content/uploads/2024/02/Telecommunications-Act-2005.pdf",
+      "summary": "It is Samoa's framework law on telecommunications, which entrusts regulation of the sector to the Office of the Regulator. It governs licensing, universal access, radio spectrum, competition, interconnection, tariffs, numbering and customer rights. Service providers must keep customer information and communications confidential, may not intercept or alter them except as the law allows, and must protect them with security safeguards appropriate to their sensitivity (ss. 48-50); they must also comply with requests of the Attorney General for national security and law enforcement and with directions of the authorities in a public disaster or state of emergency (ss. 69-70). Section 74 punishes accessing networks by infringing security measures, interception, damaging data, disrupting networks, devices and access codes for committing these offences, and harassment over networks; companies face fines of up to 10,000 penalty units.",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d7831cd7-11e4-4dcd-a1b7-4338fb000cb3",
+      "catalogSlug": "ws-telecommunications-act-2005",
+      "catalogUpdatedAt": "2026-12-24"
     },
     {
       "id": "CYBERLAW-US-DELAWARE-DATA-BREACH-NOTIFICATION-2005",
@@ -48796,10 +49086,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-23",
-    "lastChecked": "2026-12-24",
+    "catalogUpdatedAt": "2026-12-24",
+    "lastChecked": "2026-12-25",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-23"
+    "standardsUpdatedAt": "2026-12-24"
   }
 }
