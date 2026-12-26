@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-25",
+  "lastChecked": "2026-12-26",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -5821,7 +5821,7 @@
       "status": "Enacted",
       "publicationDate": "",
       "adoptedDate": "2026-07-21",
-      "effectiveDate": "",
+      "effectiveDate": "2027-07-21",
       "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · certification · supply chain",
       "sourceUrl": "https://insa.gov.et/pdf/critical-infrastructure-cybersecurity-proclamation-no-14262026-1786083598",
       "summary": "The proclamation sets up the cyber protection framework for Ethiopia's public and private critical infrastructure whose compromise would significantly harm national security or national interests. It lists twelve critical sectors (including ICT, finance, transport, health, water and energy, and government services) and gives the Information Network Security Administration (INSA) the power to designate individual infrastructures, issue mandatory cybersecurity frameworks and carry out audits and inspections with certification. Owners must assess risks, secure their supply chain, obtain security clearance for new ICT systems before integration and notify cyber incidents to the National Computer Emergency Response Center within 48 hours. It creates a Critical Infrastructure Cyber Security Fund and a licensing regime for cybersecurity product and service providers. Failure to notify is fined 1.5 to 2 million birr and, when intentional, punished with up to one year of simple imprisonment, rising to seven to ten years if the service is disrupted or damaged.",
@@ -5833,12 +5833,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-26",
+          "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "207bc9c3-64fe-4ece-84e9-92e8f65a7029",
       "catalogSlug": "et-critical-infrastructure-cybersecurity-proclamation-2026",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-25",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -10914,6 +10918,58 @@
       "catalogSlug": "to-privacy-act-2025",
       "catalogUpdatedAt": "2026-12-24",
       "titleTranslationSource": ""
+    },
+    {
+      "id": "CYBERLAW-MZ-DECRETO-72-2025-REGULAMENTO-COMPUTACAO-EM-NUVEM",
+      "jurisdiction": "Mozambique",
+      "regulator": "Conselho de Ministros de Moçambique",
+      "title": "Cloud Computing Regulations (Mozambique, 2025)",
+      "officialTitle": "Decreto n.º 72/2025, de 31 de Dezembro – Aprova o Regulamento de Computação em Nuvem",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-12-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cloud · incident reporting · incident response · cryptography · financial sector",
+      "sourceUrl": "https://intic.gov.mz/wp-content/uploads/2026/02/TG_Regulamento-de-Centro-de-Computacao-em-Nuvem_Dec-72_2025_.pdf",
+      "summary": "The Decree, adopted under Article 74 of Law No. 3/2017 on Electronic Transactions, approves the regulations governing the registration, licensing and supervision of cloud computing service providers active in Mozambique, whether or not established there, entrusted to the information and communication technology regulatory authority (Arts. 2 and 4). Classified information may only be processed in private clouds with express authorisation, which is also required to transfer it abroad (Art. 10). Providers are classified into advanced, standard and basic categories according to the sensitivity of the data they may process; data of persons operating in the financial sector may only be processed in advanced or standard services (Art. 12). The regulations set security requirements: penetration testing at least once a year, regular security and risk reports and an incident response plan providing for timely notification of those affected and of the authority, encryption of data in transit and at rest, multi-factor authentication, least privilege and access logs (Arts. 15-18), network protection against malicious activity (Art. 19), backups, recovery plans and 24/7 technical support for the advanced and standard categories. Providers must immediately inform the authority and affected users when they activate disaster recovery plans because an incident affects the continuity of critical services or the integrity, availability or confidentiality of data (Art. 20(5)). Breaches are contraventions punishable by fines of up to 150 public-service minimum wages for legal persons (Art. 40).",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bf6762d6-e7b1-4229-b91c-84f65bc00c0f",
+      "catalogSlug": "mz-decreto-72-2025-regulamento-computacao-em-nuvem",
+      "catalogUpdatedAt": "2026-12-25"
+    },
+    {
+      "id": "CYBERLAW-MZ-DECRETO-71-2025-REGULAMENTO-CENTROS-DE-DADOS",
+      "jurisdiction": "Mozambique",
+      "regulator": "Conselho de Ministros de Moçambique",
+      "title": "Data Centre Regulations (Mozambique, 2025)",
+      "officialTitle": "Decreto n.º 71/2025, de 31 de Dezembro – Aprova o Regulamento de Centros de Dados",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-12-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · cloud · incident reporting · incident response · telecommunications",
+      "sourceUrl": "https://intic.gov.mz/wp-content/uploads/2026/02/TG_Regulamento-de-Centro-de-Dados_Dec-71_2025_.pdf",
+      "summary": "The Decree, adopted under Article 74 of Law No. 3/2017 on Electronic Transactions, approves the regulations on the registration, licensing and operation of data centres and their operators in Mozambique, under the supervision of the information and communication technology regulatory authority, which issues technical instructions on security and operation. Data centres must have physical protections, video surveillance with recordings kept for at least 90 days, access control with multi-factor authentication for critical areas, an incident management system with response plans, drills and communication of breaches to the authority and users, redundancy for service continuity and cybersecurity measures such as network segmentation (Art. 14). The regulations classify data centres into availability categories (from 99.671% to 99.995%) and identify essential services in eleven sectors, including public administration, security, defence, water, health, energy, electronic communications, transport and finance (Art. 21). Operators of essential services must have primary data centres in Mozambique with replicas, use data centres of the advanced or standard category and obtain authorisation for secondary data centres abroad (Art. 22); data centre operators serving them must report to them and to the authority, within 24 hours, incidents affecting the regular provision of the contracted services (Art. 24). Breaches are contraventions punishable by fines of up to 150 minimum wages for legal persons (Art. 51).",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "20c86bff-b2c7-44bc-babe-8f2567ea2cdb",
+      "catalogSlug": "mz-decreto-71-2025-regulamento-centros-de-dados",
+      "catalogUpdatedAt": "2026-12-25"
     },
     {
       "id": "CYBERLAW-DJ-LOI-195-AN-25-AUTORITE-NATIONALE-CYBERSECURITE",
@@ -26918,6 +26974,32 @@
       "catalogUpdatedAt": "2026-12-09"
     },
     {
+      "id": "CYBERLAW-SZ-ELECTRONIC-COMMUNICATIONS-TRANSACTIONS-ACT-2022",
+      "jurisdiction": "Eswatini",
+      "regulator": "Parliament of Eswatini",
+      "title": "Electronic Communications and Transactions Act 2022",
+      "officialTitle": "The Electronic Communications and Transactions Act, 2022 (Act No. 3 of 2022)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "Enacted",
+      "publicationDate": "",
+      "adoptedDate": "2022-02-23",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · telecommunications",
+      "sourceUrl": "https://esccom.org.sz/wp-content/uploads/2026/02/ELECTRONIC-COMMUNICATIONS-TRANSACTIONS-ACT.pdf",
+      "summary": "Eswatini's Act regulates electronic transactions, electronic communications and the use of e-government services. It recognises the legal effect of electronic communications, writing and electronic signatures, which must follow the Electronic Records (Secure Electronic Signature) Regulations, 2016 (sections 5-7), and governs contract formation, dispatch and receipt of messages, automated transactions and the retention and production of records (sections 8-21). Providers of cryptography services and products must be recorded in the register kept by the Eswatini Communications Commission before operating, where the service is provided from Eswatini or to persons and businesses there (sections 22-24). Public bodies may accept and issue documents in electronic form (sections 25-27). The consumer protection part sets the information online suppliers must give, a cooling-off period and an opt-in requirement for unsolicited commercial communications (sections 28-35). Mere conduit, caching, hosting and information location service providers are not liable for third-party content under the Act's conditions, must act on take-down notifications and have no general obligation to monitor (sections 36-44). Offences by bodies corporate make directors and officers liable to a fine of up to 100,000 emalangeni, imprisonment of up to five years, or both (section 45).",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "83ecdafd-85cd-4487-80d6-515c8e91288b",
+      "catalogSlug": "sz-electronic-communications-transactions-act-2022",
+      "catalogUpdatedAt": "2026-12-25"
+    },
+    {
       "id": "CYBERLAW-SV-NRP-32-CIBERSEGURIDAD-CANALES-DIGITALES-2022",
       "jurisdiction": "El Salvador",
       "regulator": "Banco Central de Reserva de El Salvador, Comité de Normas (Standards Committee of the Central Reserve Bank)",
@@ -27728,7 +27810,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "4a235d30-4115-5b44-b15d-723d0308fd46",
       "catalogSlug": "mu-cybersecurity-cybercrime-act-2021",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-25",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -34596,6 +34678,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-MR-LOI-2018-022-TRANSACTIONS-ELECTRONIQUES",
+      "jurisdiction": "Mauritania",
+      "regulator": "Assemblée nationale de Mauritanie",
+      "title": "Law 2018-022 – Electronic transactions",
+      "officialTitle": "Loi n° 2018-022 du 12 juin 2018 portant sur les transactions électroniques",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-06-12",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · certification · cryptography",
+      "sourceUrl": "https://msgg.gov.mr/JO/2018/mauritanie-jo-2018-1417.pdf",
+      "summary": "Mauritania's law organises electronic transactions and services provided by electronic means, including the digitisation of administrative procedures; legal representation and notarial activities are excluded, and the rules on personal data protection and the special regimes for credit institutions are unaffected (Arts. 2-3). It recognises electronic writing as equivalent to paper and regulates electronic exchanges between users and administrations (Arts. 4-24). Access and hosting providers are not liable for content unless aware of its unlawfulness, must keep for a period set by decree, after consulting the Personal Data Protection Authority, the data identifying anyone who contributed to creating content, are bound by professional secrecy, which cannot be invoked against the judicial authority, and are fined 500,000 to 50 million ouguiya per infringement if they breach these duties (Arts. 25-36). The law then regulates online service publishers, electronic commerce, electronic advertising and direct marketing, which requires prior consent, and contracts concluded by electronic means, with a right of withdrawal (Arts. 37-75). A secure electronic signature, created with a secure signature-creation device under the signatory's sole control and based on a qualified certificate, has the same value as a handwritten signature (Art. 84). A Certification Authority, to be set up by regulation, defines national certification policy, accredits and supervises qualified providers and authorises the provision of certification services; providers must apply security procedures and use systems that ensure the technical and cryptographic security of their functions, and the Authority may stop activities that threaten national defence or State security (Arts. 90-101).",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "100b2c64-8b13-4a12-902c-47020083e4cf",
+      "catalogSlug": "mr-loi-2018-022-transactions-electroniques",
+      "catalogUpdatedAt": "2026-12-25"
+    },
+    {
       "id": "CYBERLAW-DZ-LOI-18-07-PROTECTION-DONNEES-PERSONNELLES",
       "jurisdiction": "Algeria",
       "regulator": "Parlement algérien",
@@ -36120,7 +36228,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "3b78d944-b7d8-4abf-84e8-2604dd839dbd",
       "catalogSlug": "mr-loi-2017-020-protection-donnees",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-25",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -36268,6 +36376,32 @@
       "catalogRecordId": "634f8d57-9598-4327-99eb-1c08099cdbf9",
       "catalogSlug": "ba-krivicni-zakonik-republike-srpske-2017",
       "catalogUpdatedAt": "2026-12-11"
+    },
+    {
+      "id": "CYBERLAW-RW-LAW-26-2017-NATIONAL-CYBER-SECURITY-AUTHORITY",
+      "jurisdiction": "Rwanda",
+      "regulator": "Parliament of Rwanda",
+      "title": "Law 26/2017 on the National Cyber Security Authority (Rwanda)",
+      "officialTitle": "Law No 26/2017 of 31/05/2017 establishing the National Cyber Security Authority and determining its mission, organisation and functioning",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2017-05-31",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · cyber defence · awareness · skills",
+      "sourceUrl": "https://cyber.gov.rw/fileadmin/Cyber/Documents/Law_establishing_the_%5FNCSA%5F_1_.pdf",
+      "summary": "The Law establishes the National Cyber Security Authority (NCSA), a public body with administrative and financial autonomy, whose mission is to build national cybersecurity capabilities and protect the integrity and security of information systems. The NCSA advises the President of the Republic and public and private institutions on strategies to defend Rwanda's interests in cyberspace, conducts cyber intelligence on national security threats, coordinates and implements the national ICT security policy and strategy, prevents attacks on critical information infrastructure, promotes education, research and industry and raises awareness in society (Art. 9). It has the power to set guidelines and standards for cyberspace protection and ICT security within public and private institutions, to audit critical information infrastructure, cyber systems and networks where necessary to preserve national security and the public interest, to investigate cyber threats and collaborate in fighting cybercrime, to conduct cybersecurity operations and to put in place mechanisms for sharing information on cyber threats and attacks (Art. 10). Critical information infrastructure is determined by Presidential Order (Art. 11).",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f7b4958f-999d-44cc-a179-8b324115e357",
+      "catalogSlug": "rw-law-26-2017-national-cyber-security-authority",
+      "catalogUpdatedAt": "2026-12-25"
     },
     {
       "id": "CYBERSTANDARD-SAMA-CYBER-SECURITY-FRAMEWORK-2017",
@@ -36620,6 +36754,32 @@
       "catalogSlug": "cv-lei-8-ix-2017-cibercrime",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-MZ-LEI-3-2017-TRANSACCOES-ELECTRONICAS",
+      "jurisdiction": "Mozambique",
+      "regulator": "Assembleia da República de Moçambique",
+      "title": "Law 3/2017 – Electronic Transactions (Mozambique)",
+      "officialTitle": "Lei n.º 3/2017, de 9 de Janeiro – Lei de Transacções Electrónicas",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2017-01-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification · data protection · cybercrime · financial sector",
+      "sourceUrl": "https://intic.gov.mz/wp-content/uploads/2021/04/Lei-das-Transaccoes-Electronicas.pdf",
+      "summary": "It is the Mozambican law setting the principles, general rules and legal regime of electronic transactions, e-commerce and e-government, and it applies to natural and legal persons, public and private, that use information and communication technologies (Arts. 1-2). It entrusts the ICT regulatory authority with managing the \".mz\" domain (Arts. 5-12) and licensing intermediary service providers, which must keep communications confidential unless ordered otherwise by a reasoned judicial or administrative decision (Arts. 13-17). It recognises data messages and electronic contracts and governs electronic advertising and marketing; the Bank of Mozambique sets the security safeguards for electronic payment instruments (Art. 41). The same authority sets the foundations of the digital certification system based on public key cryptography, with a State root certification authority (Arts. 54-56); the use of cryptography is free, but the provision and import of certain cryptographic services require prior declaration (Art. 57). Data controllers must protect personal data against loss, unauthorised access, destruction or disclosure and designate a person responsible (Arts. 63-66). Illegal access, interception, data and system interference, misuse of devices, breach of electronic payment instrument security, obstruction of investigations and breach of data protection duties are contraventions punished by fines of up to 160 public-service minimum wages (Arts. 67-68).",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "77e146d8-f27c-447f-91af-6e9beaffc5bd",
+      "catalogSlug": "mz-lei-3-2017-transaccoes-electronicas",
+      "catalogUpdatedAt": "2026-12-25"
     },
     {
       "id": "CYBERLAW-AO-LEI-7-17-PROTECCAO-REDES-SISTEMAS-INFORMATICOS-2017",
@@ -37622,7 +37782,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "fb780361-9606-4034-81e8-2190b81fb716",
       "catalogSlug": "mr-loi-2016-007-cybercriminalite",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-25",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -42018,7 +42178,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a4f85763-6b81-4ee6-a668-f9fe3bad303f",
       "catalogSlug": "sn-loi-2008-11-cybercriminalite",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-25",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -47542,6 +47702,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-TZ-PDP-COLLECTION-PROCESSING-REGULATIONS-2023",
+      "jurisdiction": "Tanzania",
+      "regulator": "Minister responsible for communications and information technology",
+      "title": "Personal Data Collection and Processing Regulations 2023",
+      "officialTitle": "The Personal Data Protection (Personal Data Collection and Processing) Regulations, 2023 (GN. No. 449C of 2023)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · governance",
+      "sourceUrl": "https://pdpc.go.tz/documents/4/THE_PERSONAL_DATA_PROTECTION_PERSONAL_DATA_COLLECTION_AND_PROCESSING_REGULATIONS_2023.pdf",
+      "summary": "The regulations, made under section 64 of the Personal Data Protection Act, 2022, govern the registration of data controllers and processors with the Personal Data Protection Commission (PDPC). They cover application, verification, renewal, a public register and cancellation (regulations 4-14), the procedures by which data subjects exercise their rights to object, to rectification and erasure and not to be subject to automated decisions (regulations 15-19), and the application for permission to transfer data abroad (regulations 20-22). They set out the obligations of controllers and processors: data protection by design and by default and implementation of the principles of lawfulness, purpose, security, proportionality, accuracy and storage limitation (regulations 23-31). On security, they require information security policies and procedures, risk assessment, processing robust to incidents and cyber-attacks, access limited to authorised staff, protection of transfers and storage, backups and logs, audit trails and event monitoring, separate protection of sensitive data, procedures to detect, handle and report personal data breaches and regular testing of software for vulnerabilities (regulation 27). The data protection officer submits quarterly compliance reports to the Commission (regulation 32), and processing likely to affect data subjects' rights requires a prior impact assessment (regulations 33-34). Contraventions are offences punishable as provided in the Act (regulation 35).",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e6889817-fe1a-480a-9572-6acaca8335f7",
+      "catalogSlug": "tz-pdp-collection-processing-regulations-2023",
+      "catalogUpdatedAt": "2026-12-25"
+    },
+    {
       "id": "CYBERLAW-TW-DEEPSEEK-BAN-GOVERNMENT-AGENCIES-2025",
       "jurisdiction": "Taiwan",
       "regulator": "Ministry of Digital Affairs (moda) and Executive Yuan",
@@ -48450,6 +48636,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-ET-IT-PRODUCTS-SECURITY-CLEARANCE-PROCLAMATION-1310-2023",
+      "jurisdiction": "Ethiopia",
+      "regulator": "House of Peoples' Representatives of the Federal Democratic Republic of Ethiopia",
+      "title": "Proclamation 1310/2023 – IT products",
+      "officialTitle": "Information Technology Products Security Clearance and Control Proclamation No. 1310/2023",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · supply chain · certification · governance",
+      "sourceUrl": "https://insa.gov.et/pdf/information-technology-products-security-clearance-and-control-proclamation-13102023-1785135606",
+      "summary": "The proclamation gives the Information Network Security Administration (INSA) control over information technology products that may threaten information security, meaning any technology device, design, algorithm, method, service or application that can infiltrate, disrupt, intercept, destroy, mislead, distort, steal or falsify electronic data or signals (Art. 2). INSA, together with the National Intelligence and Security Service, identifies prohibited and restricted products by directive, revises the list annually, may add new products and publishes the lists on its website (Art. 4). Importing, exporting, manufacturing, selling, possessing, promoting or using prohibited products is banned, save for permits for education and research; restricted products require an INSA security clearance permit (pre-import, import, export, manufacturing and sale), renewed annually (Arts. 5-9). The permit holder may use the product only for its permitted purpose and must notify INSA within 8 hours of recognising that the product is damaged, lost, stolen or otherwise out of its control (Art. 10(5)). INSA controls products at customs checkpoints, designates inspectors who may search with a court order or, where there is an imminent risk, without one, notifying the court within 48 hours (Art. 16), and forfeits products used illegally (Art. 18). Using prohibited products, or restricted products without a permit, is punished by rigorous imprisonment of three to five years and a fine of 50,000 to 100,000 birr, rising to ten years and 500,000 birr where committed with large quantities or in an organised manner (Art. 19).",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "2daf9529-f2b7-4e3a-aa24-4d833d321a7b",
+      "catalogSlug": "et-it-products-security-clearance-proclamation-1310-2023",
+      "catalogUpdatedAt": "2026-12-25"
+    },
+    {
       "id": "CYBERLAW-DE-BNETZA-IT-SICHERHEITSKATALOG-NETZE-2015",
       "jurisdiction": "Germany",
       "regulator": "Bundesnetzagentur",
@@ -49086,10 +49298,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-24",
-    "lastChecked": "2026-12-25",
+    "catalogUpdatedAt": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-24"
+    "standardsUpdatedAt": "2026-12-25"
   }
 }
