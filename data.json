@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-26",
+  "lastChecked": "2026-12-27",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -8944,6 +8944,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-KZ-ARDFM-RESOLUTION-53-INFORMATION-SECURITY-REQUIREMENTS-2026",
+      "jurisdiction": "Kazakhstan",
+      "regulator": "Агентство Республики Казахстан по регулированию и развитию финансового рынка",
+      "title": "ARDFM 53/2026 – Information security of banks and finance",
+      "officialTitle": "Об утверждении Требований к обеспечению информационной безопасности в финансовой сфере, в том числе кибербезопасности банков, филиалов банков-нерезидентов Республики Казахстан и организаций, осуществляющих отдельные виды банковских операций",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-04-03",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · governance · cryptography",
+      "sourceUrl": "https://adilet.zan.kz/rus/docs/V2600038336",
+      "summary": "The resolution of the Agency for Regulation and Development of the Financial Market sets information security and cybersecurity requirements for banks, branches of non-resident banks and organisations performing certain banking operations in Kazakhstan, and from 2026 replaces the 2018 National Bank requirements. The chief executive must set up an information security management system, with a dedicated unit. The requirements cover classification of information assets, access control, security of digital infrastructure, cryptography, third-party access, internal checks and management processes, including anti-virus, vulnerability scanning, training and remote-service software (Chapters 3-10). Every year, by 10 January, the organisation reports to the Agency on the state of the system (para. 28); the Agency assesses compliance at least every three years (para. 31) and the organisation has an external review against ISO/IEC 27001 carried out at least every three years (para. 32).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "5c8b77eb-d64d-48ea-8635-787fd17f6891",
+      "catalogSlug": "kz-ardfm-resolution-53-information-security-requirements-2026",
+      "catalogUpdatedAt": "2026-12-26"
+    },
+    {
       "id": "CN-AI-ETHICS-REVIEW-GUIDELINE-2026",
       "jurisdiction": "China",
       "regulator": "Ministry of Industry and Information Technology and nine other government departments",
@@ -10387,6 +10413,32 @@
           "change": "Added from the official Ministry of National Education announcement of the roadmap launch."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-KZ-DIGITAL-CODE-255-VIII-2026",
+      "jurisdiction": "Kazakhstan",
+      "regulator": "Парламент Республики Казахстан",
+      "title": "Digital Code 255-VIII",
+      "officialTitle": "Цифровой кодекс Республики Казахстан",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-01-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · critical infrastructure · public administration · governance · cryptography",
+      "sourceUrl": "https://adilet.zan.kz/rus/docs/K2600000255",
+      "summary": "The Digital Code governs the relations that arise in the digital environment in Kazakhstan when digital data and digital objects are created, circulated, stored, transmitted and used (Art. 1). It defines data, digital objects, systems, platforms and data centres, and the regime of critical digital objects, whose private owners must meet cybersecurity requirements and, where the law requires, undergo an audit (Art. 33). It governs digital identification and authentication, including biometrics (Arts. 44-48), the electronic digital signature, certification centres and recognition of foreign signatures (Arts. 49-61), electronic documents and smart contracts (Arts. 62-67) and the architecture of \"digital government\" (Arts. 68-92). Chapter 17 defines cybersecurity as the protection of the confidentiality, integrity and availability of digital objects and refers to the Law on Cybersecurity and the unified requirements for the measures (Arts. 97-99).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "5b0e7112-d777-4b25-b09d-373597697dc2",
+      "catalogSlug": "kz-digital-code-255-viii-2026",
+      "catalogUpdatedAt": "2026-12-26"
     },
     {
       "id": "CYBERLAW-DZ-DECRET-26-07-STRUCTURE-SECURITE-SYSTEMES-INFORMATION-2026",
@@ -11999,6 +12051,32 @@
       ]
     },
     {
+      "id": "CYBERLAW-KZ-LAW-230-VIII-ARTIFICIAL-INTELLIGENCE-2025",
+      "jurisdiction": "Kazakhstan",
+      "regulator": "Парламент Республики Казахстан",
+      "title": "Law 230-VIII on artificial intelligence",
+      "officialTitle": "Закон Республики Казахстан «Об искусственном интеллекте»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-11-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · artificial intelligence · critical infrastructure · data protection",
+      "sourceUrl": "https://adilet.zan.kz/rus/docs/Z2500000230",
+      "summary": "The Law governs the development, placing and use of artificial intelligence systems in Kazakhstan, classified by degree of risk (minimal, medium, high) and of autonomy (Art. 17). Its link with cybersecurity is explicit: high-risk systems classified as critical digital objects, or intended to form state digital resources, are treated as state systems for cybersecurity requirements (Art. 17(1)); owners and holders must ensure the security and reliability of systems, including protection against unauthorised access and failures (Art. 15(2)(2)). The Law sets principles of safety and protection (Art. 11) and of data protection, with measures against unauthorised third-party access to personal data (Art. 10), requires risk management for high-risk systems, updated at least once a year (Art. 18), bans certain practices such as manipulating behaviour and exploiting people's vulnerabilities (Art. 17(3)), and provides for lists of trusted high-risk systems and audits (Arts. 19-20) and machine-readable marking of synthetic content (Art. 21).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "0f8ebf5c-97d5-49a0-ae25-ac2fa4cd4614",
+      "catalogSlug": "kz-law-230-viii-artificial-intelligence-2025",
+      "catalogUpdatedAt": "2026-12-26"
+    },
+    {
       "id": "CYBERLAW-IT-ACN-CIRCOLARE-DIVERSIFICAZIONE-2025",
       "jurisdiction": "Italy",
       "regulator": "National Cybersecurity Agency (ACN) – Director General",
@@ -13422,6 +13500,32 @@
       "catalogRecordId": "499a6bbe-7433-43fd-ac74-fe07bb56a51a",
       "catalogSlug": "uz-markaziy-bank-3669-axborot-xavfsizligi-2025",
       "catalogUpdatedAt": "2026-12-17"
+    },
+    {
+      "id": "CYBERLAW-MA-ARRETE-3-17-25-REFERENTIEL-CLOUD-2025",
+      "jurisdiction": "Morocco",
+      "regulator": "Chef du gouvernement",
+      "title": "Order 3-17-25 – Cloud provider qualification requirements",
+      "officialTitle": "Arrêté du Chef du gouvernement n° 3-17-25 du 7 safar 1447 (1er août 2025) fixant le référentiel des exigences de qualification des prestataires de services Cloud",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-08-01",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cloud · critical infrastructure · certification · supply chain",
+      "sourceUrl": "https://www.dgssi.gov.ma/fr/textes-legislatifs-et-reglementaires/arrete-du-chef-du-gouvernement-ndeg-3-17-25-du-7-safar-1447/",
+      "summary": "Moroccan order which, implementing Article 4 of Decree No. 2-24-921, sets out in an annex the framework of requirements a cloud service provider must meet to be qualified by the DGSSI and serve entities and critical infrastructures with sensitive systems or data. The framework describes the four-stage qualification process and security requirements in fifteen areas: security policy and risk management, organisation, human resources, asset management, access and identity control, cryptography, physical security, operations, communications, development and maintenance, third-party relations, incident management, business continuity, compliance, and the service agreement and data location. The provider must inform clients of security incidents immediately and notify them to the competent authorities under the rules in force; for level 2, sensitive data must be stored and processed in Morocco, the service must be administered from Moroccan territory and the private encryption keys must be known only to the client.",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a3255051-b184-417c-8b2a-3548c3bba5d3",
+      "catalogSlug": "ma-arrete-3-17-25-referentiel-cloud-2025",
+      "catalogUpdatedAt": "2026-12-26"
     },
     {
       "id": "TZ-DRAFT-NAI-STRATEGY-2025",
@@ -15745,6 +15849,32 @@
           "change": "Added after verification against the official source (Cyberspace Administration of China, www.cac.gov.cn)."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-NG-NDPC-GAID-2025",
+      "jurisdiction": "Nigeria",
+      "regulator": "Nigeria Data Protection Commission (NDPC)",
+      "title": "GAID 2025 – Implementing the Data Protection Act (Nigeria)",
+      "officialTitle": "Nigeria Data Protection Act (NDP Act) 2023 General Application and Implementation Directive (GAID) 2025",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Directive",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-03-20",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting · governance",
+      "sourceUrl": "https://ndpc.gov.ng/wp-content/uploads/2025/07/NDP-ACT-GAID-2025-MARCH-20TH.pdf",
+      "summary": "It is the directive in which the Nigeria Data Protection Commission explains how to apply the Nigeria Data Protection Act 2023 and sets practical obligations for data controllers and processors. It covers the territorial scope of the Act, the designation and registration of entities of major importance, the annual Compliance Audit Returns, the data protection officer, lawful bases and consent, impact assessments, cross-border transfers and emerging technologies. On security it requires a schedule for monitoring, evaluating and maintaining data security systems (training, software updates, vulnerability tests, authentication checks, encryption reviews), vetted by a certified information security officer (Art. 29). It details breach notification: 72 hours to the Commission, immediate communication to data subjects and immediate information to all relevant authorities where it may help contain breaches on a national scale (Art. 33).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "afa75a0e-e04a-472b-ae3c-6b208d368d12",
+      "catalogSlug": "ng-ndpc-gaid-2025",
+      "catalogUpdatedAt": "2026-12-26"
     },
     {
       "id": "CYBERLAW-MX-LGPDPPSO-2025",
@@ -21515,6 +21645,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-KE-CMCA-CII-REGULATIONS-2024",
+      "jurisdiction": "Kenya",
+      "regulator": "Cabinet Secretary for Interior and National Administration",
+      "title": "L.N. 44/2024 – Critical information infrastructure (Kenya)",
+      "officialTitle": "The Computer Misuse and Cybercrimes (Critical Information Infrastructure and Cybercrime Management) Regulations, 2024",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-02-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · incident reporting · incident response · governance · cybercrime",
+      "sourceUrl": "https://nc4.go.ke/api/v1/media/4a866f5e-bb98-5a08-835f-ae9a00b7885e",
+      "summary": "It is the implementing regulation of the Computer Misuse and Cybercrimes Act, 2018 that organises the protection of critical information infrastructure and the management of cybercrime in Kenya. It covers the duties of the NC4 coordination committee, the national, sector and operator cybersecurity operations centres, the designation and register of critical infrastructure in 16 sectors, owners' obligations (security measures, a chief information security officer, CISO, annual risk assessment, cybersecurity audits, keeping critical information in Kenya unless authorised), the national public key infrastructure and reporting. Owners of critical information infrastructure must report every cybersecurity incident to the sector cybersecurity operations centre within 24 hours of becoming aware of it (reg. 65).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "897a05f7-d719-4dc2-9e3a-ba5232ed9016",
+      "catalogSlug": "ke-cmca-cii-regulations-2024",
+      "catalogUpdatedAt": "2026-12-26"
+    },
+    {
       "id": "CYBERLAW-KW-CITRA-LAIHAT-HIMAYAT-KHUSUSIYAT-ALBAYANAT-2024",
       "jurisdiction": "Kuwait",
       "regulator": "الهيئة العامة للاتصالات وتقنية المعلومات",
@@ -25454,6 +25610,32 @@
       "catalogUpdatedAt": "2026-12-15"
     },
     {
+      "id": "CYBERLAW-MA-DECRET-2-22-687-SERVICES-CONFIANCE-2022",
+      "jurisdiction": "Morocco",
+      "regulator": "Chef du gouvernement",
+      "title": "Decree 2-22-687 – Implementing Law 43-20",
+      "officialTitle": "Décret n° 2-22-687 du 21 rabii II 1444 (16 novembre 2022) pris pour l'application de la loi n° 43-20 relative aux services de confiance pour les transactions électroniques",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-11-16",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification · incident reporting",
+      "sourceUrl": "https://www.dgssi.gov.ma/fr/textes-legislatifs-et-reglementaires/decret-ndeg-2-22-687-du-21-rabii-ii-1444-16-novembre-2022-pris/",
+      "summary": "Moroccan decree implementing Law No. 43-20 on trust services and designating the General Directorate of Information Systems Security (DGSSI) as the national trust services authority. It sets the content of qualified certificates for electronic signatures, electronic seals and website authentication, the rules for registered electronic delivery services and the procedures for conformity certificates of signature and seal creation devices, for the accreditation of qualified trust service providers and for the declaration of non-qualified providers. Security breaches and losses of integrity under Article 40 of the Law are notified in accordance with the cybersecurity incident management framework (Art. 19). It also governs the declaration and authorisation of cryptographic means and services and repeals Decree No. 2-08-518 of 2009 implementing Law No. 53-05 and four 2015 orders on cryptography and electronic certification.",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bed49026-d1a7-4a67-93ae-3439f4d193da",
+      "catalogSlug": "ma-decret-2-22-687-services-confiance-2022",
+      "catalogUpdatedAt": "2026-12-26"
+    },
+    {
       "id": "CYBERLAW-EU-PART-IS-AVIATION-INFORMATION-SECURITY-2023-203",
       "jurisdiction": "European Union",
       "regulator": "European Commission",
@@ -26402,6 +26584,32 @@
       "catalogRecordId": "44314c12-e4dd-4eba-adaa-e7dd27d31b27",
       "catalogSlug": "id-perpres-82-2022-pelindungan-infrastruktur-informasi-vital",
       "catalogUpdatedAt": "2026-12-08"
+    },
+    {
+      "id": "CYBERLAW-MA-BAM-DIRECTIVE-4-W-2022-CLOUD",
+      "jurisdiction": "Morocco",
+      "regulator": "Bank Al-Maghrib",
+      "title": "BAM Directive 4/W/2022 – Cloud outsourcing",
+      "officialTitle": "Directive n° 4/W/2022 du 19 mai 2022 fixant les règles minimales en matière d'externalisation vers le cloud par les établissements de crédit",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Directive",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-05-19",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · cloud · supply chain",
+      "sourceUrl": "https://www.bkam.ma/Supervision-bancaire/Recueil-des-textes-legislatifs-et-reglementaires",
+      "summary": "Directive of the Wali of Bank Al-Maghrib setting the minimum rules credit institutions must follow when they outsource functions or data to cloud service providers. The board approves the outsourcing strategy and policy; the institution must have a formal cloud risk management and data classification framework, analyse the risks before any outsourcing, check the provider's guarantees and control chain outsourcing. Any plan to outsource significant functions to the cloud requires the prior approval of Bank Al-Maghrib (Art. 12). The contract must provide, among other things, for the provider to report any security flaw affecting the services within deadlines set according to severity, for audit rights for the institution and Bank Al-Maghrib, and for reversibility; outsourced services must undergo penetration testing, with the results sent to the central bank, and the institution keeps a register of outsourced functions.",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d1a3daf0-5b7b-4308-a220-cfde34e195e4",
+      "catalogSlug": "ma-bam-directive-4-w-2022-cloud",
+      "catalogUpdatedAt": "2026-12-26"
     },
     {
       "id": "CYBERLAW-US-ED-22-03-VMWARE-2022",
@@ -29508,6 +29716,32 @@
       "catalogSlug": "zm-data-protection-act-2021",
       "catalogUpdatedAt": "2026-11-25",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-QA-AMIRI-DECISION-1-2021-NCSA",
+      "jurisdiction": "Qatar",
+      "regulator": "أمير دولة قطر",
+      "title": "Amiri Decision 1/2021 – Establishing the NCSA",
+      "officialTitle": "قرار أميري رقم (1) لسنة 2021 بإنشاء الوكالة الوطنية للأمن السيبراني",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-03-14",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident response · certification · data protection",
+      "sourceUrl": "https://almeezan.qa/legislations/16ffa013-351b-4a84-8b03-7752c25ce4f1",
+      "summary": "The Amiri Decision establishes the National Cyber Security Agency (NCSA), a legal person reporting to the Prime Minister, to protect and regulate national cybersecurity and the State's vital interests (Arts. 2-3). The Agency prepares and updates the national strategy, sets policies, standards, controls and risk management frameworks and monitors compliance, identifies and classifies critical sector organisations, prepares and implements the national incident response and recovery plan, oversees critical sector continuity plans, sets criteria for testing and approving critical infrastructure equipment and systems, carries out security tests, licenses cybersecurity service providers and implements the rules on personal data protection (Art. 3). All State bodies must cooperate with the Agency and apply its policies, decisions and circulars, while remaining responsible for protecting their own systems, networks and data (Art. 10). The Decision abolishes the 2016 National Information Security Committee and the Ministry of Interior's Electronic Security Centre, whose functions pass to the Agency (Arts. 13-14).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bd216b92-4e1c-415f-8394-cf2097f159e3",
+      "catalogSlug": "qa-amiri-decision-1-2021-ncsa",
+      "catalogUpdatedAt": "2026-12-26"
     },
     {
       "id": "CYBERLAW-US-FCC-COVERED-LIST-2021",
@@ -37958,6 +38192,32 @@
       "catalogUpdatedAt": "2026-11-16"
     },
     {
+      "id": "CYBERLAW-KZ-LAW-418-V-CYBERSECURITY-2015",
+      "jurisdiction": "Kazakhstan",
+      "regulator": "Парламент Республики Казахстан",
+      "title": "Law 418-V on cybersecurity",
+      "officialTitle": "Закон Республики Казахстан «О кибербезопасности»",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2015-11-24",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · critical infrastructure · incident reporting · incident response · public administration · certification",
+      "sourceUrl": "https://adilet.zan.kz/rus/docs/Z1500000418",
+      "summary": "The Law, enacted in 2015 as the Law on Informatization and turned in 2026 by Law No. 256-VIII into Kazakhstan's framework law on cybersecurity, governs the protection of digital objects throughout their life cycle. It defines critical digital objects (Art. 1(3)), including energy, gas, water, health, communications, banking and transport infrastructure, and the tasks of the Government, the authorised body, the State Technical Service, the National Cybersecurity Coordination Centre and sectoral centres (Arts. 6-14-1). Owners and holders of digital objects must ensure their cybersecurity (Arts. 16-17); those of critical objects must have their own or a contracted cybersecurity operations centre, alert the National Centre to incidents they detect, send backup copies to the national platform, train staff every year and, where they process secrets protected by law, carry out an annual cybersecurity audit (Art. 18). The Law also governs conformity testing, audits and attestation (Arts. 49-52), protection measures (Arts. 53-56-1), cybersecurity researchers (Art. 28-1) and state control (Arts. 60-1 to 60-5).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f51902d2-197e-41d3-8295-654c54a42656",
+      "catalogSlug": "kz-law-418-v-cybersecurity-2015",
+      "catalogUpdatedAt": "2026-12-26"
+    },
+    {
       "id": "CYBERLAW-SV-LEY-FIRMA-ELECTRONICA-2015",
       "jurisdiction": "El Salvador",
       "regulator": "Asamblea Legislativa de El Salvador",
@@ -38839,7 +39099,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "1620761e-2f28-5f81-af82-a9bd4a7c98d1",
       "catalogSlug": "qa-law-14-2014-cybercrime",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-26",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -38953,6 +39213,32 @@
       "catalogSlug": "mg-loi-2014-006-cybercriminalite",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
+    },
+    {
+      "id": "CYBERLAW-KZ-CRIMINAL-CODE-226-V-2014",
+      "jurisdiction": "Kazakhstan",
+      "regulator": "Парламент Республики Казахстан",
+      "title": "Criminal Code 226-V",
+      "officialTitle": "Уголовный кодекс Республики Казахстан",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-07-03",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure",
+      "sourceUrl": "https://adilet.zan.kz/rus/docs/K1400000226",
+      "summary": "Kazakhstan's Criminal Code, in force since 2015, devotes Chapter 7 to offences in the field of informatization and communications (Arts. 205-213). It punishes unlawful access to information on an electronic medium or to an information object (Art. 205), unlawful destruction or modification of information (Art. 206), disruption of the operation of an information object (Art. 207), unlawful copying or taking of information (Art. 208), coercion to hand over information (Art. 209), the creation, use and distribution of malicious programs (Art. 210), unlawful dissemination of restricted electronic information resources, including personal data (Art. 211), hosting services for internet resources pursuing unlawful aims (Art. 212) and unlawful alteration of mobile device identification codes and duplication of SIM cards (Art. 213). The same acts against critical ICT infrastructure objects carry heavier penalties. Fraud by deceiving a user of an information system or the internet is an aggravated form (Art. 190(2)(4)).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c9c6d3d3-3141-4f68-baf7-5be6626d3212",
+      "catalogSlug": "kz-criminal-code-226-v-2014",
+      "catalogUpdatedAt": "2026-12-26"
     },
     {
       "id": "CYBERLAW-KM-LOI-PROTECTION-DONNEES-PERSONNELLES-2014",
@@ -39778,7 +40064,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ea11aacb-9b56-5682-b85e-5aa4c2c2fe03",
       "catalogSlug": "kz-law-94-v-personal-data-2013",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-26",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -42182,6 +42468,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-MA-LOI-53-05-ECHANGE-ELECTRONIQUE-DONNEES-2007",
+      "jurisdiction": "Morocco",
+      "regulator": "Parlement du Royaume du Maroc",
+      "title": "Law 53-05 – Electronic exchange of legal data",
+      "officialTitle": "Loi n° 53-05 relative à l'échange électronique de données juridiques",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2007-11-30",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://www.dgssi.gov.ma/fr/textes-legislatifs-et-reglementaires/loi-ndeg-53-05-relative-lechange-electronique-de-donnees/",
+      "summary": "Moroccan law giving electronic documents and electronic signatures the same legal value as paper documents and handwritten signatures. Title I amends the Code of Obligations and Contracts: an act for which writing is required may be drawn up and kept in electronic form, a secure, time-stamped electronic signature has the same evidential force as a certified signature, and contracts concluded electronically are regulated. Title II governed secure electronic signatures, cryptography, the national accreditation and supervisory authority and electronic certification service providers, with criminal penalties; these parts were repealed by Law No. 43-20 on trust services.",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "77ea383b-4630-4953-8736-38a7c828bde4",
+      "catalogSlug": "ma-loi-53-05-echange-electronique-donnees-2007",
+      "catalogUpdatedAt": "2026-12-26"
+    },
+    {
       "id": "CYBERLAW-US-MASSACHUSETTS-DATA-BREACH-NOTIFICATION-2007",
       "jurisdiction": "United States · Massachusetts",
       "regulator": "General Court of the Commonwealth of Massachusetts",
@@ -43236,6 +43548,32 @@
       "catalogUpdatedAt": "2026-12-02"
     },
     {
+      "id": "CYBERLAW-EG-DECREE-109-2005-ELECTRONIC-SIGNATURE-REGULATIONS",
+      "jurisdiction": "Egypt",
+      "regulator": "Ministry of Communications and Information Technology",
+      "title": "Decree 109/2005 – Electronic signature regulations",
+      "officialTitle": "قرار وزير الاتصالات وتكنولوجيا المعلومات رقم 109 لسنة 2005 بإصدار اللائحة التنفيذية لقانون التوقيع الإلكتروني وإنشاء هيئة تنمية صناعة تكنولوجيا المعلومات",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2005-05-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification",
+      "sourceUrl": "https://itida.gov.eg/English/Documents/4.pdf",
+      "summary": "Egypt's executive regulations of Law No. 15 of 2004 on electronic signatures, setting the technical requirements for electronic signatures, writing and documents to have evidential force. They define the secure system for creating signature data, based on a public key infrastructure with root keys of at least 2048 bits, approved hardware security modules and the criteria of the technical annex (Art. 3), and the criteria for verifying the signature's exclusive link with the signer, the signer's exclusive control of the electronic medium and the detectability of alterations. ITIDA is the root certification authority: it issues the root keys of licensed providers, verifies signatures and certificates on request and provides technical expertise in disputes. The regulations also govern the requirements, guarantees and procedure for licensing electronic certificate providers, ITIDA inspections, the register of providers, the content of certificates and the recognition of foreign providers.",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "82791288-c931-487b-a17c-556484408773",
+      "catalogSlug": "eg-decree-109-2005-electronic-signature-regulations",
+      "catalogUpdatedAt": "2026-12-26"
+    },
+    {
       "id": "CYBERLAW-US-WASHINGTON-DATA-BREACH-NOTIFICATION-2005",
       "jurisdiction": "United States · Washington",
       "regulator": "Washington State Legislature",
@@ -43622,6 +43960,32 @@
       "catalogSlug": "tn-loi-organique-2004-63-donnees-personnelles",
       "catalogUpdatedAt": "2026-11-07",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-EG-LAW-15-2004-ELECTRONIC-SIGNATURE",
+      "jurisdiction": "Egypt",
+      "regulator": "Presidency of the Arab Republic of Egypt",
+      "title": "Law 15/2004 on electronic signature",
+      "officialTitle": "قانون رقم 15 لسنة 2004 بتنظيم التوقيع الإلكتروني وبإنشاء هيئة تنمية صناعة تكنولوجيا المعلومات",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2004-04-21",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography · certification · cybercrime",
+      "sourceUrl": "https://itida.gov.eg/English/Documents/2.pdf",
+      "summary": "Egyptian law giving electronic signatures, electronic writing and electronic documents in civil, commercial and administrative dealings the same evidential force as traditional signatures and documents, subject to the technical conditions set by the executive regulations. It establishes the Information Technology Industry Development Authority (ITIDA), which licenses providers of electronic certificates, acts as root certification authority and sets technical standards. To have evidential force the signature must be linked exclusively to the signer, who must have exclusive control of the electronic medium, and any alteration must be detectable (Art. 18). Signature creation data and information given to providers are confidential (Art. 21). Offences punishable by imprisonment and fines of 10,000 to 100,000 Egyptian pounds include issuing certificates without a licence, forging or using forged electronic signatures and documents, and unlawfully accessing, obstructing or disabling signature media (Art. 23).",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "fc84a2bf-365c-48b5-8a71-643d7e4e58af",
+      "catalogSlug": "eg-law-15-2004-electronic-signature",
+      "catalogUpdatedAt": "2026-12-26"
     },
     {
       "id": "CYBERLAW-TR-ELEKTRONIK-IMZA-KANUNU-5070-2004",
@@ -49298,10 +49662,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-25",
-    "lastChecked": "2026-12-26",
+    "catalogUpdatedAt": "2026-12-26",
+    "lastChecked": "2026-12-27",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-25"
+    "standardsUpdatedAt": "2026-12-26"
   }
 }
