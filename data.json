@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1554,6 +1554,32 @@
   ],
   "items": [
     {
+      "id": "CYBERLAW-FR-LOI-2026-1234-RESILIENCE-CYBERSECURITE",
+      "jurisdiction": "France",
+      "regulator": "Parlement français",
+      "title": "Résilience Law (NIS 2, CER and DORA)",
+      "officialTitle": "Loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-12-23",
+      "effectiveDate": "2026-12-24",
+      "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain · financial sector · public administration",
+      "sourceUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332485",
+      "summary": "The law transposes into French law, together, the CER Directive (Title I), the NIS 2 Directive (Title II) and Directive (EU) 2022/2556, with the alignment to DORA (Title III). Title I rewrites the Defence Code scheme for activities of vital importance: operators of vital importance designated by the authority, including as CER critical entities, carry out a risk analysis within nine months and draw up an 'operator resilience plan' within ten months of designation (Art. 1, Art. L. 1332-3 of the Defence Code). Title II entrusts ANSSI with implementation and supervision (Art. 5), provides for a national strategy updated at least every three years (Art. 7) and distinguishes essential and important entities in 10 highly critical and 8 critical sectors, including e-invoicing platforms and research (Arts. 9-12). Management bodies approve and oversee the measures and receive training (Art. 16); significant incidents are notified to ANSSI with an initial notification within 24 hours, an intermediate notification within 72 hours and a final report within one month (Art. 19). The sanctions committee can impose fines of up to €10 million or 2% of worldwide turnover on essential entities and up to €7 million or 1.4% on important ones, but not on public administrations, and can bar managers of essential entities from their duties (Art. 40). It repeals Title I of Law 2018-133 on NIS 1 (Art. 43).",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7d1528c7-68de-5e35-b30b-18f19fd56d6f",
+      "catalogSlug": "fr-loi-2026-1234-resilience-cybersecurite",
+      "catalogUpdatedAt": "2026-12-27"
+    },
+    {
       "id": "US-FR-2026-25906",
       "jurisdiction": "United States · Federal",
       "regulator": "Energy Department",
@@ -1647,6 +1673,36 @@
           "change": "Added from the Federal Register’s public API."
         }
       ]
+    },
+    {
+      "id": "CYBERSTANDARD-BSI-A5",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "BSI",
+      "title": "AI Audit and Assurance Assessment Architecture (A5)",
+      "officialTitle": "BSI A5 1.0",
+      "instrumentType": "Framework",
+      "status": "Published standard",
+      "publicationDate": "2026-12-11",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · artificial intelligence · certification · governance",
+      "sourceUrl": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/A5/A5_node.html",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/bsi-a5/",
+      "summary": "Modular BSI architecture for the systematic and standardised assessment of the trustworthiness of AI systems, aimed at those who develop, operate, oversee or procure them. Version 1.0 includes a horizontal basic module with 53 technology- and application-neutral criteria, grouped by life-cycle phase (governance, compliance and scope; design, development and integration; verification and validation; deployment; operation and monitoring; retirement) and differentiated between provider and operator; it covers risk management, data quality and provenance, robustness, transparency and explainability, bias, human oversight and security (access controls for AI data, security by design, management of AI-specific vulnerabilities, red teaming). It also includes an operating module for cloud infrastructure, linked to C5, a guide and an audit methodology based on that of C5 and on the ISAE 3000 standard. The criteria are also published in the machine-readable OSCAL format.",
+      "access": "gratuito",
+      "standardEdition": "1.0",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "90c6b56b-d6f9-4e15-9a07-bf6c93eee1ea",
+      "catalogSlug": "bsi-a5",
+      "catalogUpdatedAt": "2026-12-28"
     },
     {
       "id": "US-FR-2026-25000",
@@ -12246,7 +12302,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c55ed476-be5f-57af-b614-aa44fe96c38e",
       "catalogSlug": "pe-reglamento-marco-confianza-digital-2025",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-28",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -17697,6 +17753,32 @@
       "catalogUpdatedAt": "2026-11-25"
     },
     {
+      "id": "CYBERLAW-PE-REGLAMENTO-LEY-29733-DATOS-PERSONALES-2024",
+      "jurisdiction": "Peru",
+      "regulator": "Ministerio de Justicia y Derechos Humanos (MINJUSDH)",
+      "title": "DS 016-2024-JUS – Personal data protection regulation",
+      "officialTitle": "Decreto Supremo N° 016-2024-JUS, Decreto Supremo que aprueba el Reglamento de la Ley N° 29733, Ley de Protección de Datos Personales",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2024-11-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting",
+      "sourceUrl": "https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus",
+      "summary": "The regulation implements Peru's personal data protection law and replaces the 2013 regulation (Supreme Decree 003-2013-JUS), with rules designed above all for the digital environment. It governs consent, transfers and cross-border flows, data subjects' rights (including portability), the optional impact assessment and the data protection officer (Oficial de Datos Personales), mandatory for public bodies and, on a phased timetable, for those processing large volumes of data or sensitive data. It sets security measures for information systems and digital platforms (access control, logs, backups, security document). Controllers must notify relevant security incidents to the National Personal Data Protection Authority within 48 hours of becoming aware of them and inform affected data subjects within 48 hours; processors must alert the controller immediately. It lists minor, serious and very serious infringements, including failure to notify an incident.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "a4b18873-ade4-40db-bc08-be55b315eb76",
+      "catalogSlug": "pe-reglamento-ley-29733-datos-personales-2024",
+      "catalogUpdatedAt": "2026-12-28"
+    },
+    {
       "id": "CYBERLAW-EU-DORA-ITS-REGISTER-OF-INFORMATION-2024-2956",
       "jurisdiction": "European Union",
       "regulator": "European Commission",
@@ -18192,7 +18274,7 @@
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2024-11-07",
-      "effectiveDate": "",
+      "effectiveDate": "2027-01-01",
       "topic": "Cybersecurity · critical infrastructure · incident reporting",
       "sourceUrl": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.69957/asr",
       "summary": "The act transposes Directive (EU) 2022/2557 on the resilience of critical entities (CER) in Lithuania. It amends the Law on Crisis Management and Civil Protection and adds Chapter VI-1: ministries identify the critical entities providing essential services and the Government approves the list, reviewed at least every four years (Article 49-1); critical entities must assess risks within nine months of being informed and then at least every four years, take appropriate and proportionate resilience measures and adopt a resilience-strengthening plan, appoint a contact person, report events that disrupt or may disrupt the essential service to the competent ministry and the National Crisis Management Centre, and submit a report within 30 days of the end of the event or the removal of its consequences (Article 49-2).",
@@ -18208,12 +18290,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: title, officialTitle, summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-28",
+          "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "c372aff4-fdb8-4210-895c-74350d601fb9",
       "catalogSlug": "lt-kriziu-valdymo-istatymo-pakeitimas-2024",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-28",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -22573,6 +22659,32 @@
       "catalogUpdatedAt": "2026-11-24"
     },
     {
+      "id": "CYBERLAW-EC-REGLAMENTO-LOPDP-2023",
+      "jurisdiction": "Ecuador",
+      "regulator": "Presidencia de la República del Ecuador",
+      "title": "Executive Decree 904 – LOPDP Regulation",
+      "officialTitle": "Reglamento General de la Ley Orgánica de Protección de Datos Personales",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2023-11-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting",
+      "sourceUrl": "https://www.spdp.gob.ec/wp-content/uploads/2026/09/03-Reglamento-General-de-la-Ley-Organica-de-Proteccion-de-Datos-Personales-2023.pdf",
+      "summary": "The regulation implements Ecuador's 2021 Organic Law on Personal Data Protection. It specifies consent and lawful bases, retention periods and erasure, the exercise of rights, data of minors, deceased persons and credit data, transfers to third parties and abroad (clauses, binding corporate rules) and the representatives of controllers not established in the country. On security breaches it sets when a risk to data subjects' rights is presumed (data destroyed, altered, lost or processed without authorisation), the minimum content of the notification (nature of the breach, data subjects, affected systems, presumed cause, exposed data, measures and risk assessment) and the processor's duty to alert the controller. It also governs impact assessments, records of processing, the data protection officer, data protection by design, codes of conduct, certification and the sanctioning procedure.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "15c95282-9aae-4f93-8d1d-fd94f8994b63",
+      "catalogSlug": "ec-reglamento-lopdp-2023",
+      "catalogUpdatedAt": "2026-12-28"
+    },
+    {
       "id": "CYBERSTANDARD-FIRST-CVSS-4-0",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -25335,7 +25447,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "0a8a09e8-94d0-539b-b2fd-72d291a7f1a7",
       "catalogSlug": "eu-cer-directive-2022-2557",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-27",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -27962,6 +28074,32 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERLAW-UY-LEY-20004-CONVENIO-IBEROAMERICANO-CIBERDELINCUENCIA-2021",
+      "jurisdiction": "Uruguay",
+      "regulator": "Asamblea General (General Assembly of Uruguay)",
+      "title": "Ibero-American cybercrime evidence convention (UY, Law 20,004)",
+      "officialTitle": "Ley N° 20.004 – Aprobación de Convenio Iberoamericano de Cooperación sobre Investigación, Aseguramiento y Obtención de Prueba en materia de Ciberdelincuencia",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-11-25",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · international cooperation",
+      "sourceUrl": "https://www.impo.com.uy/bases/leyes/20004-2021",
+      "summary": "In a single article, the law approves the Ibero-American Convention on Cooperation in the Investigation, Securing and Obtaining of Evidence on Cybercrime, signed in Madrid on 28 May 2014 within the Conference of Ministers of Justice of the Ibero-American Countries (COMJIB). The Convention strengthens cooperation between the parties in securing and obtaining evidence on crimes committed through information and communication technologies (Arts. 1-2). A party may ask another to seize and hold computer systems and data storage media, seal them or ban their use, order the immediate preservation of data held by third parties and copy data (Art. 6), and to intercept communications, collect traffic data, access information systems and storage devices and obtain the delivery of computer data and files (Art. 7); the parties undertake to regulate these measures in their domestic law (Art. 5). Each party designates a central authority and a contact point available 24 hours a day, every day of the year; in urgent cases an abbreviated request must be completed within 48 hours (Arts. 8-9).",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8d2c4a71-5e93-4b0f-a6c8-1f7e9b3d2a64",
+      "catalogSlug": "uy-ley-20004-convenio-iberoamericano-ciberdelincuencia-2021",
+      "catalogUpdatedAt": "2026-12-28"
+    },
+    {
       "id": "CYBERLAW-SK-ZAKON-452-2021-ELEKTRONICKE-KOMUNIKACIE",
       "jurisdiction": "Slovakia",
       "regulator": "Národná rada Slovenskej republiky",
@@ -29924,6 +30062,32 @@
       "catalogUpdatedAt": "2026-12-01"
     },
     {
+      "id": "CYBERLAW-PE-SBS-504-2021-SEGURIDAD-INFORMACION-CIBERSEGURIDAD-2021",
+      "jurisdiction": "Peru",
+      "regulator": "Superintendencia de Banca, Seguros y AFP (SBS)",
+      "title": "SBS Res. 504-2021 – Financial sector cybersecurity",
+      "officialTitle": "Resolución SBS N° 504-2021, Reglamento para la Gestión de la Seguridad de la Información y la Ciberseguridad",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-02-19",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · financial sector · incident reporting · governance · supply chain · cloud · digital identity",
+      "sourceUrl": "https://busquedas.elperuano.pe/dispositivo/NL/1929393-1",
+      "summary": "The SBS regulation requires banks, insurers, private pension fund managers and other supervised entities to set up an information security and cybersecurity management system (SGSI-C), proportionate to size and complexity, with a simplified regime for smaller entities. It assigns duties to the board, senior management and risk committee and requires an information security and cybersecurity function with an incident management team, a cybersecurity programme (identify, protect, detect, respond, recover) and minimum security measures. It governs strong authentication for digital channel operations, the use of APIs and cloud services and the outsourcing of significant data processing services, which may require authorisation when provided from abroad. Entities must report to the SBS cybersecurity incidents with a verified or presumed significant adverse impact and carry out a forensic analysis.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "c7997953-b5ef-43d9-ace8-a12b10149bac",
+      "catalogSlug": "pe-sbs-504-2021-seguridad-informacion-ciberseguridad-2021",
+      "catalogUpdatedAt": "2026-12-28"
+    },
+    {
       "id": "CYBERLAW-MC-ORDONNANCE-8504-AMSN-2021",
       "jurisdiction": "Monaco",
       "regulator": "Prince Souverain (Sovereign Prince of Monaco)",
@@ -31511,6 +31675,32 @@
       "catalogUpdatedAt": "2026-12-16"
     },
     {
+      "id": "CYBERLAW-UY-DECRETO-64-020-PROTECCION-DATOS-2020",
+      "jurisdiction": "Uruguay",
+      "regulator": "Poder Ejecutivo (President of the Republic acting in Council of Ministers)",
+      "title": "Decree 64/020 – Data breaches and DPOs (UY)",
+      "officialTitle": "Decreto N° 64/020 – Reglamentación de los arts. 37 a 40 de la Ley 19.670 y art. 12 de la Ley 18.331, referente a protección de datos personales",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-02-17",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · data protection · incident reporting",
+      "sourceUrl": "https://www.impo.com.uy/bases/decretos/64-2020",
+      "summary": "The decree implements the personal data protection provisions introduced by Law 19,670 of 2018 (Articles 37-40) and Article 12 of Law 18,331: territorial scope, security breaches, accountability and the data protection officer. The law also applies to controllers and processors not established in Uruguay that offer goods or services to its inhabitants, analyse their behaviour or use means located in the country (Art. 1). Controllers and processors must adopt technical and organisational measures for the integrity, confidentiality and availability of data, considering standards such as Agesic's cybersecurity framework, and start procedures to minimise the impact of an incident within 24 hours (Art. 3). The controller must report the breach to the URCDP within 72 hours of becoming aware of it, inform data subjects significantly affected in clear and simple language and, once the breach is resolved, send the URCDP a detailed report; processors must inform the controller immediately (Art. 4). The decree also governs data protection by design, impact assessments and the data protection officer, to be appointed within 90 days by public entities and by entities processing sensitive data or large volumes of data (Arts. 5-15).",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "3f0b6d2e-8c1a-4e57-9b2d-6a4f1c7e5d90",
+      "catalogSlug": "uy-decreto-64-020-proteccion-datos-2020",
+      "catalogUpdatedAt": "2026-12-28"
+    },
+    {
       "id": "CYBERLAW-MK-ZAKON-ZASTITA-LICNI-PODATOCI-2020",
       "jurisdiction": "North Macedonia",
       "regulator": "Собрание на Република Северна Македонија (Assembly of the Republic of North Macedonia)",
@@ -31625,6 +31815,32 @@
       "catalogSlug": "us-ed-20-02-windows-january-2020-patch-tuesday-2020",
       "catalogUpdatedAt": "2026-11-02",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-PE-DU-007-2020-MARCO-CONFIANZA-DIGITAL-2020",
+      "jurisdiction": "Peru",
+      "regulator": "Presidencia de la República del Perú",
+      "title": "DU 007-2020 – Digital Trust Framework",
+      "officialTitle": "Decreto de Urgencia N° 007-2020, Decreto de Urgencia que aprueba el Marco de Confianza Digital y dispone medidas para su fortalecimiento",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2020-01-08",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · governance · incident reporting · incident response · critical infrastructure · public administration · digital identity",
+      "sourceUrl": "https://busquedas.elperuano.pe/dispositivo/NL/1844001-2",
+      "summary": "The emergency decree establishes Peru's Digital Trust Framework, bringing together personal data protection, consumer protection and digital security, and makes the Presidency of the Council of Ministers, through the Secretariat of Digital Government, the lead authority. It creates the National Digital Security Centre, with the national incident response team (CSIRT) and the role of single national point of contact, the National Register of Digital Security Incidents and the National Data Centre. Public bodies and digital service providers in finance, electricity, water and gas, health, passenger transport, internet access, critical activities and education must report every digital security incident to the Centre, manage risks, apply security measures, verify users' identity and cooperate with the data protection authority when an incident involves personal data. Public administrations must adopt an information security management system.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "52c58373-778b-4196-bc24-b4d3fcecbec2",
+      "catalogSlug": "pe-du-007-2020-marco-confianza-digital-2020",
+      "catalogUpdatedAt": "2026-12-28"
     },
     {
       "id": "CYBERSTANDARD-FIRST-PSIRT-SERVICES-FRAMEWORK",
@@ -32895,7 +33111,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a45ee1ef-72dc-53b9-8ecf-97f0667ccb67",
       "catalogSlug": "eu-cyber-sanctions-regulation-2019-796",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2026-12-27"
     },
     {
       "id": "CYBERLAW-EU-CYBER-SANCTIONS-DECISION-CFSP-2019-797",
@@ -32921,7 +33137,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ce12b8b3-3751-4183-9d2f-69946c508a6f",
       "catalogSlug": "eu-cyber-sanctions-decision-cfsp-2019-797",
-      "catalogUpdatedAt": "2026-12-13"
+      "catalogUpdatedAt": "2026-12-27"
     },
     {
       "id": "CYBERLAW-MK-ZAKON-ELEKTRONSKI-DOKUMENTI-DOVERLIVI-USLUGI-2019",
@@ -33904,6 +34120,32 @@
       "catalogSlug": "rs-zakon-zastita-podataka-licnosti-2018",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-RS-ZAKON-KRITICNA-INFRASTRUKTURA-2018",
+      "jurisdiction": "Serbia",
+      "regulator": "Narodna skupština Republike Srbije (National Assembly of the Republic of Serbia)",
+      "title": "Закон о критичној инфраструктури",
+      "officialTitle": "Закон о критичној инфраструктури",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-11-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · critical infrastructure · governance",
+      "sourceUrl": "https://www.pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2018/87/8/reg",
+      "summary": "The law governs the identification, designation and protection of Serbia's critical infrastructure, meaning systems, networks and facilities whose disruption could seriously affect national security, health, the economy or the functioning of the State, including European critical infrastructure of interest to at least two EU Member States. The sectors are energy, transport, water and food supply, health, finance, telecommunications and information technologies, environmental protection and the functioning of State bodies; sector ministries propose infrastructure under criteria set by the Government, which designates it on a proposal from the Ministry of the Interior and updates the act every year by 31 December. Operators must draw up, within six months of designation, a security plan for risk management based on a risk analysis and approved by the Ministry of the Interior, and propose within three months a licensed liaison officer who acts as contact with the Ministry. The Ministry of the Interior supervises through its inspectors; fines for operators that are legal persons range from RSD 100,000 to 1,000,000.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d914039b-a425-47d4-94d0-1e29cd55f936",
+      "catalogSlug": "rs-zakon-kriticna-infrastruktura-2018",
+      "catalogUpdatedAt": "2026-12-28"
     },
     {
       "id": "CYBERLAW-DO-REGLAMENTO-SEGURIDAD-CIBERNETICA-INFORMACION-JUNTA-MONETARIA-2018",
@@ -35724,7 +35966,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7e625dfb-bd80-5ecf-9039-a150e5bcec69",
       "catalogSlug": "gb-nis-regulations-2018",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-27",
       "titleTranslationSource": ""
     },
     {
@@ -35880,7 +36122,7 @@
       "title": "Law 2018-133 transposing NIS",
       "officialTitle": "Loi n° 2018-133 du 26 février 2018 portant diverses dispositions d'adaptation au droit de l'Union européenne dans le domaine de la sécurité",
       "instrumentType": "Law",
-      "status": "In force",
+      "status": "Superseded",
       "publicationDate": "",
       "adoptedDate": "2018-02-26",
       "effectiveDate": "2018-05-10",
@@ -35899,12 +36141,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: effectiveDate, summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-28",
+          "change": "Catalog update: status. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "58e19a3a-8acf-55d4-94b6-e5e3ddafa78d",
       "catalogSlug": "fr-loi-2018-133-transposition-nis",
-      "catalogUpdatedAt": "2026-12-22",
+      "catalogUpdatedAt": "2026-12-27",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -39511,6 +39757,32 @@
       "catalogRecordId": "ad129d0d-fb30-49af-a3d0-05650c147356",
       "catalogSlug": "kw-qanun-20-2014-muamalat-iliktruniya",
       "catalogUpdatedAt": "2026-12-17"
+    },
+    {
+      "id": "CYBERLAW-EC-CODIGO-ORGANICO-INTEGRAL-PENAL-2014",
+      "jurisdiction": "Ecuador",
+      "regulator": "Asamblea Nacional del Ecuador",
+      "title": "COIP – Criminal Code (computer crimes)",
+      "officialTitle": "Código Orgánico Integral Penal",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2014-01-28",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.defensa.gob.ec/wp-content/uploads/downloads/2016/03/feb16CODIGO-ORGANICO-INTEGRAL-PENAL-COIP.pdf",
+      "summary": "It is Ecuador's criminal code, bringing together substantive criminal law, criminal procedure and the execution of sentences in a single text. Among the offences against the security of computer assets it punishes unlawful disclosure of databases, illegal interception of data (including pharming and payment card cloning), electronic transfer of assets, attacks on the integrity of computer systems (including through malicious software, with higher penalties for systems of public services or public security), offences against legally classified public information and unauthorised access to computer and telecommunications systems (Arts. 229-234). It also punishes violation of privacy (Art. 178), fraudulent appropriation by electronic means (Art. 190), child pornography (Art. 103) and grooming of minors by electronic means (Art. 173). On procedure it governs court-ordered interception of communications and computer data (Art. 476) and the collection of digital content with forensic techniques (Art. 500).",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "bbde8bb8-2d3f-4564-a542-8b8175b802a2",
+      "catalogSlug": "ec-codigo-organico-integral-penal-2014",
+      "catalogUpdatedAt": "2026-12-28"
     },
     {
       "id": "CYBERLAW-FR-CODE-DEFENSE-SECURITE-SYSTEMES-INFORMATION",
@@ -43242,6 +43514,32 @@
       "catalogUpdatedAt": "2026-12-02"
     },
     {
+      "id": "CYBERLAW-RS-KRIVICNI-ZAKONIK-RACUNARSKI-PODACI-2005",
+      "jurisdiction": "Serbia",
+      "regulator": "Narodna skupština Republike Srbije (National Assembly of the Republic of Serbia)",
+      "title": "Krivični zakonik – Computer crime (Serbia)",
+      "officialTitle": "Кривични законик – кривична дела против безбедности рачунарских података",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2005-09-29",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime",
+      "sourceUrl": "https://www.pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2005/85/6/reg",
+      "summary": "The Serbian Criminal Code devotes Chapter XXVII to criminal offences against the security of computer data. It punishes damaging computer data and programs (Art. 298), computer sabotage against the data processing of State bodies, public services, institutions and companies (Art. 299, six months to five years), creating and introducing computer viruses (Art. 300), computer fraud (Art. 301, up to ten years where the gain exceeds RSD 1.5 million), unauthorised access to a protected computer, network or electronic data processing, and use of data so obtained (Art. 302), preventing access to a public computer network (Art. 303), unauthorised use of computers and networks (Art. 304) and producing, selling or possessing devices, programs and access codes intended to commit these offences (Art. 304a). Other provisions punish breaching the secrecy of e-mail (Art. 142), unlawful collection of personal data (Art. 146), stalking, including through means of communication (Art. 138a), child pornography, including knowingly accessing it through information technologies (Art. 185), and grooming of minors through computer networks (Art. 185b).",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e2a09c68-20c4-4f0e-8e04-3cbb8c19c40e",
+      "catalogSlug": "rs-krivicni-zakonik-racunarski-podaci-2005",
+      "catalogUpdatedAt": "2026-12-28"
+    },
+    {
       "id": "CYBERLAW-US-NEW-JERSEY-DATA-BREACH-NOTIFICATION-2005",
       "jurisdiction": "United States · New Jersey",
       "regulator": "New Jersey Legislature",
@@ -43292,6 +43590,32 @@
       "catalogRecordId": "04e7beb1-c331-4533-8383-f616c15e6a85",
       "catalogSlug": "us-north-carolina-identity-theft-protection-act-2005",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-RS-ZAKON-VISOKOTEHNOLOSKI-KRIMINAL-2005",
+      "jurisdiction": "Serbia",
+      "regulator": "Narodna skupština Republike Srbije (National Assembly of the Republic of Serbia)",
+      "title": "Law on authorities combating high-tech crime (Serbia)",
+      "officialTitle": "Закон о организацији и надлежности државних органа за борбу против високотехнолошког криминала",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2005-07-15",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · governance",
+      "sourceUrl": "https://www.pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2005/61/7/reg",
+      "summary": "The law sets up Serbia's specialised authorities that investigate, prosecute and try high-tech crime, meaning offences in which computers, computer systems, networks and data are the object or the means of the offence. It applies to the Criminal Code's offences against the security of computer data, to offences against intellectual property, property, the economy and legal transactions committed with these means above certain thresholds (more than 2,000 copies of works or damage exceeding RSD 1 million), and to other offences that, by the way they are committed or the means used, count as high-tech crime. Nationwide jurisdiction lies with the Higher Public Prosecutor's Office in Belgrade, which has a Special Department for Combating High-Tech Crime, with the Higher Court in Belgrade, which has a dedicated department, and with the Belgrade Court of Appeal at second instance; a specialised police service within the Ministry of the Interior acts on requests from the head of the Special Department. The head of the Department and the prosecutors assigned to it must have specialist IT knowledge, certified by a course or test at the Judicial Academy.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "aa363bfb-bd30-425f-9df3-4e60a341b048",
+      "catalogSlug": "rs-zakon-visokotehnoloski-kriminal-2005",
+      "catalogUpdatedAt": "2026-12-28"
     },
     {
       "id": "CYBERLAW-US-LOUISIANA-DATA-BREACH-NOTIFICATION-2005",
@@ -45010,6 +45334,32 @@
       "catalogRecordId": "1b5833e3-6ddf-4073-bff0-ab5659654f5d",
       "catalogSlug": "jp-electronic-signatures-act-2000",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "id": "CYBERLAW-PE-LEY-27269-FIRMAS-CERTIFICADOS-DIGITALES-2000",
+      "jurisdiction": "Peru",
+      "regulator": "Congreso de la República del Perú",
+      "title": "Ley N° 27269, Ley de Firmas y Certificados Digitales",
+      "officialTitle": "Ley N° 27269, Ley de Firmas y Certificados Digitales",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2000-05-26",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · digital identity · cryptography",
+      "sourceUrl": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=21",
+      "summary": "The law gives electronic signatures the same legal validity and effect as handwritten signatures and regulates in particular the digital signature, based on asymmetric cryptography with a key pair. It governs the digital certificate and its content, the holder's obligations, cancellation and revocation of certificates, certification and registration or verification entities and the recognition of foreign certificates. It entrusts the competent administrative authority, designated by supreme decree, with the register of accredited entities; since 2014 the authority may sanction them with fines of up to 50 UIT, suspension or cancellation of accreditation. The implementing regulation in force is Supreme Decree 052-2008-PCM, which governs the official electronic signature infrastructure.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "5a62bafb-6d1c-4e52-acd1-5c03dba0cf22",
+      "catalogSlug": "pe-ley-27269-firmas-certificados-digitales-2000",
+      "catalogUpdatedAt": "2026-12-28"
     },
     {
       "id": "CYBERLAW-CA-PIPEDA-2000",
@@ -49662,10 +50012,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-26",
-    "lastChecked": "2026-12-27",
+    "catalogUpdatedAt": "2026-12-28",
+    "lastChecked": "2026-12-28",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
-    "standardsCount": 148,
-    "standardsUpdatedAt": "2026-12-26"
+    "standardsCount": 149,
+    "standardsUpdatedAt": "2026-12-28"
   }
 }
