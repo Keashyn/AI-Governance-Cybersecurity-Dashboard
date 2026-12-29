@@ -1550,6 +1550,21 @@
       "name": "Official issuer source · www.ppc.go.jp",
       "url": "https://www.ppc.go.jp/",
       "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.whitehouse.gov",
+      "url": "https://www.whitehouse.gov/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.legislation.gov.au",
+      "url": "https://www.legislation.gov.au/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
+    },
+    {
+      "name": "Official issuer source · www.planalto.gov.br",
+      "url": "https://www.planalto.gov.br/",
+      "status": "Primary source cited by a weekly curation record; verify the linked instrument for current legal effect"
     }
   ],
   "items": [
@@ -1675,6 +1690,28 @@
       ]
     },
     {
+      "jurisdiction": "United States · Federal",
+      "regulator": "The White House",
+      "title": "National Security Presidential Memorandum/NSPM-19 on strengthening cybersecurity in the era of super intelligence",
+      "instrumentType": "Presidential memorandum",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-11",
+      "adoptedDate": "2026-12-11",
+      "effectiveDate": "",
+      "topic": "Cybersecurity",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "summary": "On 11 December 2026 the President issued NSPM-19, directing federal civilian agencies to inventory internet-facing IT and OT systems, assess and prioritize risk, and plan removal or replacement of outdated or end-of-life systems, using SI tools where authorized and appropriate. It also directs work on critical-infrastructure collaboration, incident-reporting proposals, and policies on voluntary vulnerability and incident reporting. Section 8 states that the memorandum does not create a privately enforceable right and is to be implemented consistent with applicable law and available appropriations. It is an executive policy direction, not a statute.",
+      "officialTitle": "National Security Presidential Memorandum/NSPM-19",
+      "showInCountryFilters": true,
+      "id": "GROK-5F9C00A6B2484C9F",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
       "id": "CYBERSTANDARD-BSI-A5",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -1705,6 +1742,51 @@
       "catalogUpdatedAt": "2026-12-28"
     },
     {
+      "jurisdiction": "Brazil",
+      "regulator": "Presidência da República",
+      "title": "Decree No. 13,201 of 9 December 2026 instituting the Federal Executive Data Governance Policy",
+      "instrumentType": "Decree",
+      "status": "In force",
+      "publicationDate": "2026-12-10",
+      "adoptedDate": "2026-12-09",
+      "effectiveDate": "2026-12-10",
+      "topic": "Data governance, privacy, and AI",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm",
+      "summary": "Decree No. 13,201, signed on 9 December 2026 and published in the Official Gazette on 10 December 2026, institutes a Data Governance Policy for the direct federal public administration, autarchies, and foundations, and sets directions for interoperability, data sharing, reference records, and data in external environments. Its objectives include security and protection of data and structuring and qualifying data for responsible use by artificial-intelligence systems. Principles include ethical operation, personal-data protection, privacy, and measures against unauthorized access, use, and disclosure. Article 55 states that the decree enters into force on the date of its publication.",
+      "officialTitle": "Decreto nº 13.201, de 9 de dezembro de 2026",
+      "showInCountryFilters": true,
+      "id": "GROK-BE7780DB080BE0D8",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Australia",
+      "regulator": "Australian Information Commissioner",
+      "title": "Privacy (Children's Online Privacy) Code 2026",
+      "instrumentType": "APP code",
+      "status": "Enacted",
+      "publicationDate": "2026-12-10",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Privacy",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L01709/asmade/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html",
+      "summary": "The Australian Information Commissioner made this APP code under subsection 26GC(1) of the Privacy Act 1988. The Federal Register of Legislation lists it as F2026L01709, dated 10 December 2026. Section 2 states that the whole instrument commences the day after the end of the period of 12 months beginning on the day it is registered; the date/details cell in the text extracted here was blank, so no calculated effective date is recorded. The code text says it binds specified APP entities providing certain online services primarily concerned with children’s activities, other than health services, and sets requirements on collection, use, disclosure, consent, transparency, access, correction, and related privacy practices. The register page also labels the instrument “In force”; that label is not treated here as overriding the commencement table.",
+      "officialTitle": "Privacy (Children's Online Privacy) Code 2026",
+      "scopeNote": "Commencement is deferred by the instrument’s own table; the calculated date is not stated in the extracted table.",
+      "showInCountryFilters": true,
+      "id": "GROK-1ACCBE9CEA32E00C",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
       "id": "US-FR-2026-25000",
       "jurisdiction": "United States · Federal",
       "regulator": "Commodity Futures Trading Commission",
@@ -1720,6 +1802,50 @@
         {
           "date": "2026-12-10",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United Kingdom",
+      "regulator": "Cabinet Office",
+      "title": "National Cyber Action Plan",
+      "instrumentType": "Policy paper",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-09",
+      "adoptedDate": "2026-12-09",
+      "effectiveDate": "",
+      "topic": "Cybersecurity",
+      "sourceUrl": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+      "summary": "The Cabinet Office published the National Cyber Action Plan on 9 December 2026 as Command Paper CP 1733, presented to Parliament by the Security Minister. The plan describes a government, business, and society response to cyber attacks and resilience in the age of AI, organised around confronting threats, building resilience, and supporting skills and industry. It refers to the Cyber Security and Resilience Bill and other existing or planned measures, but the plan itself is adopted policy, not a statute.",
+      "officialTitle": "National Cyber Action Plan",
+      "showInCountryFilters": true,
+      "id": "GROK-F6BC94D638320E11",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "United Kingdom",
+      "regulator": "Department for Digital, Culture, Media and Sport",
+      "title": "Consultation on bringing AI chatbots into Online Safety Act illegal-content duties",
+      "instrumentType": "Consultation",
+      "status": "Consultation",
+      "publicationDate": "2026-12-08",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "AI governance and online safety",
+      "sourceUrl": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "summary": "Published on 8 December 2026, this open consultation seeks views on using powers under section 216A of the Online Safety Act 2023, introduced by section 248 of the Crime and Policing Act 2026, to bring relevant generative AI services into the Act’s illegal-content duties and on how those duties should be adapted. The consultation page says it closes at 11:59pm on 26 January 2027. Responses are intended to inform regulations to be laid later under the affirmative procedure. It is a consultation, not enacted secondary legislation.",
+      "officialTitle": "AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties",
+      "showInCountryFilters": true,
+      "id": "GROK-9F35BCD6610D2DE7",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -1777,6 +1903,28 @@
       ]
     },
     {
+      "jurisdiction": "European Union",
+      "regulator": "European Commission",
+      "title": "Consultation on draft guidelines on prohibited AI practices for non-consensual intimate material and child sexual abuse material",
+      "instrumentType": "Consultation",
+      "status": "Consultation",
+      "publicationDate": "2026-12-02",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "AI governance",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "summary": "The Commission opened a public consultation on 2 December 2026, closing at 22:00 CET on 8 January 2027, on a draft addendum to its guidelines on prohibited AI practices. The draft concerns Article 5(1)(ba) and Article 5(bb) of the AI Act, covering AI systems that generate or manipulate non-consensual intimate or sexually explicit material of identifiable persons and material or performance within the meaning of Directive 2011/93/EU. The consultation page states that these prohibitions apply from 2 December 2026 and that the draft is intended to clarify concepts, provider and deployer responsibilities, scope, and the relevance of mitigation measures. It is draft guidance, not a new binding instrument.",
+      "officialTitle": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+      "showInCountryFilters": true,
+      "id": "GROK-6990C825D37AF442",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
+    },
+    {
       "id": "US-FR-2026-24372",
       "jurisdiction": "United States · Federal",
       "regulator": "Federal Deposit Insurance Corporation",
@@ -1792,6 +1940,28 @@
         {
           "date": "2026-12-02",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Singapore",
+      "regulator": "Cyber Security Agency of Singapore",
+      "title": "Advisory on Securing Web Applications and APIs (AD-2026-018)",
+      "instrumentType": "Advisory",
+      "status": "Guidance",
+      "publicationDate": "2026-12-01",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity and data protection",
+      "sourceUrl": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-018/",
+      "summary": "On 1 December 2026 the Cyber Security Agency of Singapore published an advisory for developers of web applications and APIs. It describes observed data breaches linked to application and API weaknesses and recommends security-by-design measures, including authentication and authorisation, input validation, credential handling, exposure limits, testing, vendor oversight, monitoring, and incident response. The advisory is recommended guidance, not a new statutory obligation.",
+      "officialTitle": "Advisory on Securing Web Applications and APIs",
+      "showInCountryFilters": true,
+      "id": "GROK-35552C923B685CB9",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
         }
       ]
     },
@@ -17522,6 +17692,28 @@
       "catalogRecordId": "9e02ef5e-2127-417e-a512-d831ef9bf0cb",
       "catalogSlug": "ecowas-directive-cyber-confidence-building-measures-2024",
       "catalogUpdatedAt": "2026-11-29"
+    },
+    {
+      "jurisdiction": "Australia",
+      "regulator": "Attorney-General's Department",
+      "title": "Privacy Act APP 1.7 automated-decision privacy policy disclosure — commencement",
+      "instrumentType": "Statutory commencement",
+      "status": "In force",
+      "publicationDate": "2024-12-10",
+      "adoptedDate": "2024-12-10",
+      "effectiveDate": "2026-12-10",
+      "topic": "Privacy and automated decision-making",
+      "sourceUrl": "https://www.legislation.gov.au/C2024A00128/asmade/2024-12-10/text/1/epub/OEBPS/document_1/document_1.html",
+      "summary": "Schedule 1, Part 15 of the Privacy and Other Legislation Amendment Act 2024 commenced on 10 December 2026 under the Act’s commencement table. It inserts Australian Privacy Principle 1.7, requiring an APP entity’s privacy policy to include specified information where the entity has arranged for a computer program to make, or do a thing substantially and directly related to making, a decision that could reasonably be expected to significantly affect an individual’s rights or interests, and personal information about the individual is used in that operation. The required information covers kinds of personal information used and kinds of decisions made solely, or substantially and directly supported, by such programs. This records the commencement of an existing Act, not a new amending Act.",
+      "officialTitle": "Privacy and Other Legislation Amendment Act 2024, Schedule 1, Part 15",
+      "showInCountryFilters": true,
+      "id": "GROK-3989DB82560E53ED",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "change": "Added after Grok research and source-page citation checks; pending human PR review."
+        }
+      ]
     },
     {
       "id": "CYBERLAW-IT-DPCM-221-2024-CLAUSOLA-SALVAGUARDIA-NIS",
