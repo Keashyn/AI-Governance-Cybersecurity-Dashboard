@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-29",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -11753,7 +11753,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "93887fd6-5bba-57a2-9f46-a1236f3c5f1d",
       "catalogSlug": "de-nis2umsucg-2025",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -19076,7 +19076,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "40676eb6-af3f-5f32-b79f-6aef20cf00c2",
       "catalogSlug": "it-dlgs-138-2024-nis2",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-29",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -50012,10 +50012,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-28",
-    "lastChecked": "2026-12-28",
+    "catalogUpdatedAt": "2026-12-29",
+    "lastChecked": "2026-12-29",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 149,
-    "standardsUpdatedAt": "2026-12-28"
+    "standardsUpdatedAt": "2026-12-29"
   }
 }
