@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-29",
+  "lastChecked": "2026-12-30",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -1553,6 +1553,25 @@
     }
   ],
   "items": [
+    {
+      "id": "US-FR-2026-26468",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Labor Department",
+      "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+      "instrumentType": "Rule",
+      "status": "In force",
+      "publicationDate": "2026-12-29",
+      "effectiveDate": "2027-03-01",
+      "topic": "AI · federal rulemaking",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+      "summary": "Since 2021, the Department of Labor (Department) has not provided generally-applicable regulations addressing joint employer status under the Fair Labor Standards Act (FLSA or Act). In this final rule, the Department advises how to determine joint employer status under the FLSA and codifies these regulations in Part 791 of Title 29, where its joint employer regulations were located prior to 2021. The rule establishes distinct analyses for vertical and horizontal joint employment, as well as a provision identifying certain business models and business practices that by themselves do not make joint employer status more or less likely. Additionally, this rule amends provisions in its regulation",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
     {
       "id": "CYBERLAW-FR-LOI-2026-1234-RESILIENCE-CYBERSECURITE",
       "jurisdiction": "France",
@@ -5509,7 +5528,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · supply chain · public administration",
       "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/html/2026-22215.htm",
-      "summary": "Order issued on 31 July 2026 by the Secretary of Homeland Security, Markwayne Mullin, under the Federal Acquisition Supply Chain Security Act of 2018 (FASCSA, 41 U.S.C. 1321-1328) and 41 CFR part 201-1, following a recommendation of the Federal Acquisition Security Council. It requires federal civilian executive branch agencies to exclude Acronis AG and all its affiliated entities, such as Acronis, Inc. and Acronis SCS, and any covered article they supply directly or indirectly, from all ongoing and future procurements, including approved product lists and e-commerce platforms, with immediate effect. Agencies must remove Acronis products from their information systems within 180 days or request an exception within 60 days. According to the order, Acronis, a foreign privately owned company with US subsidiaries that provides backup, data protection, file sharing and disaster recovery solutions, has privileged or root access to customer systems and presents a significant risk to government information systems.",
+      "summary": "Order issued on 31 July 2026 by the Secretary of Homeland Security, Markwayne Mullin, under the Federal Acquisition Supply Chain Security Act of 2018 (FASCSA, 41 U.S.C. 1321-1328, in particular § 1323(c)(5)) and 41 CFR part 201-1, following a recommendation of the Federal Acquisition Security Council. It requires federal civilian executive branch agencies to exclude Acronis AG and all its affiliated entities, such as Acronis, Inc. and Acronis SCS, and any covered article they supply directly or indirectly, from all ongoing and future procurements, including approved product lists and e-commerce platforms, with immediate effect. Agencies must remove Acronis products from their information systems within 180 days or request an exception within 60 days (41 CFR 201-1.304(b)). According to the order, Acronis, a foreign privately owned company with US subsidiaries that provides backup, data protection, file sharing and disaster recovery solutions, has privileged or root access to customer systems and presents a significant risk to government information systems.",
       "history": [
         {
           "date": "2026-11-08",
@@ -5518,12 +5537,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "bfe91e81-6971-5dc7-b6c4-747ef2476760",
       "catalogSlug": "us-fascsa-order-dhs-acronis-2026",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -5880,7 +5903,7 @@
       "effectiveDate": "2027-07-21",
       "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · certification · supply chain",
       "sourceUrl": "https://insa.gov.et/pdf/critical-infrastructure-cybersecurity-proclamation-no-14262026-1786083598",
-      "summary": "The proclamation sets up the cyber protection framework for Ethiopia's public and private critical infrastructure whose compromise would significantly harm national security or national interests. It lists twelve critical sectors (including ICT, finance, transport, health, water and energy, and government services) and gives the Information Network Security Administration (INSA) the power to designate individual infrastructures, issue mandatory cybersecurity frameworks and carry out audits and inspections with certification. Owners must assess risks, secure their supply chain, obtain security clearance for new ICT systems before integration and notify cyber incidents to the National Computer Emergency Response Center within 48 hours. It creates a Critical Infrastructure Cyber Security Fund and a licensing regime for cybersecurity product and service providers. Failure to notify is fined 1.5 to 2 million birr and, when intentional, punished with up to one year of simple imprisonment, rising to seven to ten years if the service is disrupted or damaged.",
+      "summary": "The proclamation sets up the cyber protection framework for Ethiopia's public and private critical infrastructure whose compromise would significantly harm national security or national interests. It lists twelve critical sectors (including ICT, finance, transport, health, water and energy, and government services; Art. 4) and gives the Information Network Security Administration (INSA) the power to designate individual infrastructures, issue mandatory cybersecurity frameworks and carry out audits and inspections with certification. Owners must assess risks, secure their supply chain, obtain security clearance for new ICT systems before integration and notify cyber incidents to the National Computer Emergency Response Center within 48 hours (Art. 7). It creates a Critical Infrastructure Cyber Security Fund and a licensing regime for cybersecurity product and service providers. Failure to notify is fined 1.5 to 2 million birr (Art. 22) and, when intentional, punished with up to one year of simple imprisonment, rising to seven to ten years if the service is disrupted or damaged (Art. 25).",
       "history": [
         {
           "date": "2026-11-08",
@@ -5893,12 +5916,16 @@
         {
           "date": "2026-12-26",
           "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "207bc9c3-64fe-4ece-84e9-92e8f65a7029",
       "catalogSlug": "et-critical-infrastructure-cybersecurity-proclamation-2026",
-      "catalogUpdatedAt": "2026-12-25",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -6782,7 +6809,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cryptography · public administration · supply chain · critical infrastructure · research innovation",
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
-      "summary": "The order speeds up the move of federal systems to NIST's post-quantum cryptography (PQC) standards, to protect them against future quantum computers and against attacks that harvest encrypted data today to decrypt it later. High value assets and high-impact systems must adopt PQC for key establishment by 31 December 2030 and for digital signatures by 31 December 2031, following migration plans submitted by each agency. The order provides for a NIST pilot project, faster validation of cryptographic modules, CISA (federal cybersecurity agency) guidance on a cryptographic bill of materials and amendments to procurement rules to bind contractors. Sector risk management agencies must help critical infrastructure operators prepare their own plans.",
+      "summary": "The order speeds up the move of federal systems to NIST's post-quantum cryptography (PQC) standards, to protect them against future quantum computers and against attacks that harvest encrypted data today to decrypt it later. High value assets and high-impact systems must adopt PQC for key establishment by 31 December 2030 and for digital signatures by 31 December 2031, following migration plans submitted by each agency (Sec. 4(b)). The order provides for a NIST pilot project, faster validation of cryptographic modules, CISA (federal cybersecurity agency) guidance on a cryptographic bill of materials and amendments to procurement rules to bind contractors. Sector risk management agencies must help critical infrastructure operators prepare their own plans (Sec. 5(a)).",
       "history": [
         {
           "date": "2026-11-08",
@@ -6795,12 +6822,16 @@
         {
           "date": "2026-12-23",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9a3c4bd1-df8b-5c78-a7d5-403a21f82002",
       "catalogSlug": "us-eo-14412-post-quantum-cryptography-2026",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -6910,7 +6941,7 @@
       "effectiveDate": "2028-06-22",
       "topic": "Cybersecurity · governance · incident reporting · incident response · certification",
       "sourceUrl": "https://diariodarepublica.pt/dr/detalhe/regulamento/756-2026-1134399056",
-      "summary": "The National Cybersecurity Centre's regulation brings together in a single text the implementing rules of the Legal Framework for Cybersecurity approved by Decree-Law 125/2025, which transposes the NIS 2 Directive. It governs the CNCS electronic platform for the self-identification, qualification and registration of entities, communications and electronic notifications, the designation of the cybersecurity officer and the permanent point of contact, mandatory incident notification and voluntary notification of information. It approves the National Cybersecurity Reference Framework (QNRCS) and a risk matrix that assigns each sector and company size a basic, substantial or high compliance level, with the minimum measures set out in the annexes. Entities analyse risks at least once a year and report the list of their internet-facing assets; the CNCS may require certification, with an adaptation period of no more than 24 months.",
+      "summary": "The National Cybersecurity Centre's regulation brings together in a single text the implementing rules of the Legal Framework for Cybersecurity approved by Decree-Law 125/2025, which transposes the NIS 2 Directive. It governs the CNCS electronic platform for the self-identification, qualification and registration of entities, communications and electronic notifications, the designation of the cybersecurity officer and the permanent point of contact, mandatory incident notification and voluntary notification of information (Arts. 4-22). It approves the National Cybersecurity Reference Framework (QNRCS, Art. 23) and a risk matrix (Art. 28) that assigns each sector and company size a basic, substantial or high compliance level, with the minimum measures set out in the annexes (Art. 30). Entities analyse risks at least once a year (Art. 31) and report the list of their internet-facing assets (Art. 32); the CNCS may require certification, with an adaptation period of no more than 24 months (Art. 30(5) and (6)).",
       "history": [
         {
           "date": "2026-11-08",
@@ -6919,12 +6950,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5e99f9b8-12dd-5877-9260-563048f9d342",
       "catalogSlug": "pt-regulamento-756-2026-ciberseguranca",
-      "catalogUpdatedAt": "2026-10-29",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -10228,7 +10263,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain · nuclear",
       "sourceUrl": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000252",
-      "summary": "The act transposes the NIS 2 Directive in Poland by amending the 2018 Act on the National Cybersecurity System (KSC). It replaces operators of essential services with essential and important entities, which must enter the register, implement security measures and report incidents, and introduces a procedure to exclude high-risk suppliers.",
+      "summary": "The act transposes the NIS 2 Directive in Poland by amending the 2018 Act on the National Cybersecurity System (KSC). It replaces operators of essential services with essential and important entities (Art. 5 KSC), which must enter the register (Arts. 7-7m), implement security measures (Art. 8) and report incidents (Art. 11), and introduces a procedure to exclude high-risk suppliers (Art. 67b).",
       "history": [
         {
           "date": "2026-11-08",
@@ -10241,12 +10276,16 @@
         {
           "date": "2026-12-01",
           "change": "Catalog update: topic. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "41d02f5e-4979-501c-847a-c6af2d2df7f2",
       "catalogSlug": "pl-ustawa-ksc-nowelizacja-2026",
-      "catalogUpdatedAt": "2026-12-01",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -10904,7 +10943,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · incident reporting · governance · critical infrastructure · telecommunications",
       "sourceUrl": "https://www.acn.gov.it/portale/documents/d/guest/detacn_obblighi_2511-v3_signed",
-      "summary": "The determination sets the basic specifications through which NIS entities comply with Legislative Decree 138/2024: four annexes with the security measures (for important and essential entities) and the significant incidents to be notified to CSIRT Italia. Measures must be adopted within 18 months, and incident notification starts 9 months after the entity is told it is on the NIS list. It also lays down rules for domain name registries and registrars, and transitional arrangements for former operators of essential services and for telecoms, with the outage thresholds to be notified. It replaces Determination No. 164179 of 14 April 2025.",
+      "summary": "The determination sets the basic specifications through which NIS entities comply with Legislative Decree 138/2024: four annexes with the security measures (for important and essential entities) and the significant incidents to be notified to CSIRT Italia (Art. 2). Measures must be adopted within 18 months, and incident notification starts 9 months after the entity is told it is on the NIS list (Art. 3). It also lays down rules for domain name registries and registrars (Art. 4), and transitional arrangements for former operators of essential services and for telecoms, with the outage thresholds to be notified (Arts. 5 and 6). It replaces Determination No. 164179 of 14 April 2025 (Art. 9).",
       "history": [
         {
           "date": "2026-11-08",
@@ -10913,12 +10952,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "86da3b12-b39c-50ef-9825-31112b5c482b",
       "catalogSlug": "it-acn-determinazione-379907-2025-specifiche-base",
-      "catalogUpdatedAt": "2026-10-29",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -10934,7 +10977,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · incident reporting",
       "sourceUrl": "https://www.ejustice.just.fgov.be/eli/loi/2025/12/19/2026000133/justel",
-      "summary": "The act transposes Directive (EU) 2022/2557 on the resilience of critical entities (CER) in Belgium. It governs the identification of critical entities providing essential services, risk assessments, and the resilience measures and incident notifications required of those entities. It repeals the Law of 1 July 2011 on the security and protection of critical infrastructure.",
+      "summary": "The act transposes Directive (EU) 2022/2557 on the resilience of critical entities (CER) in Belgium. It governs the identification of critical entities providing essential services (Arts. 10-13), risk assessments (Arts. 8 and 17), and the resilience measures (Art. 18) and incident notifications (Art. 20) required of those entities. It repeals (Art. 78) the Law of 1 July 2011 on the security and protection of critical infrastructure.",
       "history": [
         {
           "date": "2026-11-08",
@@ -10951,12 +10994,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d4b26a02-06f4-421f-9abd-550c07472cd3",
       "catalogSlug": "be-loi-resilience-entites-critiques-2025",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -11167,7 +11214,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain",
       "sourceUrl": "https://www.ris.bka.gv.at/eli/bgbl/I/2025/94",
-      "summary": "The act transposes the NIS 2 Directive in Austria and replaces the NISG 2018. It extends obligations to essential and important entities in 18 sectors, with registration, risk-management and incident-reporting duties, and entrusts supervision to the new Federal Office for Cybersecurity (Bundesamt für Cybersicherheit).",
+      "summary": "The act transposes the NIS 2 Directive in Austria and replaces the NISG 2018 (§ 51). It extends obligations to essential and important entities in 18 sectors (§ 24 and Annexes 1 and 2), with registration, risk-management and incident-reporting duties (§§ 29, 32 and 34), and entrusts supervision to the new Federal Office for Cybersecurity (Bundesamt für Cybersicherheit, § 3a).",
       "history": [
         {
           "date": "2026-11-08",
@@ -11180,12 +11227,16 @@
         {
           "date": "2026-11-24",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "12eba429-f806-5077-8c31-a3f6f8b73e41",
       "catalogSlug": "at-nisg-2026",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -11705,7 +11756,7 @@
       "effectiveDate": "2027-12-18",
       "topic": "Cybersecurity · public administration · governance · incident response · incident reporting · supply chain · skills",
       "sourceUrl": "https://dof.gob.mx/nota_detalle.php?codigo=5776454&fecha=17/12/2025",
-      "summary": "With this agreement the Digital Transformation and Telecommunications Agency (ATDT) makes a common cybersecurity policy mandatory for the agencies and entities of Mexico's federal public administration. The policy is built on eight axes: governance and compliance, risk management and resilience, critical infrastructure protection, incident prevention and response, identity and access under a zero trust model, supply chain and third parties, skills and culture, and innovation and continuous improvement. Each body must appoint a cybersecurity officer, adopt an institutional plan approved by its head, assess risks, train staff and connect to the federated security operations centre (CSOC). The national CSIRT for the federal administration sets the reporting protocols and coordinates the response; critical incidents must be reported within 24 hours. The ATDT's Directorate-General for Cybersecurity monitors implementation and carries out assessments and audits.",
+      "summary": "With this agreement the Digital Transformation and Telecommunications Agency (ATDT) makes a common cybersecurity policy mandatory for the agencies and entities of Mexico's federal public administration. The policy is built on eight axes: governance and compliance, risk management and resilience, critical infrastructure protection, incident prevention and response, identity and access under a zero trust model, supply chain and third parties, skills and culture, and innovation and continuous improvement. Each body must appoint a cybersecurity officer, adopt an institutional plan approved by its head, assess risks, train staff and connect to the federated security operations centre (CSOC). The national CSIRT for the federal administration sets the reporting protocols and coordinates the response; critical incidents must be reported within 24 hours. The ATDT's Directorate-General for Cybersecurity monitors implementation and carries out assessments and audits (Article Two of the agreement).",
       "history": [
         {
           "date": "2026-11-08",
@@ -11714,12 +11765,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "e85b7d30-859f-58f1-9bcb-d71b036863e8",
       "catalogSlug": "mx-politica-general-ciberseguridad-apf-2025",
-      "catalogUpdatedAt": "2026-11-25",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -12345,7 +12400,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · incident reporting · incident response · governance · public administration",
       "sourceUrl": "https://www.parlament.gov.rs/upload/archive/files/lat/pdf/zakoni/14_saziv/1223-25%20-%20Lat..pdf",
-      "summary": "The law replaces the 2016 law; according to the Government's explanatory memorandum to the bill, one of its main aims is alignment with the EU NIS 2 Directive, in fulfilment of the Stabilisation and Association Agreement and as part of the EU accession process. It divides ICT systems of special importance into priority and important systems, by sector (energy, transport, health, finance, digital infrastructure, public administration and others), and requires their operators to take protective measures, adopt a security act, assess risks and carry out regular checks. Incidents that may significantly affect security must be reported without delay and at the latest within 24 hours, followed by periodic reports while the incident lasts and a final report within 15 days of its end. It establishes the Information Security Office (Kancelarija za informacionu bezbednost), which from 2027 acts as national CERT and single point of contact. Fines for legal entities can reach RSD 2 million.",
+      "summary": "The law replaces the 2016 law; according to the Government's explanatory memorandum to the bill, one of its main aims is alignment with the EU NIS 2 Directive, in fulfilment of the Stabilisation and Association Agreement and as part of the EU accession process. It divides ICT systems of special importance into priority and important systems, by sector (energy, transport, health, finance, digital infrastructure, public administration and others), and requires their operators to take protective measures, adopt a security act, assess risks and carry out regular checks. Incidents that may significantly affect security must be reported without delay and at the latest within 24 hours, followed by periodic reports while the incident lasts and a final report within 15 days of its end (Arts. 13 and 24). It establishes the Information Security Office (Kancelarija za informacionu bezbednost), which from 2027 acts as national CERT and single point of contact (Arts. 28, 30, 31 and 56). Fines for legal entities can reach RSD 2 million (Art. 50).",
       "history": [
         {
           "date": "2026-11-08",
@@ -12362,12 +12417,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7da906f3-49c6-5a2d-87db-68377abbe1a0",
       "catalogSlug": "rs-zakon-informaciona-bezbednost-2025",
-      "catalogUpdatedAt": "2026-11-26",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -12826,7 +12885,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · incident reporting",
       "sourceUrl": "https://www.ris.bka.gv.at/eli/bgbl/I/2025/60",
-      "summary": "The act transposes Directive (EU) 2022/2557 on the resilience of critical entities (CER) in Austria. It governs the identification of critical entities providing essential services, risk assessments, and the resilience measures and incident notifications required of those entities. Competent authority: the Federal Minister of the Interior (§ 4). An implementing ordinance (RKEV) applies from 15 April 2026.",
+      "summary": "The act transposes Directive (EU) 2022/2557 on the resilience of critical entities (CER) in Austria. It governs the identification of critical entities providing essential services (§ 11), risk assessments (§§ 10 and 14), and the resilience measures and incident notifications required of those entities (§§ 15 and 17). Competent authority: the Federal Minister of the Interior (§ 4). An implementing ordinance (RKEV) applies from 15 April 2026.",
       "history": [
         {
           "date": "2026-11-08",
@@ -12839,12 +12898,16 @@
         {
           "date": "2026-11-25",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "67c273ac-5dc6-400a-9323-d5fe11e45704",
       "catalogSlug": "at-rkeg-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Manual English translation; verify wording against the linked official source."
     },
     {
@@ -13495,7 +13558,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · public administration · governance · data protection · critical infrastructure · skills",
       "sourceUrl": "https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12572-4-agosto-2025-797812-publicacaooriginal-176047-pe.html",
-      "summary": "The decree establishes a new National Information Security Policy for the federal public administration, to ensure the availability, integrity, confidentiality and authenticity of information, replacing the 2018 policy. It covers the security of data and processes, physical and electronic environments and personnel, with principles such as national sovereignty, protection of fundamental rights and risk management, and objectives that include protecting critical infrastructure and essential services. The Institutional Security Office of the Presidency coordinates government action, issues rules and guidelines and sets up an Information Security Steering Committee; the instruments are a national strategy, a national plan and the Office's rules. Each federal body must set up an internal committee, appoint an information security manager, adopt and review its own security policy, train staff, assess compliance and allocate budget resources, subject to audit by the government's internal control system.",
+      "summary": "The decree establishes a new National Information Security Policy for the federal public administration, to ensure the availability, integrity, confidentiality and authenticity of information, replacing the 2018 policy (Arts. 1 and 12). It covers the security of data and processes, physical and electronic environments and personnel, with principles such as national sovereignty, protection of fundamental rights and risk management, and objectives that include protecting critical infrastructure and essential services. The Institutional Security Office of the Presidency coordinates government action, issues rules and guidelines and sets up an Information Security Steering Committee; the instruments are a national strategy, a national plan and the Office's rules (Arts. 5-8). Each federal body must set up an internal committee, appoint an information security manager, adopt and review its own security policy, train staff, assess compliance and allocate budget resources, subject to audit by the government's internal control system (Arts. 9-10).",
       "history": [
         {
           "date": "2026-11-08",
@@ -13504,12 +13567,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8d2d70a1-c390-507a-ab02-06bcf989449d",
       "catalogSlug": "br-politica-nacional-seguranca-informacao-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -14109,7 +14176,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · critical infrastructure · incident reporting · incident response · public administration",
       "sourceUrl": "https://mkd-cirt.mk/download/zakon-za-bezbednost-na-mrezi-i-informaciski-sistemi-2025/",
-      "summary": "The Law aligns North Macedonia with the NIS 2 Directive (EU) 2022/2555 and governs the security of network and information systems. It applies to public sector institutions (the Assembly, the Government, ministries, state bodies, courts and municipalities), to medium-sized and large companies in energy, transport, banking, financial markets, health, digital infrastructure and ICT service management and, regardless of size, to electronic communications providers, trust service providers, the national domain registry and DNS providers; for other sectors, such as water, waste, postal services, chemicals, food, manufacturing, digital providers and research, it will apply from EU accession. The competent authorities are the Ministry of Digital Transformation, which is also the single point of contact, and the Agency for Electronic Communications through the national CERT MKD-CIRT. Essential and important entities must take risk management measures and report every significant incident or significant cyber threat to the competent CSIRT immediately and at the latest within three hours of becoming aware of it and, for significant incidents, send an early warning within 24 hours, a notification within 72 hours and a final report within one month of the notification. Fines reach 2% of annual turnover for essential entities and 1.4% for important ones.",
+      "summary": "The Law aligns North Macedonia with the NIS 2 Directive (EU) 2022/2555 and governs the security of network and information systems. It applies to public sector institutions (the Assembly, the Government, ministries, state bodies, courts and municipalities), to medium-sized and large companies in energy, transport, banking, financial markets, health, digital infrastructure and ICT service management and, regardless of size, to electronic communications providers, trust service providers, the national domain registry and DNS providers; for other sectors, such as water, waste, postal services, chemicals, food, manufacturing, digital providers and research, it will apply from EU accession. The competent authorities are the Ministry of Digital Transformation, which is also the single point of contact, and the Agency for Electronic Communications through the national CERT MKD-CIRT. Essential and important entities must take risk management measures and report every significant incident or significant cyber threat to the competent CSIRT immediately and at the latest within three hours of becoming aware of it and, for significant incidents, send an early warning within 24 hours, a notification within 72 hours and a final report within one month of the notification (Art. 33). Fines reach 2% of annual turnover for essential entities and 1.4% for important ones (Art. 54).",
       "history": [
         {
           "date": "2026-11-08",
@@ -14122,12 +14189,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "855853bd-1613-5417-aa3d-bdc2fbfdf993",
       "catalogSlug": "mk-zakon-bezbednost-mrezni-informaciski-sistemi-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -14801,7 +14872,7 @@
       "effectiveDate": "2025-07-01",
       "topic": "Cybersecurity · critical infrastructure · cyber defence · incident response · incident reporting",
       "sourceUrl": "https://laws.e-gov.go.jp/law/507AC0000000042",
-      "summary": "The Act introduces so-called active cyber defence in Japan. It requires critical infrastructure operators to declare the important computer systems they use and to report incidents, and allows the government to acquire and analyse information on communications with a foreign element to detect attacks (Chapters 3-7, not yet in force). A companion act allows the police and the Self-Defense Forces to access and neutralise servers used in attacks.",
+      "summary": "The Act introduces so-called active cyber defence in Japan. It requires critical infrastructure operators to declare the important computer systems they use and to report incidents (Arts. 4 and 5), and allows the government to acquire and analyse information on communications with a foreign element to detect attacks (Chapters 3-7, not yet in force). A companion act allows the police and the Self-Defense Forces to access and neutralise servers used in attacks.",
       "history": [
         {
           "date": "2026-11-08",
@@ -14814,12 +14885,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ebfd58ef-d15a-5011-bedd-f18bfaaeaea7",
       "catalogSlug": "jp-active-cyber-defense-act-2025",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -16824,7 +16899,7 @@
       "effectiveDate": "2026-01-01",
       "topic": "Cybersecurity · data protection · incident reporting",
       "sourceUrl": "https://pdp.aiti.gov.bn/overview/legislation/",
-      "summary": "Brunei's general personal data protection law: it governs the collection, use and disclosure of personal data by private organisations. It provides for consent (including deemed consent), purpose limitation, access and correction, accuracy, protection and retention, rules on transfers abroad, the designation of data protection officers and consent for direct marketing messages to Brunei telephone numbers. Once it assesses that a breach is notifiable (significant harm or significant scale), the organisation must notify AITI as soon as practicable and in any case within 3 days of that assessment, and then inform affected individuals; data processors notify the organisation without undue delay. AITI can impose financial penalties of up to 10% of annual turnover in Brunei for organisations with turnover above 10 million dollars, otherwise up to 1 million dollars.",
+      "summary": "Brunei's general personal data protection law: it governs the collection, use and disclosure of personal data by private organisations. It provides for consent (including deemed consent), purpose limitation, access and correction, accuracy, protection and retention, rules on transfers abroad, the designation of data protection officers and consent for direct marketing messages to Brunei telephone numbers. Once it assesses that a breach is notifiable (significant harm or significant scale), the organisation must notify AITI as soon as practicable and in any case within 3 days of that assessment, and then inform affected individuals (s. 28); data processors notify the organisation without undue delay. AITI can impose financial penalties of up to 10% of annual turnover in Brunei for organisations with turnover above 10 million dollars, otherwise up to 1 million dollars (s. 37).",
       "history": [
         {
           "date": "2026-11-08",
@@ -16837,12 +16912,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: effectiveDate, summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "dd010451-0555-4e52-b932-f257611775fe",
       "catalogSlug": "bn-personal-data-protection-order-2025",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -17102,7 +17181,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · certification · critical infrastructure · ot cps",
       "sourceUrl": "https://cdn.nca.gov.sa/api/files/public/upload/70742131-05f6-4ebe-b2f4-a705b4840763_%D8%A7%D9%84%D9%85%D9%85%D9%83%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-.pdf",
-      "summary": "The act gives the National Cybersecurity Authority (NCA) oversight and sanctioning powers. It lists the violations: carrying out licensable cybersecurity activities without a licence, failing to comply with NCA policies, standards and controls, providing misleading information, withholding requested data, using or trading non-compliant tools and obstructing inspections. NCA inspectors can detect violations, inspect IT and OT networks and systems and seize devices; in urgent cases the NCA can suspend or terminate an activity or system. A committee appointed by the NCA board decides penalties: warning, suspension or revocation of the licence, suspension of the service and fines of up to SAR 25 million, subject to appeal before the Administrative Court.",
+      "summary": "The act gives the National Cybersecurity Authority (NCA) oversight and sanctioning powers. It lists the violations: carrying out licensable cybersecurity activities without a licence, failing to comply with NCA policies, standards and controls, providing misleading information, withholding requested data, using or trading non-compliant tools and obstructing inspections (Clause First). NCA inspectors can detect violations, inspect IT and OT networks and systems and seize devices; in urgent cases the NCA can suspend or terminate an activity or system. A committee appointed by the NCA board decides penalties: warning, suspension or revocation of the licence, suspension of the service and fines of up to SAR 25 million, subject to appeal before the Administrative Court (Clauses Fourth and Fifth).",
       "history": [
         {
           "date": "2026-11-08",
@@ -17115,12 +17194,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "db9dd1d3-24ad-5910-8e6d-41f12d100be6",
       "catalogSlug": "sa-legal-powers-nca-2024",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -18601,7 +18684,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · supply chain · certification · sme · iot · ot cps · incident reporting",
       "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
-      "summary": "The Cyber Resilience Act sets essential cybersecurity requirements for hardware and software placed on the EU market, across the whole product lifecycle. Manufacturers must handle vulnerabilities, provide security updates and report actively exploited vulnerabilities and severe incidents. Conformity is shown by CE marking, with stricter assessments for important and critical products.",
+      "summary": "The Cyber Resilience Act sets essential cybersecurity requirements for hardware and software placed on the EU market, across the whole product lifecycle (Art. 6 and Annex I). Manufacturers must handle vulnerabilities, provide security updates (Art. 13) and report actively exploited vulnerabilities and severe incidents (Art. 14). Conformity is shown by CE marking, with stricter assessments for important and critical products (Art. 32).",
       "history": [
         {
           "date": "2026-11-08",
@@ -18610,12 +18693,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "aeceb0bb-223d-573a-ac1f-e2bf7184ad7c",
       "catalogSlug": "eu-cyber-resilience-act-2024-2847",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -18631,7 +18718,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · cloud · critical infrastructure · supply chain · certification",
       "sourceUrl": "https://www.dgssi.gov.ma/fr/textes-legislatifs-et-reglementaires/decret-ndeg-2-24-921-relatif-au-recours-aux-prestataires-de",
-      "summary": "The decree implements the Cybersecurity Law 05-20 for the use of cloud services by entities and critical infrastructure. For sensitive information systems these bodies must use a qualified level 1 cloud provider, with hosting and management systems located in Morocco; for sensitive data, a level 2 provider, which must also process and store data only within the country, be majority Moroccan-owned and employ Moroccan staff. Qualification is granted by the national authority (DGSSI) for up to five years after an assessment against a technical reference framework, and qualified providers are subject to audits. As a transitional measure a non-qualified provider may be used if the service is not available from qualified ones, subject to a risk analysis.",
+      "summary": "The decree implements the Cybersecurity Law 05-20 for the use of cloud services by entities and critical infrastructure. For sensitive information systems these bodies must use a qualified level 1 cloud provider, with hosting and management systems located in Morocco (Arts. 2 and 4); for sensitive data, a level 2 provider, which must also process and store data only within the country, be majority Moroccan-owned and employ Moroccan staff (Art. 5). Qualification is granted by the national authority (DGSSI) for up to five years after an assessment against a technical reference framework, and qualified providers are subject to audits (Arts. 7-9 and 14). As a transitional measure a non-qualified provider may be used if the service is not available from qualified ones, subject to a risk analysis (Art. 17).",
       "history": [
         {
           "date": "2026-11-08",
@@ -18640,12 +18727,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "e5ee79f7-a542-5097-a9ea-860ea7566106",
       "catalogSlug": "ma-decret-2-24-921-cloud-2024",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -21176,7 +21267,7 @@
       "effectiveDate": "2024-12-24",
       "topic": "Cybersecurity · digital identity · certification · data protection",
       "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj",
-      "summary": "The Regulation updates eIDAS and requires every Member State to offer citizens and businesses a European Digital Identity Wallet. Wallets must be certified against cybersecurity requirements and protect personal data, and security breaches must be notified. It adds new qualified trust services such as electronic attestation of attributes and electronic archiving.",
+      "summary": "The Regulation updates eIDAS and requires every Member State to offer citizens and businesses a European Digital Identity Wallet (Art. 5a). Wallets must be certified against cybersecurity requirements and protect personal data, and security breaches must be notified (Arts. 5c and 5e). It adds new qualified trust services such as electronic attestation of attributes and electronic archiving (Arts. 45b-45j).",
       "history": [
         {
           "date": "2026-11-08",
@@ -21185,12 +21276,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "d1b06e62-254c-5d7d-9754-aec405a85889",
       "catalogSlug": "eu-eidas2-regulation-2024-1183",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -21769,7 +21864,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · incident reporting · telecommunications",
       "sourceUrl": "https://www.citra.gov.kw/sites/ar/LegalReferences/%D9%84%D8%A7%D9%8A%D9%94%D8%AD%D8%A9%20%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%AE%D8%B5%D9%88%D8%B5%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA.pdf",
-      "summary": "Regulation of Kuwait's Communication and Information Technology Regulatory Authority (CITRA) on personal data protection which governs processing by the communications and IT service providers it licenses, including when they process data outside Kuwait. Processing is lawful only with the user's consent or for a legal obligation or other listed grounds; providers must inform users in Arabic and English, publish a privacy policy, allow access, correction, erasure, objection and portability, delete data when the relationship ends, tell users about transfers abroad and apply privacy by design, security measures and records of processing. In the event of a personal data breach the provider must notify CITRA within 24 hours of becoming aware of it and inform the data subjects; where an unlawful disclosure harms a large number of users it must notify CITRA, the users and law enforcement as soon as possible and in any case within 72 hours. Violations are punished with the penalties and fines of Law No. 37 of 2014 establishing CITRA.",
+      "summary": "Regulation of Kuwait's Communication and Information Technology Regulatory Authority (CITRA) on personal data protection which governs processing by the communications and IT service providers it licenses, including when they process data outside Kuwait. Processing is lawful only with the user's consent or for a legal obligation or other listed grounds; providers must inform users in Arabic and English, publish a privacy policy, allow access, correction, erasure, objection and portability, delete data when the relationship ends, tell users about transfers abroad and apply privacy by design, security measures and records of processing. In the event of a personal data breach the provider must notify CITRA within 24 hours of becoming aware of it and inform the data subjects (Art. 6); where an unlawful disclosure harms a large number of users it must notify CITRA, the users and law enforcement as soon as possible and in any case within 72 hours (Art. 4(15)). Violations are punished with the penalties and fines of Law No. 37 of 2014 establishing CITRA (Art. 7).",
       "history": [
         {
           "date": "2026-11-08",
@@ -21782,12 +21877,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: regulator, summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "b0bf60f8-94da-4aa7-a852-c87c861a5ae9",
       "catalogSlug": "kw-citra-laihat-himayat-khususiyat-albayanat-2024",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -22213,7 +22312,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · critical infrastructure · cybercrime · skills · research innovation · international cooperation",
       "sourceUrl": "https://www.in.gov.br/en/web/dou/-/decreto-n-11.856-de-26-de-dezembro-de-2023-533845289",
-      "summary": "The decree establishes the National Cybersecurity Policy (PNCiber), which guides cybersecurity activity in Brazil, and sets its principles and objectives. In detail: national sovereignty, protection of fundamental rights, prevention of attacks on critical infrastructure and essential services, resilience of public and private organisations, education, research, the fight against cybercrime, and national and international cooperation. The policy's instruments are the National Cybersecurity Strategy and the National Cybersecurity Plan. The decree also creates the National Cybersecurity Committee (CNCiber), chaired by the Institutional Security Office of the Presidency and made up of ministries, the Central Bank, Anatel, the Brazilian Internet Steering Committee and representatives of civil society, research and business. The committee proposes updates to the policy, strategy and plan and measures to improve incident prevention, detection and response. Its objectives include developing regulatory, supervisory and control mechanisms for national cybersecurity.",
+      "summary": "The decree establishes the National Cybersecurity Policy (PNCiber), which guides cybersecurity activity in Brazil, and sets its principles and objectives (Arts. 1-3). In detail: national sovereignty, protection of fundamental rights, prevention of attacks on critical infrastructure and essential services, resilience of public and private organisations, education, research, the fight against cybercrime, and national and international cooperation. The policy's instruments are the National Cybersecurity Strategy and the National Cybersecurity Plan (Art. 4). The decree also creates the National Cybersecurity Committee (CNCiber), chaired by the Institutional Security Office of the Presidency and made up of ministries, the Central Bank, Anatel, the Brazilian Internet Steering Committee and representatives of civil society, research and business (Arts. 5 and 7). The committee proposes updates to the policy, strategy and plan and measures to improve incident prevention, detection and response (Art. 6). The policy's objectives include developing regulatory, supervisory and control mechanisms for national cybersecurity.",
       "history": [
         {
           "date": "2026-11-08",
@@ -22226,12 +22325,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "9853eab3-03d2-55bb-a05a-21552b3be1ef",
       "catalogSlug": "br-politica-nacional-ciberseguranca-2023",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -25373,7 +25476,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · governance · incident response · incident reporting · supply chain · energy · health · telecommunications · public administration",
       "sourceUrl": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
-      "summary": "The NIS 2 Directive replaces the first NIS Directive and extends cybersecurity obligations to many more sectors and entities, classified as essential or important. It requires risk-management measures, multi-stage incident reporting and direct accountability of management bodies. It also strengthens cooperation between Member States through the Cooperation Group, the CSIRTs network and EU-CyCLONe.",
+      "summary": "The NIS 2 Directive replaces the first NIS Directive and extends cybersecurity obligations to many more sectors and entities, classified as essential or important (Art. 3). It requires risk-management measures (Art. 21), multi-stage incident reporting (Art. 23) and direct accountability of management bodies (Art. 20). It also strengthens cooperation between Member States through the Cooperation Group, the CSIRTs network and EU-CyCLONe (Arts. 14-16).",
       "history": [
         {
           "date": "2026-11-08",
@@ -25382,12 +25485,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "458c52e3-14d5-5d18-9736-02e895aec43e",
       "catalogSlug": "eu-nis2-directive-2022-2555",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -25403,7 +25510,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · financial sector · incident response · incident reporting · supply chain",
       "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
-      "summary": "DORA harmonises ICT risk-management rules for banks, insurers, investment firms and other financial entities. It requires an ICT risk-management framework, reporting of major incidents, resilience testing including threat-led penetration testing, and management of third-party risk. It also introduces EU-level oversight of critical ICT third-party providers such as cloud services.",
+      "summary": "DORA harmonises ICT risk-management rules for banks, insurers, investment firms and other financial entities. It requires an ICT risk-management framework (Art. 6), reporting of major incidents (Art. 19), resilience testing including threat-led penetration testing (Art. 26), and management of third-party risk (Art. 28). It also introduces EU-level oversight of critical ICT third-party providers such as cloud services (Arts. 31-44).",
       "history": [
         {
           "date": "2026-11-08",
@@ -25412,12 +25519,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "76e1341d-193d-5e8b-a22b-3ecffa9c57db",
       "catalogSlug": "eu-dora-2022-2554",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -29342,7 +29453,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · governance · incident response · incident reporting",
       "sourceUrl": "http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html",
-      "summary": "The Law governs the processing and security of all data, not only personal data, carried out in China or abroad when it harms Chinese interests. It introduces a classification of data by importance, with stronger protection for important data and national core data, risk assessments, incident reporting and a national security review system. It also regulates the transfer of data requested by foreign authorities.",
+      "summary": "The Law governs the processing and security of all data, not only personal data, carried out in China or abroad when it harms Chinese interests (Art. 2). It introduces a classification of data by importance, with stronger protection for important data and national core data, risk assessments, incident reporting and a national security review system (Arts. 21, 24, 29 and 30). It also regulates the transfer of data requested by foreign authorities (Art. 36).",
       "history": [
         {
           "date": "2026-11-09",
@@ -29351,12 +29462,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: titleTranslationSource. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ef6d5995-7446-5026-80ab-ce0910b1ee59",
       "catalogSlug": "cn-data-security-law-2021",
-      "catalogUpdatedAt": "2026-11-29",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -30160,7 +30275,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · cybercrime",
       "sourceUrl": "https://www.ptd.gov.mm/Uploads/LawRegulations/Attach/112023/979461215112023_Electronic%20Transactions%20Law%20Amended%20in%202021.pdf",
-      "summary": "The law amends Myanmar's Electronic Transactions Law and adds rules on personal data and cyber attacks. It inserts definitions of personal data, cyberspace, cyber resource, malware and cyber attack, and a new chapter on personal data protection: those responsible for managing personal data must keep and protect it according to its type and security level, may not disclose, distribute or alter it without the data subject's consent or a legal basis, may not use it for other purposes and must destroy it once the set period expires. These rules do not apply to prevention, investigation and intelligence activities of the designated authorities in the fields of cybersecurity, crime and national security. New offences punish the unlawful management and unauthorised use of personal data (one to three years' imprisonment and fines of up to 10 million kyat for those managing the data in breach of the law and up to 5 million for unauthorised use), spreading false news to cause public panic or division, and cyber attacks against the state's sovereignty, security or international relations (up to seven years).",
+      "summary": "The law amends Myanmar's Electronic Transactions Law and adds rules on personal data and cyber attacks. It inserts definitions of personal data, cyberspace, cyber resource, malware and cyber attack, and a new chapter on personal data protection: those responsible for managing personal data must keep and protect it according to its type and security level, may not disclose, distribute or alter it without the data subject's consent or a legal basis, may not use it for other purposes and must destroy it once the set period expires (new s. 27). These rules do not apply to prevention, investigation and intelligence activities of the designated authorities in the fields of cybersecurity, crime and national security. New offences (ss. 38A-38E) punish the unlawful management and unauthorised use of personal data (one to three years' imprisonment and fines of up to 10 million kyat for those managing the data in breach of the law and up to 5 million for unauthorised use), spreading false news to cause public panic or division, and cyber attacks against the state's sovereignty, security or international relations (up to seven years).",
       "history": [
         {
           "date": "2026-11-08",
@@ -30173,12 +30288,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "560051d5-43bf-4c3f-bb42-4ba90cd8af29",
       "catalogSlug": "mm-electronic-transactions-law-amendment-2021",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -30640,7 +30759,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "6dd398ba-a6df-5e3b-967d-b2c63492e0bc",
       "catalogSlug": "kr-national-intelligence-service-act-2020",
-      "catalogUpdatedAt": "2026-11-30"
+      "catalogUpdatedAt": "2026-12-30"
     },
     {
       "id": "CYBERLAW-US-ED-21-01-SOLARWINDS-ORION-2020",
@@ -30847,7 +30966,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · critical infrastructure · supply chain · telecommunications",
       "sourceUrl": "https://pts.se/nyheter-och-pressmeddelanden/pts-kontrollerar-att-mobiloperatorer-foljer-sakerhetsvillkor/",
-      "summary": "By its decision of 20 October 2020 the Swedish Post and Telecom Authority (PTS) admitted Hi3G Access, Net4Mobility, Telia Sverige and Teracom to the auction of the 5G frequencies in the 3.5 GHz and 2.3 GHz bands and decided that the licences would carry conditions of importance for Sweden's security. New installations of central functions for the use of these frequencies may not contain products from Huawei and ZTE, and such products already present in infrastructure used for services in the new bands must be phased out by 1 January 2025. By the same date central functions must no longer depend on staff or functions located abroad. The conditions were set after consulting the Armed Forces and the Security Service (Säkerhetspolisen), as the Electronic Communications Act requires, and were included in the licences granted on 20 January 2021.",
+      "summary": "By its decision of 20 October 2020 the Swedish Post and Telecom Authority (PTS) admitted Hi3G Access, Net4Mobility, Telia Sverige and Teracom to the auction of the 5G frequencies in the 3.5 GHz and 2.3 GHz bands and decided that the licences would carry conditions of importance for Sweden's security (Chapter 3, s. 11, Act 2003:389). New installations of central functions for the use of these frequencies may not contain products from Huawei and ZTE, and such products already present in infrastructure used for services in the new bands must be phased out by 1 January 2025. By the same date central functions must no longer depend on staff or functions located abroad. The conditions were set after consulting the Armed Forces and the Security Service (Säkerhetspolisen), as the Electronic Communications Act requires, and were included in the licences granted on 20 January 2021.",
       "history": [
         {
           "date": "2026-11-08",
@@ -30856,12 +30975,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "372805b7-2235-5a2d-9967-25853987d596",
       "catalogSlug": "se-pts-villkor-huawei-zte-2020",
-      "catalogUpdatedAt": "2026-11-13",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -31769,7 +31892,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · cyber defence",
       "sourceUrl": "https://www.joradp.dz/FTP/jo-francais/2020/F2020004.pdf",
-      "summary": "The Decree sets up Algeria's national information systems security framework, placed within the Ministry of National Defence. It comprises a National Council, which drafts and approves the national information systems security strategy, and an Information Systems Security Agency, which coordinates its implementation. It sets out their composition, tasks and organisation.",
+      "summary": "The Decree sets up Algeria's national information systems security framework, placed within the Ministry of National Defence (Arts. 1-3). It comprises a National Council, which drafts and approves the national information systems security strategy, and an Information Systems Security Agency, which coordinates its implementation (Arts. 3, 4 and 18). It sets out their composition, tasks and organisation.",
       "history": [
         {
           "date": "2026-11-08",
@@ -31778,12 +31901,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "3ed66038-43b2-5bce-b4ef-9b561e33d020",
       "catalogSlug": "dz-decret-20-05-dispositif-national-securite-systemes-information",
-      "catalogUpdatedAt": "2026-12-03",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -33774,7 +33901,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · critical infrastructure · cybercrime",
       "sourceUrl": "https://ancy.gouv.tg/wp-content/uploads/2022/02/Loi_n2018-026_du_07_decembre_2018_cybersecurite_et_cybercriminalite.pdf",
-      "summary": "The Law sets Togo's cybersecurity framework and the criminal-law protection of the information society. It entrusts the Government, through the ministries for security and the digital economy, with defining national cybersecurity policy and the strategies that implement it, and makes the security ministry the government authority for cybersecurity. It establishes the National Cybersecurity Agency (ANCy), the national authority for the security of essential infrastructure and public authorities' information systems, which designates operators of essential services, sets their protection rules, checks compliance, grants accreditations and may impose sanctions. It creates a Digital Sovereignty Fund. Title III defines computer offences (illegal access, interference with systems and data, child sexual abuse material, racist or xenophobic content, online threats and insults) and their penalties.",
+      "summary": "The Law sets Togo's cybersecurity framework and the criminal-law protection of the information society. It entrusts the Government, through the ministries for security and the digital economy, with defining national cybersecurity policy and the strategies that implement it, and makes the security ministry the government authority for cybersecurity (Arts. 3-5). It establishes the National Cybersecurity Agency (ANCy), the national authority for the security of essential infrastructure and public authorities' information systems, which designates operators of essential services, sets their protection rules, checks compliance, grants accreditations and may impose sanctions (Art. 6). It creates a Digital Sovereignty Fund (Art. 7). Title III defines computer offences (illegal access, interference with systems and data, child sexual abuse material, racist or xenophobic content, online threats and insults) and their penalties.",
       "history": [
         {
           "date": "2026-11-08",
@@ -33787,12 +33914,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "20922386-1f4c-5508-a2d1-d475bc1f9be2",
       "catalogSlug": "tg-loi-2018-026-cybersecurite-cybercriminalite",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -38925,7 +39056,7 @@
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · cybercrime · telecommunications · certification",
       "sourceUrl": "https://arcep.td/sites/default/files/LOI-09.pdf",
-      "summary": "Chad's law on cybersecurity and the fight against cybercrime, setting the security framework for electronic information services and electronic communications networks and services and defining and punishing ICT-related offences. It gives the ministry responsible for electronic communications the task of drawing up a national cybersecurity policy and the National Agency for IT Security and Electronic Certification (ANSICE) responsibility for regulating electronic security and coordinating the fight against cybercrime. It requires operators and service providers to take technical and administrative security measures, keep communications confidential and retain connection and traffic data for ten years; information system operators must manage risks through standardised systems approved by ANSICE, and operators' networks are subject to annual security audits. It also covers investigative powers, offences against systems and data, illegal content, corporate liability and international cooperation.",
+      "summary": "Chad's law on cybersecurity and the fight against cybercrime, setting the security framework for electronic information services and electronic communications networks and services and defining and punishing ICT-related offences. It gives the ministry responsible for electronic communications the task of drawing up a national cybersecurity policy (Art. 6) and the National Agency for IT Security and Electronic Certification (ANSICE) responsibility for regulating electronic security and coordinating the fight against cybercrime (Art. 8). It requires operators and service providers to take technical and administrative security measures, keep communications confidential and retain connection and traffic data for ten years; information system operators must manage risks through standardised systems approved by ANSICE, and operators' networks are subject to annual security audits. It also covers investigative powers, offences against systems and data, illegal content, corporate liability and international cooperation.",
       "history": [
         {
           "date": "2026-11-08",
@@ -38938,12 +39069,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-30",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5785efc5-a13f-5240-a8f7-4e088bb6504b",
       "catalogSlug": "td-loi-009-pr-2015-cybersecurite-cybercriminalite",
-      "catalogUpdatedAt": "2026-12-21",
+      "catalogUpdatedAt": "2026-12-30",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -50012,10 +50147,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-29",
-    "lastChecked": "2026-12-29",
+    "catalogUpdatedAt": "2026-12-30",
+    "lastChecked": "2026-12-30",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 149,
-    "standardsUpdatedAt": "2026-12-29"
+    "standardsUpdatedAt": "2026-12-30"
   }
 }
