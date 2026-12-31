@@ -1,47 +1,33 @@
-# Weekly curation 2026-12-17 run 8: 13 additions, 4 updates, 5 held
+# Weekly curation 2026-12-31 run 9: 7 additions, 4 updates, 2 held
 
-Items go from 1,788 to 1,801, and sources from 313 to 328. The base is master bc3c250. This PR touches no US-FR-, CYBERLAW- or CYBERSTANDARD- record. The Élysée charter wasn't proposed and isn't added. FR ingest notes are workflow-only and aren't added. The full report is reports/weekly/curation-2026-12-17-run-8.md.
-
-Rebased onto master 2026-12-31. Master's order was kept, with new records inserted at their date position. 13 new records and all 4 updates were applied, and 15 new sources were added.
-
-## Exceptions
-
-- **UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026** was not added because it duplicates master's **GROK-9F35BCD6610D2DE7** by sourceUrl. GROK-9F35BCD6610D2DE7 was left exactly as it is on master. No other new record was dropped, and no update was skipped.
+Items go from 1,801 to 1,808, and sources from 328 to 335. Base master is 6640f90903a59814b417e41ff117387eda007edf. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,429 protected records unchanged). No 1 Jan 2027 status transitions were applied. Full report: reports/weekly/curation-2026-12-31-run-9.md. This PR also includes factual count/hash corrections to reports/weekly/curation-2026-12-17-run-8.md.
+The ingest-fix commits (8a14cf4, PR #40, 6640f90) changed only protected records and were left as on master.
 
 ## Added
 
-- **United States · Federal · US-S5171-2026**: [S.5171, Children's Artificial Intelligence Toy Safety Act of 2026](https://www.congress.gov/bill/119th-congress/senate-bill/5171). Proposed; publicationDate 2026-07-29; effectiveDate —.
-- **United States · Federal · US-S4407-2026**: [S.4407, CHATBOT Act](https://www.congress.gov/bill/119th-congress/senate-bill/4407). Proposed; publicationDate 2026-04-28; effectiveDate —.
-- **United States · Federal · US-S4199-2026**: [S.4199, Youth AI Privacy Act](https://www.congress.gov/bill/119th-congress/senate-bill/4199). Proposed; publicationDate 2026-03-25; effectiveDate —.
-- **United States · Federal · US-S5508-2026**: [S.5508, Telecommunications Cybersecurity and Resilience Act](https://www.congress.gov/bill/119th-congress/senate-bill/5508). Proposed; publicationDate 2026-09-24; effectiveDate —.
-- **United States · Federal · US-HR9381-2026**: [H.R.9381, AWARE Act](https://www.congress.gov/bill/119th-congress/house-bill/9381). Proposed; publicationDate 2026-06-22; effectiveDate —.
-- **European Union · EU-CRA-GUIDANCE-C-2026-6013-2026**: [Communication from the Commission – Commission guidance on the application of Regulation (EU) 2024/2847 (Cyber Resilience Act)](https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng). Guidance; publicationDate 2026-11-17; effectiveDate —.
-- **France · FR-RESILIENCE-CYBERSECURITY-BILL-2024**: [Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité](https://www.senat.fr/dossier-legislatif/pjl24-033.html). Proposed; publicationDate 2024-10-15; effectiveDate —.
-- **United Kingdom · UK-ICO-ADM-GUIDANCE-2026**: [Automated decision-making, including profiling](https://ico.org.uk/for-organisations/automated-decision-making-including-profiling/). Guidance; publicationDate 2026-12-09; effectiveDate —.
-- **Japan · JP-DIGITAL-AI-DRIVEN-DEV-GUIDEBOOK-2026**: [AI駆動開発実践ガイドブック（DS-930） (AI-Driven Development Practice Guidebook)](https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79). Guidance; publicationDate 2026-12-17; effectiveDate —.
-- **Japan · JP-AI-DIGITAL-REFORM-INTERIM-SUMMARY-2026**: [ＡＩ・デジタル改革 中間整理 (AI and Digital Reform Interim Summary)](https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html). Adopted policy; publicationDate 2026-12-07; effectiveDate —.
-- **Kenya · KE-ODPC-AI-GUIDANCE-NOTE-2026**: [Guidance Note on Artificial Intelligence](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf). Guidance; publicationDate 2026-11; effectiveDate —.
-- **South Korea · KR-KISA-AGENTIC-AI-ZERO-TRUST-GUIDE-2026**: [에이전틱 AI 제로트러스트 안내서 (Agentic AI Zero Trust Guide)](https://www.kisa.or.kr/2060204/form?postSeq=25&page=1). Guidance; publicationDate 2026-11-06; effectiveDate —.
-- **Australia · Queensland · AU-QLD-AI-GOVERNANCE-POLICY-2026**: [Artificial intelligence governance policy](https://www.forgov.qld.gov.au/information-technology/queensland-government-enterprise-architecture-qgea/qgea-directions-and-guidance/qgea-policies-standards-and-guidelines/artificial-intelligence-governance-policy). Adopted policy; publicationDate 2026-08; effectiveDate 2026-08.
+- **Vietnam · VN-DATA-SECURITY-LAW-39-2026**: [Law on Data Security (Luật An ninh dữ liệu, Law No. 39/2026/QH16)](https://congbao.chinhphu.vn/van-ban/luat-so-39-2026-qh16-472133.htm). Enacted; publicationDate 2026-11-20; effectiveDate 2027-07-01.
+- **South Korea · KR-PIPC-PIPA-DECREE-AI-CONSULTATION-2026**: [개인정보 보호법 시행령 일부개정령(안) 입법예고 (Notice No. 2026-152 — Draft Amendment to the PIPA Enforcement Decree on AI Development Special-Case Criteria)](https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&nttId=12665). Consultation; publicationDate 2026-11-23; effectiveDate —.
+- **Japan · JP-CAO-AI-INSTITUTIONAL-WG-CONSULTATION-2026**: [人工知能戦略専門調査会 制度の在り方検討ワーキンググループとりまとめ（案）に関する御意見の募集について (Public Consultation on the Draft Report of the Working Group on Institutional Frameworks under the AI Strategy Expert Committee)](https://www8.cao.go.jp/cstp/stmain/20261218ai.html). Consultation; publicationDate 2026-12-18; effectiveDate —.
+- **Singapore · SG-CSA-SPF-AGENTIC-OFFENSIVE-ADVISORY-2026**: [Joint Advisory by the Singapore Police Force (SPF) and the Cyber Security Agency of Singapore (CSA) on the Use of Agentic Offensive Frameworks Such as ARTEX (AD-2026-021)](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/). Guidance; publicationDate 2026-12-27; effectiveDate —.
+- **Australia · Western Australia · AU-WA-AI-POLICY-2026**: [WA Government Artificial Intelligence Policy and Assurance Framework (Policy v4)](https://www.wa.gov.au/government/publications/wa-government-artificial-intelligence-policy-and-assurance-framework). Adopted policy; publicationDate 2026-12-22; effectiveDate —.
+- **Canada · CA-PS-CYBER-RESILIENCE-ACTION-PLAN-2026**: [Action Plan to Strengthen Canadian Cyber Resilience](https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/ctn-pln-strngthn-cybr-rslnc-en.aspx). Adopted policy; publicationDate 2026-12-15; effectiveDate —.
+- **Canada · CA-CCCS-AI-CRYPTOGRAPHIC-THREATS-2026**: [Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats](https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats). Guidance; publicationDate 2026-12-05; effectiveDate —.
 
 ## Materially changed
 
-- **European Union · EU-AI-ACT-SANDBOXES-IMPLEMENTING-REGULATION-2026-2487**: [Commission Implementing Regulation (EU) 2026/2487 laying down rules for the application of Regulation (EU) 2024/1689 as regards the establishment, development, implementation, operation and supervision of AI regulatory sandboxes](https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj). In force; publicationDate 2026-11-11; effectiveDate 2026-12-01. Changed: status, summary, history.
-- **European Union · EU-DSA-ELECTION-GUIDELINES-REVISION-CONSULTATION-2026**: [Targeted consultation on the draft revised election guidelines under the Digital Services Act (DSA)](https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa). Consultation; publicationDate 2026-11-10; effectiveDate —. Changed: summary, history.
-- **United Kingdom · UK-CYBER-SECURITY-RESILIENCE-BILL-2025**: [Cyber Security and Resilience (Network and Information Systems) Bill](https://bills.parliament.uk/bills/4035). Proposed; publicationDate 2025-11-12; effectiveDate —. Changed: summary, history.
-- **Brazil · BR-PL2338-2023**: [Bill No. 2,338/2023 — AI development, promotion, and responsible use](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262). Proposed; publicationDate 2025-03-17; effectiveDate —. Changed: effectiveDate, summary, history.
+- **United States · Pennsylvania · US-PA-SB806-AI-DECEPTIVE-ADVERTISING-2026**: [Artificial Intelligence Deceptive Advertising Act (Act No. 99 of 2026, SB 806)](https://www.palegis.us/statutes/unconsolidated/law-information?ActNum=0099.&SessInd=0&SessYr=2026). In force; publicationDate 2026-10-22; effectiveDate 2026-12-21. Changed: status, summary, history.
+- **France · FR-RESILIENCE-CYBERSECURITY-BILL-2024**: [Loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité](https://www.senat.fr/dossier-legislatif/pjl24-033.html). Enacted; publicationDate 2026-12-24; effectiveDate —. Changed: title, instrumentType, status, publicationDate, summary, history.
+- **Canada · CA-C22-LAWFUL-ACCESS-2026**: [Bill C-22, An Act respecting lawful access (Lawful Access Act, 2026)](https://www.parl.ca/legisinfo/en/bill/45-1/c-22). Enacted; publicationDate 2026-03-12; effectiveDate —. Changed: instrumentType, status, summary, history.
+- **United States · New York · US-NY-A6578-2026**: [Artificial intelligence training data transparency act (A 6578-B / S 6955-A, Chapter 507 of 2026)](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06578&term=2025&Summary=Y&Actions=Y&Text=Y). In force; publicationDate 2026-12-19; effectiveDate 2026-12-19. Changed: regulator, title, instrumentType, status, publicationDate, effectiveDate, topic, summary, history.
 
 ## Checked without change
 
-No candidates were checked and left unchanged. The AU Act No. 117/2026 and Canada C-22 updates were checked and held, so those master records are unchanged.
+No candidates were checked as no-ops. AU-DIGITAL-DUTY-OF-CARE-BILL-2026 was checked and held as NEEDS_REVIEW, so its master record is unchanged.
 
 ## Held for review (NEEDS_REVIEW)
 
-- **AU-DIGITAL-DUTY-OF-CARE-BILL-2026**: Only part of the Act has commenced. Under s. 2 of Act No. 117/2026, Schedules 1 and 4 commenced on 3 Dec 2026, and the duty of care (Schedules 2–3) starts on 2 Dec 2027. The candidate says 'Enacted' and 'commencement … not checked'. Keashyn should choose between In force (partly commenced) and Enacted with effectiveDate 2027-12-02.
-- **CA-C22-LAWFUL-ACCESS-2026**: Royal Assent on 16 Dec 2026 (S.C. 2026, c. 34) is verified. The enacted text isn't published yet (parl.ca royal-assent text 404; laws-lois 403). Going by the House text, Part 1 commences 180 days after assent and Part 2 by order in council, while s. 39 and Part 3 probably took effect on assent. The Senate amendments may have changed this. 'Enacted' is likely right but unconfirmed.
-- **US-HR5490-2025**: Scope is borderline. The bill sets up an online-scam syndicate task force under the policy area International Affairs, rather than being a cybersecurity, AI or data-protection instrument. All facts are verified.
-- **CA-TBS-AGENTIC-AI-GUIDE-2026**: Two official dates conflict: publications.gc.ca says 'Published: 5/18/2026', while the canada.ca guide page has dcterms.issued 2026-05-22.
-- **AU-QLD-FAIRA-FRAMEWORK-2026**: The Run 7 conflict is resolved, but effectiveDate is '—' even though the QGEA page says 'Effective: September 2026–current'. Suggested fix: effectiveDate '2026-09'.
+- **AU-DIGITAL-DUTY-OF-CARE-BILL-2026**: Partial commencement: under s. 2 of Act No. 117/2026, Schedules 1 and 4 commenced on 3 Dec 2026 while the Digital Duty of Care (Schedules 2–3) commences on 2 Dec 2027. Neither agents/PROMPTS.md nor master defines a partial-commencement convention, and Keashyn has not yet answered this Run-8 hold (In force / 2026-12-03 vs Enacted / 2027-12-02).
+- **US-NY-S6954-2026**: Title mismatch with statutory text: enactment as Chapter 573 of 2026 (19 Dec 2026; § 3 effective 180th day -> Enacted) is verified, but S 6954-B § 1 enacts the short title as the 'Stop Deepfakes Act' (Article 45-C). 'Digital Content Provenance Act' appears only in the Governor's press release. Also the candidate URL /amendment/B timed out while the canonical /S6954 page opened cleanly.
 
 ## Rejected
 
@@ -49,21 +35,19 @@ None.
 
 ## Flags
 
-- **New jurisdiction string 'Australia · Queensland':** used by AU-QLD-AI-GOVERNANCE-POLICY-2026. It follows 'Australia · New South Wales' and the PR #34 subunit roll-up.
-- **BR-PL2338-2023:** gains an effectiveDate key with the value '—'. Before this PR the key was missing.
-- **UK-ICO-ADM-GUIDANCE-2026 and CA-TBS sourceUrls:** both redirect (301) to a canonical path. The ICO one works and is kept as given.
+- **New jurisdiction string 'Australia · Western Australia':** used by AU-WA-AI-POLICY-2026, following master precedent ('Australia · New South Wales' and 'Australia · Queensland') and PR #34.
 
 ## Could not be checked
 
-- **Canada C-22 enacted text:** parl.ca returned 404 and laws-lois got a 403.
-- **legislation.gov.uk:** not checked for the UK CSR Bill.
+- **Légifrance (JORFTEXT000055332485):** HTTP 403 to curl and webFetch (promulgation verified on senat.fr; status kept Enacted).
+- **NY Senate /S6954/amendment/B:** timed out on webFetch (verified via canonical /S6954 and nyassembly.gov).
 - **Federal Register / US-FR ingest:** not scanned.
 
 ## Coverage limits
 
-This run verified only the 23 researcher candidates; it isn't a full sweep of every jurisdiction. Not covered: California and other US states, Australian states other than Queensland, several national legislatures, and OEIL. A missing record isn't evidence that no instrument exists.
+This run verified only the 13 researcher candidates; it is not an exhaustive jurisdiction sweep. A missing record is not evidence that no instrument exists.
 
 ## Merge notes
 
-- **PR #36 and PR #37** have since merged into master. This update is rebuilt on master bc3c250.
-- **Validation:** passed (see the report). Nothing is merged or deployed.
+- No open pull requests at run time.
+- All validation checks passed. Nothing is merged or deployed.

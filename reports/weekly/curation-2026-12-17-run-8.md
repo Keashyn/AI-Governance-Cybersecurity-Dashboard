@@ -4,15 +4,15 @@ Base master bc3c250f3bd62fbdd6ad03268bdcb3e57417c67f ('Merge pull request #39 fr
 Input: /workspace/research/research-pass-2026-12-17-run-8.json, 23 candidates (6 updates, 17 new).
 Result: 14 new records APPROVED, 4 updates APPROVED, 5 NEEDS_REVIEW, 0 REJECTED. After the rebase, 13 records were added and 1 approved record was dropped as a duplicate. Items 1,788 → 1,801; sources 313 → 328.
 
-Rebased onto master 2026-12-31. Run 8 was reapplied on master bc3c250. Master's order was kept, with new records inserted at their date position. Master had not changed any of the 4 updated records since the merge-base. All 15 run 8 sources were added because master did not already have those urls.
+Final result: PR #38 (head d43dd7f6f51c48d65a54fe70b8d9a54e2535c889), rebased onto master bc3c250f3bd62fbdd6ad03268bdcb3e57417c67f and merged by Keashyn on 2026-12-31 as merge commit c9d0f3fec85d561431b19fc48b70eca6a7ad2006. Master's order was kept, with new records inserted at their date position. Master had not changed any of the 4 updated records (EU-AI-ACT-SANDBOXES-IMPLEMENTING-REGULATION-2026-2487, EU-DSA-ELECTION-GUIDELINES-REVISION-CONSULTATION-2026, UK-CYBER-SECURITY-RESILIENCE-BILL-2025, BR-PL2338-2023) since the merge-base. All 15 run 8 sources were added because master did not already have those urls.
 
 ## Exceptions
 
 - **UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026** was not added because it duplicates master's **GROK-9F35BCD6610D2DE7** by sourceUrl. GROK-9F35BCD6610D2DE7 was left exactly as it is on master. No other new record was dropped, and no update was skipped.
 
-Base data.json sha256 19fde70caeb171db9a0d81e213a3c6ef6e1cc95fb6a4c09b5b4366b9118b8894; data.dryrun.json sha256 2bedac12f7e7ced405f7c7420d54bf6fc7b27d38c6ba851752948140af5ad9a3.
+Base data.json (bc3c250f3bd62fbdd6ad03268bdcb3e57417c67f) sha256 dc1f92277297a5b80812253886ee767cda74194e7fe093120db0db2d1893f065; merged data.json (c9d0f3fec85d561431b19fc48b70eca6a7ad2006) sha256 00be34d79f0b9fac15b1c076f7243df795ceb4de50a6481499ef1f6625959ac3.
 
-Each new record has one history entry dated 2026-12-17 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. For approved updates, only the changed fields listed below were changed, and the candidate's new dated history entries were appended after the existing history, which is kept unchanged. No candidate field was corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,305 protected records are unchanged). The Élysée charter was not re-proposed and is not added. Federal Register and ingest notes are not added.
+Each new record has one history entry dated 2026-12-17 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. For approved updates, only the changed fields listed below were changed, and the candidate's new dated history entries were appended after the existing history, which is kept unchanged. No candidate field was corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,429 protected records are unchanged). The Élysée charter was not re-proposed and is not added. Federal Register and ingest notes are not added.
 
 
 ## Records added
@@ -91,9 +91,9 @@ Absence of a record is not evidence that no instrument exists.
 
 ## Open pull requests at run time
 
-- **#36 (grok/weekly-curation):** changes data.json, reports/weekly/curation-2026-12-15-grok.md and reports/weekly/latest.md. It will conflict on data.json and latest.md with a run 8 PR, whichever merges second. Its 7 additions don't overlap with run 8 (checked by sourceUrl and title).
-- **#37 (weekly-curation/2026-12-14):** changes data.json (the Vatican decree effective date and an SEC proposed rule, US-FR-2026-25395) and reports/weekly/curation-2026-12-14.md. It doesn't overlap with run 8 records, but data.json may need a rebase.
-- No open run 8 Verifier PR exists.
+- **#36 (grok/weekly-curation):** merged onto master before PR #38 was rebased and merged on 2026-12-31.
+- **#37 (weekly-curation/2026-12-14):** merged onto master before PR #38 was rebased and merged on 2026-12-31.
+- PR #38 (weekly-curation/2026-12-17-run-8, head d43dd7f6f51c48d65a54fe70b8d9a54e2535c889) was merged onto master bc3c250f as c9d0f3fec85d561431b19fc48b70eca6a7ad2006.
 
 ## Decisions
 
@@ -318,7 +318,7 @@ NEW US-S5508-2026 | jur in master True | topic ' · ' True | status allowed True
 NEW US-HR9381-2026 | jur in master True | topic ' · ' True | status allowed True | Proposed 2026-06-22 — | sourceUrl True | hist 1 added-entry True | reserved False | in base False
 NEW EU-CRA-GUIDANCE-C-2026-6013-2026 | jur in master True | topic ' · ' True | status allowed True | Guidance 2026-11-17 — | sourceUrl True | hist 1 added-entry True | reserved False | in base False
 NEW FR-RESILIENCE-CYBERSECURITY-BILL-2024 | jur in master True | topic ' · ' True | status allowed True | Proposed 2024-10-15 — | sourceUrl True | hist 1 added-entry True | reserved False | in base False
-NEW UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026 | jur in master True | topic ' · ' True | status allowed True | Consultation 2026-12-08 — | sourceUrl True | hist 1 added-entry True | reserved False | in base False
+DROPPED ON REBASE UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026 | duplicate sourceUrl of GROK-9F35BCD6610D2DE7 (left unchanged)
 NEW UK-ICO-ADM-GUIDANCE-2026 | jur in master True | topic ' · ' True | status allowed True | Guidance 2026-12-09 — | sourceUrl True | hist 1 added-entry True | reserved False | in base False
 NEW JP-DIGITAL-AI-DRIVEN-DEV-GUIDEBOOK-2026 | jur in master True | topic ' · ' True | status allowed True | Guidance 2026-12-17 — | sourceUrl True | hist 1 added-entry True | reserved False | in base False
 NEW JP-AI-DIGITAL-REFORM-INTERIM-SUMMARY-2026 | jur in master True | topic ' · ' True | status allowed True | Adopted policy 2026-12-07 — | sourceUrl True | hist 1 added-entry True | reserved False | in base False
@@ -331,13 +331,13 @@ UPDATE EU-AI-ACT-SANDBOXES-IMPLEMENTING-REGULATION-2026-2487 | changed ['history
 UPDATE EU-DSA-ELECTION-GUIDELINES-REVISION-CONSULTATION-2026 | changed ['history', 'summary'] | listed ['history', 'summary'] | match True | history prefix kept True | history 1->3 | status Consultation->Consultation allowed True | reserved False
 UPDATE UK-CYBER-SECURITY-RESILIENCE-BILL-2025 | changed ['history', 'summary'] | listed ['history', 'summary'] | match True | history prefix kept True | history 1->4 | status Proposed->Proposed allowed True | reserved False
 UPDATE BR-PL2338-2023 | changed ['effectiveDate', 'history', 'summary'] | listed ['effectiveDate', 'history', 'summary'] | match True | history prefix kept True | history 3->4 | status Proposed->Proposed allowed True | reserved False
-protected records (1305) unchanged True; protected count after 1305
+protected records (1429) unchanged True; protected count after 1429
 changed existing ['BR-PL2338-2023', 'EU-AI-ACT-SANDBOXES-IMPLEMENTING-REGULATION-2026-2487', 'EU-DSA-ELECTION-GUIDELINES-REVISION-CONSULTATION-2026', 'UK-CYBER-SECURITY-RESILIENCE-BILL-2025']
 changed existing == approved updates True
 no records removed True
 existing order kept True
 new ids == approved new True
-count rose by approved new: 14 == 14 -> True
+count rose by applied new: 13 == 13 -> True (14 approved minus 1 dropped sourceUrl duplicate UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026)
 held new ids absent True ['US-HR5490-2025', 'CA-TBS-AGENTIC-AI-GUIDE-2026', 'AU-QLD-FAIRA-FRAMEWORK-2026']
 held updates unchanged True ['AU-DIGITAL-DUTY-OF-CARE-BILL-2026', 'CA-C22-LAWFUL-ACCESS-2026']
 FR-ELYSEE absent True
