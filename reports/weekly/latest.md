@@ -1,6 +1,8 @@
 # Weekly curation 2026-12-17 run 8: 14 additions, 4 updates, 5 held
 
-Items go from 1,656 to 1,670, and sources from 310 to 325. The base is master 6046dcde. This PR touches no US-FR-, CYBERLAW- or CYBERSTANDARD- record. The Élysée charter wasn't proposed and isn't added. FR ingest notes are workflow-only and aren't added. The full report is reports/weekly/curation-2026-12-17-run-8.md.
+Items go from 1,780 to 1,794, and sources from 310 to 325. The base is master 1c7f9dbc. This PR touches no US-FR-, CYBERLAW- or CYBERSTANDARD- record. The Élysée charter wasn't proposed and isn't added. FR ingest notes are workflow-only and aren't added. The full report is reports/weekly/curation-2026-12-17-run-8.md.
+
+Rebased onto master 2026-12-31. No exceptions: all 14 new records and all 4 updates were reapplied, and all 15 new sources were added. Items are sorted by (publicationDate, id) descending, as ingest.py does.
 
 ## Added
 

@@ -1,8 +1,11 @@
 # Curation report: 2026-12-17 run 8
 
-Base master 6046dcde0770eab214dc11484c8b1bc8c77b8854 ('Update official AI policy register', 2026-12-16 15:43 CST): 1,656 items, 310 sources.
+Base master 1c7f9dbca0f06b13363ebfe52d7edb74a9521db7 ('Update official AI policy register', 2026-12-31): 1,780 items, 310 sources.
 Input: /workspace/research/research-pass-2026-12-17-run-8.json, 23 candidates (6 updates, 17 new).
-Result: 14 new records APPROVED, 4 updates APPROVED, 5 NEEDS_REVIEW, 0 REJECTED. Items 1,656 → 1,670; sources 310 → 325.
+Result: 14 new records APPROVED, 4 updates APPROVED, 5 NEEDS_REVIEW, 0 REJECTED. Items 1,780 → 1,794; sources 310 → 325.
+
+Rebased onto master 2026-12-31. Run 8 was reapplied on master 1c7f9dbc. No exceptions: none of the 14 new records matched a master record by id, sourceUrl, or normalized title, and master had not changed any of the 4 updated records since the merge-base. All 15 run 8 sources were added because master did not already have those urls. Items are sorted by (publicationDate, id) descending, as ingest.py does.
+
 Base data.json sha256 19fde70caeb171db9a0d81e213a3c6ef6e1cc95fb6a4c09b5b4366b9118b8894; data.dryrun.json sha256 2bedac12f7e7ced405f7c7420d54bf6fc7b27d38c6ba851752948140af5ad9a3.
 
 Each new record has one history entry dated 2026-12-17 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. For approved updates, only the changed fields listed below were changed, and the candidate's new dated history entries were appended after the existing history, which is kept unchanged. No candidate field was corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,305 protected records are unchanged). The Élysée charter was not re-proposed and is not added. Federal Register and ingest notes are not added.
@@ -339,5 +342,5 @@ lastChecked same True | cybersecurityCatalog same True | existing sources prefix
 dup source urls 0
 top-level keys unchanged True
 new records placed before the first lower (publicationDate,id) key True
-items 1656 -> 1670 | sources 310 -> 325
+items 1780 -> 1794 | sources 310 -> 325
 ```
