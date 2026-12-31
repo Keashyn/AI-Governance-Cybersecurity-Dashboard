@@ -5,6 +5,9 @@ Each imported record links to the issuing authority's source URL. The catalog is
 used for discovery, metadata, and summaries; it is not the legal authority.
 This tracker is informational, not legal advice. `python cybersecurity_ingest.py --dry-run`
 prints jurisdiction and duplicate decisions and does not write data.json.
+effectiveDate is taken from the catalog date_in_force field. Later key_dates
+entries that describe amendments, phased provisions, deadlines, or reviews are
+not copied into effectiveDate. Official catalog status is preserved.
 
 US state instruments are labelled "United States · {State}", matching the curated
 register. A catalog document that is the same instrument as a curated record is
@@ -82,11 +85,6 @@ WATCHED_SLUGS = (
     "kr-ai-basic-act-enforcement-decree-2026",
     "vn-luat-tri-tue-nhan-tao-2025",
     "cn-ai-generated-content-labelling-measures-2025",
-)
-EFFECTIVE_RE = re.compile(
-    r"(entry into force|enters? into force|comes? into force|takes? effect|"
-    r"effective from|effective date|applies? from|application begins)",
-    re.I,
 )
 STANDARD_STATUS = {
     "pubblicato": "Published standard",
@@ -528,11 +526,14 @@ def legacy_duplicate(doc, fresh, source_urls, title_index, base):
 
 
 def effective_date(doc):
-    for event in doc.get("key_dates", []) or []:
-        label = (event.get("label") or {}).get("en", "")
-        if EFFECTIVE_RE.search(label):
-            return event.get("date") or ""
-    return ""
+    """Return the catalog entry-into-force date, or empty when it is absent.
+
+    key_dates often records later amendments, commencement of selected
+    provisions, compliance deadlines, or review dates. Those labels can match
+    phrases such as "entry into force" without being the instrument's own
+    effective date, so they are not used here.
+    """
+    return doc.get("date_in_force") or ""
 
 
 def make_item(doc, jurisdiction, catalog_date, today):
