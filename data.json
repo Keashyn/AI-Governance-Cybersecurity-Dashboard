@@ -1640,6 +1640,41 @@
       "name": "Australia · Queensland Government Enterprise Architecture (QGEA)",
       "url": "https://www.forgov.qld.gov.au/information-technology/queensland-government-enterprise-architecture-qgea/qgea-directions-and-guidance/qgea-policies-standards-and-guidelines/artificial-intelligence-governance-policy",
       "status": "Official source for the Queensland Artificial intelligence governance policy (v2.0.0)"
+    },
+    {
+      "name": "Vietnam · Official Gazette (Công báo Chính phủ)",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-39-2026-qh16-472133.htm",
+      "status": "Official source for Vietnam Law on Data Security (Law No. 39/2026/QH16)"
+    },
+    {
+      "name": "South Korea · Personal Information Protection Commission (PIPC)",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&nttId=12665",
+      "status": "Official source for PIPC Notice No. 2026-152 (draft amendment to the PIPA Enforcement Decree on AI development special-case criteria)"
+    },
+    {
+      "name": "Japan · Cabinet Office (CSTP)",
+      "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
+      "status": "Official source for the public consultation on the draft report of the AI Strategy Expert Committee Working Group on Institutional Frameworks"
+    },
+    {
+      "name": "Singapore · Cyber Security Agency of Singapore (CSA)",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/",
+      "status": "Official source for SPF/CSA Joint Advisory AD-2026-021 on agentic offensive frameworks"
+    },
+    {
+      "name": "Australia · Government of Western Australia",
+      "url": "https://www.wa.gov.au/government/publications/wa-government-artificial-intelligence-policy-and-assurance-framework",
+      "status": "Official source for the WA Government Artificial Intelligence Policy and Assurance Framework (v4)"
+    },
+    {
+      "name": "Canada · Public Safety Canada",
+      "url": "https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/ctn-pln-strngthn-cybr-rslnc-en.aspx",
+      "status": "Official source for the Action Plan to Strengthen Canadian Cyber Resilience"
+    },
+    {
+      "name": "Canada · Canadian Centre for Cyber Security (CCCS)",
+      "url": "https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats",
+      "status": "Official source for CCCS guidance on advances in AI and future cryptographic threats"
     }
   ],
   "items": [
@@ -1663,6 +1698,139 @@
         {
           "date": "2026-12-31",
           "change": "Material source update: status."
+        }
+      ]
+    },
+    {
+      "id": "SG-CSA-SPF-AGENTIC-OFFENSIVE-ADVISORY-2026",
+      "jurisdiction": "Singapore",
+      "regulator": "Cyber Security Agency of Singapore (CSA) · Singapore Police Force (SPF)",
+      "title": "Joint Advisory by the Singapore Police Force (SPF) and the Cyber Security Agency of Singapore (CSA) on the Use of Agentic Offensive Frameworks Such as ARTEX (AD-2026-021)",
+      "instrumentType": "Cybersecurity advisory",
+      "status": "Guidance",
+      "publicationDate": "2026-12-27",
+      "effectiveDate": "—",
+      "topic": "AI security · agentic AI · offensive cyber threats",
+      "sourceUrl": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/",
+      "summary": "Joint cybersecurity advisory (AD-2026-021) issued on 27 December 2026 by the Singapore Police Force and the Cyber Security Agency of Singapore regarding investigations into cyberattacks in Singapore, including the use of agentic offensive frameworks such as ARTEX. It is an official advisory for defenders and organisations, not binding law.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Cyber Security Agency of Singapore (CSA), www.csa.gov.sg)."
+        }
+      ]
+    },
+    {
+      "id": "AU-WA-AI-POLICY-2026",
+      "jurisdiction": "Australia · Western Australia",
+      "regulator": "Government of Western Australia (Department of the Premier and Cabinet, Office of Digital Government)",
+      "title": "WA Government Artificial Intelligence Policy and Assurance Framework (Policy v4)",
+      "instrumentType": "Policy",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-22",
+      "effectiveDate": "—",
+      "topic": "AI governance · public sector · assurance framework",
+      "sourceUrl": "https://www.wa.gov.au/government/publications/wa-government-artificial-intelligence-policy-and-assurance-framework",
+      "summary": "Updated Western Australian Government Artificial Intelligence Policy (v4, PDF dated December 2026; publication page last updated 22 December 2026, first published 5 March 2024) and accompanying AI Assurance Framework. The policy sets out general principles WA Government organisations must apply across all stages of the AI lifecycle—covering wellbeing, human-centred values, fairness, privacy protection and security, reliability and safety, transparency, explainability, contestability, accountability and accuracy. It requires government entities to nominate an executive AI Accountable Officer and to apply the WA Government AI Assurance Framework self-assessment, aligned with the National Framework for the Assurance of AI in Government. It is public-sector administrative policy, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Government of Western Australia, www.wa.gov.au)."
+        }
+      ]
+    },
+    {
+      "id": "JP-CAO-AI-INSTITUTIONAL-WG-CONSULTATION-2026",
+      "jurisdiction": "Japan",
+      "regulator": "内閣府 科学技術・イノベーション推進事務局 (Cabinet Office, Secretariat of Science, Technology and Innovation Policy)",
+      "title": "人工知能戦略専門調査会 制度の在り方検討ワーキンググループとりまとめ（案）に関する御意見の募集について (Public Consultation on the Draft Report of the Working Group on Institutional Frameworks under the AI Strategy Expert Committee)",
+      "instrumentType": "Consultation (draft policy report)",
+      "status": "Consultation",
+      "publicationDate": "2026-12-18",
+      "effectiveDate": "—",
+      "topic": "AI governance · AI Act review · institutional framework",
+      "sourceUrl": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
+      "summary": "Public consultation opened by Japan's Cabinet Office on 18 December 2026, closing on 17 January 2027 (11:00 JST online; 15 January 2027 postmark), on the draft report of the Working Group on Institutional Frameworks under the AI Strategy Expert Committee (AI Strategy Headquarters). Following the July 2026 Second AI Basic Plan's call to proactively and continuously review institutional frameworks including the AI Act (Act No. 53 of 2025) to address increasingly complex and severe AI risks, the Working Group prepared a draft report on concrete future institutional measures and is soliciting public comments via e-Gov and mail. This is a draft consultation report, not binding law.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Cabinet Office of Japan (CSTP), www8.cao.go.jp)."
+        }
+      ]
+    },
+    {
+      "id": "CA-PS-CYBER-RESILIENCE-ACTION-PLAN-2026",
+      "jurisdiction": "Canada",
+      "regulator": "Public Safety Canada (Government of Canada)",
+      "title": "Action Plan to Strengthen Canadian Cyber Resilience",
+      "instrumentType": "Government action plan",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-15",
+      "effectiveDate": "—",
+      "topic": "Cybersecurity · critical infrastructure · AI-enabled threats",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/ctn-pln-strngthn-cybr-rslnc-en.aspx",
+      "summary": "Federal action plan released by Public Safety Canada on 15 December 2026 setting out a whole-of-society approach to strengthen cyber defences, protect critical infrastructure and essential services, and prepare Canadians for complex cyber threats, including AI-enabled attacks. Informed by CSE's National Cyber Threat Assessment 2027–2028 and building on the Critical Cyber Systems Protection Act (Bill C-8), the plan outlines additional federal measures across government and industry. It is an adopted government policy document, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Public Safety Canada, www.publicsafety.gc.ca; Canada.ca news release)."
+        }
+      ]
+    },
+    {
+      "id": "CA-CCCS-AI-CRYPTOGRAPHIC-THREATS-2026",
+      "jurisdiction": "Canada",
+      "regulator": "Canadian Centre for Cyber Security (Communications Security Establishment Canada)",
+      "title": "Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats",
+      "instrumentType": "Cybersecurity guidance",
+      "status": "Guidance",
+      "publicationDate": "2026-12-05",
+      "effectiveDate": "—",
+      "topic": "AI security · cryptography · post-quantum readiness",
+      "sourceUrl": "https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats",
+      "summary": "Official guidance from the Canadian Centre for Cyber Security (date modified 5 December 2026) addressing how advances in frontier AI have accelerated research into complex mathematical and cryptographic problems and could affect the security of some cryptographic systems. It urges organisations and vendors to prepare for future cryptographic threats, make updates available for existing customer products, and publish clear post-quantum roadmaps and end-of-life guidance, alongside existing Government of Canada post-quantum migration guidance. It is non-binding technical guidance.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Canadian Centre for Cyber Security, www.cyber.gc.ca)."
+        }
+      ]
+    },
+    {
+      "id": "KR-PIPC-PIPA-DECREE-AI-CONSULTATION-2026",
+      "jurisdiction": "South Korea",
+      "regulator": "Personal Information Protection Commission (PIPC / 개인정보보호위원회)",
+      "title": "개인정보 보호법 시행령 일부개정령(안) 입법예고 (Notice No. 2026-152 — Draft Amendment to the PIPA Enforcement Decree on AI Development Special-Case Criteria)",
+      "instrumentType": "Consultation (draft enforcement decree)",
+      "status": "Consultation",
+      "publicationDate": "2026-11-23",
+      "effectiveDate": "—",
+      "topic": "Data protection · AI training data · enforcement decree",
+      "sourceUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&nttId=12665",
+      "summary": "Public legislative pre-announcement (입법예고, PIPC Notice No. 2026-152) issued on 23 November 2026, with comments open until 4 January 2027, on a draft partial amendment to the Enforcement Decree of the Personal Information Protection Act (PIPA). The draft sets detailed criteria and procedures for the statutory special case allowing personal data processing for AI technology development ahead of the amended PIPA's 9 March 2027 commencement. Per the PIPC explanatory release, it specifies strengthened safeguards, triggers for mandatory risk-factor assessments (including data reflecting vulnerable data subjects, continuous tracking/profiling AI, and AI expected to materially affect rights and interests), deliberation and voting procedures with a new expert committee, and simplified review criteria for materially similar cases. This is a draft decree open for public comment, not enacted law.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Personal Information Protection Commission (PIPC), pipc.go.kr)."
+        }
+      ]
+    },
+    {
+      "id": "VN-DATA-SECURITY-LAW-39-2026",
+      "jurisdiction": "Vietnam",
+      "regulator": "National Assembly of Vietnam (Quốc hội)",
+      "title": "Law on Data Security (Luật An ninh dữ liệu, Law No. 39/2026/QH16)",
+      "instrumentType": "Statute",
+      "status": "Enacted",
+      "publicationDate": "2026-11-20",
+      "effectiveDate": "2027-07-01",
+      "topic": "Cybersecurity · data security · national legislation",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-39-2026-qh16-472133.htm",
+      "summary": "Standalone national statute on data security enacted by the 16th National Assembly of Vietnam on 20 November 2026 (Law No. 39/2026/QH16, signed by National Assembly Chairman Trần Thanh Mẫn) and published in the Official Gazette (Công báo No. 662) on 28 December 2026. According to the Official Gazette entry, the Law takes effect on 1 July 2027. It is binding enacted legislation, not yet in force.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Vietnam Official Gazette (Công báo Chính phủ), congbao.chinhphu.vn)."
         }
       ]
     },
@@ -3624,16 +3792,20 @@
       "regulator": "Pennsylvania General Assembly / Governor",
       "title": "Artificial Intelligence Deceptive Advertising Act (Act No. 99 of 2026, SB 806)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-10-22",
       "effectiveDate": "2026-12-21",
       "topic": "AI · synthetic content · advertising disclosure",
       "sourceUrl": "https://www.palegis.us/statutes/unconsolidated/law-information?ActNum=0099.&SessInd=0&SessYr=2026",
-      "summary": "Pennsylvania law enacted from SB 806 on 22 October 2026 that targets deceptive advertising using AI. An advertiser may not knowingly, recklessly or wilfully create and disseminate an advertisement that uses synthetic content (images, video, audio or text significantly modified or generated by AI) in a way that creates a false consumer perception about the nature, origin or authenticity of the goods or services, unless it makes a clear and conspicuous disclosure that the ad contains AI-modified or AI-generated content. The disclosure must appear the first time the content is shown, in the same medium, and where technically feasible be permanent or extraordinarily difficult to remove. Evidently fictional content and certain other content are exempt. The Attorney General or a district attorney may enforce it, with a civil fine of up to $3,000. Under section 6 the Act takes effect in 60 days; the register records 21 December 2026.",
+      "summary": "Pennsylvania law enacted from SB 806 on 22 October 2026 that targets deceptive advertising using AI. An advertiser may not knowingly, recklessly or wilfully create and disseminate an advertisement that uses synthetic content (images, video, audio or text significantly modified or generated by AI) in a way that creates a false consumer perception about the nature, origin or authenticity of the goods or services, unless it makes a clear and conspicuous disclosure that the ad contains AI-modified or AI-generated content. The disclosure must appear the first time the content is shown, in the same medium, and where technically feasible be permanent or extraordinarily difficult to remove. Evidently fictional content and certain other content are exempt. The Attorney General or a district attorney may enforce it, with a civil fine of up to $3,000. Under section 6 the Act takes effect in 60 days (21 December 2026), which has now passed, so the Act is in force.",
       "history": [
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (Pennsylvania General Assembly, www.palegis.us). effectiveDate 2026-12-21 is the curator-decided date for 'take effect in 60 days' after approval on 22 October 2026; palegis shows 'Effective 60 DAYS' and does not state the calendar date."
+        },
+        {
+          "date": "2026-12-21",
+          "change": "Effective date (60 days after 22 October 2026 approval) passed; status changed from Enacted to In force."
         }
       ]
     },
@@ -7938,15 +8110,15 @@
     {
       "id": "US-NY-A6578-2026",
       "jurisdiction": "United States · New York",
-      "regulator": "New York State Legislature",
-      "title": "Artificial intelligence training data transparency act (A 6578-B / S 6955-A)",
-      "instrumentType": "Bill",
-      "status": "Proposed",
-      "publicationDate": "2026-06-04",
-      "effectiveDate": "—",
-      "topic": "Generative AI · training data · transparency",
+      "regulator": "New York State Legislature / Governor",
+      "title": "Artificial intelligence training data transparency act (A 6578-B / S 6955-A, Chapter 507 of 2026)",
+      "instrumentType": "State statute",
+      "status": "In force",
+      "publicationDate": "2026-12-19",
+      "effectiveDate": "2026-12-19",
+      "topic": "AI · training data transparency · generative AI",
       "sourceUrl": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06578&term=2025&Summary=Y&Actions=Y&Text=Y",
-      "summary": "Bill passed by the Assembly on 5 May 2026 and the Senate on 4 June 2026. The nyassembly.gov history shows no delivery to the Governor yet. Not law. It would add General Business Law Article 44-C (§§ 1430-1432), requiring developers of generative AI models or services to post information about their training data, including a high-level summary of datasets. The text says it would take effect immediately on becoming law.",
+      "summary": "New York law enacted on 19 December 2026 as Chapter 507 of the Laws of 2026 (from A 6578-B / S 6955-A, delivered to the Governor on 8 December 2026 and announced by Governor Kathy Hochul on 20 December 2026). It establishes the Artificial Intelligence Training Data Transparency Act, requiring developers of generative AI models or systems to post documentation online containing a high-level summary of the datasets used to develop their models, with exemptions including certain aviation and federal national-security or defense models. Under section 2, the Act takes effect immediately (19 December 2026). It is binding state law and is in force.",
       "history": [
         {
           "date": "2026-06-04",
@@ -7955,6 +8127,14 @@
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (New York State Legislature, nyassembly.gov)."
+        },
+        {
+          "date": "2026-12-08",
+          "change": "Delivered to the Governor."
+        },
+        {
+          "date": "2026-12-19",
+          "change": "Signed by Governor Kathy Hochul as Chapter 507 of 2026; takes effect immediately (§ 2). Status changed from Proposed to In force."
         }
       ]
     },
@@ -10147,17 +10327,29 @@
       "jurisdiction": "Canada",
       "regulator": "Parliament of Canada · Public Safety Canada (sponsor: Gary Anandasangaree, Minister of Public Safety)",
       "title": "Bill C-22, An Act respecting lawful access (Lawful Access Act, 2026)",
-      "instrumentType": "Bill",
-      "status": "Proposed",
+      "instrumentType": "Act",
+      "status": "Enacted",
       "publicationDate": "2026-03-12",
       "effectiveDate": "—",
       "topic": "Lawful access · data and subscriber information · electronic service providers",
       "sourceUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
-      "summary": "A government bill in the 45th Parliament, 1st session, introduced in the House of Commons on 12 March 2026 by the Minister of Public Safety. Part 1 amends the Criminal Code, the CSIS Act, the Mutual Legal Assistance in Criminal Matters Act and other Acts. Among other changes, it adds confirmation-of-service demands to telecommunications providers, production orders for subscriber information, exigent-circumstances access, authorities to examine computer data, and requests to foreign service providers for transmission data or subscriber information. Part 2 enacts the Supporting Authorized Access to Information Act, a framework to ensure electronic service providers can facilitate authorized access, with related amendments to the Intelligence Commissioner Act. Part 3 provides for parliamentary review. The bill passed the House on 18 June 2026, had Senate second reading on 22 October 2026, and is at consideration in committee in the Senate. It is not law.",
+      "summary": "Government legislation in the 45th Parliament, 1st session, enacted as S.C. 2026, c. 34 (Royal Assent 16 December 2026). Part 1 amends the Criminal Code, the CSIS Act, the Mutual Legal Assistance in Criminal Matters Act and other Acts to add confirmation-of-service demands, subscriber-information production orders, exigent-circumstances access, authorities to examine computer data, and requests to foreign service providers. Part 2 enacts the Supporting Authorized Access to Information Act for electronic service providers. Part 3 provides for a parliamentary review during the third year after all provisions are in force. Per the enacted Royal Assent text (parl.ca), Part 1 (other than section 39 coordinating amendments with Bill C-16) comes into force on the 180th day after Royal Assent (s. 40), and Part 2 comes into force on a day to be fixed by order of the Governor in Council (s. 47). It is enacted law; its substantive operational parts are not yet in force.",
       "history": [
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (Parliament of Canada LEGISinfo, www.parl.ca)."
+        },
+        {
+          "date": "2026-12-03",
+          "change": "Senate third reading with amendments; message sent to the House of Commons."
+        },
+        {
+          "date": "2026-12-09",
+          "change": "House of Commons concurred in the Senate amendments."
+        },
+        {
+          "date": "2026-12-16",
+          "change": "Royal Assent as S.C. 2026, c. 34. Enacted text confirms Part 1 (s. 40) commences on the 180th day after assent and Part 2 (s. 47) by order in council. Status changed from Proposed to Enacted."
         }
       ]
     },
@@ -20332,18 +20524,26 @@
       "id": "FR-RESILIENCE-CYBERSECURITY-BILL-2024",
       "jurisdiction": "France",
       "regulator": "Parlement (Sénat · Assemblée nationale) · Gouvernement",
-      "title": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-      "instrumentType": "Bill",
-      "status": "Proposed",
-      "publicationDate": "2024-10-15",
+      "title": "Loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+      "instrumentType": "Statute",
+      "status": "Enacted",
+      "publicationDate": "2026-12-24",
       "effectiveDate": "—",
       "topic": "Cybersecurity · NIS2 / CER / DORA transposition · critical infrastructure",
       "sourceUrl": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
-      "summary": "Government bill, under the accelerated procedure, to transpose the EU Critical Entities Resilience Directive (EU) 2022/2557, the NIS2 Directive (EU) 2022/2555 and the DORA Directive (EU) 2022/2556. Tabled in the Senate on 15 October 2024 and adopted by the Senate at first reading on 12 March 2025, it was adopted with amendments by the Assemblée nationale on 17 November 2026. A joint committee (CMP) reached agreement on 10 December 2026; the Assemblée nationale adopted the CMP text on 14 December 2026 and the Senate on 15 December 2026, so the text is definitively adopted by Parliament. The Senate notes it should be promulgated within 15 days unless referred to the Conseil constitutionnel. It is not yet promulgated law.",
+      "summary": "French law promulgated on 23 December 2026 (Loi n° 2026-1234) and published in the Journal officiel (JO n° 300) on 24 December 2026, transposing the EU Critical Entities Resilience Directive (EU) 2022/2557, the NIS2 Directive (EU) 2022/2555 and the DORA Directive (EU) 2022/2556. Tabled in the Senate on 15 October 2024, it was adopted at first reading by the Senate on 12 March 2025 and by the Assemblée nationale on 17 November 2026, and definitively adopted by Parliament following joint-committee agreement on 14–15 December 2026. It is enacted law; specific entry-into-force provisions in the promulgated JORF text were not readable in this run, so effectiveDate remains '—'.",
       "history": [
         {
           "date": "2026-12-17",
           "change": "Added after verification against the official source (Sénat, www.senat.fr (dossier législatif pjl24-033))."
+        },
+        {
+          "date": "2026-12-23",
+          "change": "Promulgated as Loi n° 2026-1234 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité."
+        },
+        {
+          "date": "2026-12-24",
+          "change": "Published in Journal officiel n° 300 (JORFTEXT000055332485). Status changed from Proposed to Enacted."
         }
       ]
     },
