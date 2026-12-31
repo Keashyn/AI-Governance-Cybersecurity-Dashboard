@@ -1,10 +1,14 @@
 # Curation report: 2026-12-17 run 8
 
-Base master 1c7f9dbca0f06b13363ebfe52d7edb74a9521db7 ('Update official AI policy register', 2026-12-31): 1,780 items, 310 sources.
+Base master bc3c250f3bd62fbdd6ad03268bdcb3e57417c67f ('Merge pull request #39 from Keashyn/weekly-curation/2026-12-23', 2026-12-31): 1,788 items, 313 sources.
 Input: /workspace/research/research-pass-2026-12-17-run-8.json, 23 candidates (6 updates, 17 new).
-Result: 14 new records APPROVED, 4 updates APPROVED, 5 NEEDS_REVIEW, 0 REJECTED. Items 1,780 → 1,794; sources 310 → 325.
+Result: 14 new records APPROVED, 4 updates APPROVED, 5 NEEDS_REVIEW, 0 REJECTED. After the rebase, 13 records were added and 1 approved record was dropped as a duplicate. Items 1,788 → 1,801; sources 313 → 328.
 
-Rebased onto master 2026-12-31. Run 8 was reapplied on master 1c7f9dbc. No exceptions: none of the 14 new records matched a master record by id, sourceUrl, or normalized title, and master had not changed any of the 4 updated records since the merge-base. All 15 run 8 sources were added because master did not already have those urls. Items are sorted by (publicationDate, id) descending, as ingest.py does.
+Rebased onto master 2026-12-31. Run 8 was reapplied on master bc3c250. Master's order was kept, with new records inserted at their date position. Master had not changed any of the 4 updated records since the merge-base. All 15 run 8 sources were added because master did not already have those urls.
+
+## Exceptions
+
+- **UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026** was not added because it duplicates master's **GROK-9F35BCD6610D2DE7** by sourceUrl. GROK-9F35BCD6610D2DE7 was left exactly as it is on master. No other new record was dropped, and no update was skipped.
 
 Base data.json sha256 19fde70caeb171db9a0d81e213a3c6ef6e1cc95fb6a4c09b5b4366b9118b8894; data.dryrun.json sha256 2bedac12f7e7ced405f7c7420d54bf6fc7b27d38c6ba851752948140af5ad9a3.
 
@@ -20,7 +24,6 @@ Each new record has one history entry dated 2026-12-17 ('Added after verificatio
 - **United States · Federal · US-HR9381-2026**: [H.R.9381, AWARE Act](https://www.congress.gov/bill/119th-congress/house-bill/9381). Proposed; publicationDate 2026-06-22; effectiveDate —.
 - **European Union · EU-CRA-GUIDANCE-C-2026-6013-2026**: [Communication from the Commission – Commission guidance on the application of Regulation (EU) 2024/2847 (Cyber Resilience Act)](https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng). Guidance; publicationDate 2026-11-17; effectiveDate —.
 - **France · FR-RESILIENCE-CYBERSECURITY-BILL-2024**: [Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité](https://www.senat.fr/dossier-legislatif/pjl24-033.html). Proposed; publicationDate 2024-10-15; effectiveDate —.
-- **United Kingdom · UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026**: [AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties](https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties). Consultation; publicationDate 2026-12-08; effectiveDate —.
 - **United Kingdom · UK-ICO-ADM-GUIDANCE-2026**: [Automated decision-making, including profiling](https://ico.org.uk/for-organisations/automated-decision-making-including-profiling/). Guidance; publicationDate 2026-12-09; effectiveDate —.
 - **Japan · JP-DIGITAL-AI-DRIVEN-DEV-GUIDEBOOK-2026**: [AI駆動開発実践ガイドブック（DS-930） (AI-Driven Development Practice Guidebook)](https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79). Guidance; publicationDate 2026-12-17; effectiveDate —.
 - **Japan · JP-AI-DIGITAL-REFORM-INTERIM-SUMMARY-2026**: [ＡＩ・デジタル改革 中間整理 (AI and Digital Reform Interim Summary)](https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html). Adopted policy; publicationDate 2026-12-07; effectiveDate —.
@@ -342,5 +345,5 @@ lastChecked same True | cybersecurityCatalog same True | existing sources prefix
 dup source urls 0
 top-level keys unchanged True
 new records placed before the first lower (publicationDate,id) key True
-items 1780 -> 1794 | sources 310 -> 325
+items 1788 -> 1801 | sources 313 -> 328
 ```

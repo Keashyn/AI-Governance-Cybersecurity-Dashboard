@@ -1,8 +1,12 @@
-# Weekly curation 2026-12-17 run 8: 14 additions, 4 updates, 5 held
+# Weekly curation 2026-12-17 run 8: 13 additions, 4 updates, 5 held
 
-Items go from 1,780 to 1,794, and sources from 310 to 325. The base is master 1c7f9dbc. This PR touches no US-FR-, CYBERLAW- or CYBERSTANDARD- record. The Élysée charter wasn't proposed and isn't added. FR ingest notes are workflow-only and aren't added. The full report is reports/weekly/curation-2026-12-17-run-8.md.
+Items go from 1,788 to 1,801, and sources from 313 to 328. The base is master bc3c250. This PR touches no US-FR-, CYBERLAW- or CYBERSTANDARD- record. The Élysée charter wasn't proposed and isn't added. FR ingest notes are workflow-only and aren't added. The full report is reports/weekly/curation-2026-12-17-run-8.md.
 
-Rebased onto master 2026-12-31. No exceptions: all 14 new records and all 4 updates were reapplied, and all 15 new sources were added. Items are sorted by (publicationDate, id) descending, as ingest.py does.
+Rebased onto master 2026-12-31. Master's order was kept, with new records inserted at their date position. 13 new records and all 4 updates were applied, and 15 new sources were added.
+
+## Exceptions
+
+- **UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026** was not added because it duplicates master's **GROK-9F35BCD6610D2DE7** by sourceUrl. GROK-9F35BCD6610D2DE7 was left exactly as it is on master. No other new record was dropped, and no update was skipped.
 
 ## Added
 
@@ -13,7 +17,6 @@ Rebased onto master 2026-12-31. No exceptions: all 14 new records and all 4 upda
 - **United States · Federal · US-HR9381-2026**: [H.R.9381, AWARE Act](https://www.congress.gov/bill/119th-congress/house-bill/9381). Proposed; publicationDate 2026-06-22; effectiveDate —.
 - **European Union · EU-CRA-GUIDANCE-C-2026-6013-2026**: [Communication from the Commission – Commission guidance on the application of Regulation (EU) 2024/2847 (Cyber Resilience Act)](https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng). Guidance; publicationDate 2026-11-17; effectiveDate —.
 - **France · FR-RESILIENCE-CYBERSECURITY-BILL-2024**: [Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité](https://www.senat.fr/dossier-legislatif/pjl24-033.html). Proposed; publicationDate 2024-10-15; effectiveDate —.
-- **United Kingdom · UK-DCMS-AI-CHATBOTS-OSA-CONSULTATION-2026**: [AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties](https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties). Consultation; publicationDate 2026-12-08; effectiveDate —.
 - **United Kingdom · UK-ICO-ADM-GUIDANCE-2026**: [Automated decision-making, including profiling](https://ico.org.uk/for-organisations/automated-decision-making-including-profiling/). Guidance; publicationDate 2026-12-09; effectiveDate —.
 - **Japan · JP-DIGITAL-AI-DRIVEN-DEV-GUIDEBOOK-2026**: [AI駆動開発実践ガイドブック（DS-930） (AI-Driven Development Practice Guidebook)](https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79). Guidance; publicationDate 2026-12-17; effectiveDate —.
 - **Japan · JP-AI-DIGITAL-REFORM-INTERIM-SUMMARY-2026**: [ＡＩ・デジタル改革 中間整理 (AI and Digital Reform Interim Summary)](https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html). Adopted policy; publicationDate 2026-12-07; effectiveDate —.
@@ -62,6 +65,5 @@ This run verified only the 23 researcher candidates; it isn't a full sweep of ev
 
 ## Merge notes
 
-- **Open PR #36 (grok/weekly-curation):** also edits data.json and reports/weekly/latest.md, so whichever merges second will conflict.
-- **Open PR #37:** also edits data.json.
+- **PR #36 and PR #37** have since merged into master. This update is rebuilt on master bc3c250.
 - **Validation:** passed (see the report). Nothing is merged or deployed.
