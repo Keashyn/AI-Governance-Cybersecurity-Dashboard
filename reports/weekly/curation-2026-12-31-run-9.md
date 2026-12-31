@@ -1,6 +1,6 @@
 # Curation report: 2026-12-31 run 9
 
-Base master 6640f90903a59814b417e41ff117387eda007edf ('Update official AI policy register', 2026-12-31 16:29 CST): 1,801 items, 328 sources. No open pull requests at run time.
+Base master 6640f90903a59814b417e41ff117387eda007edf ('Update official AI policy register', 2026-12-31 16:48 CST): 1,801 items, 328 sources. No open pull requests at run time.
 Input: /workspace/research/research-pass-2026-12-31-run-9.json, 13 candidates (5 updates, 8 new).
 Result: 7 new records APPROVED, 4 updates APPROVED, 2 NEEDS_REVIEW, 0 REJECTED. Items 1,801 → 1,808; sources 328 → 335.
 Base data.json sha256 8cef409a5f8b68e8f83e65b33f40c0e45e5027ddf62613bac5d24bb07221d4fd; data.dryrun.json sha256 9d3147ff1c4422fe9fc0594b99e0377579b56b626de1ed2b78c6aa68cd6e0068.
