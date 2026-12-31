@@ -1,26 +1,32 @@
-# Grok weekly curation report — 2026-11-24
+# Grok weekly curation report — 2026-12-29
 
-Research window: after 2026-11-17 through 2026-11-24 (UTC). Automated research is bounded; this report is not an exhaustive inventory and is not legal advice.
+Research window: after 2026-11-24 through 2026-12-29 (UTC). Automated research is bounded; this report is not an exhaustive inventory and is not legal advice.
 
 ## Results
 
-- Verified additions proposed: **5**
+- Verified additions proposed: **8**
 - Material updates proposed: **0**
-- Candidates held out of the register: **2**
+- Candidates held out of the register: **4**
 - All changes are submitted for human review; this workflow does not merge or deploy.
 
 ## Added
 
-- **United States · Federal — [HIPAA Privacy Rule: Changes To Support Coordinated Care and Individual Engagement and Reduce Regulatory Burdens](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm)** — Enacted; publicationDate: 2026-11-19, effectiveDate: 2027-01-19. HHS published a final rule amending the HIPAA Privacy Rule at 45 CFR Parts 160 and 164. The notice states that the changes address standards that may impede value-based care by limiting individual access or care coordination and case management, or by imposing other unnecessary burdens, and that they promote sharing of protected health information for care coordination and individual engagement while continuing to protect privacy and security. The Federal Register states that the rule is effective on 19 January 2027 and that persons subject to it must comply with the applicable requirements by 19 July 2027. A signature date separate from publication was not stated on the page checked.
-  - Verification: govinfo Federal Register text checked for agency, action, RIN 0945-AA00, publication date, effective date, and compliance date.
-- **United States · Federal — [Cybersecurity Labeling for Internet of Things](https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23812.htm)** — Proposed; publicationDate: 2026-11-23. The FCC Public Safety and Homeland Security Bureau published a proposed rule seeking comment on recommendations for the voluntary U.S. Cyber Trust Mark program for wireless consumer Internet of Things products. The notice covers design and placement of the FCC IoT Label, display of product-registry information, certification renewal, post-market surveillance, and procedures for complaints, noncompliant products, and program administrators that withdraw or whose authority is terminated. Comments are due on or before 23 December 2026 and reply comments on or before 7 January 2027. The notice says technical-requirements recommendations will be addressed in a subsequent public notice. This is not a final rule.
-  - Verification: govinfo proposed-rule text checked for agency, docket, publication date, comment deadlines, and voluntary-program scope.
-- **China — [Public consultation on the second-batch product catalogue for cybersecurity labeling and related implementing rules](https://www.cac.gov.cn/2026-11/20/c_1796931132798351.htm)** — Consultation; publicationDate: 2026-11-20. On 20 November 2026, the Cyberspace Administration of China sought public comment on a draft second batch of the product catalogue for implementing cybersecurity labeling and related implementing rules. The notice says the draft was prepared under the Cybersecurity Labeling Management Measures jointly issued by CAC, the Ministry of Industry and Information Technology, and the Ministry of Public Security. The published draft rules cover consumer smart door locks, smart speakers, and children's smart watches, and describe voluntary labeling, capability grades, testing, filing, and display. Comments are due by 20 December 2026. The catalogue and rules are drafts, not adopted instruments.
-  - Verification: CAC notice page checked for issuer, date, draft title, comment deadline, and consultation status.
-- **Japan — [Alert on deletion of images of official photo identification documents](https://www.ppc.go.jp/news/careful_information/261118_alert_idcard/)** — Guidance; publicationDate: 2026-11-18. On 18 November 2026, Japan's Personal Information Protection Commission published an alert on deletion of images of official photo identification documents, including driver's licenses. The page states that the Commission decided to issue the alert and that it asked the Ministry of Land, Infrastructure, Transport and Tourism to circulate an attached alert to car-rental businesses and to take necessary steps toward appropriate deletion of identification-document images by those businesses. The HTML page does not itself set out a new statutory obligation. This is official guidance.
-  - Verification: PPC alert page checked for issuer, date, subject, and the request to the transport ministry.
-- **United States · Federal — [Digital Identities – Mobile Driver’s License (mDL) (NIST SP 1800-42, Second Public Draft)](https://csrc.nist.gov/pubs/sp/1800/42/2pd)** — Consultation; publicationDate: 2026-11-19. NIST published the second public draft of SP 1800-42 on 19 November 2026, with comments due 20 December 2026. The CSRC page states that the earlier single volume has been split into SP 1800-42, on enabling secure and interoperable online use, and Volume A, on accelerating adoption by financial institutions. It says the update broadens the guidelines to all organizations and adds guidelines on credential revocation and same-device implementation, among other updates. The abstract describes foundational considerations for organizations adopting verifiable digital credentials. This is a draft practice guide open for comment, not a statute or a final standard.
-  - Verification: CSRC publication page checked for draft status, publication date, comment deadline, and the two-volume split.
+- **European Union — [Consultation on draft guidelines on prohibited AI practices for non-consensual intimate material and child sexual abuse material](https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate)** — Consultation; publicationDate: 2026-12-02. The Commission opened a public consultation on 2 December 2026, closing at 22:00 CET on 8 January 2027, on a draft addendum to its guidelines on prohibited AI practices. The draft concerns Article 5(1)(ba) and Article 5(bb) of the AI Act, covering AI systems that generate or manipulate non-consensual intimate or sexually explicit material of identifiable persons and material or performance within the meaning of Directive 2011/93/EU. The consultation page states that these prohibitions apply from 2 December 2026 and that the draft is intended to clarify concepts, provider and deployer responsibilities, scope, and the relevance of mitigation measures. It is draft guidance, not a new binding instrument.
+  - Verification: Opened the Commission consultation page and checked title, issuer, publication and closing dates, and that the text describes draft guidance on existing prohibitions.
+- **United States · Federal — [National Security Presidential Memorandum/NSPM-19 on strengthening cybersecurity in the era of super intelligence](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/)** — Adopted policy; publicationDate: 2026-12-11, adoptedDate: 2026-12-11. On 11 December 2026 the President issued NSPM-19, directing federal civilian agencies to inventory internet-facing IT and OT systems, assess and prioritize risk, and plan removal or replacement of outdated or end-of-life systems, using SI tools where authorized and appropriate. It also directs work on critical-infrastructure collaboration, incident-reporting proposals, and policies on voluntary vulnerability and incident reporting. Section 8 states that the memorandum does not create a privately enforceable right and is to be implemented consistent with applicable law and available appropriations. It is an executive policy direction, not a statute.
+  - Verification: Opened the White House memorandum and checked the 11 December 2026 date, addressees, agency directions, and the general-provisions limitation.
+- **United Kingdom — [Consultation on bringing AI chatbots into Online Safety Act illegal-content duties](https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties)** — Consultation; publicationDate: 2026-12-08. Published on 8 December 2026, this open consultation seeks views on using powers under section 216A of the Online Safety Act 2023, introduced by section 248 of the Crime and Policing Act 2026, to bring relevant generative AI services into the Act’s illegal-content duties and on how those duties should be adapted. The consultation page says it closes at 11:59pm on 26 January 2027. Responses are intended to inform regulations to be laid later under the affirmative procedure. It is a consultation, not enacted secondary legislation.
+  - Verification: Opened the GOV.UK consultation page and checked publisher, 8 December 2026 publication date, 26 January 2027 closing time, and proposed legal basis.
+- **United Kingdom — [National Cyber Action Plan](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html)** — Adopted policy; publicationDate: 2026-12-09, adoptedDate: 2026-12-09. The Cabinet Office published the National Cyber Action Plan on 9 December 2026 as Command Paper CP 1733, presented to Parliament by the Security Minister. The plan describes a government, business, and society response to cyber attacks and resilience in the age of AI, organised around confronting threats, building resilience, and supporting skills and industry. It refers to the Cyber Security and Resilience Bill and other existing or planned measures, but the plan itself is adopted policy, not a statute.
+  - Verification: Opened the HTML Command Paper and checked the 9 December 2026 publication date, Cabinet Office attribution, CP 1733 reference, and policy rather than legislative status.
+- **Australia — [Privacy (Children's Online Privacy) Code 2026](https://www.legislation.gov.au/F2026L01709/asmade/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html)** — Enacted; publicationDate: 2026-12-10. The Australian Information Commissioner made this APP code under subsection 26GC(1) of the Privacy Act 1988. The Federal Register of Legislation lists it as F2026L01709, dated 10 December 2026. Section 2 states that the whole instrument commences the day after the end of the period of 12 months beginning on the day it is registered; the date/details cell in the text extracted here was blank, so no calculated effective date is recorded. The code text says it binds specified APP entities providing certain online services primarily concerned with children’s activities, other than health services, and sets requirements on collection, use, disclosure, consent, transparency, access, correction, and related privacy practices. The register page also labels the instrument “In force”; that label is not treated here as overriding the commencement table.
+  - Verification: Opened the instrument text and register entry; confirmed maker, title, registration identifier and date, and the 12-month commencement rule. Effective date left empty because the details cell was blank.
+- **Australia — [Privacy Act APP 1.7 automated-decision privacy policy disclosure — commencement](https://www.legislation.gov.au/C2024A00128/asmade/2024-12-10/text/1/epub/OEBPS/document_1/document_1.html)** — In force; publicationDate: 2024-12-10, adoptedDate: 2024-12-10, effectiveDate: 2026-12-10. Schedule 1, Part 15 of the Privacy and Other Legislation Amendment Act 2024 commenced on 10 December 2026 under the Act’s commencement table. It inserts Australian Privacy Principle 1.7, requiring an APP entity’s privacy policy to include specified information where the entity has arranged for a computer program to make, or do a thing substantially and directly related to making, a decision that could reasonably be expected to significantly affect an individual’s rights or interests, and personal information about the individual is used in that operation. The required information covers kinds of personal information used and kinds of decisions made solely, or substantially and directly supported, by such programs. This records the commencement of an existing Act, not a new amending Act.
+  - Verification: Opened the Act text and checked the commencement table row for Schedule 1, Part 15, including the 10 December 2026 details date, and the inserted APP 1.7 wording.
+- **Brazil — [Decree No. 13,201 of 9 December 2026 instituting the Federal Executive Data Governance Policy](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm)** — In force; publicationDate: 2026-12-10, adoptedDate: 2026-12-09, effectiveDate: 2026-12-10. Decree No. 13,201, signed on 9 December 2026 and published in the Official Gazette on 10 December 2026, institutes a Data Governance Policy for the direct federal public administration, autarchies, and foundations, and sets directions for interoperability, data sharing, reference records, and data in external environments. Its objectives include security and protection of data and structuring and qualifying data for responsible use by artificial-intelligence systems. Principles include ethical operation, personal-data protection, privacy, and measures against unauthorized access, use, and disclosure. Article 55 states that the decree enters into force on the date of its publication.
+  - Verification: Opened the Planalto text and checked the decree number, 9 December 2026 signature, 10 December 2026 Official Gazette publication, AI and data-protection provisions, and Article 55.
+- **Singapore — [Advisory on Securing Web Applications and APIs (AD-2026-018)](https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-018/)** — Guidance; publicationDate: 2026-12-01. On 1 December 2026 the Cyber Security Agency of Singapore published an advisory for developers of web applications and APIs. It describes observed data breaches linked to application and API weaknesses and recommends security-by-design measures, including authentication and authorisation, input validation, credential handling, exposure limits, testing, vendor oversight, monitoring, and incident response. The advisory is recommended guidance, not a new statutory obligation.
+  - Verification: Opened the CSA advisory page and checked the 1 December 2026 date, agency, audience, and that the measures are recommendations.
 
 ## Material updates
 
@@ -28,167 +34,183 @@ No existing record passed the material-change checks.
 
 ## Coverage checked
 
-- **United States · Federal Register / govinfo, 18–24 November 2026** — checked: govinfo issues for 19 and 23 November opened. federalregister.gov HTML was CAPTCHA-blocked. HIPAA final rule and FCC IoT labeling proposal verified; routine KEV alerts and an individual CYBER4 SDN notice were not treated as new instruments.
-- **European Union · EUR-Lex / Official Journal** — checked: No new AI, cybersecurity, or data-protection regulation identified in OJ for 18–24 November. Commission CRA guidance is dated 17 November, outside this window. Quantum Act not found as a published Commission proposal.
-- **China · CAC** — checked: 20 November notices on cybersecurity labeling consultation, draft practice guides, and generative-AI filing statistics opened. Filing bulletin not added as a new instrument.
-- **Japan · PPC and Digital Agency** — checked: PPC alert of 18 November verified. Digital Agency 20 November file-sharing incident notice is an incident announcement, not a new rule.
-- **India · CERT-In** — checked: Advisory list and CIAD-2026-0062 opened. Routine Java vulnerability advisory CIAD-2026-0061 not added.
-- **United States · NIST CSRC / NCCoE** — checked: SP 1800-42 second public draft page opened. OCC SI supervisory framework is dated 4 November, outside the window.
-- **South Korea · PIPC homepage and korea.kr** — checked: 18–19 November press titles seen. Java advisory body was not available on the HTML page, so it was not added.
-- **United Kingdom · legislation.gov.uk and bills.parliament.uk** — checked: No new AI, cyber, or data-protection instrument dated 18–24 November. Cyber Security and Resilience Bill still showed Commons consideration of Lords amendments as scheduled for 24 November; completion not verified.
-- **Australia · Parliament** — checked: Digital Duty of Care Bill had Senate second-reading debate on 23 November; no verified change of legal status beyond continued parliamentary consideration.
-- **France · Assemblée nationale** — checked: First-reading adoption of the critical-infrastructure and cybersecurity bill was on 17 November, outside the after-17 November window.
-- **Germany · BMI** — checked: 19 November BSI situation-report press release opened. No new statute or ordinance text located in-window.
-- **Canada · ISED / canada.ca** — checked: AI transparency consultation page remains closed; no new instrument dated 18–24 November found.
-- **Singapore · CSA / MDDI** — checked: In-window CSA advisory list showed items dated before 18 November. No new in-window instrument verified.
-- **Brazil · Diário Oficial search** — checked: Bounded search did not identify an in-window AI, cyber, or privacy instrument.
+- **European Commission digital-strategy consultations and EUR-Lex** — checked: Opened the 2 December 2026 Article 5 guidelines consultation. Sampled December EUR-Lex items; no new cyber or AI regulation in the window was verified beyond instruments already indexed. Council Decision (CFSP) 2026/2797 is an organised-crime sanctions framework, not added.
+- **United Kingdom GOV.UK and ICO** — checked: Opened the 8 December AI-chatbot consultation, the 9 December National Cyber Action Plan, and the 9 December final automated decision-making guidance.
+- **Ireland Data Protection Commission** — checked: Opened the 4 December 2026 statement on AI agents and model training.
+- **United States White House, NIST CSRC, and Federal Register sample** — checked: Opened NSPM-19 and NIST IR 8605 and 8605A. Federal Register items in the window were either already indexed or not new cyber, privacy, or AI instruments.
+- **Australia Federal Register of Legislation and OAIC** — checked: Opened the Children's Online Privacy Code text and the Privacy and Other Legislation Amendment Act commencement table for APP 1.7. OAIC news was used only as a lead.
+- **Brazil Planalto** — checked: Opened Decree No. 13,201 of 9 December 2026 and confirmed publication and entry into force.
+- **Singapore CSA** — checked: Opened Advisory AD-2026-018 of 1 December 2026. Routine product vulnerability bulletins were not treated as new legal instruments.
+- **Japan Personal Information Protection Commission** — checked: December committee agendas refer to a draft UK-adequacy supplementary-rules consultation, but a public notice with opening and closing dates was not verified, so it was not added.
+- **China CAC** — checked: A 28 December 2026 meeting report on intelligent-computing cloud assessments was opened; it is not a new legal instrument.
+- **Canada ISED** — checked: Strategy and advisory pages were reviewed; no new instrument dated in the window was verified.
+- **India CERT-In and MeitY** — checked: December CERT-In output seen was vulnerability notes. A MeitY PDF lead was not identified as a new instrument and was excluded.
+- **South Korea PIPC** — blocked: Press reports of a 28 December agentic-AI personal-information guide were not matched to a pipc.go.kr page, so the item was excluded.
+- **ISO/IEC catalogue sample** — checked: No newly published cybersecurity, privacy, or AI standard with a verified publication date inside 25 November–29 December 2026 was added.
+- **Other national and US state gazettes, Africa, and Middle East** — not_checked: Not opened systematically in this bounded run. Absence of a search hit is not treated as absence of law.
 
 ## Coverage limits
 
-- Not an exhaustive sweep of every jurisdiction in the register. Africa, Latin America, the Pacific, and most U.S. states were not systematically rechecked beyond bounded searches.
-- federalregister.gov document HTML was blocked by CAPTCHA; U.S. Federal Register verification used govinfo and search snippets.
-- France's National Assembly adopted the critical-infrastructure and cybersecurity bill at first reading on 17 November 2026, which is outside the after-17 November window, so it was not added.
-- The UK Cyber Security and Resilience Bill's Commons consideration of Lords amendments was scheduled for 24 November 2026; the parliamentary page last reviewed did not confirm that it occurred.
-- The European Commission Quantum Act was reported as expected around 18–24 November but no official proposal page was found.
-- South Korea PIPC's 18 November Java-vulnerability press title was seen, but the release body was not retrieved from the issuer HTML page, so it was excluded.
-- An OFAC notice of 23 November publishing a CYBER4 designation was treated as an individual listing under existing sanctions authority, not a new instrument. Routine CISA KEV alerts were likewise not added.
-- China's 20 November generative-AI filing announcement was checked and not added because it reports filings under the existing interim measures rather than adopting a new instrument.
-- Germany's 19 November BSI situation report mentioned a cybersecurity package in a press statement; the underlying legal text was not located.
+- Korea PIPC agentic-AI personal-information guide reported on 28 December 2026 was not added because the issuing-authority page was not located.
+- Japan PPC December committee papers on UK adequacy supplementary rules and amended-law cabinet orders were not added because a public consultation notice with dates was not verified.
+- Most EU member-state gazettes, US state legislatures, African and Middle Eastern official gazettes, and Pacific legislatures were not opened systematically.
+- ISO/IEC listings were sampled; no new published standard with a verified date inside the window was added.
+- China’s 28 December intelligent-computing cloud assessment meeting and Singapore product vulnerability bulletins were reviewed and not treated as new legal instruments.
+- A failed or bounded search is not evidence that no relevant law exists.
 
 ## Excluded or held for review
 
-- Draft cybersecurity standard practice guides on labeling requirements for smart door locks, smart speakers, and children's smart watches: Standards and frameworks cannot be classified as laws or proposals.
-- CERT-In Advisory CIAD-2026-0062: Abuse of Business Payment Workflows and Use of AI-Driven Agentic Offensive Frameworks across Sectors: Possible duplicate of IN-CERTIN-CIAD-2026-0020-FRONTIER-AI-ADVISORY-2026.
+- Automated decision-making, including profiling — final guidance: Source host is not in the official-source index or a recognized government domain.
+- DPC statement on AI agents, personalised intelligence tools, and AI model training: Source host is not in the official-source index or a recognized government domain.
+- NIST IR 8605 (Initial Public Draft): Control Overlays for Securing SI Systems — Overview and Methodology: A standard status requires a standard or framework instrument type.
+- NIST IR 8605A (Initial Public Draft): Controls for Securing Predictive SI Systems: A standard status requires a standard or framework instrument type.
 
 ## Search citations
 
-- https://www.pipc.go.kr/
-- https://egazette.gov.in/WriteReadData/2026/269916.pdf
-- http://videos.assemblee-nationale.fr/video.19713544_6afc5a9d4e402.1ere-seance--questions-au-gouvernement--renforcement-de-la-cybersecurite-vote-solennel--relance-17-novembre-2026
-- https://thenextweb.com/news/eu-quantum-act-proposal-european-suppliers
-- https://ised-isde.canada.ca/site/ised/en/have-your-say-advancing-ai-transparency-canada
-- https://www.legislation.gov.uk/new/uksi/2026-11-23
-- https://www.csa.gov.sg/alerts-and-advisories/advisories/
-- https://csrc.nist.gov/pubs/sp/1800/42/2pd
-- https://www.twobirds.com/en/insights/2026/cyber-resilience-act-key-changes-in-the-commissions-guidelines-on-its-application
-- https://www.osabee.com/wake/guides/digital-omnibus-ai-act-what-changes/
-- https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections
-- https://www.legislation.gov.uk/uksi/2018/506
-- https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23812.pdf
-- https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789798
-- https://cn.yna.co.kr/view/AKR20261118173000530
-- https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23812.htm
-- https://pitch.law/academy/eu-digital-rulebook
-- https://www.federalregister.gov/documents/2026/11/23/2026-23812/cybersecurity-labeling-for-internet-of-things
-- https://www.congress.gov/bill/119th-congress/senate-bill/69/all-actions
-- https://bills.parliament.uk/publications/67449/documents/8676
-- https://eur-lex.europa.eu/DE/legal-content/summary/rules-for-trustworthy-artificial-intelligence-in-the-eu.html
-- https://www.in.gov.br/en/web/dou/-/portaria-gabdpgf-dpgu-n-622-de-14-de-maio-de-2025-629781545
-- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11616
-- https://pitch.law/academy/digital-omnibus-on-ai-regulation-2026-1744
-- https://ecovis.lt/regrally-insights-personal-data-protection-ict-regulation-november-2026/
-- https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-016/
-- https://www.ppc.go.jp/news/careful_information/261118_alert_idcard/
-- https://www.nccoe.nist.gov/news-insights/updated-guidelines-accelerating-adoption-mobile-drivers-licenses-mdl
-- https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2943
-- https://pipc.go.kr/np/default/page.do?mCode=B010040000
-- https://otgovernanceradar.com/
-- https://bills.parliament.uk/bills/4035/news
-- https://www.nccoe.nist.gov/sites/default/files/2026-11/nist-sp-1800-42a-2pd.pdf
-- https://www.politico.eu/article/eu-quantum-act-boost-europe-tech-competitiveness/
-- https://www.cac.gov.cn/2026-11/20/c_1796931132798351.htm
-- https://www.cac.gov.cn/2026-11/20/c_1796931128243078.htm
-- https://www.ajupress.com/view/20261123100470270
-- https://www.in.gov.br/web/dou/-/portaria-seres/mec-n-873-de-26-de-novembro-de-2025-671619189
-- https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97.html
-- https://table.media/en/europe/feature/quantum-act-how-the-commission-plans-to-position-the-bloc-in-the-race-to-build-a-quantum-industry
-- https://www.ppc.go.jp/enforcement/minutes/2026/
+- https://aipolicytracker.org/updates/eu
+- https://biz.chosun.com/en/en-it/2026/12/28/Q77YY4GWZNC6LKBVD7JODF5Q7A/
+- https://biz.heraldcorp.com/article/10981335
+- https://captaincompliance.com/education/eu-ai-act-after-december-2026-enforceable-now-vs-late-2027/
+- https://casrai.org/news/south-korea-agentic-ai-personal-data-guide-2026
+- https://csrc.nist.gov/Projects/cosis
+- https://csrc.nist.gov/projects/cosais/slack
+- https://csrc.nist.gov/projects/cosis/publications
+- https://csrc.nist.gov/projects/cosis/use-cases
+- https://csrc.nist.gov/pubs/ir/8605/a/ipd
+- https://csrc.nist.gov/pubs/ir/8605/ipd
+- https://cy.ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/impact-and-evaluation/impact-assessment/update-to-automated-decision-making-guidance-final-impact-assessment-december-2026/
+- https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate
+- https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-transparency-obligations-under-ai-act
+- https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-guidelines-classification-high-risk-artificial-intelligence-systems
+- https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+- https://digital-strategy.ec.europa.eu/fr/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate
+- https://en.yna.co.kr/view/AEN20261228006200315
+- https://eur-lex.europa.eu/eli/C/2026/3795/oj/eng
+- https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng
+- https://eur-lex.europa.eu/eli/C/2026/6338/oj/eng
+- https://eur-lex.europa.eu/eli/agree_internation/2021/689(1)/oj/eng
+- https://eur-lex.europa.eu/eli/dec/2026/2797/oj/eng
+- https://eur-lex.europa.eu/eli/dec_impl/2026/179/oj/eng
+- https://eur-lex.europa.eu/eli/reg/2026/1744/oj/ita
+- https://eur-lex.europa.eu/eli/reg/2026/2668/oj/eng
+- https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj/eng
+- https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025SC0836
 - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026DC0577
-- https://www.govinfo.gov/content/pkg/FR-2026-03-04/html/2026-04217.htm
-- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11521
-- https://www.dalloz-actualite.fr/flash/l-assemblee-adopte-enfin-projet-de-loi-cybersecurite
-- https://www.cisa.gov/news-events/cybersecurity-advisories
-- https://www.federalregister.gov/documents/2026/11/23/2026-23797/meeting-of-the-microbiome-subcommittee-of-the-presidential-advisory-council-on-combating
-- https://www.pipc.go.kr/np/default/agenda.do?op=view&mCode=E030010000&idxId=2026-0721
-- https://insideaipolicy.com/ai-daily-news/nist-publishes-findings-workshop-ai-profile-cybersecurity-framework
-- https://www.congress.gov/bill/119th-congress/house-bill/10873/text
-- https://pitch.law/academy/eu-digital-rulebook-2026
-- https://www.korea.kr/news/policyNewsView.do?newsId=148975494
-- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12131
-- https://www.steptoe.com/en/news-publications/steptechtoe-blog/the-european-commission-published-its-proposed-reform-of-the-eu-data-protection-privacy-data-cyber-incident-reporting-and-ai-framework.html
-- https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2026
-- https://www.assemblee-nationale.fr/dyn/17/textes/l17t0366_texte-adopte-provisoire.pdf
-- https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog
-- https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0062&pageid=PUBVLNOTES02
-- http://legislation.gov.uk/ukpga/2018/12/part/3/chapter/4/crossheading/obligations-relating-to-security
-- https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23785.pdf
-- https://cn.yna.co.kr/view/AKR20261118190300071
-- https://www.canada.ca/en/innovation-science-economic-development/news/2026/10/canada-and-the-united-kingdom-renew-their-partnership-on-artificial-intelligence-security.html
-- https://www.congress.gov/bill/119th-congress/senate-bill/3741
-- https://eur-lex.europa.eu/ES/legal-content/summary/rules-for-trustworthy-artificial-intelligence-in-the-eu.html
-- https://www.aph.gov.au/DocumentStore.ashx?id=910e6f5d-7e98-4012-a184-561c2adc8e4f&subId=802416
-- https://eur-lex.europa.eu/EN/legal-content/summary/horizontal-cybersecurity-requirements-for-products-with-digital-elements-cyber-resilience-act.html
-- https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553
-- https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html
-- https://www.politico.com/news/2026/11/18/cyber-threats-infrastructure-congress-01172093
-- https://egov.eletsonline.com/2026/11/eu-guidance-on-ai-act-and-gdpr-interplay-delayed-to-early-2027/
-- https://eur-lex.europa.eu/TodayOJ/fallbackOJ/ESEAL-C_202606013-sig-20261117023020503_immc/C_202606013EN.pdf
-- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11453
-- https://health.ec.europa.eu/latest-updates/commission-publishes-medical-countermeasures-roadmaps-boost-eu-preparedness-health-emergencies-2026-11-23_en
-- http://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074%26mCode=C020010000%26nttId=10362
-- https://theeuropeanpost.eu/research-analysis/brussels-rewrites-gdpr-rules-for-the-ai-era/
-- https://eur-lex.europa.eu/EN/legal-content/summary/working-conditions-in-platform-work.html
-- https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/digital-rulebook-council-agrees-position-to-simplify-data-protection-privacy-and-cyber-reporting-rules/pdf/
-- https://www.cac.gov.cn/yaowen/wxyw/A093602index_1.htm
-- https://likms.assembly.go.kr/filegate/sender36?dummy=dummy&bookId=14915c83-b798-46a9-bea4-fd695de8e71d&type=1
-- https://thefederalregister.org/issues/2026/11/19
-- https://www.federalregister.gov/documents/2026/11/23/2026-23785/notice-of-ofac-sanctions-action
-- https://www.pm.gov.au/media/quad-leaders-summit-joint-press-release
-- https://www.nextgov.com/topic/artificial-intelligence/
-- https://www.leto.legal/guides/digital-omnibus-ia-reglement-2026-1744
-- https://www.digital.go.jp/press/a966ee61-478c-4194-8f13-f97599fae986
-- https://insidecybersecurity.com/daily-news/nist-publishes-annotated-outline-ai-security-overlays-ahead-wednesday-workshop
-- https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23738.pdf
-- https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/
-- https://www.legislation.gov.uk/uksi/2026/425
-- https://www.nccoe.nist.gov/
-- https://www.bmi.bund.de/SharedDocs/pressemitteilungen/DE/2026/11/bsi-lagebericht.html
-- https://www.ppc.go.jp/news/press/2026
-- https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/CRSANR5L17S2027O1N064
-- https://www.congress.gov/bill/119th-congress/senate-bill/69
-- https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm
-- https://www.nist.gov/news-events/news/2026/11/us-and-international-standardization-news-and-activities-november-19-2026
-- https://www.canada.ca/en/innovation-science-economic-development/news/2026/07/government-of-canada-launches-public-consultation-on-ai-transparency.html
-- https://eur-lex.europa.eu/FR/legal-content/summary/rules-for-trustworthy-artificial-intelligence-in-the-eu.html
-- https://www.legal500.com/intelligence/switzerland/corporate-commercial-law/the-eu-ai-act-after-the-digital-omnibus-what-has-changed-for-businesses
-- https://kohenavocats.fr/2026/11/22/digital-omnibus-ia-2-decembre-2026-reforme-rgpd-cookies-ce-qui-change-entreprise/
-- https://gowlingwlg.com/en/insights-resources/articles/2026/data-and-cyber-school
-- https://www.cisa.gov/news-events/ics-advisories
-- https://www.reuters.com/legal/government/us-senators-warn-white-house-that-ai-enabled-cyber-threats-are-outpacing-2026-11-18/
-- https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption
-- https://www.etsi.org/enjoy-magazine/articles/ai-cybersecurity-standard-etsi-en-304-223/
-- https://www.federalregister.gov/documents/2026/06/05/2026-11415/promoting-advanced-artificial-intelligence-innovation-and-security
-- https://www.nextgov.com/policy/2026/11/bipartisan-bill-would-create-cyber-and-ai-review-board-amid-series-tech-outages/417299/
-- https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS216&mCode=D010020040&nttId=11599
-- https://cyprus.representation.ec.europa.eu/news/eu-stood-firm-ambition-and-implementation-cop31-2026-11-23_en
-- https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence
-- https://digital-strategy.ec.europa.eu/de/node/13918/printable/pdf
-- https://www.govinfo.gov/content/pkg/FR-2026-07-15/pdf/2026-14247.pdf
-- https://insidecybersecurity.com/daily-news/nist-publishes-draft-update-taxonomy-adversarial-machine-learning
-- https://www.legislation.gov.uk/ukpga/2023/32/section/1
-- https://eur-lex.europa.eu/EN/legal-content/summary/rules-for-trustworthy-artificial-intelligence-in-the-eu.html
-- https://2eu.brussels/en/news/eu-publishes-first-two-cybersecurity-standards-ahead-of-cyber-resilience-act-s-full-application-in-2027
-- https://www.congress.gov/bill/119th-congress/senate-bill/69/text
-- https://bills.parliament.uk/bills/4035?ref=themorningintelligence.uk
-- https://www.congress.gov/crs-product/R48909
-- https://www.digital.go.jp/speech/minister-261110-01
-- https://www.federalregister.gov/documents/2026/11/18/2026-23493/agency-information-collection-activities-submission-for-omb-review-comment-request-registration-for
-- https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm
-- https://www.bmi.bund.de/SharedDocs/kurzmeldungen/EN/2026/11/gdaz-kloeckner-dobrindt.html
-- https://eur-lex.europa.eu/SV/legal-content/summary/rules-for-trustworthy-artificial-intelligence-in-the-eu.html
-- https://insidecybersecurity.com/daily-news/commerce-dept-issues-interim-final-rule-block-use-advanced-ai-through-export-controls
-- https://www.legal500.com/intelligence/saudi-arabia/privacy/saudi-data-and-ai-authority-proposes-amendments-to-implementing-regulations-of-the-pdpl-10-key-proposed-changes
-- https://wap.cac.gov.cn/wxzw/sjzl/A093708phoneindex_1.htm
+- https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026SC0011
+- https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=intcom:C%282026%296463
 - https://eur-lex.europa.eu/legal-content/En/TXT/PDF/?uri=OJ:L_202601744
+- https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:02022L2555-20221227&qid=1730389875233
+- https://eur-lex.europa.eu/legal-content/SK/TXT/PDF/?uri=OJ:C_202603795&qid=1790869793336
+- https://gaeedu.org/ai-governance-profiles/european-union
+- https://genorma.com/en/standards/en-iso-iec-29151-2026
+- https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/
+- https://ico.org.uk/about-the-ico/our-information/our-strategies-and-plans/artificial-intelligence-and-biometrics-strategy/ai-and-biometrics-strategy-update-december-2026/
+- https://ico.org.uk/about-the-ico/responses-to-ico-consultations/consultation-on-updates-to-our-guidance-on-automated-decision-making-including-profiling-summary-of-responses/
+- https://ico.org.uk/for-organisations/automated-decision-making-including-profiling/
+- https://insideaipolicy.com/ai-daily-news/cisa-officials-say-ai-related-binding-operational-directive-shows-focus-addressing
+- https://insidecybersecurity.com/daily-news/commerce-dept-issues-interim-final-rule-block-use-advanced-ai-through-export-controls
+- https://insidecybersecurity.com/daily-news/nist-cisa-collaborate-guidance-address-potential-incidents-training-artificial
+- https://insidecybersecurity.com/daily-news/nist-cisa-finalize-publication-token-fraud-required-under-trump-cyber-order
+- https://insidecybersecurity.com/daily-news/nist-considers-options-develop-profiles-ai-risk-management-framework-after-finalizing
+- https://insidecybersecurity.com/daily-news/nist-proposes-design-principles-agentic-ai-management-systems
+- https://insidecybersecurity.com/daily-news/nist-proposes-two-work-streams-incident-response-under-ai-action-plan
+- https://insidecybersecurity.com/daily-news/nist-provides-details-next-steps-agentic-ai-project-based-feedback
+- https://insidecybersecurity.com/daily-news/nist-publishes-annotated-outline-ai-security-overlays-ahead-wednesday-workshop
+- https://insidecybersecurity.com/daily-news/nist-publishes-artificial-intelligence-security-overlays-public-comment
+- https://insidecybersecurity.com/daily-news/trump-ai-order-establishes-treasury-led-clearinghouse-voluntary-scanning-software
+- https://insidecybersecurity.com/daily-news/white-house-memo-details-lines-effort-securing-american-ai-models-foreign-entities
+- https://insidecybersecurity.com/daily-news/white-house-si-force-memo-asks-agencies-use-existing-authorities-cybersecurity-enhancing
+- https://ised-isde.canada.ca/site/ised/en/advisory-councils-artificial-intelligence
+- https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute
+- https://ised-isde.canada.ca/site/ised/en/have-your-say-advancing-ai-transparency-canada/enhancing-trust-artificial-intelligence-through-increased-transparency
+- https://ised-isde.canada.ca/site/ised/sites/default/files/documents/ai-strategy-en.pdf
+- https://ised-isde.canada.ca/site/office-propriete-intellectuelle-canada/fr/renseignements-organisationnels/zone-sensibilisation-aux-arnaques-pi
+- https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2943
+- https://pipc.go.kr/np/
+- https://pipc.go.kr/np/default/page.do?mCode=B010040000
+- https://pitch.law/academy/eu-digital-rulebook
+- https://ppc.land/hiding-evidence-of-a-hack-in-south-korea-could-cost-a-firm-3-of-sales/
+- https://standards.iteh.ai/catalog/standards/iso/e467c81c-b358-42cc-9a51-06ebf308a315/iso-iec-29151-2026
+- https://theeuropeanpost.eu/research-analysis/brussels-rewrites-gdpr-rules-for-the-ai-era/
+- https://webstore.iec.ch/en/publication/112088
+- https://webstore.iec.ch/en/publication/113678
+- https://webstore.iec.ch/en/publication/115318
+- https://www.brownejacobson.com/insights/when-ai-acts-how-the-eu-is-approaching-the-regulation-of-agentic-ai
+- https://www.cac.gov.cn/2026-07/21/c_1786380789350134.htm
+- https://www.cac.gov.cn/2026-09/14/c_1791137092283345.htm
+- https://www.cac.gov.cn/2026-09/15/c_1791223917393375.htm
+- https://www.cac.gov.cn/2026-12/28/c_1800223387526474.htm?ref=ppc.land
+- https://www.cac.gov.cn/wxzw/wlaq/A093705index_1.htm
+- https://www.cert-in.org.in/s2cMainServlet?pageid=PUBWEL01
+- https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLIST02&year=2026
+- https://www.cfodive.com/news/federal-agencies-existing-laws-address-corporate-ai-risks/877330/
+- https://www.channelnewsasia.com/singapore/pdpc-step-up-enforcement-protect-personal-data-6733296
+- https://www.csa.gov.sg/alerts-and-advisories/
+- https://www.csa.gov.sg/alerts-and-advisories/advisories/
+- https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-018/
+- https://www.dataprotection.ie/en/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training
+- https://www.dataprotection.ie/en/individuals/EU-US-Data-Privacy-Framework
+- https://www.dataprotection.ie/en/news-media/latest-news
+- https://www.dataprotection.ie/sites/default/files/uploads/2025-10/25296698_DPC%20CNAM%20Cooperation%20Agreement%20FINAL_GA%20(002).pdf
+- https://www.dataprotection.ie/sites/default/files/uploads/2026-06/DPC-CNIL-Sharenting-Research-Final.pdf
+- https://www.deloitte.com/global/en/services/legal/analysis/cross-jurisdictional-data-protection
+- https://www.digital.go.jp/press/20261225_01
+- https://www.digital.go.jp/press/20261225_01/FAQ
+- https://www.digitaltoday.co.kr/en/view/144360/govt-issues-guide-on-personal-data-protection-for-ai-agents-operator-accountability
+- https://www.federalregister.gov/documents/2026/11/23/2026-23812/cybersecurity-labeling-for-internet-of-things
+- https://www.federalregister.gov/documents/2026/12/16/2026-25557/privacy-act-of-1974-system-of-records
+- https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection
+- https://www.federalregister.gov/documents/2026/12/18/2026-25813/notice-of-ofac-sanctions-action
+- https://www.federalregister.gov/documents/2026/12/28/2026-26345/agency-information-collection-activities-proposed-collection-comment-request-provisions-pertaining
+- https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties
+- https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties
+- https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december
+- https://www.gov.uk/government/publications/draft-national-policy-statement-for-data-centres/draft-national-policy-statement-for-data-centres
+- https://www.gov.uk/government/publications/national-cyber-action-plan
+- https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html
+- https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement
+- https://www.iso.org/ics/35.030.html
+- https://www.iso.org/insights/ISO-27090-explained
+- https://www.iso.org/standard/56582.html
+- https://www.iso.org/standard/61007.html
+- https://www.jonesday.com/en/insights/2025/12/eu-digital-omnibus-how-eu-data-cyber-and-ai-rules-will-shift
+- https://www.koreatimes.co.kr/southkorea/society/20261228/korea-issues-guidelines-specifying-firms-responsibility-for-protecting-user-data-in-ai-services
+- https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/pdf
+- https://www.legislation.gov.au/C2024A00128/asmade
+- https://www.legislation.gov.au/C2024A00128/asmade/2024-12-10/text/1/epub/OEBPS/document_1/document_1.html
+- https://www.legislation.gov.au/F2026L01709/asmade
+- https://www.legislation.gov.au/F2026L01709/asmade/2026-12-10/text/original/epub/OEBPS/document_1/document_1.html
+- https://www.legislation.gov.au/F2026L01709/asmade/text
+- https://www.legislation.gov.uk/cy/uksi/2026/785/made
+- https://www.legislation.gov.uk/ukpga/2018/12/section/28
+- https://www.legislation.gov.uk/uksi/2018/506/body/data.html
+- https://www.legislation.gov.uk/uksi/2026/317/made
+- https://www.legislation.gov.uk/uksi/2026/425/made/data.pdf
+- https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf
+- https://www.oaic.gov.au/__data/assets/pdf_file/0023/264362/ACAPS-2026-Report.PDF
+- https://www.oaic.gov.au/news/media-centre/large-scale-data-breaches-on-the-rise,-latest-oaic-statistics-reveal
+- https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data
+- https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/privacy-sweep-2026
+- https://www.pipc.go.kr/
+- https://www.pipc.go.kr/np/
+- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do%3Bjsessionid=wBEoJNyBYdhcMle6%2BD36hTev.pips_home_jboss21?bbsId=BS254&mCode=B010090000&nttId=8538
+- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11410
+- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11475
+- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11632
+- https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS105&mCode=D060030000&nttId=11088
+- https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS216&etc1=%EA%B3%A0%EC%8B%9C&mCode=D010020040
+- https://www.pipc.go.kr/np/default/minutes.do?mCode=E020020000&schTypeCd=2&page=1
+- https://www.planalto.gov.br/cciViL_03/_Ato2019-2022/2020/Decreto/D10222impressao.htm
+- https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm
+- https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
+- https://www.pmc.gov.au/news/report-rapid-review-australian-government-arrangements-ai-driven-cyber-incident
+- https://www.ppc.go.jp/aboutus/minutes/2026/20261202/
+- https://www.ppc.go.jp/enforcement/minutes/
+- https://www.ppc.go.jp/enforcement/minutes/2026/
+- https://www.ppc.go.jp/news/press/2026
+- https://www.steptoe.com/en/news-publications/steptechtoe-blog/eu-ai-act-amendments-enter-into-force.html
+- https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/?query-11-page=159
+- https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+- https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/?query-11-page=48&ref=irregularwarfare.org
 
 Statuses and summaries are informational; the linked official source controls. Missing records and unsuccessful searches do not establish that no law applies.
