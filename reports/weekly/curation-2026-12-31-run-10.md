@@ -5,7 +5,7 @@ Input: /workspace/research/research-pass-2026-12-31-run-10.json, 8 candidates (0
 Result: 8 new records APPROVED, 0 updates, 0 NEEDS_REVIEW, 0 REJECTED. Items 1,808 → 1,816; sources 335 → 343.
 Base data.json sha256 f4670d39583989c387f4aab0d80141dcea050f6a007903c69524501be21fe8a7; data.dryrun.json sha256 976af46068a27237a9fa29a340528fd9feb579c0d030c62930f60edbccaef8ae.
 
-Each new record carries one history entry dated 2026-12-31 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. No candidate field was silently corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,429 protected records are unchanged). No 1 Jan 2027 status transitions were applied; all statuses are accurate as of 2026-12-31. This is a dry run only: nothing was pushed and no pull request was opened.
+Each new record carries one history entry dated 2026-12-31 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. No candidate field was silently corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,429 protected records are unchanged). No 1 Jan 2027 status transitions were applied; all statuses are accurate as of 2026-12-31. The run-10 changes are in PR #42 (https://github.com/Keashyn/AI-Governance-Cybersecurity-Dashboard/pull/42) on branch weekly-curation/2026-12-31-run-10 against master 81b5176b. Commit 7713dd39e10e40e6389bc125e540a5cd423063d2 carries the data.json changes. The pull request is open and awaiting Keashyn's review, and it isn't merged.
 
 
 ## Records added

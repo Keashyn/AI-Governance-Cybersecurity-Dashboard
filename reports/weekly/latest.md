@@ -1,6 +1,6 @@
 # Weekly curation 2026-12-31 run 10: 8 additions, 0 updates, 0 held
 
-Items go from 1,808 to 1,816, and sources from 335 to 343. Base master is 81b5176b3cb3330b3107a52582d6b7cbac1310e9. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,429 protected records unchanged). No 1 Jan 2027 status transitions were applied. Full report: reports/weekly/curation-2026-12-31-run-10.md. This run also prepares a correction to reports/weekly/curation-2026-12-31-run-9.md: the base commit 6640f909 is timestamped 16:48 CST, not 16:29 CST. Dry run only; nothing was pushed and no pull request was opened.
+Items go from 1,808 to 1,816, and sources from 335 to 343. Base master is 81b5176b3cb3330b3107a52582d6b7cbac1310e9. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,429 protected records unchanged). No 1 Jan 2027 status transitions were applied. Full report: reports/weekly/curation-2026-12-31-run-10.md. This run also prepares a correction to reports/weekly/curation-2026-12-31-run-9.md: the base commit 6640f909 is timestamped 16:48 CST, not 16:29 CST. The run-10 changes are in PR #42 (https://github.com/Keashyn/AI-Governance-Cybersecurity-Dashboard/pull/42) on branch weekly-curation/2026-12-31-run-10 against master 81b5176b. Commit 7713dd39e10e40e6389bc125e540a5cd423063d2 carries the data.json changes. The pull request is open and awaiting Keashyn's review, and it isn't merged.
 
 ## Added
 
