@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-30",
+  "lastChecked": "2026-12-31",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -22912,7 +22912,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "3dc6d4a7-80e5-5b57-94e9-cb055eb655ac",
       "catalogSlug": "ca-wechat-kaspersky-ban-government-mobile-devices-2023",
-      "catalogUpdatedAt": "2026-11-24",
+      "catalogUpdatedAt": "2026-12-31",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -25571,10 +25571,10 @@
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2022-12-13",
-      "effectiveDate": "",
+      "effectiveDate": "2027-03",
       "topic": "Cybersecurity · public administration · supply chain",
       "sourceUrl": "https://legislatie.just.ro/Public/DetaliiDocument/262466",
-      "summary": "The law prohibits central and local public authorities and institutions from buying, installing and using antivirus-type software products and services that come directly or indirectly from the Russian Federation or from economic operators controlled by Russian persons. In detail: device and endpoint security products, antivirus detection, antimalware, web application firewalls and firewall as a service, virtual private networks (VPNs) and endpoint detection and response (EDR) systems. An operator counts as Russian-controlled when, among other things, Russian persons hold at least 25% of the voting rights or a majority of the votes, can appoint most members of its management bodies, or finance it. The named list of banned products and suppliers, set by order of the Ministry of Research, Innovation and Digitalisation, includes Kaspersky, Dr.Web, Positive Technologies, Infotecs (ViPNet) and RusBITech (Astra), among others. The products must be disconnected or uninstalled within 60 days of the entry into force of the ministerial order on the procedure, and breaches by public bodies carry fines of 50,000 to 200,000 lei. The ban applies until 31 December 2026.",
+      "summary": "The law prohibits central and local public authorities and institutions from buying, installing and using antivirus-type software products and services that come directly or indirectly from the Russian Federation or from economic operators controlled by Russian persons. In detail: device and endpoint security products, antivirus detection, antimalware, web application firewalls and firewall as a service, virtual private networks (VPNs) and endpoint detection and response (EDR) systems. An operator counts as Russian-controlled when, among other things, Russian persons hold at least 25% of the voting rights or a majority of the votes, can appoint most members of its management bodies, or finance it. The named list of banned products and suppliers, set by order of the Ministry of Research, Innovation and Digitalisation, includes Kaspersky, Dr.Web, Positive Technologies, Infotecs (ViPNet) and RusBITech (Astra), among others. The products must be disconnected or uninstalled within 60 days of the entry into force of the ministerial order on the procedure, and breaches by public bodies carry fines of 50,000 to 200,000 lei. The ban applies until 31 December 2035, following the extension by Law No 244/2026 (originally until 31 December 2026).",
       "history": [
         {
           "date": "2026-11-08",
@@ -25587,12 +25587,16 @@
         {
           "date": "2026-12-03",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Catalog update: effectiveDate, summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "b19d4d55-b8fe-501c-9bcd-b639ad9e50cc",
       "catalogSlug": "ro-legea-354-2022-antivirus-rusia",
-      "catalogUpdatedAt": "2026-12-20",
+      "catalogUpdatedAt": "2026-12-31",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -27273,7 +27277,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ae0ac845-a1ef-50b7-a490-68efd062d9d9",
       "catalogSlug": "us-fcc-pacific-networks-comnet-revocation-2022",
-      "catalogUpdatedAt": "2026-12-06",
+      "catalogUpdatedAt": "2026-12-31",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -27607,7 +27611,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "8339d71d-ef23-5223-839b-9d48c58afd6a",
       "catalogSlug": "us-fcc-china-unicom-americas-revocation-2022",
-      "catalogUpdatedAt": "2026-12-06",
+      "catalogUpdatedAt": "2026-12-31",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -28567,7 +28571,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "cd8367d9-0ede-5260-8a83-eb09472a2e26",
       "catalogSlug": "us-fcc-china-telecom-americas-revocation-2021",
-      "catalogUpdatedAt": "2026-12-06",
+      "catalogUpdatedAt": "2026-12-31",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -38162,7 +38166,7 @@
       "status": "In force",
       "publicationDate": "",
       "adoptedDate": "2016-04-27",
-      "effectiveDate": "",
+      "effectiveDate": "2027-01-18",
       "topic": "Cybersecurity · data protection · incident response",
       "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "summary": "The GDPR is the EU's single framework for personal data protection and repeals Directive 95/46/EC. On security it requires technical and organisational measures appropriate to the risk (Article 32), data protection by design, and notification of personal data breaches to the supervisory authority within 72 hours and, where the breach is likely to result in a high risk, to the people affected. Fines can reach 20 million euro or 4% of total worldwide annual turnover, whichever is higher; for infringements of the security and notification obligations the maximum is 10 million euro or 2% (Article 83).",
@@ -38178,12 +38182,16 @@
         {
           "date": "2026-11-19",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2026-12-31",
+          "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "a8d72389-334f-5e04-b73c-25034d423ee1",
       "catalogSlug": "eu-gdpr-2016-679",
-      "catalogUpdatedAt": "2026-12-23",
+      "catalogUpdatedAt": "2026-12-31",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -50147,10 +50155,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-30",
-    "lastChecked": "2026-12-30",
+    "catalogUpdatedAt": "2026-12-31",
+    "lastChecked": "2026-12-31",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 149,
-    "standardsUpdatedAt": "2026-12-30"
+    "standardsUpdatedAt": "2026-12-31"
   }
 }
