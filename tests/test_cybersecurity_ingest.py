@@ -454,6 +454,134 @@ class DuplicateTests(unittest.TestCase):
             self.assertEqual(after["jurisdiction"], jurisdiction)
 
 
+class EffectiveDateTests(unittest.TestCase):
+    def test_date_in_force_is_used_instead_of_later_amendment_or_phase_dates(self):
+        gdpr = doc(
+            slug="eu-gdpr-2016-679",
+            jurisdiction="EU",
+            document_type="regulation",
+            issuing_body="European Parliament and Council",
+            date_adopted="2016-04-27",
+            date_in_force="2016-05-24",
+            title_original="Regulation (EU) 2016/679",
+            short_title={"en": "GDPR (Regulation (EU) 2016/679)"},
+            source_url="https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+            key_dates=[
+                {"date": "2018-05-25", "label": {"en": "The regulation applies"}},
+                {
+                    "date": "2027-01-18",
+                    "label": {"en": "Regulation (EU) 2026/2835 enters into force: the exemption from keeping records of processing moves from enterprises with fewer than 250 employees to those with fewer than 1 000"},
+                },
+            ],
+        )
+        item = ingest.make_item(gdpr, "European Union", "2026-12-31", TODAY)
+        self.assertEqual(item["status"], "In force")
+        self.assertEqual(item["effectiveDate"], "2016-05-24")
+        self.assertEqual(item["adoptedDate"], "2016-04-27")
+
+    def test_deadline_measured_from_entry_into_force_is_not_the_effective_date(self):
+        armenia = doc(
+            slug="am-law-on-cybersecurity-2025",
+            jurisdiction="AM",
+            issuing_body="National Assembly of Armenia",
+            date_adopted="2025-12-04",
+            date_in_force="2026-01-04",
+            title_original="Law on Cybersecurity",
+            short_title={"en": "Law HO-442-N on Cybersecurity"},
+            source_url="https://www.arlis.am/example",
+            key_dates=[{
+                "date": "2027-01",
+                "label": {"en": "Deadline for adopting the implementing acts, including the national cybersecurity standard (12 months after entry into force)"},
+            }],
+        )
+        item = ingest.make_item(armenia, "Armenia", "2026-12-31", TODAY)
+        self.assertEqual(item["status"], "In force")
+        self.assertEqual(item["effectiveDate"], "2026-01-04")
+
+    def test_missing_date_in_force_leaves_effective_date_empty(self):
+        cabo_verde = doc(
+            slug="cv-lei-133-v-2001-protecao-dados",
+            jurisdiction="CV",
+            issuing_body="Assembleia Nacional",
+            date_adopted="2000-12-20",
+            title_original="Lei n.º 133/V/2001",
+            source_url="https://example.test/cv-data-protection",
+            key_dates=[{
+                "date": "2021-04-16",
+                "label": {"en": "Entry into force of the second amendment (Law No. 121/IX/2021, thirty days after publication)"},
+            }],
+        )
+        item = ingest.make_item(cabo_verde, "Cabo Verde", "2026-12-31", TODAY)
+        self.assertEqual(item["status"], "In force")
+        self.assertEqual(item["effectiveDate"], "")
+
+    def test_official_in_force_status_is_not_overridden_by_a_later_phase_date(self):
+        kritis = doc(
+            slug="de-kritis-dachgesetz-2026",
+            jurisdiction="DE",
+            issuing_body="Deutscher Bundestag",
+            date_adopted="2026-03-11",
+            date_in_force="2026-03-17",
+            title_original="KRITIS-Dachgesetz",
+            short_title={"en": "KRITIS umbrella act (CER transposition)"},
+            source_url="https://www.recht.bund.de/example",
+            key_dates=[{
+                "date": "2030-01-01",
+                "label": {"en": "Powers of federal ministries and Länder to set sector-specific minimum requirements take effect (§ 14(3)-(5))"},
+            }],
+        )
+        item = ingest.make_item(kritis, "Germany", "2026-12-31", TODAY)
+        self.assertEqual(item["status"], "In force")
+        self.assertEqual(item["effectiveDate"], "2026-03-17")
+
+    def test_existing_in_force_row_is_corrected_on_the_next_ingest(self):
+        gdpr = doc(
+            slug="eu-gdpr-2016-679",
+            jurisdiction="EU",
+            document_type="regulation",
+            issuing_body="European Parliament and Council",
+            date_adopted="2016-04-27",
+            date_in_force="2016-05-24",
+            title_original="Regulation (EU) 2016/679",
+            short_title={"en": "GDPR (Regulation (EU) 2016/679)"},
+            source_url="https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+            topics=["privacy"],
+            key_dates=[{
+                "date": "2027-01-18",
+                "label": {"en": "Regulation (EU) 2026/2835 enters into force"},
+            }],
+        )
+        data = {
+            "items": [{
+                "id": "CYBERLAW-EU-GDPR-2016-679",
+                "jurisdiction": "European Union",
+                "regulator": "European Parliament and Council",
+                "title": "GDPR (Regulation (EU) 2016/679)",
+                "officialTitle": "Regulation (EU) 2016/679",
+                "titleTranslationSource": "Cybersecurity Database English short title",
+                "instrumentType": "Regulation",
+                "status": "In force",
+                "publicationDate": "",
+                "adoptedDate": "2016-04-27",
+                "effectiveDate": "2027-01-18",
+                "topic": "Cybersecurity · privacy",
+                "sourceUrl": gdpr["source_url"],
+                "summary": "Catalog summary used only for import text.",
+                "history": [{"date": "2026-11-16", "change": "Added from the catalog."}],
+                "catalogSource": "Cybersecurity Database",
+                "catalogRecordId": gdpr["id"],
+                "catalogSlug": gdpr["slug"],
+                "catalogUpdatedAt": "2026-11-16",
+            }]
+        }
+        documents = {"documents": [gdpr], "updated_at": "2026-12-31", "attribution": "Cybersecurity Database"}
+        ingest.apply_ingest(data, documents, PAYLOAD, {"standards": []}, TODAY)
+        stored = data["items"][0]
+        self.assertEqual(stored["status"], "In force")
+        self.assertEqual(stored["effectiveDate"], "2016-05-24")
+        self.assertIn("effectiveDate", stored["history"][-1]["change"])
+
+
 class IngestRunTests(unittest.TestCase):
     def test_existing_catalog_rows_are_kept_and_state_labels_are_corrected(self):
         items = [
