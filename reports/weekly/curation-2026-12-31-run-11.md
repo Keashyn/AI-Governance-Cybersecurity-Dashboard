@@ -4,7 +4,7 @@ Base master beddc32e534d3f7f301dccba1a563a3f515fd7d1 ('Update official AI policy
 Input: /workspace/research/research-pass-2026-12-31-run-11.json, 5 candidates (0 updates, 5 new).
 Result: 4 new records APPROVED, 0 updates, 1 NEEDS_REVIEW, 0 REJECTED. Items 1,831 → 1,835; sources 343 → 347.
 Base data.json sha256 3356adb6728e16cd8d367875915581ef3a327146366f6e85ac5078b7cf50d1aa; prepared data.json sha256 f2cb7b025b56a1f923ec443c2406d7ea13920ad453256000b772f60bf9c0db6b.
-Pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2026-12-31-run-11 against master beddc32e534d3f7f301dccba1a563a3f515fd7d1 is open, awaiting Keashyn's review, and not merged.
+Pull request #45 on branch weekly-curation/2026-12-31-run-11 against master beddc32e534d3f7f301dccba1a563a3f515fd7d1 is open, awaiting Keashyn's review, and not merged.
 
 Each new record carries one history entry dated 2026-12-31 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. No candidate field was silently corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,444 protected records are unchanged). No 1 Jan 2027 status transitions were applied; all statuses are accurate as of 2026-12-31.
 
