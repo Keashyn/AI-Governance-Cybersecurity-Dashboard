@@ -2437,6 +2437,32 @@
       "catalogUpdatedAt": "2026-12-08"
     },
     {
+      "id": "CYBERLAW-DE-DIGITALE-IDENTITAETENGESETZ-2026",
+      "jurisdiction": "Germany",
+      "regulator": "Deutscher Bundestag / Bundesrat",
+      "title": "DIdG – Digital identity wallet (eIDAS implementation)",
+      "officialTitle": "Gesetz zur Durchführung der unionsrechtlichen Vorschriften über die Europäische Brieftasche für die Digitale Identität sowie zur Änderung anderer Rechtsvorschriften (Digitale Identitätengesetz – DIdG)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-12-08",
+      "effectiveDate": "2026-12-12",
+      "topic": "Cybersecurity · digital identity · certification · public administration",
+      "sourceUrl": "https://www.recht.bund.de/bgbl/1/2026/372/VO.html",
+      "summary": "The act implements in Germany the rules of the eIDAS Regulation (EU) No 910/2014 on the European Digital Identity Wallet. Article 1 contains the wallet act (EBDIG), which allocates responsibilities (section 2): the Federal Ministry for Digital and State Modernisation provides the wallet, directly, under mandate or by recognising independent providers (sections 3-6); the Federal Office of Administration (Bundesverwaltungsamt) registers relying parties (section 10); the Bundesnetzagentur supervises (section 13). Security is the responsibility of the BSI: it sets up the national certification schemes, has users informed of breaches and, in the event of a breach or compromise, suspends the provision and use of the wallet or withdraws it (sections 2 and 8). The BSI must also be notified at least three months in advance of any added payment or NFC and RFID access functions, which are prohibited if they endanger security (sections 17-18). Data processing requires state-of-the-art measures and encryption on open networks, and the wallet provider must not be able to learn the content of identification data (sections 19-20). The other articles amend, among others, the acts on online public services, trust services, money laundering and identity cards.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "fc53bec7-cf35-5c44-a589-bfaf3da7a348",
+      "catalogSlug": "de-digitale-identitaetengesetz-2026",
+      "catalogUpdatedAt": "2027-01-01"
+    },
+    {
       "id": "US-FR-2026-24702",
       "jurisdiction": "United States · Federal",
       "regulator": "Securities and Exchange Commission",
@@ -12318,7 +12344,7 @@
       "catalogSource": "Cybersecurity Database standards",
       "catalogRecordId": "eef8a4d8-3f07-558e-8718-365944dd7c54",
       "catalogSlug": "iec-62443",
-      "catalogUpdatedAt": "2026-11-30"
+      "catalogUpdatedAt": "2027-01-01"
     },
     {
       "id": "CYBERLAW-US-NEW-YORK-RAISE-ACT-2025",
@@ -12590,7 +12616,7 @@
       "adoptedDate": "2025-12-14",
       "effectiveDate": "",
       "topic": "Cybersecurity · governance · critical infrastructure · incident response · incident reporting · certification · digital identity",
-      "sourceUrl": "https://www.journalofficiel.dj/texte-juridique/loi-n195-an-25-9eme-l-portant-creation-de-lautorite-nationale-de-cybersecurite/",
+      "sourceUrl": "https://www.journalofficiel.dj/textes/loi-n195-an-25-9eme-l-portant-creation-de-lautorite-nationale-de-cybersecurite",
       "summary": "The Law establishes the National Cybersecurity Authority (ANC), a public body attached to the Presidency of the Republic under the supervision of the Directorate-General for National Security, responsible for defining, coordinating and implementing national cybersecurity policy. The ANC drafts the national strategy, protects the information systems of the State and of operators of vital importance, acts as national CERT (DJ-CERT), counters digital interference and information manipulation, and manages the technical side of digital identity. It may issue security rules, carry out audits, certify products, propose the list of operators of vital importance and, in a major cyber crisis, impose technical measures or isolate systems for a limited time. A National Cybersecurity Council sets its strategic direction. It takes over the information systems security directorate of ANSIE.",
       "history": [
         {
@@ -12600,12 +12626,16 @@
         {
           "date": "2026-11-09",
           "change": "Catalog update: title. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "73f206c8-5866-544f-ab97-22fcf9c543f0",
       "catalogSlug": "dj-loi-195-an-25-autorite-nationale-cybersecurite",
-      "catalogUpdatedAt": "2026-11-02",
+      "catalogUpdatedAt": "2027-01-01",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -15731,7 +15761,7 @@
       "adoptedDate": "2025-07-06",
       "effectiveDate": "",
       "topic": "Cybersecurity · data protection · incident reporting · cybercrime · telecommunications · governance",
-      "sourceUrl": "https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/",
+      "sourceUrl": "https://www.journalofficiel.dj/textes/loi-n019-an-23-9eme-l-portant-code-numerique",
       "summary": "The Code brings together Djibouti's digital rules in a single text: personal data protection (Book One), electronic communications, cryptology, e-commerce, consumer protection, cybersecurity (Book Six, which includes cybercrime offences) and innovative digital services. Book One also applies to controllers not established in the country that offer goods or services to, or monitor, people in Djibouti, and governs principles and lawful bases, prior formalities, data subjects' rights (information, access, objection, rectification, erasure, portability), transfers to third countries, data protection officers and a national register of processing; it establishes the Commission nationale de protection des données à caractère personnel. Controllers must notify personal data security breaches to the Commission without undue delay and at the latest within 72 hours, giving reasons for any delay; processors inform the controller. The Commission can impose fines of up to 70 million Djibouti francs or, for undertakings, up to 5% of worldwide turnover, whichever is higher.",
       "history": [
         {
@@ -15745,12 +15775,16 @@
         {
           "date": "2026-11-26",
           "change": "Catalog update: summary. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "12a87ca0-1e00-4e68-be46-a289eefbe74e",
       "catalogSlug": "dj-code-numerique-2025",
-      "catalogUpdatedAt": "2026-12-21",
+      "catalogUpdatedAt": "2027-01-01",
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
@@ -40906,7 +40940,7 @@
       "effectiveDate": "2017-07-29",
       "topic": "Cybersecurity · digital identity · certification · incident reporting",
       "sourceUrl": "https://www.gesetze-im-internet.de/vdg/",
-      "summary": "The act ensures the application in Germany of the trust service rules of the eIDAS Regulation (EU) No 910/2014 and replaced the Signature Act. It designates as supervisory bodies the Bundesnetzagentur, for electronic signatures and seals, time stamps, registered delivery and preservation, and the BSI, for website authentication certificates (section 2). It governs supervisory powers, up to prohibiting operation (section 4), the liability and insurance cover of qualified providers (sections 6 and 10), identity verification of applicants for qualified certificates (section 11), revocation of certificates (section 14), long-term preservation of evidence (section 15) and termination plans (section 16). Failing to notify a security breach as required by Article 19 of the eIDAS Regulation is an administrative offence punishable by fines of up to EUR 20,000; the most serious breaches carry up to EUR 100,000 (section 19).",
+      "summary": "The act ensures the application in Germany of the trust service rules of the eIDAS Regulation (EU) No 910/2014 and replaced the Signature Act. Since 12 December 2026, as amended by the Digital Identities Act (DIdG), the Bundesnetzagentur is the sole supervisory body, keeps the trusted lists and is the contact point for public bodies issuing electronic attestations of attributes (sections 2 and 15); the BSI retains technical standards and the evaluation of algorithms. The act governs supervisory powers, up to prohibiting operation (section 4), the liability and insurance cover of providers (sections 6 and 9), attributes in and revocation of qualified certificates (sections 10 and 12) and long-term preservation of evidence (section 13). Breaches of eIDAS Regulation obligations, including failure to notify security breaches, carry fines of up to EUR 5 million or, where turnover exceeds EUR 500 million, up to 1% of worldwide turnover; errors in the content or revocation of certificates up to EUR 20,000 (section 16).",
       "history": [
         {
           "date": "2026-11-29",
@@ -40915,12 +40949,16 @@
         {
           "date": "2026-12-31",
           "change": "Catalog update: effectiveDate. Official issuing-authority source remains linked."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Catalog update: summary. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "7d0b1bd6-3f0a-4c58-9a0e-3d2b8f1a6c41",
       "catalogSlug": "de-vertrauensdienstegesetz-2017",
-      "catalogUpdatedAt": "2026-11-29"
+      "catalogUpdatedAt": "2027-01-01"
     },
     {
       "id": "CYBERLAW-DE-BUNDESDATENSCHUTZGESETZ-2017",
@@ -43882,18 +43920,22 @@
       "adoptedDate": "2014-07-20",
       "effectiveDate": "",
       "topic": "Cybersecurity · cybercrime",
-      "sourceUrl": "https://www.journalofficiel.dj/texte-juridique/loi-n66-an-14-7eme-l-relative-au-cyber-securite-et-a-la-lutte-contre-la-cybercriminalite/",
+      "sourceUrl": "https://www.journalofficiel.dj/textes/loi-n66-an-14-7eme-l-relative-au-cyber-securite-et-a-la-lutte-contre-la-cybercriminalite",
       "summary": "Djibouti's first cybercrime law, which supplements the articles of the 1995 Penal Code on infringements of personal rights arising from computer processing (Arts. 441-445) and on computer offences (Arts. 548-555). It punishes with up to five years' imprisonment and fines of up to 25 million francs fraudulent access to and remaining in a computer system, fraudulent input of data, disrupting a system's operation, interception, damage to and falsification of computer data, use of falsified data and computer fraud, as well as tools and access codes designed to commit these offences and conspiracy to commit them. It punishes with up to ten years the production, distribution, import and possession of child sexual abuse material through a computer system and racist and xenophobic content, threats, insults and denial of genocide or crimes against humanity committed online, and provides for the criminal liability of legal persons and the blocking of websites. On procedure, it allows the investigating judge to search computer systems, including connected ones, to copy and seize data, to order the expedited preservation of data for up to two years and to collect the content of communications in real time with the assistance of service providers.",
       "history": [
         {
           "date": "2026-12-22",
           "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Catalog update: sourceUrl. Official issuing-authority source remains linked."
         }
       ],
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "5ef90375-b89c-40b3-9751-051c0aba9c3e",
       "catalogSlug": "dj-loi-66-an-14-cybersecurite-cybercriminalite",
-      "catalogUpdatedAt": "2026-12-21"
+      "catalogUpdatedAt": "2027-01-01"
     },
     {
       "id": "CYBERLAW-MG-LOI-2014-006-CYBERCRIMINALITE",
