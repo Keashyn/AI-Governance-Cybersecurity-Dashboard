@@ -12360,7 +12360,7 @@
       "catalogSource": "Cybersecurity Database",
       "catalogRecordId": "ce95449e-8b37-5ffa-b7bc-93eb3432bd4f",
       "catalogSlug": "us-new-york-raise-act-2025",
-      "catalogUpdatedAt": "2026-11-26"
+      "catalogUpdatedAt": "2027-01-01"
     },
     {
       "id": "CYBERLAW-IT-ACN-DETERMINAZIONE-379907-2025-SPECIFICHE-BASE",
@@ -55640,10 +55640,10 @@
     "apiUrl": "https://www.cybersecuritydatabase.org/api/v1/documents.json",
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
-    "catalogUpdatedAt": "2026-12-31",
+    "catalogUpdatedAt": "2027-01-01",
     "lastChecked": "2027-01-01",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
     "standardsCount": 153,
-    "standardsUpdatedAt": "2026-12-31"
+    "standardsUpdatedAt": "2027-01-01"
   }
 }
