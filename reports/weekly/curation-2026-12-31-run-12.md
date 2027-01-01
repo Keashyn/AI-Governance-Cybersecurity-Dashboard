@@ -1,17 +1,19 @@
-# Curation report: 2026-12-31 run 12
+# Curation report: 2026-12-31 run 12: 2 additions, 0 updates, 0 held
 
-Base master 4341faa3cd6abb536781acf1ae683cbf9dd08419 ('Merge pull request #44 from Keashyn/cursor/regulatory-risk-matrix-2c8a', 2026-12-31 19:12 CST): 1,835 items, 347 sources.
-Input: /workspace/research/research-pass-2026-12-31-run-12.json, 2 candidates (0 updates, 2 new).
-Result: 1 new record APPROVED, 0 updates, 1 NEEDS_REVIEW, 0 REJECTED. Items 1,835 → 1,836; sources 347 → 348.
-Base data.json sha256 d18930cd56fb404d51738dcfcf6f12e9fa743750db0f558d88e5ec1b91075762; prepared data.json sha256 ccef4d979f1df0e182164f2828e449496b0995df4065768dcb998f99d6c96b58.
-Pull request #46 on branch weekly-curation/2026-12-31-run-12 against master 4341faa3cd6abb536781acf1ae683cbf9dd08419 is open, awaiting Keashyn's review, and not merged.
+Base master 3867e243cff0ff0b381e9c82135dec1d5008dbbc ('Merge pull request #46 from Keashyn/weekly-curation/2026-12-31-run-12', 2026-12-31 19:28 CST): 1,836 items, 348 sources.
+Input: /workspace/research/research-pass-2026-12-31-run-12.json, 2 candidates (0 updates, 2 new). DK-LOV-1514-AI-ACT-2026 was resubmitted in /workspace/research/research-pass-2026-12-31-run-12b.json with effectiveDate 2026-12-31 and re-verified.
+Result: 2 new records APPROVED across run 12 (1 previously added by PR #46, 1 added by this follow-up), 0 updates, 0 NEEDS_REVIEW, 0 REJECTED. This follow-up: items 1,836 → 1,837; sources 348 → 349.
+The added record DK-LOV-1514-AI-ACT-2026 is the first item, before DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026, and has no predecessor.
+Base data.json sha256 ccef4d979f1df0e182164f2828e449496b0995df4065768dcb998f99d6c96b58; prepared data.json sha256 6b9009757941480755fdaec4a76dc0706d0e47d85b9970ff22979f59248bf601.
+PR #46 (merged as 3867e243) added DK-BEK-1577. This follow-up pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2026-12-31-run-12b against master 3867e243cff0ff0b381e9c82135dec1d5008dbbc adds DK-LOV-1514. It is open, awaiting Keashyn's review and not merged.
 
 Each new record carries one history entry dated 2026-12-31 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. No candidate field was silently corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,444 protected records are unchanged). No 1 Jan 2027 status transitions were applied; all statuses are accurate as of 2026-12-31 in CT.
 
 
 ## Records added
 
-- **Denmark · DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026**: [Bekendtgørelse om udpegning af markedsovervågningsmyndigheder for visse af de forbudte former for AI-praksis og gennemsigtighedsforpligtelserne i henhold til AI-loven](https://www.retsinformation.dk/eli/lta/2026/1577). Enacted; publicationDate 2026-12-30; effectiveDate 2027-01-01.
+- **Denmark · DK-LOV-1514-AI-ACT-2026**: [Lov om supplerende bestemmelser til forordningen om kunstig intelligens (AI-loven)](https://www.retsinformation.dk/eli/lta/2026/1514). In force; publicationDate 2026-12-30; effectiveDate 2026-12-31. Resubmitted with effectiveDate 2026-12-31 and re-verified against retsinformation.dk: published 30/12/2026; "§ 19. Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende." Added by this follow-up pull request.
+- **Denmark · DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026**: [Bekendtgørelse om udpegning af markedsovervågningsmyndigheder for visse af de forbudte former for AI-praksis og gennemsigtighedsforpligtelserne i henhold til AI-loven](https://www.retsinformation.dk/eli/lta/2026/1577). Enacted; publicationDate 2026-12-30; effectiveDate 2027-01-01. Added by PR #46 (merged as 3867e243).
 
 ## Records materially changed
 
@@ -24,7 +26,7 @@ No candidate was checked and left unchanged as a no-op. Held items listed by the
 
 ## Held for review (NEEDS_REVIEW)
 
-- **Denmark · DK-LOV-1514-AI-ACT-2026** (new; https://www.retsinformation.dk/eli/lta/2026/1514): Opened the official Retsinformation page and XML. The title matches. LOV nr 1514 af 29/12/2026 was adopted by Folketinget; Retsinformation lists Forsknings-, Uddannelses- og Digitaliseringsministeriet as Ressort. It was published in Lovtidende A on 30/12/2026, and § 19 says it enters into force the day after publication in Lovtidende, which is 31 December 2026. The candidate's status In force is therefore correct as of 31 December 2026. HELD as NEEDS_REVIEW because the candidate records effectiveDate '—', whereas this run calls for In force with effectiveDate 2026-12-31 when publication on 2026-12-30 is shown and master precedent is consistent. I did not change the candidate. Master has related precedents for recording calendar dates computed from relative commencement, but no exact 'day after publication' precedent, and it is not uniform. The summary accurately reflects the law, including the repeal. Jurisdiction Denmark and topic form are correct. No master record covers the same 2026 instrument. Suggested fix, not applied: effectiveDate 2026-12-31, keeping status In force. Question for Keashyn: Should DK-LOV-1514-AI-ACT-2026 be added as In force with effectiveDate 2026-12-31, the day after its official publication on 30 December 2026, or with effectiveDate '—' as submitted because § 19 gives only a relative commencement rule?
+None.
 
 ## Rejected
 
@@ -33,10 +35,10 @@ None.
 ## Orchestrator focus points
 
 1. **DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026:** "BEK nr 1577 af 29/12/2026"; Ressort "Forsknings-, Uddannelses- og Digitaliseringsministeriet"; "Offentliggørelsesdato: 30/12/2026"; "§ 3. Bekendtgørelsen træder i kraft den 1. januar 2027." Enacted, effectiveDate 2027-01-01. **APPROVED**.
-2. **DK-LOV-1514-AI-ACT-2026:** "LOV nr 1514 af 29/12/2026"; "Offentliggørelsesdato: 30/12/2026"; "§ 19. Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende." In force from 31 December 2026. The candidate's effectiveDate is '—'. **NEEDS_REVIEW**.
+2. **DK-LOV-1514-AI-ACT-2026:** "LOV nr 1514 af 29/12/2026"; "Offentliggørelsesdato: 30/12/2026"; "§ 19. Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende." In force from 31 December 2026. Originally held because effectiveDate was '—'; resubmitted with effectiveDate 2026-12-31 and re-verified. **APPROVED**.
 3. **Day-after-publication precedent:** No master record was found whose text expressly states that it enters into force the day after publication. The closest related records store a calendar effective date for relative commencement: KZ-AI-2025-230 (In force; published 2025-11-17; effectiveDate 2026-01-18; entered into force 60 calendar days after first official publication), EU-2024-1689 (In force; published 2024-07-12; effectiveDate 2024-08-01; entered into force 20 days later), EU-AI-ACT-SANDBOXES-IMPLEMENTING-REGULATION-2026-2487 (In force; effectiveDate 2026-12-01, taken from EUR-Lex metadata), and US-PA-SB806-AI-DECEPTIVE-ADVERTISING-2026 (In force; curator-decided effectiveDate 2026-12-21, 60 days after approval). GROK-BE7780DB080BE0D8, EU-CYBER-SANCTIONS-NONAME05716-LISTING-2026 and EU-DECISION-2026-2274 enter into force on the date of publication and record that date. Other relative-commencement records have no effective date: PE-DS-115-2025-PCM and KG-DIGITAL-CODE-178-2025 (null), and CA-C22-LAWFUL-ACCESS-2026 ('—', with commencement also partly dependent on an order in council). VN-AI-DECREE-142-2026 is effective the day after its publication date (2026-04-30 to 2026-05-01), but master only says it took effect per the official gazette.
-4. **Repeal:** Lov nr. 1514, § 19, stk. 2, states: "Stk. 2. Lov nr. 467 af 14. maj 2025 om supplerende bestemmelser til forordningen om kunstig intelligens ophæves." This repeals the law recorded in protected record CYBERLAW-DK-LOV-467-2025-KUNSTIG-INTELLIGENS, which master still lists as In force. That protected record was not changed; the catalog maintainers may need to review it.
-5. **Jurisdiction and deduplication:** Both candidates use 'Denmark', matching master, and topics of the form "Area · subtopic". Neither candidate matches master by id, normalized sourceUrl or normalized title, including officialTitle, GROK- and CYBERLAW- records. Near-matches to the 2026 law are different instruments: CYBERLAW-DK-LOV-467-2025-KUNSTIG-INTELLIGENS (the repealed 2025 law) and EU-AIA-2024-1689-DENMARK (the EU AI Act).
+4. **Repeal:** Lov nr. 1514, § 19, stk. 2, states: "Stk. 2. Lov nr. 467 af 14. maj 2025 om supplerende bestemmelser til forordningen om kunstig intelligens ophæves." This repeals Lov 467/2025, recorded in protected record CYBERLAW-DK-LOV-467-2025-KUNSTIG-INTELLIGENS. That protected record was not changed and remains In force; it was left for the catalog workflow.
+5. **Jurisdiction and deduplication:** Both candidates use 'Denmark', matching master, and topics of the form "Area · subtopic". DK-LOV-1514-AI-ACT-2026 does not match current master by id, normalized sourceUrl or normalized title, including officialTitle, GROK- and CYBERLAW- records. DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026, a different executive order, was already added to master by PR #46. Other near-matches to the 2026 law are different instruments: CYBERLAW-DK-LOV-467-2025-KUNSTIG-INTELLIGENS (the repealed 2025 law) and EU-AIA-2024-1689-DENMARK (the EU AI Act).
 
 ## Jurisdictions or feeds that could not be checked
 
@@ -61,61 +63,44 @@ Near-matches: none.
 Evidence: evidence/bek_wf.md, evidence/lov-1577-alt.xml
 
 
-### DK-LOV-1514-AI-ACT-2026: NEEDS_REVIEW (new)
+### DK-LOV-1514-AI-ACT-2026: APPROVED (new)
 Official URL: https://www.retsinformation.dk/eli/lta/2026/1514
 
-Opened the official Retsinformation page and XML. The title matches. LOV nr 1514 af 29/12/2026 was adopted by Folketinget; Retsinformation lists Forsknings-, Uddannelses- og Digitaliseringsministeriet as Ressort. It was published in Lovtidende A on 30/12/2026, and § 19 says it enters into force the day after publication in Lovtidende, which is 31 December 2026. The candidate's status In force is therefore correct as of 31 December 2026. HELD as NEEDS_REVIEW because the candidate records effectiveDate '—', whereas this run calls for In force with effectiveDate 2026-12-31 when publication on 2026-12-30 is shown and master precedent is consistent. I did not change the candidate. Master has related precedents for recording calendar dates computed from relative commencement, but no exact 'day after publication' precedent, and it is not uniform. The summary accurately reflects the law, including the repeal. Jurisdiction Denmark and topic form are correct. No master record covers the same 2026 instrument.
+The candidate was originally held because its effectiveDate was '—'. It was resubmitted in research-pass-2026-12-31-run-12b.json with effectiveDate 2026-12-31 and status In force, and was fully re-verified against retsinformation.dk. The title matches exactly. LOV nr 1514 af 29/12/2026 was adopted by Folketinget, and Forsknings-, Uddannelses- og Digitaliseringsministeriet is listed as Ressort. Offentliggørelsesdato is 30/12/2026. § 19 brings the law into force the day after publication in Lovtidende, so effectiveDate 2026-12-31 and status In force are correct. Denmark matches master's spelling, and the topic 'AI governance · national implementation · AI Act' has the required form. The id is not reserved. The summary matches §§ 1–3, 5–7, 9, 17, 19 and 20, including the repeal under § 19 stk. 2. The summary cites § 19 stk. 2 accurately and paraphrases it; the official text of that provision is quoted below. No duplicate exists in PR #46 or master, including GROK- and CYBERLAW- records. Compared with the run-12 version, only effectiveDate, summary, the researcher's history and evidence_note changed; all four changes concern commencement and the repeal citation.
 
-Quoted source text — instrument: LOV nr 1514 af 29/12/2026 | ministry: Ressort: Forsknings-, Uddannelses- og Digitaliseringsministeriet | publication: Offentliggørelsesdato: 30/12/2026; Offentliggjort i (publiceringsmedie): Lovtidende A | commencement: § 19. Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende. | repeal: Stk. 2. Lov nr. 467 af 14. maj 2025 om supplerende bestemmelser til forordningen om kunstig intelligens ophæves.
+Quoted source text — title: Lov om supplerende bestemmelser til forordningen om kunstig intelligens (AI-loven) | instrument: LOV nr 1514 af 29/12/2026 | ministry: Ressort: Forsknings-, Uddannelses- og Digitaliseringsministeriet; Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov: | publication: Offentliggørelsesdato: 30/12/2026; Offentliggjort i (publiceringsmedie): Lovtidende A | commencement: § 19. Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende. | repeal: § 19, Stk. 2. Lov nr. 467 af 14. maj 2025 om supplerende bestemmelser til forordningen om kunstig intelligens ophæves. | territorial: § 20. Loven gælder ikke for Færøerne og Grønland.
 
-Near-matches (not duplicates): CYBERLAW-DK-LOV-467-2025-KUNSTIG-INTELLIGENS (Protected record of the earlier 2025 law, which § 19, stk. 2, of the 2026 law repeals. It is a different instrument, not a duplicate of the 2026 law. Left unchanged.); EU-AIA-2024-1689-DENMARK (EU AI Act applicability record for Denmark, a different instrument.)
+Changed fields from the run-12 version: effectiveDate ('—' → 2026-12-31), summary, history, evidence_note. All other fields are unchanged.
 
-Evidence: evidence/lov_wf.md, evidence/lov-1514-alt.xml
+Near-matches (not duplicates): CYBERLAW-DK-LOV-467-2025-KUNSTIG-INTELLIGENS (Earlier 2025 law repealed by § 19 stk. 2; different instrument.); DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 (Executive order issued under the 2026 law; different instrument.); EU-AIA-2024-1689-DENMARK (EU AI Act applicability record; different instrument.)
 
+Evidence: /workspace/verify-1231r12b/evidence/lov_wf.md, /workspace/verify-1231r12b/evidence/lov-1514.xml
 
 ## Validation
 
 ```
-base parses True; prepared data parses True
-base hash unchanged True
-base sha256 d18930cd56fb404d51738dcfcf6f12e9fa743750db0f558d88e5ec1b91075762
-prepared data sha256 ccef4d979f1df0e182164f2828e449496b0995df4065768dcb998f99d6c96b58
-base roundtrip indent=2 ensure_ascii=False trailing newline True
-prepared data roundtrip indent=2 ensure_ascii=False trailing newline True
-patch roundtrip indent=2 ensure_ascii=False trailing newline True
-duplicate ids in prepared data 0
-no duplicate ids True
-statuses not allowed []
-all statuses allowed True
-new ids ['DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026']
-new ids == approved True
-removing added ids leaves master id sequence True
+current master 3867e243cff0ff0b381e9c82135dec1d5008dbbc
+master data.json sha256 ccef4d979f1df0e182164f2828e449496b0995df4065768dcb998f99d6c96b58
+final data.json sha256 6b9009757941480755fdaec4a76dc0706d0e47d85b9970ff22979f59248bf601
+master data.json identical to 8e9aa9c1 data.json; previous approved output reused True
+output roundtrip indent=2 ensure_ascii=False trailing newline True
+removing new id leaves master id sequence True
+only added id is DK-LOV-1514-AI-ACT-2026 True
 every master record identical True
-no records removed True
-protected records (1444) unchanged True; protected count after 1444
-protected records preserved True
-CYBERLAW-DK-LOV-467-2025-KUNSTIG-INTELLIGENS unchanged True
-no reserved id added True
-item count 1835 -> 1836 rise 1 approved 1
-item count rose only by approved True
-sources 347 -> 348
-existing sources prefix kept True
-added sources are new approved source urls True
-held LOV record and source absent from prepared data and patch True
-lastChecked same True
-cybersecurityCatalog same True
-top-level keys unchanged True
-DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 sourceUrl present True
-DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 status Enacted allowed, future effective date means Enacted True
-DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 one history entry dated 2026-12-31 True
-DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 candidate fields unchanged True
-DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 jurisdiction Denmark exists on master and topic form True
-DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 natural descending slot, pred None, succ US-FR-2026-26468 True
-DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 patch matches prepared data and predecessor True
-dedupe DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 no match in master by id, normalized url or normalized title/officialTitle True
-dedupe DK-LOV-1514-AI-ACT-2026 no match in master by id, normalized url or normalized title/officialTitle True
-patch sources match and no updates True
-diff deleted lines 0
-diff has no deletions True
+protected records master 1444; final 1444
+1444 protected records identical True
+CYBERLAW-DK-LOV-467-2025-KUNSTIG-INTELLIGENS identical True
+DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 from PR #46 present and identical True
+items 1836 -> 1837; sources 348 -> 349
+items = master + 1 True
+sources = master + 1 True
+existing sources kept and new source url added once True
+other top-level data unchanged True
+no duplicate ids True
+all statuses allowed True
+natural descending slot index 0; predecessor None; successor DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026 True
+record fields match resubmitted candidate True
+one standard first history entry True
+diff against master has no deleted lines True
 ALL VALIDATION CHECKS PASSED
 ```
