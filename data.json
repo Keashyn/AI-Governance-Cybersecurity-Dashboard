@@ -1884,63 +1884,6 @@
       ]
     },
     {
-      "id": "AU-ACT-CYBER-SECURITY-POLICY-2026",
-      "jurisdiction": "Australia · Australian Capital Territory",
-      "regulator": "ACT Government Chief Information Security Officer (Chief Minister, Treasury and Economic Development Directorate)",
-      "title": "ACT Government Cyber Security Policy",
-      "instrumentType": "Government policy",
-      "status": "Adopted policy",
-      "publicationDate": "2026-12-16",
-      "effectiveDate": "—",
-      "topic": "Cybersecurity · public sector",
-      "sourceUrl": "https://www.act.gov.au/open/act-government-cyber-security-policy",
-      "summary": "ACT Government cyber security policy deriving its authority from the ACT Protective Security Framework. It sets a baseline of mandatory cyber security standards and practices for ICT systems, covering security operations, risk management, information security, awareness and training, personnel security, physical protection and maintenance of ICT assets. Requirements marked as mandatory need an approved waiver for non-compliance. It is an administrative government policy, not legislation.",
-      "history": [
-        {
-          "date": "2026-12-31",
-          "change": "Added after verification against the official source (ACT Government, www.act.gov.au)."
-        }
-      ]
-    },
-    {
-      "id": "AU-TAS-PROTECTIVE-SECURITY-FRAMEWORK-2025",
-      "jurisdiction": "Australia · Tasmania",
-      "regulator": "Tasmanian Government, Department of Premier and Cabinet",
-      "title": "Tasmania’s Protective Security Policy Framework (TAS-PSPF)",
-      "instrumentType": "Government policy framework",
-      "status": "Adopted policy",
-      "publicationDate": "2025-12",
-      "effectiveDate": "—",
-      "topic": "Cybersecurity · public sector · protective security",
-      "sourceUrl": "https://www.dpac.tas.gov.au/_security/resources/framework/Tasmanias-Protective-Security-Policy-Framework-TAS-PSPF-Version-2.1-December-2025.PDF",
-      "summary": "Whole-of-government framework supporting Tasmanian Government agencies to protect their people, information and assets from compromise and harm. Agency accountable authorities must apply it in accordance with their agency risk assessment, conducted and maintained to ISO 31000:2018, and agencies report annually through self-assessment. It is broader than cyber security; its supporting INFOSEC-3 policy on robust technology and information systems refers agencies to the separate Tasmanian Government Cyber Security Policy. It is an administrative government framework, not legislation.",
-      "history": [
-        {
-          "date": "2026-12-31",
-          "change": "Added after verification against the official source (Tasmanian Department of Premier and Cabinet, www.dpac.tas.gov.au)."
-        }
-      ]
-    },
-    {
-      "id": "AU-SA-CYBER-SECURITY-FRAMEWORK-2025",
-      "jurisdiction": "Australia · South Australia",
-      "regulator": "Government of South Australia, Office of the Chief Information Officer, Department of Treasury and Finance",
-      "title": "South Australian Cyber Security Framework (V2.0)",
-      "instrumentType": "Government policy framework",
-      "status": "Adopted policy",
-      "publicationDate": "2025-06-23",
-      "effectiveDate": "—",
-      "topic": "Cybersecurity · public sector",
-      "sourceUrl": "https://www.security.sa.gov.au/__data/assets/pdf_file/0008/1164545/SA-Cyber-Security-Framework-V2.0.pdf",
-      "summary": "Cabinet-approved, mandatory whole-of-government policy framework for risk-based cyber security management across South Australian public sector agencies. It draws on NIST, the Information Security Manual and ISO/IEC 27001 and 27002, and contains 18 policy statements; agencies address requirements according to their risk tier, across four tiers, and complete annual attestation. It must be used with the SA Protective Security Framework. It is an administrative government framework, not legislation.",
-      "history": [
-        {
-          "date": "2026-12-31",
-          "change": "Added after verification against the official source (Government of South Australia, www.security.sa.gov.au)."
-        }
-      ]
-    },
-    {
       "id": "CYBERLAW-FR-LOI-2026-1234-RESILIENCE-CYBERSECURITE",
       "jurisdiction": "France",
       "regulator": "Parlement français",
@@ -2089,6 +2032,25 @@
         {
           "date": "2026-12-17",
           "change": "Added after verification against the official source (Digital Agency, www.digital.go.jp)."
+        }
+      ]
+    },
+    {
+      "id": "AU-ACT-CYBER-SECURITY-POLICY-2026",
+      "jurisdiction": "Australia · Australian Capital Territory",
+      "regulator": "ACT Government Chief Information Security Officer (Chief Minister, Treasury and Economic Development Directorate)",
+      "title": "ACT Government Cyber Security Policy",
+      "instrumentType": "Government policy",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-16",
+      "effectiveDate": "—",
+      "topic": "Cybersecurity · public sector",
+      "sourceUrl": "https://www.act.gov.au/open/act-government-cyber-security-policy",
+      "summary": "ACT Government cyber security policy deriving its authority from the ACT Protective Security Framework. It sets a baseline of mandatory cyber security standards and practices for ICT systems, covering security operations, risk management, information security, awareness and training, personnel security, physical protection and maintenance of ICT assets. Requirements marked as mandatory need an approved waiver for non-compliance. It is an administrative government policy, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (ACT Government, www.act.gov.au)."
         }
       ]
     },
@@ -13358,6 +13320,25 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "AU-TAS-PROTECTIVE-SECURITY-FRAMEWORK-2025",
+      "jurisdiction": "Australia · Tasmania",
+      "regulator": "Tasmanian Government, Department of Premier and Cabinet",
+      "title": "Tasmania’s Protective Security Policy Framework (TAS-PSPF)",
+      "instrumentType": "Government policy framework",
+      "status": "Adopted policy",
+      "publicationDate": "2025-12",
+      "effectiveDate": "—",
+      "topic": "Cybersecurity · public sector · protective security",
+      "sourceUrl": "https://www.dpac.tas.gov.au/_security/resources/framework/Tasmanias-Protective-Security-Policy-Framework-TAS-PSPF-Version-2.1-December-2025.PDF",
+      "summary": "Whole-of-government framework supporting Tasmanian Government agencies to protect their people, information and assets from compromise and harm. Agency accountable authorities must apply it in accordance with their agency risk assessment, conducted and maintained to ISO 31000:2018, and agencies report annually through self-assessment. It is broader than cyber security; its supporting INFOSEC-3 policy on robust technology and information systems refers agencies to the separate Tasmanian Government Cyber Security Policy. It is an administrative government framework, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Tasmanian Department of Premier and Cabinet, www.dpac.tas.gov.au)."
+        }
+      ]
+    },
+    {
       "id": "CYBERLAW-EU-CRA-IMPORTANT-CRITICAL-PRODUCTS-2025-2392",
       "jurisdiction": "European Union",
       "regulator": "European Commission",
@@ -15998,6 +15979,25 @@
       "catalogSlug": "la-law-cyber-security-2025",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "AU-SA-CYBER-SECURITY-FRAMEWORK-2025",
+      "jurisdiction": "Australia · South Australia",
+      "regulator": "Government of South Australia, Office of the Chief Information Officer, Department of Treasury and Finance",
+      "title": "South Australian Cyber Security Framework (V2.0)",
+      "instrumentType": "Government policy framework",
+      "status": "Adopted policy",
+      "publicationDate": "2025-06-23",
+      "effectiveDate": "—",
+      "topic": "Cybersecurity · public sector",
+      "sourceUrl": "https://www.security.sa.gov.au/__data/assets/pdf_file/0008/1164545/SA-Cyber-Security-Framework-V2.0.pdf",
+      "summary": "Cabinet-approved, mandatory whole-of-government policy framework for risk-based cyber security management across South Australian public sector agencies. It draws on NIST, the Information Security Manual and ISO/IEC 27001 and 27002, and contains 18 policy statements; agencies address requirements according to their risk tier, across four tiers, and complete annual attestation. It must be used with the SA Protective Security Framework. It is an administrative government framework, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Government of South Australia, www.security.sa.gov.au)."
+        }
+      ]
     },
     {
       "id": "US-TX-HB149-2025",
