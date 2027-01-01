@@ -1675,6 +1675,46 @@
       "name": "Canada · Canadian Centre for Cyber Security (CCCS)",
       "url": "https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats",
       "status": "Official source for CCCS guidance on advances in AI and future cryptographic threats"
+    },
+    {
+      "name": "China · National People's Congress (npc.gov.cn)",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+      "status": "Official source for the draft Artificial Intelligence Law first reading (28 December 2026)"
+    },
+    {
+      "name": "Australia · New South Wales · Digital NSW",
+      "url": "https://www.nsw.gov.au/nsw-government/digital-nsw/resource-library/cyber-security-policy",
+      "status": "Official source for the NSW Cyber Security Policy 2026–2027"
+    },
+    {
+      "name": "Australia · Victoria · Department of Premier and Cabinet (vic.gov.au)",
+      "url": "https://www.vic.gov.au/administrative-guideline-safe-responsible-use-gen-ai-vps",
+      "status": "Official source for the Administrative Guideline for the safe and responsible use of Generative Artificial Intelligence in the Victorian Public Sector"
+    },
+    {
+      "name": "Australia · South Australia · Department of Treasury and Finance",
+      "url": "https://treasury.sa.gov.au/Our-services/ict-digital-cyber-security/policies-and-guidelines/artificial-intelligence/Responsible-AI-Policy.pdf",
+      "status": "Official source for the Responsible AI Policy (DTF/P13.1)"
+    },
+    {
+      "name": "Australia · South Australia · Department of Treasury and Finance",
+      "url": "https://treasury.sa.gov.au/__data/assets/pdf_file/0004/1194340/AI_Ethics_Policy.pdf",
+      "status": "Official source for the AI Ethics Policy (DTF/P9.2)"
+    },
+    {
+      "name": "Australia · Tasmania · Department of Premier and Cabinet",
+      "url": "https://www.dpac.tas.gov.au/government-information/governance-ministerial/policies-and-guidelines",
+      "status": "Official source for the Policy for the Responsible Use of Artificial Intelligence in the Tasmanian Government"
+    },
+    {
+      "name": "Australia · Australian Capital Territory · Digital Canberra (act.gov.au)",
+      "url": "https://www.act.gov.au/open/act-government-artificial-intelligence-policy",
+      "status": "Official source for the ACT Government Artificial Intelligence Policy"
+    },
+    {
+      "name": "Australia · Northern Territory · Department of Corporate and Digital Development",
+      "url": "https://dcdd.nt.gov.au/publications/artificial-intelligence-assurance-framework",
+      "status": "Official source for the NT Government Artificial Intelligence Assurance Framework"
     }
   ],
   "items": [
@@ -1698,6 +1738,25 @@
         {
           "date": "2026-12-31",
           "change": "Material source update: status."
+        }
+      ]
+    },
+    {
+      "id": "CN-NPCSC-AI-LAW-DRAFT-2026",
+      "jurisdiction": "China",
+      "regulator": "Standing Committee of the National People's Congress",
+      "title": "中华人民共和国人工智能法（草案） (Artificial Intelligence Law of the People's Republic of China (Draft))",
+      "instrumentType": "Bill",
+      "status": "Proposed",
+      "publicationDate": "2026-12-28",
+      "effectiveDate": "—",
+      "topic": "AI governance · comprehensive AI legislation",
+      "sourceUrl": "http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+      "summary": "Draft comprehensive artificial intelligence law submitted on 28 December 2026 to the 26th session of the Standing Committee of the 14th National People's Congress for its first reading. The draft has 6 chapters and 81 articles covering development, governance and international cooperation. It proposes a national AI coordination mechanism, safety and risk controls across the AI lifecycle, tiered and category-based governance and supervision, ethical guidelines, special rules for key AI, and liability for failures to meet security obligations and for harming AI security. It is a draft and is not binding law.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (National People's Congress, www.npc.gov.cn)."
         }
       ]
     },
@@ -1744,6 +1803,139 @@
         {
           "date": "2026-12-24",
           "change": "Published in Journal officiel n° 300 (JORFTEXT000055332485). Status changed from Proposed to Enacted."
+        }
+      ]
+    },
+    {
+      "id": "AU-SA-RESPONSIBLE-AI-POLICY-2026",
+      "jurisdiction": "Australia · South Australia",
+      "regulator": "Government of South Australia, Department of Treasury and Finance",
+      "title": "Responsible AI Policy (DTF/P13.1)",
+      "instrumentType": "Government policy",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-24",
+      "effectiveDate": "—",
+      "topic": "AI governance · public sector AI use · assurance",
+      "sourceUrl": "https://treasury.sa.gov.au/Our-services/ict-digital-cyber-security/policies-and-guidelines/artificial-intelligence/Responsible-AI-Policy.pdf",
+      "summary": "Mandatory across-government policy for South Australian public sector agencies, covering the AI lifecycle and AI used by contractors or third parties on an agency's behalf. Each agency must establish and maintain its own AI policy supported by governance, risk assessment, documentation, human oversight and public transparency. Within six months of the policy taking effect, agencies must publish an agency AI policy and an AI use statement and share an AI use-case register with the Office for Artificial Intelligence. It is an administrative government policy, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (South Australian Department of Treasury and Finance, treasury.sa.gov.au)."
+        }
+      ]
+    },
+    {
+      "id": "AU-SA-AI-ETHICS-POLICY-2026",
+      "jurisdiction": "Australia · South Australia",
+      "regulator": "Government of South Australia, Department of Treasury and Finance",
+      "title": "AI Ethics Policy (DTF/P9.2)",
+      "instrumentType": "Government policy",
+      "status": "Adopted policy",
+      "publicationDate": "2026-12-24",
+      "effectiveDate": "—",
+      "topic": "AI governance · public sector AI ethics",
+      "sourceUrl": "https://treasury.sa.gov.au/__data/assets/pdf_file/0004/1194340/AI_Ethics_Policy.pdf",
+      "summary": "Mandatory across-government policy requiring South Australian Government agencies to include the South Australian AI Ethics Principles in their agency AI policies and apply them throughout the AI lifecycle, including use by contractors. Agencies must also consider the rights, interests and cultural authority of Aboriginal and Torres Strait Islander peoples and communities. Version 2.0 updates and extends the former Artificial Intelligence Ethics Policy DTF/P9.1. It is an administrative government policy, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (South Australian Department of Treasury and Finance, treasury.sa.gov.au)."
+        }
+      ]
+    },
+    {
+      "id": "AU-NSW-CYBER-SECURITY-POLICY-2026",
+      "jurisdiction": "Australia · New South Wales",
+      "regulator": "Digital NSW (Cyber Security NSW)",
+      "title": "NSW Cyber Security Policy 2026–2027",
+      "instrumentType": "Government policy",
+      "status": "Adopted policy",
+      "publicationDate": "2026-07-06",
+      "effectiveDate": "—",
+      "topic": "Cybersecurity · public sector",
+      "sourceUrl": "https://www.nsw.gov.au/nsw-government/digital-nsw/resource-library/cyber-security-policy",
+      "summary": "NSW Government policy setting mandatory minimum cyber security requirements for NSW Government departments, public service agencies, statutory authorities and other covered NSW Government organisations. It covers government information and systems, including outsourced and cloud services, operational technology and Internet of Things devices, and links obligations to implementation, reporting and assurance. It is reviewed each year. It is an administrative government policy, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (NSW Government, www.nsw.gov.au)."
+        }
+      ]
+    },
+    {
+      "id": "AU-TAS-RESPONSIBLE-AI-POLICY-2026",
+      "jurisdiction": "Australia · Tasmania",
+      "regulator": "Tasmanian Government, Department of Premier and Cabinet",
+      "title": "Policy for the Responsible Use of Artificial Intelligence in the Tasmanian Government",
+      "instrumentType": "Government policy",
+      "status": "Adopted policy",
+      "publicationDate": "2026-07",
+      "effectiveDate": "—",
+      "topic": "AI governance · public sector AI use",
+      "sourceUrl": "https://www.dpac.tas.gov.au/government-information/governance-ministerial/policies-and-guidelines",
+      "summary": "Whole-of-government baseline policy for the ethical, transparent and safe use of AI by the Tasmanian Government. Each agency remains responsible for its own oversight, assurance and implementation. The employee requirements (Part 2, version 1.0, July 2026) combine mandatory requirements and recommendations on accountability, explainability and transparency, privacy and protection of public sector information, fairness and human rights, reliability and safety, and legal obligations. It is an administrative government policy, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Tasmanian Department of Premier and Cabinet, www.dpac.tas.gov.au)."
+        }
+      ]
+    },
+    {
+      "id": "AU-NT-AI-ASSURANCE-FRAMEWORK-2025",
+      "jurisdiction": "Australia · Northern Territory",
+      "regulator": "Northern Territory Government, Department of Corporate and Digital Development",
+      "title": "Artificial Intelligence Assurance Framework",
+      "instrumentType": "Government framework",
+      "status": "Adopted policy",
+      "publicationDate": "2025-11",
+      "effectiveDate": "—",
+      "topic": "AI governance · public sector AI use · assurance framework",
+      "sourceUrl": "https://dcdd.nt.gov.au/publications/artificial-intelligence-assurance-framework",
+      "summary": "Northern Territory Government framework dated November 2025, providing ethics principles, a self-assurance assessment and a quick risk assessment for use when NT Government agencies or government owned corporations design, build or use AI-enabled systems. It applies stronger controls to medium- and high-risk activities and simpler measures to low-risk activities. The separate NT Artificial Intelligence Policy requires all use of AI to align with the framework's ethics principles and requires assessment of AI systems with a tangible impact. It is public-sector administrative policy, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Northern Territory Department of Corporate and Digital Development, dcdd.nt.gov.au)."
+        }
+      ]
+    },
+    {
+      "id": "AU-ACT-AI-POLICY-2025",
+      "jurisdiction": "Australia · Australian Capital Territory",
+      "regulator": "ACT Government (Digital Canberra)",
+      "title": "ACT Government Artificial Intelligence Policy",
+      "instrumentType": "Government policy",
+      "status": "Adopted policy",
+      "publicationDate": "2025-05",
+      "effectiveDate": "—",
+      "topic": "AI governance · public sector AI use · assurance framework",
+      "sourceUrl": "https://www.act.gov.au/open/act-government-artificial-intelligence-policy",
+      "summary": "ACT Government policy, used alongside the ACT AI Assurance Framework, to support safe, ethical and responsible use of AI within ACT Government. It aligns with Australia's AI Ethics Principles and the national AI assurance framework. Directorates must identify four responsible officers for covered AI initiatives and provide bi-annual summaries of AI initiatives to the ACT AI Advisory Group for an AI register. It is an administrative government policy, not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (ACT Government, www.act.gov.au)."
+        }
+      ]
+    },
+    {
+      "id": "AU-VIC-GENERATIVE-AI-ADMIN-GUIDELINE-2024",
+      "jurisdiction": "Australia · Victoria",
+      "regulator": "Victorian Government, Department of Premier and Cabinet",
+      "title": "Administrative Guideline for the safe and responsible use of Generative Artificial Intelligence in the Victorian Public Sector",
+      "instrumentType": "Administrative guideline",
+      "status": "Adopted policy",
+      "publicationDate": "2024-11-27",
+      "effectiveDate": "—",
+      "topic": "AI governance · public sector generative AI",
+      "sourceUrl": "https://www.vic.gov.au/administrative-guideline-safe-responsible-use-gen-ai-vps",
+      "summary": "Public-sector administrative guideline setting minimum requirements for generative AI use by all Victorian public service bodies and public entities under the Public Administration Act 2004, and their personnel. Agency-approved tools are to be used ahead of public ones, and only publicly available information may be entered into unapproved tools. It advises personnel not to use generative AI to make decisions, undertake assessments or take other administrative actions. It is not legislation.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Victorian Government, www.vic.gov.au)."
         }
       ]
     },
