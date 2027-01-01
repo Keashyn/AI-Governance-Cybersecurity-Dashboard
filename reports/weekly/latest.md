@@ -1,26 +1,23 @@
-# Weekly curation 2027-01-01 run 15: 4 additions, 0 updates, 2 held
+# Weekly curation 2027-01-01 run 16: 0 additions, 2 updates, 1 held
 
-Items go from 1,840 to 1,844, and sources from 351 to 355. Base master is 4e00489dd7a31f39903710eba1eb1fded9bbb4a6. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,445 protected records unchanged). Full report: reports/weekly/curation-2027-01-01-run-15.md. Pull request #51 on branch weekly-curation/2027-01-01-run-15 against master 4e00489dd7a31f39903710eba1eb1fded9bbb4a6 is open, awaiting Keashyn's review, and not merged.
+Items remain 1,844, and sources remain 355. Base master is c38ecec0e8171505a2f9fc3070d9df51f7915535. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,445 protected records unchanged). Full report: reports/weekly/curation-2027-01-01-run-16.md. Pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2027-01-01-run-16 against master c38ecec0e8171505a2f9fc3070d9df51f7915535 is open, awaiting Keashyn's review, and not merged.
 
 ## Added
 
-- **United States · New York · US-NY-S9408-2026**: [Prohibition on chatbot toys (S09408A / A11144-B, Chapter 416 of 2026)](https://nyassembly.gov/leg/?Actions=Y&Summary=Y&Text=Y&bn=S09408&default_fld=&leg_video=&term=2025). Enacted; publicationDate 2026-11-24; effectiveDate 2027-02-22.
-- **Singapore · SG-DIGITAL-INFRASTRUCTURE-ACT-2026**: [Digital Infrastructure Act 2026 (Act 25 of 2026)](https://sso.agc.gov.sg/Acts-Supp/25-2026/Published/20261110). Enacted; publicationDate 2026-11-10; effectiveDate —.
-- **United States · Illinois · US-IL-SB315-2026**: [Artificial Intelligence Safety Measures Act (SB 315, Public Act 104-0538)](https://www.ilga.gov/ftp/Public%20Acts/104/104-0538.htm). In force; publicationDate 2026-07-06; effectiveDate 2027-01-01.
-- **South Korea · KR-AI-DATA-CENTER-SPECIAL-ACT-2026**: [인공지능 데이터센터 산업 진흥에 관한 특별법 (Special Act on the Promotion of the AI Data Center Industry, Act No. 21759)](https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=286707). Enacted; publicationDate 2026-06-09; effectiveDate 2027-03-10.
+None.
 
 ## Materially changed
 
-None. US-NY-S8828-2026 was excluded and stays held.
+- **United States · Colorado · US-CO-HB26-1195-2026**: [Psychotherapy Artificial Intelligence Restrictions (HB 26-1195)](https://leg.colorado.gov/bills/hb26-1195). In force; publicationDate 2026-06-03; effectiveDate 2026-08-12. Changed: status, summary, history. Enacted → In force. Appended history entry dated 2026-08-12.
+- **United States · Maine · US-ME-LD2082-2026**: [An Act to Regulate the Use of Artificial Intelligence in Providing Certain Mental Health Services (LD 2082)](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=2082&snum=132). In force; publicationDate 2026-04-13; effectiveDate 2026-07-29. Changed: status, summary, history. Enacted → In force. Appended history entry dated 2026-07-29.
 
 ## Checked without change
 
-US-NY-S8828-2026 was excluded and not changed.
+None.
 
 ## Held for review
 
-- **Brazil · BR-PL846-2026** (new; https://www25.senado.leg.br/web/atividade/materias/-/materia/172838): Opened the official Senate page and movements. PL 846/2026, Senator Marcio Bittar, ementa Institui a Lei de Governança de Inteligência Artificial no Setor Público. Current status AGUARDANDO DESPACHO dated 02/03/2026, and on 22/12/2026 the Senate recorded that it continues to proceed under art. 332. Proposed is consistent with a pending bill. Master has one Brazilian Proposed bill, BR-PL2338-2023, but that bill is in the Chamber of Deputies under urgency, not awaiting dispatch in the Senate. No master Proposed bill is at the same stage, so this is held.
-- **Brazil · BR-PL931-2026** (new; https://www25.senado.leg.br/web/atividade/materias/-/materia/172900): Opened the official Senate page and movements. PL 931/2026, Senadora Dra. Eudócia, presented/autuated 04/03/2026. Current status 22/12/2026 AGUARDANDO DESIGNAÇÃO DO RELATOR, after the previous rapporteur's term ended with the legislature. Proposed is consistent with a pending bill. The only Brazilian Proposed bill on master, BR-PL2338-2023, is at a later Chamber stage. No master Proposed bill is awaiting designation of a rapporteur, so this is held.
+- **Japan · JP-AI-PROMOTION-2025** (update; https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html): The Cabinet Office and e-Gov confirm that the Act was promulgated and partly entered into force on 4 June 2025 and fully entered into force on 1 September 2025. Master has status Enacted and effectiveDate 2025-06-04. That effective date is the first commencement date, and the protected record CYBERLAW-JP-AI-PROMOTION-ACT-2025 uses the same effectiveDate with status In force. However, master records publicationDate 2025-05-28, and its only history entry, dated 2025-05-28, says: "Act promulgated; general effective date followed in June 2025." That conflicts with the official promulgation date of 4 June 2025 and with the proposed summary. Making the record consistent would require changing publicationDate, and possibly choosing between the first and full commencement dates for effectiveDate. The update changes only status, summary and history, so the record is held. Question for Keashyn: For JP-AI-PROMOTION-2025, should publicationDate change from 2025-05-28 to 2025-06-04, the official promulgation date, and should effectiveDate remain 2025-06-04, when the Act first partly entered into force, or become 2025-09-01, when it fully entered into force? The update to In force can then be applied.
 
 ## Rejected
 
@@ -28,4 +25,4 @@ None.
 
 ## Notes
 
-Four approved records were inserted without moving existing items. The two Brazilian bills were not added.
+New history entries were appended and dated by the official effective date, following master's earlier Enacted → In force updates. Each entry also states that verification took place on 2027-01-01.

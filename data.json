@@ -8639,16 +8639,20 @@
       "regulator": "Colorado General Assembly / Department of Regulatory Agencies / Attorney General",
       "title": "Psychotherapy Artificial Intelligence Restrictions (HB 26-1195)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-06-03",
       "effectiveDate": "2026-08-12",
       "topic": "Mental health · psychotherapy · disclosure · consent",
       "sourceUrl": "https://leg.colorado.gov/bills/hb26-1195",
-      "summary": "Restricts use of AI in psychotherapy services, including AI therapeutic communication without synchronous professional involvement and recommendations or treatment plans without professional review. Includes client notice and consent provisions, licensing-board discipline, and consumer-protection restrictions on misleading AI representations.",
+      "summary": "Restricts use of AI in psychotherapy services, including AI therapeutic communication without synchronous professional involvement and recommendations or treatment plans without professional review. Includes client notice and consent provisions, licensing-board discipline, and consumer-protection restrictions on misleading AI representations. Binding Colorado statute in force since 12 August 2026.",
       "history": [
         {
           "date": "2026-06-03",
           "change": "Signed into law; Colorado session-law record lists August 12, 2026 as the effective date."
+        },
+        {
+          "date": "2026-08-12",
+          "change": "Act took effect on 12 August 2026 (Colorado Session Laws ch. 358). Verified against the official session law on 2027-01-01; status changed from Enacted to In force."
         }
       ]
     },
@@ -10175,16 +10179,20 @@
       "regulator": "Maine Legislature / Governor",
       "title": "An Act to Regulate the Use of Artificial Intelligence in Providing Certain Mental Health Services (LD 2082)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-04-13",
       "effectiveDate": "2026-07-29",
       "topic": "Mental health · psychotherapy · AI services",
       "sourceUrl": "https://legislature.maine.gov/legis/bills/display_ps.asp?ld=2082&snum=132",
-      "summary": "Regulates use of AI in providing certain mental health services. The legislature's bill page records enactment and the governor's signature on April 13, 2026; Maine's official general effective date for non-emergency laws from this session is July 29, 2026.",
+      "summary": "Regulates use of AI in providing certain mental health services. The legislature's bill page records enactment and the governor's signature on April 13, 2026; Maine's official general effective date for non-emergency laws from this session is July 29, 2026. Binding Maine statute in force since 29 July 2026.",
       "history": [
         {
           "date": "2026-04-13",
           "change": "Signed into law; added as an individual Maine statute record."
+        },
+        {
+          "date": "2026-07-29",
+          "change": "Act took effect on 29 July 2026 (Laws of Maine ch. 687). Verified against the official session law on 2027-01-01; status changed from Enacted to In force."
         }
       ]
     },
