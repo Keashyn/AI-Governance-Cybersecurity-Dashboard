@@ -1740,9 +1740,33 @@
       "name": "Denmark · Retsinformation (Lovtidende A)",
       "url": "https://www.retsinformation.dk/eli/lta/2026/1577",
       "status": "Official source for BEK nr 1577 af 29/12/2026 on designation of AI market surveillance authorities"
+    },
+    {
+      "name": "Denmark · Retsinformation (Lovtidende A)",
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1514",
+      "status": "Official source for LOV nr 1514 af 29/12/2026, AI-loven"
     }
   ],
   "items": [
+    {
+      "id": "DK-LOV-1514-AI-ACT-2026",
+      "jurisdiction": "Denmark",
+      "regulator": "Folketinget (Danish Parliament) / Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+      "title": "Lov om supplerende bestemmelser til forordningen om kunstig intelligens (AI-loven)",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "2026-12-30",
+      "effectiveDate": "2026-12-31",
+      "topic": "AI governance · national implementation · AI Act",
+      "sourceUrl": "https://www.retsinformation.dk/eli/lta/2026/1514",
+      "summary": "Binding Danish law, LOV nr 1514 af 29/12/2026, supplementing Regulation (EU) 2024/1689. It authorises the responsible minister to designate national competent authorities, including notifying authorities and market surveillance authorities. Digitaliseringsstyrelsen is the central contact point, and Domstolsstyrelsen supervises certain uses of AI by courts outside their judicial capacity. Market surveillance authorities may require information, issue orders, temporarily prohibit risky AI systems and enter business premises without a court order. Violations are punishable by fines. The law does not apply to the Faroe Islands or Greenland. Under § 19 it entered into force the day after publication in Lovtidende (published 30 Dec 2026, so in force from 31 Dec 2026), and § 19 stk. 2 repeals Lov nr. 467 af 14. maj 2025.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Retsinformation, Lovtidende A, www.retsinformation.dk)."
+        }
+      ]
+    },
     {
       "id": "DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026",
       "jurisdiction": "Denmark",
