@@ -1,6 +1,6 @@
 # Weekly curation 2026-12-31 run 12 follow-up: 1 addition, 0 updates, 0 held
 
-This follow-up adds DK-LOV-1514-AI-ACT-2026: items go from 1,836 to 1,837, and sources from 348 to 349. Across run 12 there are now 2 additions and 0 held. Base master is 3867e243cff0ff0b381e9c82135dec1d5008dbbc. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,444 protected records unchanged). No 1 Jan 2027 status transitions were applied. Full report: reports/weekly/curation-2026-12-31-run-12.md. PR #46 (merged as 3867e243) added DK-BEK-1577. This follow-up pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2026-12-31-run-12b against master 3867e243cff0ff0b381e9c82135dec1d5008dbbc adds DK-LOV-1514. It is open, awaiting Keashyn's review and not merged.
+This follow-up adds DK-LOV-1514-AI-ACT-2026: items go from 1,836 to 1,837, and sources from 348 to 349. Across run 12 there are now 2 additions and 0 held. Base master is 3867e243cff0ff0b381e9c82135dec1d5008dbbc. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,444 protected records unchanged). No 1 Jan 2027 status transitions were applied. Full report: reports/weekly/curation-2026-12-31-run-12.md. PR #46 (merged as 3867e243) added DK-BEK-1577. This follow-up pull request #48 on branch weekly-curation/2026-12-31-run-12b against master 3867e243cff0ff0b381e9c82135dec1d5008dbbc adds DK-LOV-1514. It is open, awaiting Keashyn's review and not merged.
 
 ## Added
 

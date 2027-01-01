@@ -5,7 +5,7 @@ Input: /workspace/research/research-pass-2026-12-31-run-12.json, 2 candidates (0
 Result: 2 new records APPROVED across run 12 (1 previously added by PR #46, 1 added by this follow-up), 0 updates, 0 NEEDS_REVIEW, 0 REJECTED. This follow-up: items 1,836 → 1,837; sources 348 → 349.
 The added record DK-LOV-1514-AI-ACT-2026 is the first item, before DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026, and has no predecessor.
 Base data.json sha256 ccef4d979f1df0e182164f2828e449496b0995df4065768dcb998f99d6c96b58; prepared data.json sha256 6b9009757941480755fdaec4a76dc0706d0e47d85b9970ff22979f59248bf601.
-PR #46 (merged as 3867e243) added DK-BEK-1577. This follow-up pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2026-12-31-run-12b against master 3867e243cff0ff0b381e9c82135dec1d5008dbbc adds DK-LOV-1514. It is open, awaiting Keashyn's review and not merged.
+PR #46 (merged as 3867e243) added DK-BEK-1577. This follow-up pull request #48 on branch weekly-curation/2026-12-31-run-12b against master 3867e243cff0ff0b381e9c82135dec1d5008dbbc adds DK-LOV-1514. It is open, awaiting Keashyn's review and not merged.
 
 Each new record carries one history entry dated 2026-12-31 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. No candidate field was silently corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,444 protected records are unchanged). No 1 Jan 2027 status transitions were applied; all statuses are accurate as of 2026-12-31 in CT.
 
