@@ -1750,9 +1750,33 @@
       "name": "Australia · Tasmania · Department of Premier and Cabinet",
       "url": "https://www.dpac.tas.gov.au/__data/assets/pdf_file/0030/496632/Tasmanian-Government-Cyber-Security-Policy.pdf",
       "status": "Official source for the Tasmanian Government Cyber Security Policy Version 1.1 (November 2022)"
+    },
+    {
+      "name": "South Korea · Ministry of the Interior and Safety (mois.go.kr)",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132214",
+      "status": "Official source for the emergency guidelines on AI agent telephone consultations in the public sector (30 December 2026)"
     }
   ],
   "items": [
+    {
+      "id": "KR-MOIS-AI-AGENT-PHONE-CONSULTATION-GUIDELINES-2026",
+      "jurisdiction": "South Korea",
+      "regulator": "Ministry of the Interior and Safety (행정안전부) and related ministries",
+      "title": "공공분야 AI에이전트 전화상담 긴급 가이드라인 (Emergency Guidelines on AI Agent Telephone Consultations in the Public Sector)",
+      "instrumentType": "Guidelines",
+      "status": "Guidance",
+      "publicationDate": "2026-12-30",
+      "effectiveDate": "—",
+      "topic": "AI governance · public sector · AI agents",
+      "sourceUrl": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132214",
+      "summary": "Joint interministerial guidelines announced on 30 December 2026 for public institutions handling telephone enquiries and bookings made by AI agents on behalf of users. They set out how counsellors should respond, protecting personal information where identity verification is required, and measures to protect counselling staff. They also recommend practices for users and for developers and operators, including disclosing that the caller is an AI agent and ending the call if the counsellor asks. Institutions are asked to use the guidelines to prepare detailed procedures suited to their circumstances. The guidelines are guidance, not binding legislation.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added after verification against the official source (Ministry of the Interior and Safety, www.mois.go.kr)."
+        }
+      ]
+    },
     {
       "id": "DK-LOV-1514-AI-ACT-2026",
       "jurisdiction": "Denmark",
@@ -1778,16 +1802,20 @@
       "regulator": "Forsknings-, Uddannelses- og Digitaliseringsministeriet",
       "title": "Bekendtgørelse om udpegning af markedsovervågningsmyndigheder for visse af de forbudte former for AI-praksis og gennemsigtighedsforpligtelserne i henhold til AI-loven",
       "instrumentType": "Executive order (bekendtgørelse)",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-12-30",
       "effectiveDate": "2027-01-01",
       "topic": "AI governance · market surveillance · AI Act",
       "sourceUrl": "https://www.retsinformation.dk/eli/lta/2026/1577",
-      "summary": "Binding Danish executive order, BEK nr 1577 af 29/12/2026, issued under section 2 of Lov nr. 1514 af 29. december 2026 (AI-loven). It designates Digitaliseringsstyrelsen as market surveillance authority for Article 5(1)(a), (b), (c), (e) and (f) of the EU AI Act, and Datatilsynet for Article 5(1)(d) and (g). Digitaliseringsstyrelsen also supervises the transparency obligations of providers and deployers under Article 50. Under section 3 it enters into force on 1 January 2027; that date has not yet arrived in Central Time.",
+      "summary": "Binding Danish executive order, BEK nr 1577 af 29/12/2026, issued under section 2 of Lov nr. 1514 af 29. december 2026 (AI-loven). It designates Digitaliseringsstyrelsen as market surveillance authority for Article 5(1)(a), (b), (c), (e) and (f) of the EU AI Act, and Datatilsynet for Article 5(1)(d) and (g). Digitaliseringsstyrelsen also supervises the transparency obligations of providers and deployers under Article 50. Under section 3 it enters into force on 1 January 2027. The order is in force.",
       "history": [
         {
           "date": "2026-12-31",
           "change": "Added after verification against the official source (Retsinformation, Lovtidende A, www.retsinformation.dk)."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Effective date of 1 January 2027 reached; status changed from Enacted to In force."
         }
       ]
     },
@@ -3854,12 +3882,12 @@
       "regulator": "New York State Legislature / Governor / Attorney General",
       "title": "AI companion chatbot protections for minors (S.9051-B / A.10379-C, Chapter 368 of 2026)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-10-28",
       "effectiveDate": "2027-01-01",
       "topic": "Chatbots · minors · age assurance · unsafe features",
       "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby",
-      "summary": "Signed by the Governor on October 28, 2026 per the governor's press release. Bars companies offering AI chatbot features from offering certain features to users under 18, or to any user not first confirmed to be an adult: presenting as a real person, claiming personal or romantic relationships with a child, promoting suicide, self-harm, eating disorders or substance use, and sexually explicit content. Requires age verification with more than one option and deletion of age data after use. The Attorney General may seek civil penalties of up to $25,000 per violation. On nyassembly.gov the bill shows 'SIGNED CHAP.368' on 10/28/2026, with approval memo 6. The bill text as passed adds General Business Law Article 48 (§§ 1800-1805) and says the act 'shall take effect January 1, 2027'. The approval memo suggests an agreed chapter amendment, which could change details. Enacted state statute, not yet in force.",
+      "summary": "Signed by the Governor on October 28, 2026 per the governor's press release. Bars companies offering AI chatbot features from offering certain features to users under 18, or to any user not first confirmed to be an adult: presenting as a real person, claiming personal or romantic relationships with a child, promoting suicide, self-harm, eating disorders or substance use, and sexually explicit content. Requires age verification with more than one option and deletion of age data after use. The Attorney General may seek civil penalties of up to $25,000 per violation. On nyassembly.gov the bill shows 'SIGNED CHAP.368' on 10/28/2026, with approval memo 6. The bill text as passed adds General Business Law Article 48 (§§ 1800-1805) and says the act 'shall take effect January 1, 2027'. The approval memo suggests an agreed chapter amendment, which could change details. In force since 1 January 2027.",
       "history": [
         {
           "date": "2026-10-28",
@@ -3872,6 +3900,10 @@
         {
           "date": "2026-11-10",
           "change": "Verified against the nyassembly.gov bill page (SIGNED CHAP.368, 10/28/2026; approval memo 6) and bill text: takes effect 1 January 2027. Chapter number added to the title; effective date and summary updated."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Effective date of 1 January 2027 reached; status changed from Enacted to In force."
         }
       ]
     },
@@ -7847,12 +7879,12 @@
       "regulator": "Rhode Island General Assembly",
       "title": "Artificial Intelligence Companion Models (H 7350 Sub A, P.L. 2026 ch. 375; S 2195 Sub A, ch. 376)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-06-22",
       "effectiveDate": "2027-01-01",
       "topic": "Chatbots · AI companions · self-harm protocols",
       "sourceUrl": "https://webserver.rilegislature.gov/PublicLaws/law26/law26375.htm",
-      "summary": "Enacted Rhode Island statute; identical House and Senate bills both became law on 22 June 2026 (Public Laws 2026, chapters 375 and 376), effective 1 January 2027. It creates a Title 6 chapter on AI companion models, requiring operators to keep safety protocols for user expressions of suicidal ideation, self-harm, or possible physical harm to others, and to make related disclosures. Not yet in force.",
+      "summary": "Enacted Rhode Island statute; identical House and Senate bills both became law on 22 June 2026 (Public Laws 2026, chapters 375 and 376), effective 1 January 2027. It creates a Title 6 chapter on AI companion models, requiring operators to keep safety protocols for user expressions of suicidal ideation, self-harm, or possible physical harm to others, and to make related disclosures. In force since 1 January 2027.",
       "history": [
         {
           "date": "2026-06-22",
@@ -7861,6 +7893,10 @@
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (Rhode Island General Assembly, webserver.rilegislature.gov)."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Effective date of 1 January 2027 reached; status changed from Enacted to In force."
         }
       ]
     },
@@ -8520,12 +8556,12 @@
       "regulator": "Colorado General Assembly / Division of Insurance",
       "title": "Use of Artificial Intelligence in Health Care (HB 26-1139, Session Laws ch. 325)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-06-02",
       "effectiveDate": "2027-01-01",
       "topic": "Health care · utilization review · human clinical judgment",
       "sourceUrl": "https://leg.colorado.gov/bills/hb26-1139",
-      "summary": "Enacted Colorado statute, signed by the Governor on 2 June 2026. From 1 January 2027, carriers, pharmacy benefit managers, utilization review organizations, and similar entities that use AI systems in utilization review of health-care services must follow conditions under which AI may assist, but not replace, human clinical judgment in coverage decisions. The session-law effective date is 01/01/2027. Not yet in force.",
+      "summary": "Enacted Colorado statute, signed by the Governor on 2 June 2026. From 1 January 2027, carriers, pharmacy benefit managers, utilization review organizations, and similar entities that use AI systems in utilization review of health-care services must follow conditions under which AI may assist, but not replace, human clinical judgment in coverage decisions. The session-law effective date is 01/01/2027. In force since 1 January 2027.",
       "history": [
         {
           "date": "2026-06-02",
@@ -8534,6 +8570,10 @@
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (Colorado General Assembly / Division of Insurance, leg.colorado.gov)."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Effective date of 1 January 2027 reached; status changed from Enacted to In force."
         }
       ]
     },
@@ -9506,12 +9546,12 @@
       "regulator": "Georgia General Assembly / Department of Insurance",
       "title": "Private Review Agents; insurance coverage decisions for healthcare services not based solely on artificial intelligence (SB 444, Act 411)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-05-05",
       "effectiveDate": "2027-01-01",
       "topic": "Health insurance · utilization review · human review",
       "sourceUrl": "https://www.legis.ga.gov/legislation/72666",
-      "summary": "Enacted Georgia statute, signed 5 May 2026 (Act 411), effective 1 January 2027. It amends O.C.G.A. Title 33, Chapter 46 so that certain coverage decisions for healthcare services may not be based solely on AI systems or other software tools. Not yet in force.",
+      "summary": "Enacted Georgia statute, signed 5 May 2026 (Act 411), effective 1 January 2027. It amends O.C.G.A. Title 33, Chapter 46 so that certain coverage decisions for healthcare services may not be based solely on AI systems or other software tools. In force since 1 January 2027.",
       "history": [
         {
           "date": "2026-05-05",
@@ -9520,6 +9560,10 @@
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (Georgia General Assembly / Department of Insurance, www.legis.ga.gov)."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Effective date of 1 January 2027 reached; status changed from Enacted to In force."
         }
       ]
     },
@@ -10448,12 +10492,12 @@
       "regulator": "Oregon Legislative Assembly",
       "title": "Relating to artificial intelligence companions (SB 1546, Chapter 85, 2026 Laws)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-03-31",
       "effectiveDate": "2027-01-01",
       "topic": "Chatbots · disclosure · self-harm protocols · private right of action",
       "sourceUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1546",
-      "summary": "Enacted Oregon statute, signed 31 March 2026 (Chapter 85, 2026 Laws), effective 1 January 2027. Operators of AI companions and companion platforms must tell users they are interacting with AI where a reasonable person could think they were talking to a human, and must keep protocols to prevent outputs promoting suicidal ideation, suicide, or self-harm. Users who suffer ascertainable harm may sue for damages and injunctive relief. Not yet in force.",
+      "summary": "Enacted Oregon statute, signed 31 March 2026 (Chapter 85, 2026 Laws), effective 1 January 2027. Operators of AI companions and companion platforms must tell users they are interacting with AI where a reasonable person could think they were talking to a human, and must keep protocols to prevent outputs promoting suicidal ideation, suicide, or self-harm. Users who suffer ascertainable harm may sue for damages and injunctive relief. In force since 1 January 2027.",
       "history": [
         {
           "date": "2026-03-31",
@@ -10466,6 +10510,10 @@
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (Oregon Legislative Assembly, olis.oregonlegislature.gov)."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Effective date of 1 January 2027 reached; status changed from Enacted to In force."
         }
       ]
     },
@@ -10622,12 +10670,12 @@
       "regulator": "Washington State Legislature / Attorney General",
       "title": "Regulating artificial intelligence companion chatbots (ESHB 2225, Chapter 168, 2026 Laws)",
       "instrumentType": "State statute",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-03-24",
       "effectiveDate": "2027-01-01",
       "topic": "Chatbots · minors · disclosure · crisis protocols",
       "sourceUrl": "https://app.leg.wa.gov/billsummary?BillNumber=2225&Year=2026",
-      "summary": "Enacted Washington statute, signed by the Governor on 24 March 2026 (Chapter 168, 2026 Laws), effective 1 January 2027. It regulates AI companion chatbots, including disclosure, crisis-response protocols, and protections for minors. Not yet in force.",
+      "summary": "Enacted Washington statute, signed by the Governor on 24 March 2026 (Chapter 168, 2026 Laws), effective 1 January 2027. It regulates AI companion chatbots, including disclosure, crisis-response protocols, and protections for minors. In force since 1 January 2027.",
       "history": [
         {
           "date": "2026-03-24",
@@ -10636,6 +10684,10 @@
         {
           "date": "2026-11-10",
           "change": "Added after verification against the official source (Washington State Legislature / Attorney General, app.leg.wa.gov)."
+        },
+        {
+          "date": "2027-01-01",
+          "change": "Effective date of 1 January 2027 reached; status changed from Enacted to In force."
         }
       ]
     },
