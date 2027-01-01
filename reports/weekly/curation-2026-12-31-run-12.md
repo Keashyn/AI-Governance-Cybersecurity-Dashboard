@@ -4,7 +4,7 @@ Base master 4341faa3cd6abb536781acf1ae683cbf9dd08419 ('Merge pull request #44 fr
 Input: /workspace/research/research-pass-2026-12-31-run-12.json, 2 candidates (0 updates, 2 new).
 Result: 1 new record APPROVED, 0 updates, 1 NEEDS_REVIEW, 0 REJECTED. Items 1,835 → 1,836; sources 347 → 348.
 Base data.json sha256 d18930cd56fb404d51738dcfcf6f12e9fa743750db0f558d88e5ec1b91075762; prepared data.json sha256 ccef4d979f1df0e182164f2828e449496b0995df4065768dcb998f99d6c96b58.
-Pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2026-12-31-run-12 against master 4341faa3cd6abb536781acf1ae683cbf9dd08419 is open, awaiting Keashyn's review, and not merged.
+Pull request #46 on branch weekly-curation/2026-12-31-run-12 against master 4341faa3cd6abb536781acf1ae683cbf9dd08419 is open, awaiting Keashyn's review, and not merged.
 
 Each new record carries one history entry dated 2026-12-31 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. No candidate field was silently corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,444 protected records are unchanged). No 1 Jan 2027 status transitions were applied; all statuses are accurate as of 2026-12-31 in CT.
 
