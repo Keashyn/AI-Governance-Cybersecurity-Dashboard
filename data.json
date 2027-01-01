@@ -1735,9 +1735,33 @@
       "name": "India · MyGov, Ministry of Electronics and Information Technology",
       "url": "https://innovateindia.mygov.in/ai-consultation/",
       "status": "Official source for the MeitY consultation on the regulatory framework for artificial intelligence in India"
+    },
+    {
+      "name": "Denmark · Retsinformation (Lovtidende A)",
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1577",
+      "status": "Official source for BEK nr 1577 af 29/12/2026 on designation of AI market surveillance authorities"
     }
   ],
   "items": [
+    {
+      "id": "DK-BEK-1577-AI-MARKET-SURVEILLANCE-2026",
+      "jurisdiction": "Denmark",
+      "regulator": "Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+      "title": "Bekendtgørelse om udpegning af markedsovervågningsmyndigheder for visse af de forbudte former for AI-praksis og gennemsigtighedsforpligtelserne i henhold til AI-loven",
+      "instrumentType": "Executive order (bekendtgørelse)",
+      "status": "Enacted",
+      "publicationDate": "2026-12-30",
+      "effectiveDate": "2027-01-01",
+      "topic": "AI governance · market surveillance · AI Act",
+      "sourceUrl": "https://www.retsinformation.dk/eli/lta/2026/1577",
+      "summary": "Binding Danish executive order, BEK nr 1577 af 29/12/2026, issued under section 2 of Lov nr. 1514 af 29. december 2026 (AI-loven). It designates Digitaliseringsstyrelsen as market surveillance authority for Article 5(1)(a), (b), (c), (e) and (f) of the EU AI Act, and Datatilsynet for Article 5(1)(d) and (g). Digitaliseringsstyrelsen also supervises the transparency obligations of providers and deployers under Article 50. Under section 3 it enters into force on 1 January 2027; that date has not yet arrived in Central Time.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "change": "Added after verification against the official source (Retsinformation, Lovtidende A, www.retsinformation.dk)."
+        }
+      ]
+    },
     {
       "id": "US-FR-2026-26468",
       "jurisdiction": "United States · Federal",
