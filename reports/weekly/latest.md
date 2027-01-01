@@ -1,6 +1,6 @@
 # Weekly curation 2027-01-01 run 16: 0 additions, 2 updates, 1 held
 
-Items remain 1,844, and sources remain 355. Base master is c38ecec0e8171505a2f9fc3070d9df51f7915535. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,445 protected records unchanged). Full report: reports/weekly/curation-2027-01-01-run-16.md. Pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2027-01-01-run-16 against master c38ecec0e8171505a2f9fc3070d9df51f7915535 is open, awaiting Keashyn's review, and not merged.
+Items remain 1,844, and sources remain 355. Base master is c38ecec0e8171505a2f9fc3070d9df51f7915535. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,445 protected records unchanged). Full report: reports/weekly/curation-2027-01-01-run-16.md. Pull request #52 on branch weekly-curation/2027-01-01-run-16 against master c38ecec0e8171505a2f9fc3070d9df51f7915535 is open, awaiting Keashyn's review, and not merged.
 
 ## Added
 
