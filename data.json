@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-31",
+  "lastChecked": "2027-01-01",
   "sources": [
     {
       "name": "United States · Federal Register API",
@@ -3113,7 +3113,7 @@
       "regulator": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
       "title": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
       "instrumentType": "Rule",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-11-09",
       "effectiveDate": "2027-01-01",
       "topic": "AI · federal rulemaking",
@@ -3126,6 +3126,10 @@
         },
         {
           "date": "2026-12-31",
+          "change": "Material source update: status."
+        },
+        {
+          "date": "2027-01-01",
           "change": "Material source update: status."
         }
       ]
@@ -3197,7 +3201,7 @@
       "regulator": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
       "title": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardization and Comparability of Hospital Price Transparency (HPT) Data; Prior Authorization; Accrediting Organization (AO) Deeming for Emergency Medical Treatment and Labor Act (EMTALA); and Notices of Closure of Teaching Hospitals and Opportunities To Apply for Available Slots",
       "instrumentType": "Rule",
-      "status": "Enacted",
+      "status": "In force",
       "publicationDate": "2026-11-06",
       "effectiveDate": "2027-01-01",
       "topic": "AI · federal rulemaking",
@@ -3210,6 +3214,10 @@
         },
         {
           "date": "2026-12-31",
+          "change": "Material source update: status."
+        },
+        {
+          "date": "2027-01-01",
           "change": "Material source update: status."
         }
       ]
@@ -6316,6 +6324,32 @@
       "catalogUpdatedAt": "2026-12-01"
     },
     {
+      "id": "CYBERLAW-IN-CEA-CYBER-SECURITY-POWER-SECTOR-REGULATIONS-2026",
+      "jurisdiction": "India",
+      "regulator": "Central Electricity Authority (CEA)",
+      "title": "CEA Cyber Security in Power Sector Regulations 2026",
+      "officialTitle": "Central Electricity Authority (Cyber Security in Power Sector) Regulations, 2026",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "Enacted",
+      "publicationDate": "",
+      "adoptedDate": "2026-07-31",
+      "effectiveDate": "2027-04-01",
+      "topic": "Cybersecurity · ot cps · energy · critical infrastructure · incident reporting · supply chain",
+      "sourceUrl": "https://cea.nic.in/regulations-category/b3e89896-2a98-407f-8386-7e6a960f31ba?lang=en",
+      "summary": "Regulation of India's Central Electricity Authority making cyber security requirements mandatory for the operational technology of the interconnected power system and for the information technology connected to it. The Computer Security Incident Response Team - Power (CSIRT-Power) coordinates incident reporting and response in the sector, collects data from entities and issues binding directions. Each entity must designate a Chief Information Security Officer (CISO) and an alternate, set up a round-the-clock Information Security Division within India, adopt a cyber security policy and a cyber crisis management plan vetted by CERT-In, separate networks, control remote access, keep sensitive data in India and procure equipment from trusted sources. Operational technology must be physically isolated from the internet and from IT systems, except for approved and monitored interconnections, use dedicated control channels confined to national boundaries and be segmented into trust levels. Incidents must be reported to CSIRT-Power and CERT-In within six hours, or within twenty-four hours where an incident is concluded to be cyber sabotage of critical systems; the regulations also provide for cyber security audits, an annual self-audit and obligations for vendors.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "d0f34cb8-1fa1-463d-9cb3-8eb1e36c4276",
+      "catalogSlug": "in-cea-cyber-security-power-sector-regulations-2026",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
       "id": "AU-NSW-AI-OPERATIONAL-POLICY-2026",
       "jurisdiction": "Australia · New South Wales",
       "regulator": "NSW Department of Customer Service (Digital NSW / NSW Office for AI)",
@@ -7243,6 +7277,32 @@
       "catalogRecordId": "8c6492c9-bb59-50bd-8d9d-c741a90f0a05",
       "catalogSlug": "nl-cyberbeveiligingsregeling-sector-overheid-2026",
       "catalogUpdatedAt": "2026-11-30"
+    },
+    {
+      "id": "CYBERLAW-LR-CYBERCRIME-ACT-2025",
+      "jurisdiction": "Liberia",
+      "regulator": "Legislature of the Republic of Liberia",
+      "title": "Cybercrime Act, 2025",
+      "officialTitle": "Cybercrime Act, 2025",
+      "titleTranslationSource": "",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-07-03",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · cybercrime · critical infrastructure · incident reporting · incident response · international cooperation",
+      "sourceUrl": "https://www.emansion.gov.lr/sites/default/files/documents/Cybercime%20Act%20of%202025.pdf",
+      "summary": "Comprehensive Liberian law on cybercrime, covering the protection of critical national information infrastructure, cyber offences, investigative powers and international cooperation. The President may designate critical infrastructure by order and set minimum standards for its protection, data management and recovery (section 3); unauthorised access to or interference with such infrastructure carries at least three years' imprisonment, rising to life where death results (section 5). The Act criminalises unauthorised access, unlawful interception, data and system interference, misuse of devices, computer-related forgery and fraud, identity theft, child pornography and solicitation of children, cyberstalking, cyberterrorism (punishable by life imprisonment), racist and xenophobic material, messages that incite violence or are harmful, including inherently false ones, and the distribution of intimate images without consent (sections 6-20). It provides for expedited preservation of data, production orders, search and seizure, court-ordered interception of content and a 24/7 contact point (sections 24-29 and 40-45). Any institution suffering a data breach must report it within 72 hours to the Liberia Cybersecurity Emergency Response Team (LCERT), the technical arm of the Liberia National Cybersecurity Center (LNCC) set up by the Act (sections 35 and 39).",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e48f988f-de40-4069-a00f-29c8ae5bc67a",
+      "catalogSlug": "lr-cybercrime-act-2025",
+      "catalogUpdatedAt": "2026-12-31"
     },
     {
       "id": "US-FR-2026-13451",
@@ -9325,6 +9385,58 @@
           "change": "Added after verification against the official source (Iowa General Assembly / Attorney General, www.legis.iowa.gov)."
         }
       ]
+    },
+    {
+      "id": "CYBERLAW-US-TSA-SECURITY-DIRECTIVE-PIPELINE-2021-02-2021",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Transportation Security Administration (TSA), U.S. Department of Homeland Security",
+      "title": "TSA SD Pipeline-2021-02 – Pipeline cybersecurity",
+      "officialTitle": "Security Directive Pipeline-2021-02 series: Pipeline Cybersecurity Mitigation Actions, Contingency Planning, and Testing",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Directive",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-05-01",
+      "effectiveDate": "2026-05-03",
+      "topic": "Cybersecurity · energy · ot cps · critical infrastructure · incident response",
+      "sourceUrl": "https://www.tsa.gov/sites/default/files/signed_security_directive_pipeline-2021-02g_and_transmittal_memo_508c.pdf",
+      "summary": "Transportation Security Administration (TSA) security directive requiring owners and operators of hazardous liquid and natural gas pipelines and liquefied natural gas facilities designated as critical to implement performance-based cybersecurity measures for their critical information and operational technology systems. Each operator must implement a TSA-approved Cybersecurity Implementation Plan that identifies its Critical Cyber Systems and describes IT/OT network segmentation, access control with multi-factor authentication, continuous monitoring and patch management prioritising vulnerabilities in CISA's Known Exploited Vulnerabilities catalog (Sections II.B and III.A-E). It must also maintain an up-to-date Cybersecurity Incident Response Plan that provides for isolating IT and OT systems, exercised at least annually (Section III.F). A Cybersecurity Assessment Plan, updated and submitted every year, includes an architecture design review at least every two years, penetration testing and red and purple team exercises, and the assessment of at least one third of the measures each year and all of them over three years (Section III.G). TSA may inspect and require the records that establish compliance.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "cfdfc6be-ac49-4ca5-a10a-6ab0267d18e6",
+      "catalogSlug": "us-tsa-security-directive-pipeline-2021-02-2021",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
+      "id": "CYBERLAW-US-TSA-SECURITY-DIRECTIVE-1580-82-2022-01-2022",
+      "jurisdiction": "United States · Federal",
+      "regulator": "Transportation Security Administration (TSA), U.S. Department of Homeland Security",
+      "title": "TSA SD 1580/82-2022-01 – Rail cybersecurity",
+      "officialTitle": "Security Directive 1580/82-2022-01 series: Rail Cybersecurity Mitigation Actions and Testing",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Directive",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2026-05-01",
+      "effectiveDate": "2026-05-03",
+      "topic": "Cybersecurity · rail · ot cps · critical infrastructure",
+      "sourceUrl": "https://www.tsa.gov/sites/default/files/signed_security_directive_1580_82-2022-01e_and_transmittal_memo_508c.pdf",
+      "summary": "Transportation Security Administration (TSA) security directive requiring the main freight railroads and other TSA-designated freight and passenger railroads to implement performance-based cybersecurity measures for their critical information and operational technology systems. Each operator must implement a TSA-approved Cybersecurity Implementation Plan that identifies its Critical Cyber Systems and describes network segmentation, so that operational technology can continue to operate safely if IT systems are compromised, access control with multi-factor authentication, continuous monitoring and risk-based patch management prioritising vulnerabilities in CISA's Known Exploited Vulnerabilities catalog (Sections II.B and III.A-E). A Cybersecurity Assessment Plan, updated and submitted every year, includes an architecture design review within twelve months of plan approval and at least every two years thereafter, penetration testing and red and purple team exercises, and the assessment of at least one third of the measures each year and all of them over three years (Section III.F). TSA may inspect and require the records that establish compliance.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "7b40e5be-4bd1-414a-b599-f87582448745",
+      "catalogSlug": "us-tsa-security-directive-1580-82-2022-01-2022",
+      "catalogUpdatedAt": "2026-12-31"
     },
     {
       "id": "BS-PLANNED-AI-GOVERNANCE-ACT-2026-27",
@@ -17099,6 +17211,32 @@
       "catalogSlug": "fi-kyberturvallisuuslaki-124-2025",
       "catalogUpdatedAt": "2026-11-29",
       "titleTranslationSource": ""
+    },
+    {
+      "id": "CYBERLAW-CO-CNO-ACUERDO-1960-GUIA-CIBERSEGURIDAD-2025",
+      "jurisdiction": "Colombia",
+      "regulator": "Consejo Nacional de Operación del sector eléctrico – CNO (National Operation Council)",
+      "title": "CNO Agreement 1960/2025 – Electricity cybersecurity guide",
+      "officialTitle": "Acuerdo 1960 de 2025 – Por el cual se aprueba la actualización de la Guía de Ciberseguridad y se modifican algunos plazos",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2025-04-03",
+      "effectiveDate": "2025-04-03",
+      "topic": "Cybersecurity · energy · ot cps · critical infrastructure · supply chain · incident response",
+      "sourceUrl": "https://www.cno.org.co/content/acuerdo-1960-por-el-cual-se-aprueba-la-actualizacion-de-la-guia-de-ciberseguridad-y-se",
+      "summary": "Agreement of the National Operation Council of the electricity sector (CNO) approving the updated version of the mandatory cybersecurity guide for the operator of the National Interconnected System and for generators, transmitters and distributors that own critical assets, with a risk-based approach and new deadlines. The guide, built mainly on the NERC CIP-002 to CIP-014 standards adapted to Colombia, requires entities to identify critical assets using the criteria in Annex 2 and the associated critical cyber assets, to appoint and notify a cybersecurity officer and to manage personnel, training and access. It governs logical and physical security perimeters, temporary connections and remote access through an intermediate control system, change control, malware prevention, vulnerability assessment, transient devices and removable media, patching and event monitoring. It also provides for recovery and incident response plans with periodic exercises, physical security, supply chain risk management and an audit every two years, with documentation kept for at least three years. For most activities the deadline is 3 April 2026; some evidence is due by 3 April 2027 and supplier certification by 3 April 2028 (Art. 3).",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "f7e3ed62-e355-4e05-91e1-794d62c59785",
+      "catalogSlug": "co-cno-acuerdo-1960-guia-ciberseguridad-2025",
+      "catalogUpdatedAt": "2026-12-31"
     },
     {
       "id": "OM-GENERAL-AI-SAFE-ETHICAL-POLICY-2025",
@@ -26101,6 +26239,36 @@
       "catalogUpdatedAt": "2026-12-12"
     },
     {
+      "id": "CYBERSTANDARD-NCSA-QATAR-NIAS-2-1-2023",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "NCSA (Qatar)",
+      "title": "National Information Assurance Standard (V2.1)",
+      "officialTitle": "NCSA NIA Standard V2.1",
+      "instrumentType": "Framework",
+      "status": "Published standard",
+      "publicationDate": "2023-05",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · governance · public administration · critical infrastructure",
+      "sourceUrl": "https://www.ncsa.gov.qa/shared/document_library/94787172324409/33000/1928/1.0~eeb6a930-9a7f-4f8f-9843-e4e45404668e?mimetype=application/pdf&filename=NCSA_CSGA_%20National_Information_Assurance_Standard_En_V2.1%20(2).pdf",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/ncsa-qatar-nias-2-1-2023/",
+      "summary": "The standard of Qatar’s National Cyber Security Agency (NCSA) sets the controls that organisations in the country must implement to meet the security requirements of the National Data Classification Policy, and together with that policy forms the basis of an information security management system. It applies to all organisations and their information assets, including outsourced or subcontracted processes and activities. The controls are grouped into 26 domains, including governance, risk and third-party management, data labelling, incident management, business continuity, logging and security monitoring, network, gateway, software and media security, cryptography, access control, physical security and virtualisation. Baseline controls, marked with an asterisk, are mandatory; assets with higher integrity, availability or confidentiality ratings require additional controls chosen through a risk assessment. Deviations must be communicated to the NCSA with the justification and a risk management plan, and the NCSA issues certificates of compliance with the standard.",
+      "access": "gratuito",
+      "standardEdition": "V2.1",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "4b1ee4f2-e9ec-4cd1-9a73-9f3f71fff4ee",
+      "catalogSlug": "ncsa-qatar-nias-2-1-2023",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
       "id": "CYBERSTANDARD-CH-IKT-MINIMALSTANDARD",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -28407,6 +28575,32 @@
       "catalogUpdatedAt": "2026-11-26"
     },
     {
+      "id": "CYBERLAW-PK-NEPRA-SECURITY-IT-OT-REGULATIONS-2022",
+      "jurisdiction": "Pakistan",
+      "regulator": "National Electric Power Regulatory Authority (NEPRA)",
+      "title": "NEPRA Security of IT and OT Regulations 2022",
+      "officialTitle": "National Electric Power Regulatory Authority (Security of Information Technology and Operational Technology) Regulations, 2022",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2022-09-06",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · ot cps · energy · critical infrastructure · incident reporting",
+      "sourceUrl": "https://nepra.org.pk/Legislation/3-Reg/3.30%20%20NEPRA%20Security%20of%20Information%20Technology%20and%20Operational%20Technology%20Regulations%202022/D-7000%20S.R.O%201708%20(I)-20-22022%20dated%2006-09-2022.PDF",
+      "summary": "Regulation of Pakistan's electricity regulator setting minimum security requirements for the information technology and operational technology assets of licensees, registration holders and generation companies connected to the national grid. Each must adopt an IT and OT assets security policy, reviewed at least every three years, providing among other things for a Chief Information Security Officer (CISO), an asset inventory, patch and change management, audits, business continuity and real-time reporting of significant threats or attacks. The regulation lists minimum controls, including access rights management, remote access with strong authentication and encryption, which is barred to critical infrastructure from countries considered hostile to Pakistan, layered network security, firewalls, intrusion detection and prevention systems, encryption and backups. It requires a security risk and vulnerability assessment at least once a year, reviewed by the board of directors, an incident management plan, monitoring of security controls and retention of logs for five years. Security breaches must be reported to NEPRA immediately and in any case within 72 hours, with quarterly reports in the form set out in the schedule.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "9e2a1ee4-8191-409b-a1a1-8bc5199f2a50",
+      "catalogSlug": "pk-nepra-security-it-ot-regulations-2022",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
       "id": "CYBERLAW-CN-ANTI-TELECOM-NETWORK-FRAUD-LAW-2022",
       "jurisdiction": "China",
       "regulator": "Standing Committee of the National People's Congress (NPCSC)",
@@ -30040,6 +30234,36 @@
       ]
     },
     {
+      "id": "CYBERSTANDARD-NCA-OTCC-1-2022",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "NCA",
+      "title": "Operational Technology Cybersecurity Controls (OTCC-1:2022)",
+      "officialTitle": "NCA OTCC-1:2022",
+      "instrumentType": "Framework",
+      "status": "Published standard",
+      "publicationDate": "2022",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · ot cps · critical infrastructure",
+      "sourceUrl": "https://nca.gov.sa/en/regulatory-documents/controls-list/otcc/",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/nca-otcc-1-2022/",
+      "summary": "The controls of Saudi Arabia’s National Cybersecurity Authority (NCA) set cybersecurity requirements for industrial control systems (ICS) in critical facilities owned or operated by government organisations and by private organisations that own, operate or host critical national infrastructure, inside or outside the Kingdom. They are an extension of the Essential Cybersecurity Controls (ECC), compliance with which is a mandatory prerequisite, and comprise 4 main domains (governance, defence, resilience, third-party cybersecurity), 23 subdomains, 47 main controls and 122 subcontrols. The controls apply at three levels according to the criticality of the facility, assessed on the impact on operations, on health, safety and the environment and on the national economy or security: 151 controls and subcontrols for Level 1, 117 for Level 2 and 56 for Level 3. Each organisation must comply with the applicable controls after ensuring that applying them will not jeopardise the continuity of its operations. The NCA checks compliance through self-assessments and audits, and provides an assessment and compliance tool and a facility level identification tool.",
+      "access": "gratuito",
+      "standardEdition": "OTCC-1:2022",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "e1a2504d-ef60-4176-8d50-54d6de55f664",
+      "catalogSlug": "nca-otcc-1-2022",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
       "id": "CYBERSTANDARD-IE-CYBER-SECURITY-BASELINE-STANDARDS",
       "jurisdiction": "Cross-country standards reference",
       "showInCountryFilters": true,
@@ -30487,6 +30711,32 @@
       "catalogSlug": "sc-cybercrimes-related-crimes-act-2021",
       "catalogUpdatedAt": "2026-11-24",
       "titleTranslationSource": "Cybersecurity Database English short title"
+    },
+    {
+      "id": "CYBERLAW-BR-ANEEL-RESOLUCAO-NORMATIVA-964-2021-SEGURANCA-CIBERNETICA",
+      "jurisdiction": "Brazil",
+      "regulator": "Agência Nacional de Energia Elétrica – ANEEL (National Electric Energy Agency)",
+      "title": "ANEEL REN 964/2021 – Electricity sector cybersecurity",
+      "officialTitle": "Resolução Normativa ANEEL nº 964, de 14 de dezembro de 2021 – Dispõe sobre a política de segurança cibernética a ser adotada pelos agentes do setor de energia elétrica",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2021-12-14",
+      "effectiveDate": "2022-07-01",
+      "topic": "Cybersecurity · energy · ot cps · critical infrastructure · incident reporting · supply chain",
+      "sourceUrl": "https://www.in.gov.br/en/web/dou/-/resolucao-normativa-aneel-n-964-de-14-de-dezembro-de-2021-369359262",
+      "summary": "Resolution of the National Electric Energy Agency (ANEEL) that sets the guidelines and minimum content of the cybersecurity policies to be adopted by electricity concessionaires, permit holders and authorised agents and by the entities that operate the system or the market. The policies must provide, among other things, for the annual application of at least one maturity model, data classification, technical and traceability measures for critical information, procedures for service providers handling critical or operationally relevant data, staff training, scenario simulations to test resilience, and mechanisms to prevent incidents in the information network or the facilities' network from affecting operations (Art. 4). The policy must be proportionate to the facility's relevance in the National Interconnected System, approved by the board of directors, entrusted to a responsible executive and made available to ANEEL on request (Art. 5). Agents must notify the designated sectoral coordination team of higher-impact incidents as soon as they become aware of them, with root cause and impact analysis and mitigation actions, and share threat information confidentially (Arts. 6 and 7). On request, they send ANEEL or the coordination team the results of the maturity models, the risks identified and the details of their incident response teams (Art. 9).",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "4cc3bebe-bf1b-435c-a7f0-1aed8ab13f85",
+      "catalogSlug": "br-aneel-resolucao-normativa-964-2021-seguranca-cibernetica",
+      "catalogUpdatedAt": "2026-12-31"
     },
     {
       "id": "US-NYC-LL144",
@@ -36675,6 +36925,66 @@
       "titleTranslationSource": "Cybersecurity Database English short title"
     },
     {
+      "id": "CYBERSTANDARD-NZ-NCSC-VCSS-CSO-2019",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "NCSC NZ, CSSIE",
+      "title": "Voluntary Cyber Security Standards for Control Systems Operators (VCSS-CSO)",
+      "officialTitle": "VCSS-CSO v1.0 (2019)",
+      "instrumentType": "Framework",
+      "status": "Published standard",
+      "publicationDate": "2019",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · ot cps · energy · critical infrastructure",
+      "sourceUrl": "https://www.ncsc.govt.nz/protect-your-organisation/industrial-control-systems/",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/nz-ncsc-vcss-cso-2019/",
+      "summary": "Voluntary standard developed by New Zealand's National Cyber Security Centre (NCSC) with the Control Systems Security Information Exchange (CSSIE) to strengthen the cyber resilience of New Zealand's industrial control system operators (SCADA, DCS, PLC). It uses the NIST Cybersecurity Framework as the foundation of controls for IT and control system environments and adds eleven groups of requirements derived from the NERC CIP standards, presented as the recommended minimum for control system environments, with a table mapping them to CSF subcategories. The requirements cover critical and cyber asset identification, systems security management and security management controls, the electronic security perimeter, physical security, threat levels and incident reporting, incident response and handling, recovery planning, training and personnel development, confidentiality, and connected devices and IoT. The text also gives guidance on governance and roles, including requirements for suppliers and third parties, risk management, threat modelling to be updated at least annually, and assurance of the effectiveness of controls. Aimed mainly at the energy sector, it can be applied to any sector operating industrial control systems.",
+      "access": "gratuito",
+      "standardEdition": "1.0",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "94034374-42d1-4fb3-9675-f5cbbbe2cab3",
+      "catalogSlug": "nz-ncsc-vcss-cso-2019",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
+      "id": "CYBERSTANDARD-NCA-CSCC-1-2019",
+      "jurisdiction": "Cross-country standards reference",
+      "showInCountryFilters": true,
+      "scopeNote": "Reference surfaced alongside country results for research; this does not establish local adoption, applicability, or legal force.",
+      "regulator": "NCA",
+      "title": "Critical Systems Cybersecurity Controls (CSCC-1:2019)",
+      "officialTitle": "NCA CSCC-1:2019",
+      "instrumentType": "Framework",
+      "status": "Published standard",
+      "publicationDate": "2019",
+      "adoptedDate": "",
+      "effectiveDate": "",
+      "topic": "Cybersecurity standard · critical infrastructure · governance · public administration",
+      "sourceUrl": "https://nca.gov.sa/ar/cscc-en.pdf",
+      "catalogEntryUrl": "https://www.cybersecuritydatabase.org/en/standards/nca-cscc-1-2019/",
+      "summary": "The controls of Saudi Arabia’s National Cybersecurity Authority (NCA) set minimum cybersecurity requirements for systems that the organisations owning or operating them deem critical: government organisations inside and outside the Kingdom, including embassies, and subsidiaries of government or private organisations. They come in addition to the Essential Cybersecurity Controls (ECC), compliance with which is a prerequisite, and comprise 4 main domains (governance, defence, resilience, third-party and cloud computing cybersecurity), 21 subdomains, 32 main controls and 73 subcontrols. A critical system is one whose failure, unauthorised change or unauthorised access may affect the availability of the organisation’s services or cause economic, financial, security or social impacts at national level; the indicative criteria include losses above 0.01% of GDP, impacts on services to more than 5% of the population, loss of life and disclosure of classified data. Organisations must identify their critical systems, apply the controls to them within the compliance period set by the NCA and maintain compliance afterwards. The NCA checks this through self-assessments and on-site audits.",
+      "access": "gratuito",
+      "standardEdition": "CSCC-1:2019",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database standards catalog (CC BY 4.0); the linked standards-body catalog is the source reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database standards",
+      "catalogRecordId": "13883678-c7c2-4194-ad0b-323122afac72",
+      "catalogSlug": "nca-cscc-1-2019",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
       "id": "CYBERLAW-SM-LEGGE-171-2018-PROTEZIONE-DATI",
       "jurisdiction": "San Marino",
       "regulator": "Consiglio Grande e Generale (Great and General Council of San Marino)",
@@ -37419,6 +37729,32 @@
       "catalogRecordId": "299a3add-1a86-4205-9c56-120ea6bb90ca",
       "catalogSlug": "bg-zakon-kibersigurnost-2018",
       "catalogUpdatedAt": "2026-12-05"
+    },
+    {
+      "id": "CYBERLAW-US-AWIA-2018-COMMUNITY-WATER-SYSTEM-RISK-RESILIENCE",
+      "jurisdiction": "United States · Federal",
+      "regulator": "United States Congress",
+      "title": "AWIA 2018, Sec. 2013 – Water system risk and resilience",
+      "officialTitle": "America's Water Infrastructure Act of 2018, Section 2013: Community Water System Risk and Resilience",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2018-10-23",
+      "effectiveDate": "",
+      "topic": "Cybersecurity · water · ot cps · critical infrastructure",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap6A-subchapXII-partD-sec300i-2.htm",
+      "summary": "Section of America's Water Infrastructure Act of 2018 that rewrites Section 1433 of the Safe Drinking Water Act and requires community water systems serving more than 3,300 people to assess the risks to, and resilience of, their systems, including the security of electronic, computer and other automated systems. The assessment must cover the risk from malevolent acts and natural hazards, the resilience of pipes, physical barriers, source water, treatment, storage and distribution facilities and automated systems, monitoring practices, financial infrastructure, the handling of chemicals, and operation and maintenance. Systems must certify to the Environmental Protection Agency (EPA) that they have conducted the assessment by deadlines staggered by population served, review it at least every five years and, within six months of the assessment, certify an emergency response plan that includes strategies for physical security and cybersecurity (Section 1433(a)-(b)). The certification contains only the system's identity, the date and the statement, and assessments and plans must be kept for five years. EPA may recognise third-party technical standards as an alternative way of meeting the requirements and runs a resilience grant programme that may also fund improvements to electronic and computer systems.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "2279f24e-6996-4fff-ba92-3671c84dd640",
+      "catalogSlug": "us-awia-2018-community-water-system-risk-resilience",
+      "catalogUpdatedAt": "2026-12-31"
     },
     {
       "id": "CYBERLAW-EU-EUIS-DATA-PROTECTION-REGULATION-2018-1725",
@@ -44271,6 +44607,32 @@
       "catalogUpdatedAt": "2026-11-29"
     },
     {
+      "id": "CYBERLAW-NO-KRAFTBEREDSKAPSFORSKRIFTEN-2012",
+      "jurisdiction": "Norway",
+      "regulator": "Norges vassdrags- og energidirektorat (NVE)",
+      "title": "Kraftberedskapsforskriften – Power supply security",
+      "officialTitle": "Forskrift om sikkerhet og beredskap i kraftforsyningen (kraftberedskapsforskriften)",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2012-12-07",
+      "effectiveDate": "2013-01-01",
+      "topic": "Cybersecurity · energy · ot cps · critical infrastructure · incident reporting",
+      "sourceUrl": "https://lovdata.no/dokument/SF/forskrift/2012-12-07-1157",
+      "summary": "Regulation of the Norwegian Water Resources and Energy Directorate (NVE), adopted under the Energy Act, that sets security and emergency preparedness obligations for those who produce, transform, transmit and distribute electricity or district heating. Companies in the power supply emergency preparedness organisation (KBO) must appoint an emergency manager, an emergency coordinator and an ICT security coordinator, carry out risk assessments reviewed at least once a year, keep emergency plans and hold an exercise every year (§§ 2-2 - 2-7). They must notify the authority of extraordinary situations without undue delay and report in writing, within three weeks, events such as attempted intrusion into or manipulation of operational control systems and advanced metering systems (AMS) and extensive failures of those systems (§§ 2-5 and 2-6). Chapter 6 protects power-sensitive information and requires baseline security of digital information systems according to recognised standards, while Chapter 7 governs the protection of operational control systems (driftskontrollsystem): internal security rules, network documentation, access and external connection control, vulnerability handling and additional requirements for class 2 and 3 systems. The emergency preparedness authority (beredskapsmyndigheten) supervises compliance and may issue orders, coercive fines and administrative penalties (§§ 8-1 - 8-6).",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "e54c1f2f-40f7-4a71-82c3-989756f48d59",
+      "catalogSlug": "no-kraftberedskapsforskriften-2012",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
       "id": "CYBERLAW-CR-REGLAMENTO-LEY-8968-DECRETO-37554-JP-2012",
       "jurisdiction": "Costa Rica",
       "regulator": "Presidencia de la República y Ministerio de Justicia y Paz (Presidency of the Republic and Ministry of Justice and Peace)",
@@ -45687,6 +46049,32 @@
       "catalogUpdatedAt": "2026-12-14"
     },
     {
+      "id": "CYBERLAW-GW-LEI-5-2010-LEI-DE-BASE-TIC",
+      "jurisdiction": "Guinea-Bissau",
+      "regulator": "Assembleia Nacional Popular",
+      "title": "Framework Law on ICT (No. 5/2010)",
+      "officialTitle": "Lei n.º 5/2010, de 27 de Maio – Lei de Base das Tecnologias de Informação e Comunicação",
+      "titleTranslationSource": "Cybersecurity Database English short title",
+      "instrumentType": "Law",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2010-05-27",
+      "effectiveDate": "2010-05-27",
+      "topic": "Cybersecurity · telecommunications · governance",
+      "sourceUrl": "https://arn.gw/site24/wp-content/uploads/2024/06/3.-%C2%A6SUP.-B.-O.-N.-%C2%A6-21-2010.pdf",
+      "summary": "Guinea-Bissau's framework law on the establishment, management and operation of information and communication technology networks and services, including telecommunications, which sets up the national regulatory authority (ARN) in place of the Instituto das Comunicações da Guiné-Bissau (Articles 1 and 4). It governs individual licences, general authorisations and registration, interconnection and access, universal service, numbering, spectrum and equipment approval. Public network operators must ensure the integrity of their networks and the availability of networks and services in emergencies (Article 66), comply with orders of the Government and the ARN in emergencies, crises, war or for national security (Article 124) and connect their equipment to that of the competent authorities for lawful interception (Article 125). The ARN oversees internet governance, including the stability, robustness and security of the network (spam included), and may delegate management of the .gw domain (Article 105). Administrative offences punished by the ARN include unauthorised interception, disclosure or use of messages sent over the networks, the transmission of fraudulent messages that threaten public security and the intentional destruction or degradation of networks and equipment (Article 113).",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "6bfa084e-4f91-412a-bcdf-4c9215bcb921",
+      "catalogSlug": "gw-lei-5-2010-lei-de-base-tic",
+      "catalogUpdatedAt": "2026-12-31"
+    },
+    {
       "id": "CYBERLAW-TW-PERSONAL-DATA-PROTECTION-ACT-2010",
       "jurisdiction": "Taiwan",
       "regulator": "Legislative Yuan",
@@ -46667,6 +47055,32 @@
       "catalogRecordId": "525d0d50-0dd1-59f7-bbcf-fa290ac7e6fc",
       "catalogSlug": "it-legge-48-2008-ratifica-convenzione-budapest",
       "catalogUpdatedAt": "2026-12-05"
+    },
+    {
+      "id": "CYBERLAW-CH-STROMVERSORGUNGSVERORDNUNG-STROMVV-2008",
+      "jurisdiction": "Switzerland",
+      "regulator": "Swiss Federal Council",
+      "title": "Stromversorgungsverordnung (StromVV)",
+      "officialTitle": "Stromversorgungsverordnung (StromVV)",
+      "titleTranslationSource": "",
+      "instrumentType": "Regulation",
+      "status": "In force",
+      "publicationDate": "",
+      "adoptedDate": "2008-03-14",
+      "effectiveDate": "2008-04-01",
+      "topic": "Cybersecurity · energy · ot cps · critical infrastructure · supply chain",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2008/226/de",
+      "summary": "Federal Council ordinance implementing the Electricity Supply Act that, since 1 July 2024, also contains the mandatory minimum cybersecurity requirements for the Swiss electricity sector. Article 5a makes the recommendations of the federal ICT minimum standard (May 2023) binding on grid operators, on producers and storage operators that control at least 100 MW from a single system (nuclear power plant operators excluded) and on service providers that permanently control these entities' installations; the international standards cited in the minimum standard remain optional. Annex 1a assigns entities to three categories (A, B and C) according to the electricity transported or the capacity controlled and sets, for each control in the identify, protect, detect, respond and recover functions, the minimum maturity level to be reached. Reaching the level must be demonstrated to the Federal Electricity Commission (ElCom) on request, and the operator of the central data platform must apply the category A level (Art. 8aocties). The ordinance also requires a data security test of the elements of smart metering systems before they are used (Art. 8b).",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added from the Cybersecurity Database open catalog (CC BY 4.0); the linked issuing-authority source is the legal reference."
+        }
+      ],
+      "catalogSource": "Cybersecurity Database",
+      "catalogRecordId": "8d79b89b-a28b-4341-84a7-0c60c33afe71",
+      "catalogSlug": "ch-stromversorgungsverordnung-stromvv-2008",
+      "catalogUpdatedAt": "2026-12-31"
     },
     {
       "id": "CYBERLAW-US-VIRGINIA-DATA-BREACH-NOTIFICATION-2008",
@@ -54807,9 +55221,9 @@
     "license": "CC BY 4.0",
     "attribution": "Cybersecurity Database – cybersecuritydatabase.org",
     "catalogUpdatedAt": "2026-12-31",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "standardsApiUrl": "https://www.cybersecuritydatabase.org/api/v1/standards.json",
-    "standardsCount": 149,
+    "standardsCount": 153,
     "standardsUpdatedAt": "2026-12-31"
   }
 }
