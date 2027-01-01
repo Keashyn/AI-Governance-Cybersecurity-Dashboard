@@ -1,6 +1,6 @@
 # Weekly curation 2026-12-31 run 13: 1 addition, 1 update, 0 held
 
-Items go from 1,837 to 1,838, and sources from 349 to 350. Base master is c0c4c34b26fb100dcc61be29fd0e1903f141f94d. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,444 protected records unchanged). No 1 Jan 2027 status transitions were applied. Full report: reports/weekly/curation-2026-12-31-run-13.md. Pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2026-12-31-run-13 against master c0c4c34b26fb100dcc61be29fd0e1903f141f94d is open, awaiting Keashyn's review, and not merged.
+Items go from 1,837 to 1,838, and sources from 349 to 350. Base master is c0c4c34b26fb100dcc61be29fd0e1903f141f94d. No US-FR-, CYBERLAW- or CYBERSTANDARD- record is touched (1,444 protected records unchanged). No 1 Jan 2027 status transitions were applied. Full report: reports/weekly/curation-2026-12-31-run-13.md. Pull request #49 on branch weekly-curation/2026-12-31-run-13 against master c0c4c34b26fb100dcc61be29fd0e1903f141f94d is open, awaiting Keashyn's review, and not merged.
 
 ## Added
 
