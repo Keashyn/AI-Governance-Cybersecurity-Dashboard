@@ -1989,82 +1989,6 @@
       ]
     },
     {
-      "id": "US-NY-S9408-2026",
-      "jurisdiction": "United States · New York",
-      "regulator": "New York State Legislature / Governor / Attorney General",
-      "title": "Prohibition on chatbot toys (S09408A / A11144-B, Chapter 416 of 2026)",
-      "instrumentType": "State statute",
-      "status": "Enacted",
-      "publicationDate": "2026-11-24",
-      "effectiveDate": "2027-02-22",
-      "topic": "Children and AI · chatbot toys",
-      "sourceUrl": "https://nyassembly.gov/leg/?Actions=Y&Summary=Y&Text=Y&bn=S09408&default_fld=&leg_video=&term=2025",
-      "summary": "Enacted New York statute that is not yet in force. It adds General Business Law Article 48, which prohibits manufacturing, exchanging, holding for sale, distributing or selling chatbot toys in New York; a chatbot toy is a children's toy with an embedded or integrated AI companion. The Attorney General may seek injunctions and civil penalties of up to $15,000 per day for each violation. The prohibition expires and is deemed repealed five years after it takes effect.",
-      "history": [
-        {
-          "date": "2027-01-01",
-          "change": "Added after verification against the official source (New York State Assembly, nyassembly.gov)."
-        }
-      ]
-    },
-    {
-      "id": "SG-DIGITAL-INFRASTRUCTURE-ACT-2026",
-      "jurisdiction": "Singapore",
-      "regulator": "Parliament of Singapore / Info-communications Media Development Authority",
-      "title": "Digital Infrastructure Act 2026 (Act 25 of 2026)",
-      "instrumentType": "Act",
-      "status": "Enacted",
-      "publicationDate": "2026-11-10",
-      "effectiveDate": "—",
-      "topic": "Digital infrastructure · cloud and data centres · security and resilience",
-      "sourceUrl": "https://sso.agc.gov.sg/Acts-Supp/25-2026/Published/20261110",
-      "summary": "Enacted Singapore statute establishing licensing regimes, administered by the Info-communications Media Development Authority, for providers of major foundational digital infrastructure services (data centres and cloud computing) and operators of data centres. It includes security and resilience measures, codes of practice, directions and enforcement powers, and makes related amendments to the Cybersecurity Act 2018. It comes into operation on a date appointed by the Minister in the Gazette; no such date was found.",
-      "history": [
-        {
-          "date": "2027-01-01",
-          "change": "Added after verification against the official source (Singapore Statutes Online, sso.agc.gov.sg)."
-        }
-      ]
-    },
-    {
-      "id": "US-IL-SB315-2026",
-      "jurisdiction": "United States · Illinois",
-      "regulator": "Illinois General Assembly / Illinois Emergency Management Agency and Office of Homeland Security / Attorney General",
-      "title": "Artificial Intelligence Safety Measures Act (SB 315, Public Act 104-0538)",
-      "instrumentType": "State statute",
-      "status": "In force",
-      "publicationDate": "2026-07-06",
-      "effectiveDate": "2027-01-01",
-      "topic": "Frontier AI · safety frameworks · incident reporting",
-      "sourceUrl": "https://www.ilga.gov/ftp/Public%20Acts/104/104-0538.htm",
-      "summary": "Binding Illinois statute in force since 1 January 2027. From that date, a large frontier developer generally may not develop, deploy or operate a frontier model in Illinois without a current disclosure statement filed with the Illinois Emergency Management Agency and Office of Homeland Security and payment of the required fee. The Act also provides for critical safety incident reporting, whistleblower protections and civil penalties. From 1 January 2028, large frontier developers must publish and follow a frontier AI framework, and annual independent third-party audits begin.",
-      "history": [
-        {
-          "date": "2027-01-01",
-          "change": "Added after verification against the official source (Illinois General Assembly, www.ilga.gov)."
-        }
-      ]
-    },
-    {
-      "id": "KR-AI-DATA-CENTER-SPECIAL-ACT-2026",
-      "jurisdiction": "South Korea",
-      "regulator": "Ministry of Science and ICT / Ministry of Government Legislation",
-      "title": "인공지능 데이터센터 산업 진흥에 관한 특별법 (Special Act on the Promotion of the AI Data Center Industry, Act No. 21759)",
-      "instrumentType": "Act",
-      "status": "Enacted",
-      "publicationDate": "2026-06-09",
-      "effectiveDate": "2027-03-10",
-      "topic": "AI infrastructure · data centers",
-      "sourceUrl": "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=286707",
-      "summary": "Enacted South Korean statute, not yet in force. It supports the construction and operation of AI data centers through a basic plan, a dedicated agency and reporting by operators to the Ministry of Science and ICT. It provides for consolidated permitting, exemptions from power-grid impact assessments for certain projects outside the capital region, and AI data center special zones outside that region. It was passed by the National Assembly and will take effect on 10 March 2027.",
-      "history": [
-        {
-          "date": "2027-01-01",
-          "change": "Added after verification against the official source (National Law Information Center, www.law.go.kr)."
-        }
-      ]
-    },
-    {
       "id": "CYBERLAW-FR-LOI-2026-1234-RESILIENCE-CYBERSECURITE",
       "jurisdiction": "France",
       "regulator": "Parlement français",
@@ -2773,6 +2697,25 @@
       ]
     },
     {
+      "id": "US-NY-S9408-2026",
+      "jurisdiction": "United States · New York",
+      "regulator": "New York State Legislature / Governor / Attorney General",
+      "title": "Prohibition on chatbot toys (S09408A / A11144-B, Chapter 416 of 2026)",
+      "instrumentType": "State statute",
+      "status": "Enacted",
+      "publicationDate": "2026-11-24",
+      "effectiveDate": "2027-02-22",
+      "topic": "Children and AI · chatbot toys",
+      "sourceUrl": "https://nyassembly.gov/leg/?Actions=Y&Summary=Y&Text=Y&bn=S09408&default_fld=&leg_video=&term=2025",
+      "summary": "Enacted New York statute that is not yet in force. It adds General Business Law Article 48, which prohibits manufacturing, exchanging, holding for sale, distributing or selling chatbot toys in New York; a chatbot toy is a children's toy with an embedded or integrated AI companion. The Attorney General may seek injunctions and civil penalties of up to $15,000 per day for each violation. The prohibition expires and is deemed repealed five years after it takes effect.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added after verification against the official source (New York State Assembly, nyassembly.gov)."
+        }
+      ]
+    },
+    {
       "id": "US-FR-2026-23777",
       "jurisdiction": "United States · Federal",
       "regulator": "Labor Department, Wage and Hour Division",
@@ -3372,6 +3315,25 @@
       "catalogRecordId": "299a08bf-1b0d-55e0-aa21-e6d4c9250537",
       "catalogSlug": "iso-iec-27000",
       "catalogUpdatedAt": "2026-12-01"
+    },
+    {
+      "id": "SG-DIGITAL-INFRASTRUCTURE-ACT-2026",
+      "jurisdiction": "Singapore",
+      "regulator": "Parliament of Singapore / Info-communications Media Development Authority",
+      "title": "Digital Infrastructure Act 2026 (Act 25 of 2026)",
+      "instrumentType": "Act",
+      "status": "Enacted",
+      "publicationDate": "2026-11-10",
+      "effectiveDate": "—",
+      "topic": "Digital infrastructure · cloud and data centres · security and resilience",
+      "sourceUrl": "https://sso.agc.gov.sg/Acts-Supp/25-2026/Published/20261110",
+      "summary": "Enacted Singapore statute establishing licensing regimes, administered by the Info-communications Media Development Authority, for providers of major foundational digital infrastructure services (data centres and cloud computing) and operators of data centres. It includes security and resilience measures, codes of practice, directions and enforcement powers, and makes related amendments to the Cybersecurity Act 2018. It comes into operation on a date appointed by the Minister in the Gazette; no such date was found.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added after verification against the official source (Singapore Statutes Online, sso.agc.gov.sg)."
+        }
+      ]
     },
     {
       "id": "EU-DSA-ELECTION-GUIDELINES-REVISION-CONSULTATION-2026",
@@ -7562,6 +7524,25 @@
       ]
     },
     {
+      "id": "US-IL-SB315-2026",
+      "jurisdiction": "United States · Illinois",
+      "regulator": "Illinois General Assembly / Illinois Emergency Management Agency and Office of Homeland Security / Attorney General",
+      "title": "Artificial Intelligence Safety Measures Act (SB 315, Public Act 104-0538)",
+      "instrumentType": "State statute",
+      "status": "In force",
+      "publicationDate": "2026-07-06",
+      "effectiveDate": "2027-01-01",
+      "topic": "Frontier AI · safety frameworks · incident reporting",
+      "sourceUrl": "https://www.ilga.gov/ftp/Public%20Acts/104/104-0538.htm",
+      "summary": "Binding Illinois statute in force since 1 January 2027. From that date, a large frontier developer generally may not develop, deploy or operate a frontier model in Illinois without a current disclosure statement filed with the Illinois Emergency Management Agency and Office of Homeland Security and payment of the required fee. The Act also provides for critical safety incident reporting, whistleblower protections and civil penalties. From 1 January 2028, large frontier developers must publish and follow a frontier AI framework, and annual independent third-party audits begin.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added after verification against the official source (Illinois General Assembly, www.ilga.gov)."
+        }
+      ]
+    },
+    {
       "id": "SY-CYBERCRIME-REVIEW-AI",
       "jurisdiction": "Syria",
       "regulator": "Ministry of Justice",
@@ -8494,6 +8475,25 @@
         {
           "date": "2026-11-08",
           "change": "Added from the Federal Register’s public API."
+        }
+      ]
+    },
+    {
+      "id": "KR-AI-DATA-CENTER-SPECIAL-ACT-2026",
+      "jurisdiction": "South Korea",
+      "regulator": "Ministry of Science and ICT / Ministry of Government Legislation",
+      "title": "인공지능 데이터센터 산업 진흥에 관한 특별법 (Special Act on the Promotion of the AI Data Center Industry, Act No. 21759)",
+      "instrumentType": "Act",
+      "status": "Enacted",
+      "publicationDate": "2026-06-09",
+      "effectiveDate": "2027-03-10",
+      "topic": "AI infrastructure · data centers",
+      "sourceUrl": "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=286707",
+      "summary": "Enacted South Korean statute, not yet in force. It supports the construction and operation of AI data centers through a basic plan, a dedicated agency and reporting by operators to the Ministry of Science and ICT. It provides for consolidated permitting, exemptions from power-grid impact assessments for certain projects outside the capital region, and AI data center special zones outside that region. It was passed by the National Assembly and will take effect on 10 March 2027.",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "change": "Added after verification against the official source (National Law Information Center, www.law.go.kr)."
         }
       ]
     },
