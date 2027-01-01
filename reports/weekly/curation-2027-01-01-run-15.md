@@ -5,7 +5,7 @@ PR #50 merged as 0240adae. Master then moved through 9c481321 and 4e00489d. Sinc
 Input: /workspace/research/research-pass-2027-01-01-run-15.json. Six new candidates were verified. US-NY-S8828-2026 was in the input as an update and was excluded; it stays held and unchanged.
 Result: 4 new records APPROVED, 0 updates, 2 NEEDS_REVIEW, 0 REJECTED. Items 1,840 → 1,844; sources 351 → 355.
 Base data.json sha256 91a1c2a4a040c334f5e4b2e79baf7998b16c09d4d57c96289a1cd6324ae0c366; prepared data.json sha256 9b78e4940a4087d0a9eda743807f24b657c43f0388e90dfd303eafd8f3443f27.
-Pull request PR_NUMBER_PLACEHOLDER on branch weekly-curation/2027-01-01-run-15 against master 4e00489dd7a31f39903710eba1eb1fded9bbb4a6 is open, awaiting Keashyn's review, and not merged.
+Pull request #51 on branch weekly-curation/2027-01-01-run-15 against master 4e00489dd7a31f39903710eba1eb1fded9bbb4a6 is open, awaiting Keashyn's review, and not merged.
 
 Each new record carries one history entry dated 2027-01-01 ('Added after verification against the official source (...)'), and the researcher's history for new records is not carried over. No candidate field was silently corrected. No US-FR-, CYBERLAW- or CYBERSTANDARD- record was added, changed or removed (1,445 protected records are unchanged).
 
